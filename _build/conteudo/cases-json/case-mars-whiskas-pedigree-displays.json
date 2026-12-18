@@ -112,7 +112,21 @@
   "glb": "https://projetos.75lab.com.br/ar/mars-display-polionda/display.glb",
   "usdz": "https://projetos.75lab.com.br/ar/mars-display-polionda/display.usdz",
   "poster": "img/cases/case-mars-whiskas-pedigree-displays/3d.webp",
-  "leg": "Display Polionda Whiskas e Pedigree em 3D, com 147 × 33 × 45 cm."
+  "leg": "Display Polionda Whiskas e Pedigree em 3D, com 147 × 33 × 45 cm.",
+  "variantes": [
+   {
+    "nome": "Polionda",
+    "glb": "https://projetos.75lab.com.br/ar/mars-display-polionda/display.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/mars-display-polionda/display.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/mars-display-polionda/poster.webp"
+   },
+   {
+    "nome": "Flex",
+    "glb": "https://projetos.75lab.com.br/ar/mars-display-flex/display.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/mars-display-flex/display.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/mars-display-flex/poster.webp"
+   }
+  ]
  },
  "links": [
   {
@@ -150,5 +164,51 @@
   "O link da página de treinamento ficou fora de links: cada abertura conta como leitura no painel de rastreamento do cliente. Só o AR do Polionda está linkado.",
   "A capa e a imagem 03 são montagens lado a lado de imagens originais do projeto sobre fundo neutro; nada foi redesenhado.",
   "Não usei as fotos de precificador em loja porque mostram preço, nem as imagens do Display Flash e do Automático, que trazem a marca do fabricante ou arte de outra marca. O AR do Display Flex foi reprovado e não entra."
- ]
+ ],
+ "videos": [
+  {
+   "src": "video/cases/whiskas-pedigree-corredor-pet.mp4",
+   "leg": "Whiskas e Pedigree no corredor pet: as duas versões do display.",
+   "w": 720,
+   "h": 1280,
+   "vertical": true
+  },
+  {
+   "src": "video/cases/mars-display-flex-na-mao.mp4",
+   "leg": "A versão Flex na mão: a peça montada e os detalhes.",
+   "w": 720,
+   "h": 1280,
+   "vertical": true
+  }
+ ],
+ "celulares": {
+  "titulo": "A página que o QR da peça abre.",
+  "sub": "Cada display saiu com um QR. Estas são as telas que o promotor vê na loja. Toque para ampliar.",
+  "telas": [
+   {
+    "arq": "img/cases/case-rastreamento-de-pdv/cel-capa.webp",
+    "t": "1. A capa da peça",
+    "leg": "O QR abre a página da campanha, com as peças daquela execução e o treinamento de montagem.",
+    "alt": "Tela de celular com a página Displays Whiskas e Pedigree, treinamento de montagem e execução, e a lista de peças da execução."
+   },
+   {
+    "arq": "img/cases/case-rastreamento-de-pdv/cel-registro.webp",
+    "t": "2. O registro da loja",
+    "leg": "Antes da montagem, o promotor informa nome, rede, loja e a foto da fachada. A localização vem do aparelho.",
+    "alt": "Tela de celular com o formulário Onde a peça está sendo instalada, com campos de nome, telefone, tipo de promotor, rede e loja."
+   },
+   {
+    "arq": "img/cases/case-rastreamento-de-pdv/cel-montagem.webp",
+    "t": "3. A ficha da peça",
+    "leg": "Medidas, objetivo no ponto de venda e o passo a passo de cada peça, sem instalar aplicativo.",
+    "alt": "Tela de celular com a ficha Peça 01, display polionda Whiskas e Pedigree, com altura, largura e profundidade."
+   },
+   {
+    "arq": "img/cases/case-rastreamento-de-pdv/cel-video.webp",
+    "t": "4. O vídeo de montagem",
+    "leg": "O manual gravado pelo fabricante, da conferência das peças ao display em pé.",
+    "alt": "Tela de celular com o vídeo de montagem passo a passo de um display de chão."
+   }
+  ]
+ }
 }

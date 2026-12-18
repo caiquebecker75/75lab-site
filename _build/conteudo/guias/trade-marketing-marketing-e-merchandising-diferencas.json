@@ -1,0 +1,249 @@
+{
+ "slug": "trade-marketing-marketing-e-merchandising-diferencas",
+ "tipo": "artigo",
+ "categoria": "Conceitos",
+ "titulo": "Marketing, trade marketing e merchandising: qual a diferença",
+ "titulo_seo": "Marketing, trade marketing e merchandising · 75 LAB",
+ "descricao": "Entenda a diferença entre marketing, trade marketing e merchandising, e entre shopper e consumidor, com tabela comparativa e exemplo de lançamento.",
+ "resumo": "Marketing cria a demanda e fala com o consumidor. Trade marketing leva essa demanda até a venda dentro de cada canal, trabalhando com o varejista e com o shopper. Merchandising é a parte do trade que acontece dentro da loja: exposição, abastecimento, preço e material de PDV.",
+ "secoes": [
+  {
+   "h2": "A diferença em poucas linhas",
+   "blocos": [
+    {
+     "p": "Marketing cria a demanda. Fala com o consumidor, constrói a marca e decide produto, posicionamento e comunicação."
+    },
+    {
+     "p": "Trade marketing leva essa demanda até a venda dentro do canal. Trabalha com o varejista e com o shopper, e cuida de sortimento, preço, espaço e promoção em cada rede."
+    },
+    {
+     "p": "Merchandising é a parte do trade que acontece dentro da loja: exposição, abastecimento, precificação e material de PDV. É a execução que o shopper vê."
+    }
+   ]
+  },
+  {
+   "h2": "Tabela comparativa: marketing, trade marketing e merchandising",
+   "blocos": [
+    {
+     "tabela": {
+      "cab": [
+       "Critério",
+       "Marketing",
+       "Trade marketing",
+       "Merchandising"
+      ],
+      "linhas": [
+       [
+        "Com quem fala",
+        "Consumidor",
+        "Varejista e shopper",
+        "Shopper, dentro da loja"
+       ],
+       [
+        "Onde atua",
+        "Mídia, redes sociais, embalagem e produto",
+        "Canais de venda e redes",
+        "Gôndola, ponto extra e checkout"
+       ],
+       [
+        "Objetivo",
+        "Construir marca e vontade de comprar",
+        "Vender mais e melhor em cada canal",
+        "Deixar o produto visível, abastecido e com preço"
+       ],
+       [
+        "Horizonte",
+        "Meses e anos",
+        "Ciclo comercial e calendário promocional",
+        "Dia a dia da loja"
+       ],
+       [
+        "Indicador típico",
+        "Lembrança de marca, alcance e penetração",
+        "Sell-out, participação na gôndola e retorno da verba",
+        "Ruptura, presença de material e aderência ao planograma"
+       ],
+       [
+        "Entrega típica",
+        "Campanha, key visual e lançamento",
+        "Plano por canal, JBP, calendário e material de PDV",
+        "Planograma montado, display instalado e preço na etiqueta"
+       ],
+       [
+        "Quem faz",
+        "Time de marca e agência de publicidade",
+        "Time de trade e agência de trade",
+        "Promotores, repositores e equipe da loja"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "A definição de cada termo da tabela está no [glossário de trade marketing](/glossario-trade-marketing.html)."
+    }
+   ]
+  },
+  {
+   "h2": "Shopper e consumidor: quem é quem",
+   "blocos": [
+    {
+     "p": "Consumidor é quem usa o produto. Shopper é quem compra. Às vezes é a mesma pessoa, às vezes são duas."
+    },
+    {
+     "p": "Ração é o exemplo mais simples: o cão consome, o tutor compra. Fralda, papinha e material escolar seguem a mesma lógica. E mesmo quando a pessoa é a mesma, a cabeça muda. Em casa ela pensa no uso. Na loja ela pensa em preço, tamanho, tempo e no que cabe no carrinho."
+    },
+    {
+     "tabela": {
+      "cab": [
+       "Critério",
+       "Consumidor",
+       "Shopper"
+      ],
+      "linhas": [
+       [
+        "Momento",
+        "Uso do produto",
+        "Compra do produto"
+       ],
+       [
+        "O que pesa",
+        "Sabor, rendimento e marca",
+        "Preço, oferta, embalagem e facilidade de achar"
+       ],
+       [
+        "Onde a marca fala com ele",
+        "Mídia e conteúdo",
+        "Loja física e e-commerce da rede"
+       ],
+       [
+        "Área que cuida",
+        "Marketing",
+        "Trade marketing"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "O shopper chega com uma intenção e decide de novo na loja. Em pesquisa da Skim com 7.232 consumidores no mundo, feita em julho e agosto de 2025, 57% redefinem a escolha no PDV diante de promoção e 69% estão abertos a compra não planejada, segundo o [Meio & Mensagem](https://www.meioemensagem.com.br/marketing/promocao-no-pdv-impacta-escolha-de-57-dos-consumidores)."
+    }
+   ]
+  },
+  {
+   "h2": "O que cabe ao marketing",
+   "blocos": [
+    {
+     "p": "O marketing define o que a marca promete e para quem. Dele saem o produto, a embalagem, o posicionamento de preço, a campanha e o key visual, que é a imagem principal da comunicação."
+    },
+    {
+     "p": "O alcance do marketing termina na porta da loja. A campanha gera a intenção. Se o shopper chega e o produto está escondido, sem preço ou em falta, a intenção se perde ali."
+    }
+   ]
+  },
+  {
+   "h2": "O que cabe ao trade marketing",
+   "blocos": [
+    {
+     "p": "O trade pega o plano da marca e adapta a cada canal. Um mesmo lançamento pede uma solução no hipermercado, outra na farmácia e outra no atacarejo. As frentes principais são:"
+    },
+    {
+     "lista": [
+      "Estratégia por canal e por rede.",
+      "Negociação de espaço e de calendário, em geral dentro de um [JBP](/jbp-joint-business-plan-como-fazer.html).",
+      "Desenvolvimento de material de PDV, do [display](/display-de-pdv.html) ao [enxoval](/enxoval-de-pdv.html).",
+      "Orientação da equipe de campo, com guia de execução.",
+      "Gestão da verba e leitura de resultado."
+     ]
+    },
+    {
+     "p": "O artigo [o que é trade marketing](/o-que-e-trade-marketing.html) detalha os pilares e as atividades da área."
+    }
+   ]
+  },
+  {
+   "h2": "O que cabe ao merchandising",
+   "blocos": [
+    {
+     "p": "Merchandising é o trabalho de loja. Montar o planograma, abastecer, girar o produto pela validade, conferir preço, instalar display e manter a área limpa. Quem faz, na maior parte das vezes, é o promotor, o repositor ou a equipe da própria loja."
+    },
+    {
+     "p": "A palavra tem outro uso na televisão, em que merchandising é a aparição paga de uma marca dentro de um programa. No varejo, o sentido é o da loja."
+    },
+    {
+     "p": "É nessa etapa que o plano mais se perde. Zeng, Agarwal e Stamatopoulos mediram com sensores cerca de 15 mil displays de uma grande rede dos Estados Unidos, em estudo publicado na Manufacturing & Service Operations Management em 2024. Um terço nunca foi instalado. A ruptura conta uma história parecida: segundo a Neogrid, a média foi de 12,28% em 2025, contra 13,09% em 2024, como publicou o [Giro News](https://gironews.com/supermercado/ruptura-sobe-em-dezembro-aponta-neogrid/)."
+    }
+   ]
+  },
+  {
+   "h2": "Como as três áreas trabalham num lançamento",
+   "blocos": [
+    {
+     "passos": [
+      "Marketing define o produto, a promessa e o key visual.",
+      "Trade traduz o key visual para a loja: escolhe os canais, negocia os espaços e define as peças.",
+      "Design e engenharia transformam a ideia em peça que cabe na gôndola da rede e aguenta o produto.",
+      "Merchandising instala, abastece e precifica em cada loja.",
+      "Trade confere a execução e lê o sell-out."
+     ]
+    },
+    {
+     "p": "Um exemplo é o projeto proposto pela 75 LAB para a linha Limpol Perfumes, da Bombril. A campanha parte do key visual e chega à gôndola em peças que seguem a ordem em que o shopper anda pela loja. Cada peça sai com QR para registrar a instalação. Os detalhes estão no case [Bombril](/case-bombril-limpol-perfumes-kv-a-gondola.html)."
+    }
+   ]
+  },
+  {
+   "h2": "Erros de quem mistura as três áreas",
+   "blocos": [
+    {
+     "lista": [
+      "Usar a peça da campanha de mídia na loja sem adaptar. O que funciona na tela perde leitura a metros de distância, no corredor.",
+      "Cobrar do promotor um resultado que depende de negociação com a rede.",
+      "Medir o trade só por sell-in, que mostra a venda para a rede e esconde o que saiu da loja.",
+      "Produzir material sem saber a medida que a rede aceita e sem registrar onde ele foi instalado.",
+      "Tratar shopper e consumidor como a mesma pessoa em toda categoria."
+     ]
+    },
+    {
+     "p": "A 75 LAB trabalha na ligação entre marca e loja: estratégia, design, engenharia e produção de trade. Vocês veem a peça em [realidade aumentada](/realidade-aumentada-pdv.html) antes de produzir, e a gente rastreia cada peça instalada por QR code. O que a gente faz está na página da [agência de trade marketing](/trade-marketing.html)."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qual a diferença entre marketing e trade marketing?",
+   "a": "Marketing fala com o consumidor e constrói a marca. Trade marketing trabalha o canal de venda: negocia com o varejo e define sortimento, preço, exposição e promoção para que o shopper encontre e compre o produto na loja."
+  },
+  {
+   "q": "Qual a diferença entre trade marketing e merchandising?",
+   "a": "Trade marketing é a área que planeja e negocia a presença da marca em cada canal. Merchandising é a execução desse plano dentro da loja: montar a exposição, abastecer, precificar e instalar o material de PDV."
+  },
+  {
+   "q": "Qual a diferença entre shopper e consumidor?",
+   "a": "Consumidor é quem usa o produto. Shopper é quem compra. Podem ser a mesma pessoa ou pessoas diferentes, como o tutor que compra a ração que o cão consome. O marketing cuida do consumidor e o trade cuida do shopper."
+  },
+  {
+   "q": "Merchandising faz parte do trade marketing?",
+   "a": "Sim. No varejo, o merchandising é a frente de execução do trade marketing no ponto de venda. Ele põe em prática o planograma, a exposição e o material definidos pelo trade."
+  },
+  {
+   "q": "Promotor de vendas é trade marketing ou merchandising?",
+   "a": "O promotor executa o merchandising: abastece, organiza a gôndola, confere preço e monta o material. Ele segue o plano definido pela área de trade marketing, que é quem negocia o espaço e define o que vai em cada loja."
+  }
+ ],
+ "palavras_chave": [
+  "diferença entre marketing e trade marketing",
+  "trade marketing e merchandising",
+  "o que é merchandising",
+  "shopper e consumidor",
+  "marketing x trade marketing",
+  "merchandising no PDV",
+  "trade marketing"
+ ],
+ "fontes": [
+  "Skim, pesquisa com 7.232 consumidores, 2025. [Meio & Mensagem](https://www.meioemensagem.com.br/marketing/promocao-no-pdv-impacta-escolha-de-57-dos-consumidores)",
+  "Neogrid, índice de ruptura, 2025. [Giro News](https://gironews.com/supermercado/ruptura-sobe-em-dezembro-aponta-neogrid/)",
+  "Zeng, Agarwal e Stamatopoulos, 2024. Manufacturing & Service Operations Management."
+ ],
+ "data": "2026-12-18",
+ "capa": "/img/cases/case-bombril-limpol-perfumes-kv-a-gondola/02.webp"
+}

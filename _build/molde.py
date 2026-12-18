@@ -5,7 +5,7 @@ import datetime, html, json, os, urllib.parse
 SITE = 'https://75lab.com.br'
 FONE = '5511986765634'
 ANO = datetime.date.today().year
-VERSAO = datetime.date.today().strftime('%Y%m%d') + 'q'
+VERSAO = datetime.date.today().strftime('%Y%m%d') + 'r'
 
 
 def whats(texto='Olá, vim pelo site da 75 LAB e quero falar sobre um projeto.'):
@@ -60,6 +60,8 @@ def zap_svg():
 
 
 SOLUCOES = [
+    ('megafone', 'Trade marketing', 'Do plano à prova de execução', '/trade-marketing.html'),
+    ('moeda', 'FEE mensal', 'O squad de trade por franquia de horas', '/fee-de-trade-marketing.html'),
     ('display', 'Display de PDV', 'Chão, balcão, clip strip e modular', '/display-de-pdv.html'),
     ('gondola', 'Ilha e ponta de gôndola', 'Os espaços mais disputados da loja', '/ilha-e-ponta-de-gondola.html'),
     ('caixa', 'Enxoval de PDV', 'Kit de lançamento, peça por peça', '/enxoval-de-pdv.html'),
@@ -70,13 +72,14 @@ SOLUCOES = [
     ('camadas', 'Todas as soluções', 'Eventos, promoção, incentivo e mais', '/solucoes.html'),
 ]
 GRUPO = [
-    ('megafone', '75 LAB', 'Agência de PDV e trade marketing', '/sobre.html'),
+    ('megafone', '75 LAB', 'Agência de trade marketing', '/sobre.html'),
     ('tela', 'Ariuno', 'Plataforma de gestão de operação', '/ariuno-plataforma-de-gestao.html'),
     ('troca', 'Códice', 'Display por assinatura e mídia de loja', '/codice-display-por-assinatura.html'),
     ('aperto', 'TRATO', 'Plataforma de JBP entre indústria e varejo', '/trato-plataforma-de-jbp.html'),
     ('camadas', 'Conheça o grupo', 'Como as quatro frentes se ligam', '/grupo.html'),
 ]
 CONTEUDO = [
+    ('megafone', 'Blog de trade', 'Conceitos, estratégia, execução e indicadores', '/blog.html'),
     ('livro', 'Guias de PDV', 'Do briefing ao executivo técnico', '/guias.html'),
     ('grafico', 'Números da operação', 'Doze meses de PDV em dados próprios', '/pesquisa-operacao-pdv.html'),
     ('calc', 'Calculadora de display', 'Material, carga e flecha da prateleira', '/calculadora-display-pdv.html'),
@@ -110,9 +113,9 @@ _T = {'pt': ('Pedir orçamento', 'Pular para o conteúdo', 'Chamar no WhatsApp',
       'es': ('Pedir presupuesto', 'Saltar al contenido', 'Escríbenos por WhatsApp', 'Menú')}
 
 
-def _sub(titulo, itens, largo=False):
+def _sub(titulo, itens, largo=False, href=None):
     lis = ''.join(f'<a href="{u}">{ico(i)}<span><b>{html.escape(t)}</b><span>{html.escape(d)}</span></span></a>' for i, t, d, u in itens)
-    return (f'<div class="sub"><a href="{itens[-1][3]}" aria-haspopup="true">{titulo}</a>'
+    return (f'<div class="sub"><a href="{href or itens[-1][3]}" aria-haspopup="true">{titulo}</a>'
             f'<div class="sub-cx{" sub-cx--2" if largo else ""}">{lis}</div></div>')
 
 
@@ -121,12 +124,12 @@ def topo(lang='pt', cor=None):
     html_lang = {'pt': 'pt-BR', 'en': 'en', 'es': 'es'}[lang]
     if lang == 'pt':
         nav = (_sub('Soluções', SOLUCOES, True) + '<a href="/cases.html">Cases</a>' + _sub('Grupo', GRUPO)
-               + _sub('Conteúdo', CONTEUDO) + '<a href="/sobre.html">Sobre</a>')
+               + _sub('Conteúdo', CONTEUDO, href='/blog.html') + '<a href="/sobre.html">Sobre</a>')
         mob = ('<a href="/solucoes.html">Soluções</a>'
                + ''.join(f'<a class="pq" href="{u}">{t}</a>' for _, t, _, u in SOLUCOES[:-1])
                + '<a href="/cases.html">Cases</a><a href="/grupo.html">Grupo</a>'
                + ''.join(f'<a class="pq" href="{u}">{t}</a>' for _, t, _, u in GRUPO[1:-1])
-               + '<a href="/guias.html">Conteúdo</a><a href="/sobre.html">Sobre</a>')
+               + '<a href="/blog.html">Blog</a><a class="pq" href="/guias.html">Guias de PDV</a><a class="pq" href="/glossario-trade-marketing.html">Glossário de trade</a><a href="/sobre.html">Sobre</a>')
         contato = '/contato.html'
     else:
         nav = ''.join(f'<a href="{u}">{t}</a>' for t, u in _NAV[lang])
@@ -180,7 +183,7 @@ def rodape(lang='pt'):
       {col('SOLUÇÕES', [(t, u) for _, t, _, u in SOLUCOES])}
       {col('SEGMENTOS', [('PDV para ' + n.lower(), u) for n, u in SEGMENTOS] + [('Display por categoria', '/displays-por-categoria.html')])}
       {col('GRUPO 75 LAB', [('O grupo', '/grupo.html'), ('Ariuno · gestão de operação', '/ariuno-plataforma-de-gestao.html'), ('Códice · display por assinatura', '/codice-display-por-assinatura.html'), ('TRATO · plataforma de JBP', '/trato-plataforma-de-jbp.html'), ('ClickLab · conteúdo rico', '/conteudo-rico-ecommerce.html')])}
-      {col('CONTEÚDO', [('Guias de PDV', '/guias.html'), ('Números da operação', '/pesquisa-operacao-pdv.html'), ('Raio-X do PDV 2027', '/raio-x-pdv.html'), ('Calculadora de display', '/calculadora-display-pdv.html'), ('Glossário de trade', '/glossario-trade-marketing.html'), ('Kit Páscoa 2027', '/kit-pascoa-2027.html'), ('Café de Trade', '/cafe-de-trade.html')])}
+      {col('CONTEÚDO', [('Blog de trade', '/blog.html'), ('Guias de PDV', '/guias.html'), ('Números da operação', '/pesquisa-operacao-pdv.html'), ('Raio-X do PDV 2027', '/raio-x-pdv.html'), ('Calculadora de display', '/calculadora-display-pdv.html'), ('Glossário de trade', '/glossario-trade-marketing.html'), ('Kit Páscoa 2027', '/kit-pascoa-2027.html'), ('Café de Trade', '/cafe-de-trade.html')])}
       {col('75 LAB', [('Sobre', '/sobre.html'), ('Cases', '/cases.html'), ('Na imprensa', '/midia.html'), ('Sala de imprensa', '/imprensa.html'), ('Contato', '/contato.html'), ('Instagram', 'https://www.instagram.com/setecincolab/'), ('LinkedIn', 'https://www.linkedin.com/company/75lab'), ('English', '/en/'), ('Español', '/es/')])}
     </nav>
     <div class="rod-base">
@@ -230,30 +233,40 @@ def mural_clientes(n='05', fundo='white'):
 </section>"""
 
 
-MURAL_VIDEOS = {(0, 0): 1, (1, 1): 3, (1, 3): 2, (2, 0): 4}   # (coluna, posição): vídeo
+MURAL_VIDEOS = {(0, 2): 1, (1, 4): 3, (2, 3): 2, (3, 4): 4}   # (coluna, posição): vídeo, sempre em vaga "em pé"
+MURAL_FORMAS = ('LWPLQWL', 'WLQLPWL', 'LQWPLLW', 'QLWLPWL')
+MURAL_DIM = {'L': (660, 440), 'Q': (520, 520), 'P': (480, 600), 'W': (720, 360)}
 
 
-def mural_abertura(colunas=4, por_coluna=7):
-    """Mural da abertura: cada quadro mostra um trabalho diferente e o script vai trocando
-    os que saem da tela pelos próximos do acervo, sem repetir (ver _build/mural.py)."""
+def mural_abertura(colunas=4):
+    """Mural da abertura: cada quadro mostra um trabalho inteiro, com cliente e projeto, e leva ao case.
+    O script troca os quadros que saem da tela pelos próximos do acervo, sem repetir (ver _build/mural.py)."""
     arq = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'conteudo', 'mural.json')
-    total = json.load(open(arq))['total']
-    n, cols = 0, ''
+    dados = json.load(open(arq, encoding='utf-8'))
+    itens, usados, cols = dados['itens'], set(), ''
+    def pega(forma):
+        for n, it in enumerate(itens):
+            if n not in usados and it[0] == forma:
+                usados.add(n)
+                return n + 1, it
+        raise ValueError('acervo do mural sem quadro ' + forma)
     for c in range(colunas):
         base, copia = '', ''
-        for k in range(por_coluna):
+        for k, forma in enumerate(MURAL_FORMAS[c]):
             v = MURAL_VIDEOS.get((c, k))
             if v:
-                base += (f'<figure class="abre-q"><video muted loop playsinline preload="none" poster="/img/abre/v{v}.webp" '
+                base += (f'<figure class="abre-q abre-q--P"><video muted loop playsinline preload="none" poster="/img/abre/v{v}.webp" '
                          f'data-src="/video/abre-{v}.mp4" width="432" height="538"></video></figure>')
-                copia += f'<figure class="abre-q"><img src="/img/abre/v{v}.webp" alt="" width="480" height="600" decoding="async"></figure>'
+                copia += f'<figure class="abre-q abre-q--P"><img src="/img/abre/v{v}.webp" alt="" width="480" height="600" decoding="async"></figure>'
             else:
-                n += 1
-                q = f'<figure class="abre-q"><img src="/img/abre/a/{n:03d}.webp" alt="" width="480" height="600" decoding="async"{{}}></figure>'
+                n, (f, cli, proj, url) = pega(forma)
+                w, h = MURAL_DIM[f]
+                q = (f'<a class="abre-q abre-q--{f}" href="{html.escape(url, quote=True)}" tabindex="-1" data-f="{f}"><img src="/img/abre/a/{n:03d}.webp" alt="" width="{w}" height="{h}" decoding="async"{{}}>'
+                     f'<span class="abre-rot"><b>{html.escape(cli)}</b><i>{html.escape(proj)}</i></span></a>')
                 base += q.format(' data-troca')
                 copia += q.format('')
-        cols += f'<div class="abre-col"><div class="abre-trilho" data-n="{por_coluna}">{base}{copia}</div></div>'
-    return f'<div class="abre-mural" aria-hidden="true" data-acervo="{total}" data-de="{n + 1}">{cols}</div>'
+        cols += f'<div class="abre-col"><div class="abre-trilho" data-n="{len(MURAL_FORMAS[c])}">{base}{copia}</div></div>'
+    return f'<div class="abre-mural" aria-hidden="true" data-acervo="{dados["total"]}">{cols}</div>'
 
 
 
@@ -262,6 +275,28 @@ VIDEOS = [('depoimento-alltak-decor', '1min19', 'Depoimento · estande Alltak De
           ('evino-corta-gotas', '1min25', 'Evino · corta-gotas', 'A arte do brinde, do rascunho à peça pronta, contada por quem contratou.'),
           ('alltak-fortaleza', '41s', 'Alltak em Fortaleza', 'O estande da Alltak Signs montado e cheio na feira.'),
           ('bastidores-display-kelco', '1min35', 'Bastidores · display Kelco', 'A realidade da produção: ajuste de prateleira antes de ir para a loja.')]
+
+
+def instagram(n='15', fundo='lime'):
+    """Últimos posts do Instagram da 75 LAB. A lista fica em conteudo/instagram.json e as capas em img/insta."""
+    arq = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'conteudo', 'instagram.json')
+    d = json.load(open(arq, encoding='utf-8'))
+    perfil = 'https://www.instagram.com/' + d['perfil'] + '/'
+    itens = ''.join(
+        f'<a class="ig" href="{html.escape(p["url"], quote=True)}" target="_blank" rel="noopener" aria-label="Abrir no Instagram: {html.escape(p["titulo"], quote=True)}">'
+        f'<span class="ig-f"><img src="{p["img"]}" alt="" width="600" height="750" loading="lazy" decoding="async"><i>{ico("play") if p["tipo"] == "Reel" else ico("camadas")}{p["tipo"]}</i></span>'
+        f'<b>{html.escape(p["titulo"])}</b></a>' for p in d['posts'])
+    itens += (f'<a class="ig ig--fim" href="{perfil}" target="_blank" rel="noopener">{ico("insta")}<b>Ver o perfil inteiro</b><span>@{d["perfil"]} <span class="arr">→</span></span></a>')
+    return f"""<section class="sec sec--{fundo} insta" aria-labelledby="h-insta">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div>{claq(n, 'No Instagram')}<h2 id="h-insta">O trade explicado <em>em um minuto.</em></h2></div>
+      <p>Dica de execução, dado de varejo e bastidor de projeto. Estes são os posts mais recentes do perfil <strong>@{d['perfil']}</strong>. Toque para abrir no Instagram.</p>
+    </div>
+  </div>
+  <div class="igs" tabindex="0" role="group" aria-label="Posts recentes do Instagram da 75 LAB">{itens}</div>
+  <div class="wrap"><div class="cta-linha"><a class="btn btn--ink" href="{perfil}" target="_blank" rel="noopener">{ico('insta')} Seguir a 75 LAB no Instagram <span class="arr">→</span></a></div></div>
+</section>"""
 
 
 def videos(n='07', fundo='ink'):

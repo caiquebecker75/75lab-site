@@ -120,7 +120,21 @@
   "glb": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/display.glb",
   "usdz": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/display.usdz",
   "poster": "img/cases/case-panasonic-modulo-lavanderia/3d.webp",
-  "leg": "Módulo de lavanderia com as lavadoras de 15 kg e 19 kg, em tamanho real: 1,78 m de largura, 99 cm de profundidade e 1,45 m de altura"
+  "leg": "Módulo de lavanderia com as lavadoras de 15 kg e 19 kg, em tamanho real: 1,78 m de largura, 99 cm de profundidade e 1,45 m de altura",
+  "variantes": [
+   {
+    "nome": "Módulo com lavadoras",
+    "glb": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/display.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/display.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/poster.webp"
+   },
+   {
+    "nome": "Módulo com prateleiras",
+    "glb": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/prateleiras.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/prateleiras.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/prateleiras-poster.webp"
+   }
+  ]
  },
  "links": [
   {
@@ -154,5 +168,14 @@
   "A cor #2860B0 foi medida no render do acabamento azul. Conferir o azul oficial da Panasonic.",
   "A página de montagem (projetos.75lab.com.br/produtos/panasonic-modulo-lavanderia/) ficou fora dos links porque traz o texto 'para aprovação' e senha de registro. O link de AR é público.",
   "A capa 01 é uma montagem de dois renders da página (hero e frontal) lado a lado em fundo branco, porque não há render em paisagem."
+ ],
+ "videos": [
+  {
+   "src": "video/cases/panasonic-um-modulo.mp4",
+   "leg": "Um módulo, vários jeitos: com lavadoras ou com prateleiras.",
+   "w": 720,
+   "h": 1280,
+   "vertical": true
+  }
  ]
 }

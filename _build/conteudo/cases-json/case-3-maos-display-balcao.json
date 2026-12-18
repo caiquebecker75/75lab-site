@@ -155,5 +155,21 @@
   "A página da apresentação diz 295 mm de altura e o executivo diz 296 mm. Usei o executivo.",
   "Não existe .glb nem .usdz do display na pasta, só quadros de giro e de explosão. Sem modelo3d.",
   "As imagens de origem têm 1000 px de largura. A capa ficou abaixo dos 1920 px."
+ ],
+ "videos": [
+  {
+   "src": "video/cases/3-maos-giro.mp4",
+   "leg": "O display de balcão em giro completo.",
+   "laco": true,
+   "w": 1000,
+   "h": 800
+  },
+  {
+   "src": "video/cases/3-maos-vista-explodida.mp4",
+   "leg": "Vista explodida: as partes que formam a peça.",
+   "laco": true,
+   "w": 1180,
+   "h": 590
+  }
  ]
 }

@@ -1,0 +1,232 @@
+{
+ "slug": "verba-de-trade-marketing-e-roi",
+ "tipo": "artigo",
+ "categoria": "Estratégia",
+ "titulo": "Verba de trade marketing: como planejar e medir o ROI de cada ação",
+ "titulo_seo": "Verba de trade marketing e ROI: como medir · 75 LAB",
+ "descricao": "Como planejar a verba de trade marketing e medir o ROI de cada ação: linha de base, loja controle, custo total, margem incremental e instalação.",
+ "resumo": "A verba de trade se planeja a partir do objetivo de cada cliente e do calendário, com cada real ligado a uma ação, uma data e uma meta. O retorno se mede comparando a venda das lojas com ação com uma linha de base e com lojas controle, pela fórmula ROI = (margem incremental menos custo da ação) ÷ custo da ação. A conta só fecha com o custo total e com prova de que o material foi instalado nas lojas.",
+ "secoes": [
+  {
+   "h2": "O que é a verba de trade e para onde ela vai",
+   "blocos": [
+    {
+     "p": "Verba de trade é o dinheiro que a indústria investe no canal para o produto ser comprado, exposto e vendido na loja. Ela se divide em quatro linhas, e cada uma pede um tipo de controle."
+    },
+    {
+     "tabela": {
+      "cab": [
+       "Linha de verba",
+       "O que costuma incluir",
+       "Como controlar"
+      ],
+      "linhas": [
+       [
+        "Verba contratual",
+        "Valores previstos no acordo comercial com a rede, como bonificações e percentuais sobre a compra",
+        "Pelo contrato e pelo financeiro, mês a mês"
+       ],
+       [
+        "Verba de trade negociada",
+        "Ponto extra, tabloide, ação de sell-out, espaço em loja e em mídia do varejo",
+        "Por ação, com data, lojas e contrapartida escritas"
+       ],
+       [
+        "Material e produção",
+        "Displays, ilhas, pontas de gôndola, enxovais e material gráfico",
+        "Por peça produzida, entregue e instalada"
+       ],
+       [
+        "Operação",
+        "Frete, montagem, manutenção, reposição e retirada",
+        "Junto com a ação a que pertence, para o custo ficar completo"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "A disputa por esse dinheiro aumentou. Segundo o IAB Brasil, no Digital AdSpend 2026, o retail media movimentou R$ 4,8 bilhões em 2025, alta de 37%. Em muitas empresas, a mídia do varejo disputa o mesmo orçamento que paga a loja física, e a linha que mostra retorno leva vantagem na discussão."
+    }
+   ]
+  },
+  {
+   "h2": "Por que a maioria não liga resultado a investimento",
+   "blocos": [
+    {
+     "p": "Em pesquisa da Abratrade de novembro de 2026, com 62 respondentes, 62,3% disseram que não relacionam resultado ao investimento de trade. Só 15,1% medem ROI com critério padronizado, e a maturidade média em mensuração ficou em 3,24 de 5."
+    },
+    {
+     "p": "As causas se repetem na rotina de quem trabalha com trade:"
+    },
+    {
+     "lista": [
+      "A verba é aprovada por cliente e o resultado é lido por marca ou por região, e as duas visões não se cruzam.",
+      "O dado de sell-out por loja chega tarde, incompleto ou não chega.",
+      "O custo da ação fica espalhado em notas de áreas diferentes.",
+      "Falta linha de base: ninguém registrou quanto a loja vendia antes.",
+      "Ninguém sabe em quais lojas a ação foi de fato montada.",
+      "Cada ação é medida de um jeito, e não dá para comparar uma com a outra."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Como planejar a verba",
+   "blocos": [
+    {
+     "passos": [
+      "**Parta do objetivo por cliente.** Ganhar espaço, lançar, girar estoque ou defender preço pedem ações e valores diferentes.",
+      "**Separe o contratual do negociável.** O contratual já está comprometido. A decisão do ano está no restante.",
+      "**Distribua pelo calendário.** Coloque as ações nas datas em que a categoria vende mais, com o prazo de produção de material na conta. O [calendário promocional de 2027](/calendario-promocional-2027-varejo.html) ajuda nessa etapa.",
+      "**Amarre cada linha a uma meta.** Ação, lojas, período, custo previsto e resultado esperado na mesma linha.",
+      "**Reserve verba para medir.** Leitura de sell-out, auditoria e rastreio de instalação fazem parte da ação.",
+      "**Registre no plano com o cliente.** No [JBP](/jbp-joint-business-plan-como-fazer.html), a verba entra mês a mês ao lado de volume, preço e estoque."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Passo a passo para medir uma ação",
+   "blocos": [
+    {
+     "passos": [
+      "**Linha de base.** Levante a venda das lojas nas semanas anteriores à ação, sem promoção no período. Para categoria sazonal, use também o mesmo período do ano anterior.",
+      "**Loja controle.** Separe um grupo de lojas parecidas em porte, região e perfil que não recebe a ação. A variação delas mostra o que teria acontecido de qualquer forma.",
+      "**Período.** Defina data de início e de fim antes de começar e meça também as semanas seguintes. Parte da venda promocional é compra antecipada, que volta como queda depois.",
+      "**Custo total.** Some verba paga à rede, desconto concedido, projeto, produção, frete, montagem, manutenção e retirada.",
+      "**Incremento.** Venda incremental é a venda das lojas com ação menos o que elas venderiam pela linha de base, ajustada pela variação das lojas controle. Multiplique pela margem de contribuição do produto para chegar à margem incremental."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "A fórmula do ROI, com um exemplo",
+   "blocos": [
+    {
+     "p": "A fórmula é **ROI = (margem incremental menos custo da ação) ÷ custo da ação**. O resultado multiplicado por 100 dá o percentual. O erro mais comum é usar o faturamento no lugar da margem, o que faz quase toda ação parecer boa."
+    },
+    {
+     "p": "Um exemplo hipotético, com números inventados só para mostrar a conta:"
+    },
+    {
+     "tabela": {
+      "cab": [
+       "Item",
+       "Valor (exemplo hipotético)"
+      ],
+      "linhas": [
+       [
+        "Venda incremental no período",
+        "R$ 150.000"
+       ],
+       [
+        "Margem de contribuição do produto",
+        "30%"
+       ],
+       [
+        "Margem incremental",
+        "R$ 45.000"
+       ],
+       [
+        "Custo total da ação",
+        "R$ 40.000"
+       ],
+       [
+        "ROI",
+        "(45.000 menos 40.000) ÷ 40.000 = 0,125, ou 12,5%"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Nesse exemplo, a ação devolveu o que custou e mais 12,5%. Feita sobre os R$ 150.000 de venda, a conta mostraria um retorno muito maior do que o real. Os números que acompanham o ROI estão em [indicadores de trade marketing](/indicadores-de-trade-marketing.html)."
+    }
+   ]
+  },
+  {
+   "h2": "O material que não chega à loja",
+   "blocos": [
+    {
+     "p": "Toda a conta acima supõe que a ação aconteceu nas lojas previstas. Nem sempre acontece. Zeng, Agarwal e Stamatopoulos publicaram em 2024, na Manufacturing & Service Operations Management, um estudo que acompanhou com sensores cerca de 15 mil displays de uma grande rede dos Estados Unidos. Um terço deles nunca foi instalado."
+    },
+    {
+     "p": "O efeito no ROI é direto. A peça que ficou no depósito entra no custo e não gera venda. Se vocês medem a média de todas as lojas previstas, o resultado das lojas que montaram é diluído pelas que não montaram, e uma ação boa pode parecer fraca. A leitura correta separa loja com peça instalada de loja sem peça."
+    },
+    {
+     "p": "O esforço compensa porque muita escolha acontece na loja. Em estudo da Skim feito em julho e agosto de 2025, com 7.232 consumidores no mundo, 57% disseram redefinir a escolha no PDV diante de promoção, e 69% se disseram abertos a compra não planejada."
+    }
+   ]
+  },
+  {
+   "h2": "Como rastrear a instalação",
+   "blocos": [
+    {
+     "p": "Rastrear é ter, para cada peça, a resposta a três perguntas: em que loja está, quando foi montada e como ficou."
+    },
+    {
+     "lista": [
+      "Identifique cada peça com um código único, de preferência um QR code impresso nela.",
+      "Na montagem, quem instala lê o código e registra loja, data e foto.",
+      "Acompanhe em uma lista ou painel quais lojas já montaram e quais estão pendentes.",
+      "Cobre as pendências enquanto a campanha ainda está no ar.",
+      "Use a lista de lojas instaladas como base do cálculo de ROI."
+     ]
+    },
+    {
+     "p": "É assim que a gente trabalha na 75 LAB: cada peça que a gente projeta e produz registra loja, data e foto da montagem por QR code. O detalhe está em [rastreamento de material de PDV](/rastreamento-material-pdv.html). Antes de produzir, a peça pode ser vista na loja em [realidade aumentada](/realidade-aumentada-pdv.html), o que ajuda a acertar tamanho e posição com a rede antes de gastar com produção."
+    }
+   ]
+  },
+  {
+   "h2": "O que levar para a próxima discussão de verba",
+   "blocos": [
+    {
+     "p": "Com medição padronizada, a conversa de orçamento muda de base. Para cada ação, tenham em uma página: objetivo, lojas previstas e lojas instaladas, custo total, venda e margem incremental, ROI e o que vocês fariam diferente. Ações medidas do mesmo jeito podem ser comparadas, e a verba do ciclo seguinte vai para as que devolveram mais."
+    },
+    {
+     "p": "A 75 LAB atende por projeto ou por [FEE mensal de horas](/fee-de-trade-marketing.html), da estratégia à peça instalada. Se quiserem montar esse modelo de medição para a próxima ação, [falem com a gente](/contato.html)."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Como calcular o ROI de uma ação de trade marketing?",
+   "a": "Use a fórmula ROI = (margem incremental menos custo da ação) ÷ custo da ação. A margem incremental é a venda acima da linha de base multiplicada pela margem de contribuição do produto. O custo inclui verba paga à rede, desconto, material, frete, montagem e retirada."
+  },
+  {
+   "q": "O que é verba de trade marketing?",
+   "a": "É o investimento da indústria no canal de venda para o produto ser comprado, exposto e vendido na loja. Inclui verba contratual com as redes, ações negociadas como ponto extra e tabloide, material de PDV e a operação de montagem e manutenção."
+  },
+  {
+   "q": "O que é linha de base em uma ação promocional?",
+   "a": "É a venda que a loja teria sem a ação. Costuma ser estimada pela média das semanas anteriores sem promoção e, em categorias sazonais, também pelo mesmo período do ano anterior. O incremento é medido em relação a ela."
+  },
+  {
+   "q": "Para que serve a loja controle?",
+   "a": "Lojas controle são lojas parecidas com as da ação que não recebem a ação. A variação de venda delas no período mostra o que teria acontecido de qualquer forma, por clima, preço ou sazonalidade, e esse efeito é descontado do resultado."
+  },
+  {
+   "q": "Por que rastrear a instalação do material de PDV?",
+   "a": "Porque peça que não foi montada entra no custo e não gera venda. Sem saber quais lojas instalaram, o resultado das lojas com peça se mistura com o das lojas sem peça, e o ROI calculado deixa de representar a ação."
+  }
+ ],
+ "palavras_chave": [
+  "verba de trade marketing",
+  "ROI de trade marketing",
+  "como medir ação de trade",
+  "margem incremental",
+  "loja controle",
+  "linha de base",
+  "investimento em trade marketing",
+  "rastreamento de material de PDV"
+ ],
+ "fontes": [
+  "IAB Brasil, Digital AdSpend 2026. [Propmark](https://propmark.com.br/mercado/publicidade-digital-bate-r-42-7-bilhoes-no-brasil-em-2025-e-cresce-acima-de-12-mostra-iab-brasil/)",
+  "Abratrade, pesquisa sobre mensuração de resultados do trade marketing, 2026. [Giro News](https://gironews.com/negocios/pesquisa-abratrade-aponta-baixa-maturidade-na-mensuracao-de-resultados-do-trade-marketing/)",
+  "Zeng, Agarwal e Stamatopoulos, 2024. Manufacturing & Service Operations Management.",
+  "Skim, estudo com 7.232 consumidores, 2025. [Meio & Mensagem](https://www.meioemensagem.com.br/marketing/promocao-no-pdv-impacta-escolha-de-57-dos-consumidores)"
+ ],
+ "data": "2026-12-18",
+ "capa": "/img/cases/case-rastreamento-de-pdv/03.webp"
+}

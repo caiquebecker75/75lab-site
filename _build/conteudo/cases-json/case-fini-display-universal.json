@@ -14,18 +14,48 @@
  "descricao": "Proposta da 75 LAB para a Fini: display modular em torre, ilha e versão de 90 cm, impresso ou com placa de LED, com câmera e sensores embutidos e AR.",
  "resumo": "A Fini é marca de balas de gelatina. A 75 LAB vestiu o Display Universal com a arte \"Qual é a sua Fini?\" e apresentou o sistema em três formatos, impresso ou com placa de LED, com câmera e sensores dentro do móvel. A proposta é ter um ponto extra que muda de campanha sem trocar o móvel e que mostra o que acontece na frente dele.",
  "ficha": [
-  ["Cliente", "Fini"],
-  ["Peças", "Torre, ilha e display pequeno de 90 cm"],
-  ["Versões", "Impresso ou com placa de LED"],
-  ["Tecnologia", "Câmera, sensor de presença, temperatura e umidade, realidade aumentada"],
-  ["Entrega", "Apresentação em 15 telas, 5 modelos 3D e AR em tamanho real"],
-  ["Ano", "2026"]
+  [
+   "Cliente",
+   "Fini"
+  ],
+  [
+   "Peças",
+   "Torre, ilha e display pequeno de 90 cm"
+  ],
+  [
+   "Versões",
+   "Impresso ou com placa de LED"
+  ],
+  [
+   "Tecnologia",
+   "Câmera, sensor de presença, temperatura e umidade, realidade aumentada"
+  ],
+  [
+   "Entrega",
+   "Apresentação em 15 telas, 5 modelos 3D e AR em tamanho real"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
  ],
  "numeros": [
-  ["3", "formatos com o mesmo módulo"],
-  ["170 cm", "de altura na torre e na ilha"],
-  ["180", "pacotes na torre, contados no 3D"],
-  ["5", "modelos em realidade aumentada"]
+  [
+   "3",
+   "formatos com o mesmo módulo"
+  ],
+  [
+   "170 cm",
+   "de altura na torre e na ilha"
+  ],
+  [
+   "180",
+   "pacotes na torre, contados no 3D"
+  ],
+  [
+   "5",
+   "modelos em realidade aumentada"
+  ]
  ],
  "desafio": [
   "Bala é compra de impulso. O pacote precisa chamar o shopper no corredor, no caixa e na vitrine, e a campanha muda várias vezes no ano: volta às aulas, Páscoa, lançamento de sabor.",
@@ -53,27 +83,99 @@
  ],
  "resultados_medidos": [],
  "imagens": [
-  {"arq": "img/cases/case-fini-display-universal/01.webp", "leg": "Os formatos do Display Universal com a arte da Fini: torre com LED, ilha impressa, torre impressa e o pequeno de 90 cm.", "alt": "Quatro displays de chão rosa e preto da Fini lado a lado, com pacotes de balas pendurados em gancheiras e testeira com a pergunta Qual é a sua Fini"},
-  {"arq": "img/cases/case-fini-display-universal/02.webp", "leg": "Gancheiras com precificador por sabor e prateleira na base para o pacote maior.", "alt": "Detalhe do display Fini com pacotes de Dentaduras, Minhocas, Beijos, Amoras, Ursinhos e Bananas pendurados em ganchos"},
-  {"arq": "img/cases/case-fini-display-universal/03.webp", "leg": "Testeira com placa de LED rodando o filme do sabor Minhoca.", "alt": "Canto superior do display com painel de LED roxo mostrando o logo Fini e a palavra Minhoca"},
-  {"arq": "img/cases/case-fini-display-universal/04.webp", "leg": "A câmera fica embutida embaixo da testeira, olhando para a frente do display.", "alt": "Pequena câmera cinza presa sob a testeira rosa do display, acima dos pacotes de Minhocas"},
-  {"arq": "img/cases/case-fini-display-universal/05.webp", "leg": "Caixa da base com os dois furos do sensor de presença e a entrada de ar do sensor de temperatura e umidade.", "alt": "Caixa clara com dois furos redondos e grades de ventilação encaixada sob a régua rosa com o logo Fini"},
-  {"arq": "img/cases/case-fini-display-universal/06.webp", "leg": "Ilha com LED: quatro módulos, produto dos dois lados e a placa no sabor Minhoca.", "alt": "Display ilha da Fini com testeira e laterais de LED roxas e pacotes de balas em gancheiras"},
-  {"arq": "img/cases/case-fini-display-universal/07.webp", "leg": "O pequeno, com 90 cm de móvel, para ponta de caixa e vitrine.", "alt": "Display baixo preto e rosa da Fini visto de frente, com duas prateleiras e pacotes de balas no topo"}
+  {
+   "arq": "img/cases/case-fini-display-universal/01.webp",
+   "leg": "Os formatos do Display Universal com a arte da Fini: torre com LED, ilha impressa, torre impressa e o pequeno de 90 cm.",
+   "alt": "Quatro displays de chão rosa e preto da Fini lado a lado, com pacotes de balas pendurados em gancheiras e testeira com a pergunta Qual é a sua Fini"
+  },
+  {
+   "arq": "img/cases/case-fini-display-universal/02.webp",
+   "leg": "Gancheiras com precificador por sabor e prateleira na base para o pacote maior.",
+   "alt": "Detalhe do display Fini com pacotes de Dentaduras, Minhocas, Beijos, Amoras, Ursinhos e Bananas pendurados em ganchos"
+  },
+  {
+   "arq": "img/cases/case-fini-display-universal/03.webp",
+   "leg": "Testeira com placa de LED rodando o filme do sabor Minhoca.",
+   "alt": "Canto superior do display com painel de LED roxo mostrando o logo Fini e a palavra Minhoca"
+  },
+  {
+   "arq": "img/cases/case-fini-display-universal/04.webp",
+   "leg": "A câmera fica embutida embaixo da testeira, olhando para a frente do display.",
+   "alt": "Pequena câmera cinza presa sob a testeira rosa do display, acima dos pacotes de Minhocas"
+  },
+  {
+   "arq": "img/cases/case-fini-display-universal/05.webp",
+   "leg": "Caixa da base com os dois furos do sensor de presença e a entrada de ar do sensor de temperatura e umidade.",
+   "alt": "Caixa clara com dois furos redondos e grades de ventilação encaixada sob a régua rosa com o logo Fini"
+  },
+  {
+   "arq": "img/cases/case-fini-display-universal/06.webp",
+   "leg": "Ilha com LED: quatro módulos, produto dos dois lados e a placa no sabor Minhoca.",
+   "alt": "Display ilha da Fini com testeira e laterais de LED roxas e pacotes de balas em gancheiras"
+  },
+  {
+   "arq": "img/cases/case-fini-display-universal/07.webp",
+   "leg": "O pequeno, com 90 cm de móvel, para ponta de caixa e vitrine.",
+   "alt": "Display baixo preto e rosa da Fini visto de frente, com duas prateleiras e pacotes de balas no topo"
+  }
  ],
  "modelo3d": {
   "glb": "https://projetos.75lab.com.br/ar/fini-display-universal/torre-impressa.glb",
   "usdz": "https://projetos.75lab.com.br/ar/fini-display-universal/torre-impressa.usdz",
   "poster": "img/cases/case-fini-display-universal/3d.webp",
-  "leg": "Torre impressa, 62 × 65 × 170 cm. Gire o modelo ou abra no celular para ver em tamanho real."
+  "leg": "Torre impressa, 62 × 65 × 170 cm. Gire o modelo ou abra no celular para ver em tamanho real.",
+  "variantes": [
+   {
+    "nome": "Torre impressa",
+    "glb": "https://projetos.75lab.com.br/ar/fini-display-universal/torre-impressa.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/fini-display-universal/torre-impressa.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/fini-display-universal/torre-impressa-poster.webp"
+   },
+   {
+    "nome": "Torre com LED",
+    "glb": "https://projetos.75lab.com.br/ar/fini-display-universal/torre-led.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/fini-display-universal/torre-led.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/fini-display-universal/torre-led-poster.webp"
+   },
+   {
+    "nome": "Ilha impressa",
+    "glb": "https://projetos.75lab.com.br/ar/fini-display-universal/ilha-impressa.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/fini-display-universal/ilha-impressa.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/fini-display-universal/ilha-impressa-poster.webp"
+   },
+   {
+    "nome": "Ilha com LED",
+    "glb": "https://projetos.75lab.com.br/ar/fini-display-universal/ilha-led.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/fini-display-universal/ilha-led.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/fini-display-universal/ilha-led-poster.webp"
+   },
+   {
+    "nome": "Display baixo",
+    "glb": "https://projetos.75lab.com.br/ar/fini-display-universal/baixo-impresso.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/fini-display-universal/baixo-impresso.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/fini-display-universal/baixo-impresso-poster.webp"
+   }
+  ]
  },
  "links": [
-  {"t": "Ver em realidade aumentada", "u": "https://projetos.75lab.com.br/ar/fini-display-universal/"}
+  {
+   "t": "Ver em realidade aumentada",
+   "u": "https://projetos.75lab.com.br/ar/fini-display-universal/"
+  }
  ],
  "faq": [
-  {"q": "O mesmo display serve para loja pequena e para hipermercado?", "a": "Serve, porque tudo sai do mesmo módulo. Um módulo é a torre, dois fazem a dupla e quatro viram ilha ou parede em linha. Para a loja que não aceita display alto existe o pequeno, de 90 cm."},
-  {"q": "O que acontece com o display quando a campanha da Fini muda?", "a": "Só a arte muda. A testeira, as laterais e a régua saem e encaixam sem ferramenta, e o móvel continua na loja. Na versão com LED, o filme da placa é trocado."},
-  {"q": "A câmera do display grava as pessoas na loja?", "a": "Não. A imagem não é gravada: o sistema guarda só os números, sem rosto. A rede precisa autorizar a leitura e avisar quem está na loja."}
+  {
+   "q": "O mesmo display serve para loja pequena e para hipermercado?",
+   "a": "Serve, porque tudo sai do mesmo módulo. Um módulo é a torre, dois fazem a dupla e quatro viram ilha ou parede em linha. Para a loja que não aceita display alto existe o pequeno, de 90 cm."
+  },
+  {
+   "q": "O que acontece com o display quando a campanha da Fini muda?",
+   "a": "Só a arte muda. A testeira, as laterais e a régua saem e encaixam sem ferramenta, e o móvel continua na loja. Na versão com LED, o filme da placa é trocado."
+  },
+  {
+   "q": "A câmera do display grava as pessoas na loja?",
+   "a": "Não. A imagem não é gravada: o sistema guarda só os números, sem rosto. A rede precisa autorizar a leitura e avisar quem está na loja."
+  }
  ],
  "fontes_internas": [
   "/Volumes/hd caique becker/Mac Caique/Projetos/fini-display-universal/README.md",
@@ -87,5 +189,35 @@
   "Capacidade (180 e 70 pacotes) foi contada no 3D com tamanho de pacote estimado, falta a medida real.",
   "A capa 01 é uma montagem de quatro renders do projeto lado a lado, sobre fundo cinza.",
   "O deck cita a NEOBAND como fabricante e a Códice como operação de aluguel. Deixei sem nomes na página do case. Confirmar se podem ser citadas."
+ ],
+ "videos": [
+  {
+   "src": "video/cases/fini-modulos.mp4",
+   "leg": "Os módulos se combinam: da torre à ilha, com a mesma base.",
+   "laco": true,
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "src": "video/cases/fini-troca.mp4",
+   "leg": "A comunicação troca sem mexer na estrutura.",
+   "laco": true,
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "src": "video/cases/fini-abastecimento.mp4",
+   "leg": "O abastecimento, prateleira por prateleira.",
+   "laco": true,
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "src": "video/cases/fini-led.mp4",
+   "leg": "Na versão com LED, o filme da marca roda na testeira e nas laterais.",
+   "laco": true,
+   "w": 1280,
+   "h": 720
+  }
  ]
 }

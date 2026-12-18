@@ -14,18 +14,48 @@
  "descricao": "Estratégia, arquitetura e engenharia da 75 LAB para a ilha promocional 360° da Parmalat Fit: oito famílias de proteína, duas geladeiras e um só destino.",
  "resumo": "A Parmalat Fit, da Lactalis, cresceu até virar um portfólio de oito famílias de produtos com proteína, entre secos e refrigerados. A 75 LAB respondeu ao briefing de uma ilha promocional 360° para supermercados com estratégia, arquitetura de faces e engenharia modular. O objetivo é o shopper entender a linha em 12 segundos e levar mais de uma categoria.",
  "ficha": [
-  ["Cliente", "Parmalat Fit, Lactalis"],
-  ["Canal", "Supermercado"],
-  ["Peça", "Ilha promocional 360° com duas geladeiras"],
-  ["Envelope", "2,42 x 1,10 x 1,40 m"],
-  ["Entregas", "Estratégia, arquitetura das faces, engenharia modular, plano de mensuração e cronograma"],
-  ["Ano", "2026"]
+  [
+   "Cliente",
+   "Parmalat Fit, Lactalis"
+  ],
+  [
+   "Canal",
+   "Supermercado"
+  ],
+  [
+   "Peça",
+   "Ilha promocional 360° com duas geladeiras"
+  ],
+  [
+   "Envelope",
+   "2,42 x 1,10 x 1,40 m"
+  ],
+  [
+   "Entregas",
+   "Estratégia, arquitetura das faces, engenharia modular, plano de mensuração e cronograma"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
  ],
  "numeros": [
-  ["8", "famílias de produto no escopo"],
-  ["2", "temperaturas na mesma ilha, seco e refrigerado"],
-  ["12 s", "para o shopper ler marca, momento, categoria e produto"],
-  ["4", "módulos na produção, 3 volumes no transporte"]
+  [
+   "8",
+   "famílias de produto no escopo"
+  ],
+  [
+   "2",
+   "temperaturas na mesma ilha, seco e refrigerado"
+  ],
+  [
+   "12 s",
+   "para o shopper ler marca, momento, categoria e produto"
+  ],
+  [
+   "4",
+   "módulos na produção, 3 volumes no transporte"
+  ]
  ],
  "desafio": [
   "A Parmalat Fit já não é uma linha. É um ecossistema: creatina, whey em pó, bebidas proteicas, iogurtes, queijo fatiado, creme de ricota e doce de leite, em duas temperaturas. Quanto mais completo o portfólio, mais fragmentado ele parece dentro da loja.",
@@ -53,18 +83,51 @@
  ],
  "resultados_medidos": [],
  "imagens": [
-  {"arq": "img/cases/case-parmalat-fit-hub-ilha-360/01.webp", "leg": "Estudo volumétrico da ilha em duas vistas: a face longa com as geladeiras nas pontas e o retorno com o painel da marca.", "alt": "Dois renders conceituais da ilha Parmalat Fit com halo branco iluminado, geladeiras, nichos de whey e creatina e base azul, sobre fundo azul-marinho"},
-  {"arq": "img/cases/case-parmalat-fit-hub-ilha-360/02.webp", "leg": "Vista frontal: creatina e whey em pó no centro, com as tarjas de necessidade acima de cada nicho.", "alt": "Render conceitual frontal da ilha com duas geladeiras nas laterais e prateleiras centrais de potes Parmalat Fit"},
-  {"arq": "img/cases/case-parmalat-fit-hub-ilha-360/03.webp", "leg": "Vista três quartos pelo outro lado da ilha.", "alt": "Render conceitual em perspectiva da ilha Parmalat Fit com halo iluminado, plantas no topo e geladeira com portas de vidro"},
-  {"arq": "img/cases/case-parmalat-fit-hub-ilha-360/04.webp", "leg": "Ponta com geladeira e nicho seco do doce de leite proteico ao lado.", "alt": "Render conceitual da ponta da ilha com geladeira de porta de vidro, painel com a frase Mais proteína mais possibilidades e logo Parmalat Fit no halo"},
-  {"arq": "img/cases/case-parmalat-fit-hub-ilha-360/05.webp", "leg": "Ponta com as bebidas proteicas fora da refrigeração, em módulo próprio.", "alt": "Render conceitual da ponta estreita da ilha com prateleiras de garrafas e painel claro com uma garrafa em destaque"},
-  {"arq": "img/cases/case-parmalat-fit-hub-ilha-360/06.webp", "leg": "Vista alta: o halo único abraça os três módulos.", "alt": "Render conceitual da ilha vista de cima, mostrando a testeira branca contínua em volta de toda a peça"}
+  {
+   "arq": "img/cases/case-parmalat-fit-hub-ilha-360/01.webp",
+   "leg": "Estudo volumétrico da ilha em duas vistas: a face longa com as geladeiras nas pontas e o retorno com o painel da marca.",
+   "alt": "Dois renders conceituais da ilha Parmalat Fit com halo branco iluminado, geladeiras, nichos de whey e creatina e base azul, sobre fundo azul-marinho"
+  },
+  {
+   "arq": "img/cases/case-parmalat-fit-hub-ilha-360/02.webp",
+   "leg": "Vista frontal: creatina e whey em pó no centro, com as tarjas de necessidade acima de cada nicho.",
+   "alt": "Render conceitual frontal da ilha com duas geladeiras nas laterais e prateleiras centrais de potes Parmalat Fit"
+  },
+  {
+   "arq": "img/cases/case-parmalat-fit-hub-ilha-360/03.webp",
+   "leg": "Vista três quartos pelo outro lado da ilha.",
+   "alt": "Render conceitual em perspectiva da ilha Parmalat Fit com halo iluminado, plantas no topo e geladeira com portas de vidro"
+  },
+  {
+   "arq": "img/cases/case-parmalat-fit-hub-ilha-360/04.webp",
+   "leg": "Ponta com geladeira e nicho seco do doce de leite proteico ao lado.",
+   "alt": "Render conceitual da ponta da ilha com geladeira de porta de vidro, painel com a frase Mais proteína mais possibilidades e logo Parmalat Fit no halo"
+  },
+  {
+   "arq": "img/cases/case-parmalat-fit-hub-ilha-360/05.webp",
+   "leg": "Ponta com as bebidas proteicas fora da refrigeração, em módulo próprio.",
+   "alt": "Render conceitual da ponta estreita da ilha com prateleiras de garrafas e painel claro com uma garrafa em destaque"
+  },
+  {
+   "arq": "img/cases/case-parmalat-fit-hub-ilha-360/06.webp",
+   "leg": "Vista alta: o halo único abraça os três módulos.",
+   "alt": "Render conceitual da ilha vista de cima, mostrando a testeira branca contínua em volta de toda a peça"
+  }
  ],
  "links": [],
  "faq": [
-  {"q": "Como juntar produto seco e refrigerado na mesma ilha?", "a": "Com duas geladeiras de mercado nas pontas e os secos no núcleo central, tudo sob um halo único. As geladeiras ficam em pontas opostas para preservar acesso técnico, ventilação e abertura das portas."},
-  {"q": "Por que a ilha não tem tela digital?", "a": "Porque o briefing pedia LED como recurso de arquitetura, sem telas. A luz valoriza o produto e dá profundidade: perfis sob as prateleiras, interior das geladeiras e logo retroiluminada no halo."},
-  {"q": "Como saber se a ilha vende mais?", "a": "Com piloto medido. O plano compara quatro semanas antes e quatro depois, com loja controle, e acompanha sell-out, ruptura, mix e cestas com mais de uma categoria."}
+  {
+   "q": "Como juntar produto seco e refrigerado na mesma ilha?",
+   "a": "Com duas geladeiras de mercado nas pontas e os secos no núcleo central, tudo sob um halo único. As geladeiras ficam em pontas opostas para preservar acesso técnico, ventilação e abertura das portas."
+  },
+  {
+   "q": "Por que a ilha não tem tela digital?",
+   "a": "Porque o briefing pedia LED como recurso de arquitetura, sem telas. A luz valoriza o produto e dá profundidade: perfis sob as prateleiras, interior das geladeiras e logo retroiluminada no halo."
+  },
+  {
+   "q": "Como saber se a ilha vende mais?",
+   "a": "Com piloto medido. O plano compara quatro semanas antes e quatro depois, com loja controle, e acompanha sell-out, ruptura, mix e cestas com mais de uma categoria."
+  }
  ],
  "fontes_internas": [
   "/Volumes/hd caique becker/Mac Caique/Projetos/parmalat-fit-hub/completo/index.html",
@@ -78,5 +141,14 @@
   "O deck declara pendências: packshots de queijo fatiado e creme de ricota proteicos e homologação das duas geladeiras.",
   "Os dados de mercado do deck (Euromonitor, Nielsen, Worldpanel) ficaram de fora do case por serem de terceiros.",
   "A capa é uma montagem de duas vistas do mesmo estudo sobre fundo azul, porque todos os renders são quase quadrados."
+ ],
+ "videos": [
+  {
+   "src": "video/cases/lactalis-balcao-ao-chao.mp4",
+   "leg": "Lactalis do balcão ao chão: o enxoval e os displays de Parmalat Fit.",
+   "w": 720,
+   "h": 1280,
+   "vertical": true
+  }
  ]
 }

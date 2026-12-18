@@ -58,6 +58,14 @@ def bloco(b):
                 fig = f'<a href="{g["href"]}"' + (' target="_blank" rel="noopener"' if ext else '') + f'>{fig}</a>'
             out.append(fig)
         return '<div class="galeria">' + ''.join(out) + '</div>'
+    if 'celulares' in b:
+        return '<div class="cels">' + ''.join(
+            f'<figure class="cel"><a href="{g["img"]}" data-zoom data-leg="{html.escape(g["leg"], quote=True)}"><img loading="lazy" decoding="async" src="{g["img"]}" alt="{html.escape(g["alt"], quote=True)}" width="760" height="1645"></a>'
+            f'<figcaption><b>{inline(g["t"])}</b><span>{inline(g["leg"])}</span></figcaption></figure>' for g in b['celulares']) + '</div>'
+    if 'telas' in b:
+        return '<div class="telas-z">' + ''.join(
+            f'<figure><a href="{g["img"]}" data-zoom data-leg="{html.escape(g["leg"], quote=True)}"><img loading="lazy" decoding="async" src="{g["img"]}" alt="{html.escape(g["alt"], quote=True)}"></a>'
+            f'<figcaption>{inline(g["leg"])}</figcaption></figure>' for g in b['telas']) + '</div>'
     if 'demo' in b:
         return '<div class="demo">' + ''.join(
             f'<a class="btn" href="{d["href"]}" target="_blank" rel="noopener">{inline(d["t"])} <span class="arr">→</span></a>'
@@ -128,6 +136,8 @@ def pagina(p, tipo, lang='pt'):
     contato = WHATS if lang != 'pt' else '/contato.html'
     autor = (f'<p class="autor"><span>Por <b>75 LAB</b>, time de engenharia e trade</span><span>Atualizado em {data_br(HOJE)}</span></p>'
              if tipo == 'guia' else '')
+    if tipo == 'guia' and p['eyebrow'].startswith('Blog'):
+        autor = f'<p class="autor"><span>Por <b>75 LAB</b>, time de trade marketing</span><span>Publicado em {data_br(p.get("data", HOJE))}</span></p>'
     meio = f'''
 <section class="phero">
   <div class="wrap inner">
@@ -180,7 +190,7 @@ def pagina(p, tipo, lang='pt'):
                    'about': {'@type': 'Organization', 'name': p['cliente']}, 'image': SITE + p['imagem'],
                    'url': url, 'inLanguage': u['html']})
     elif tipo == 'guia':
-        ld.append({'@type': 'Article', '@id': url + '#artigo', 'headline': p['h1'], 'description': p['descricao'],
+        ld.append({'@type': 'BlogPosting' if p['eyebrow'].startswith('Blog') else 'Article', '@id': url + '#artigo', 'headline': p['h1'], 'description': p['descricao'],
                    'author': {'@id': SITE + '/#org'}, 'publisher': {'@id': SITE + '/#org'},
                    'datePublished': p.get('data', HOJE), 'dateModified': HOJE, 'inLanguage': u['html'],
                    'mainEntityOfPage': url, 'image': SITE + p.get('imagem', '/img/og-75lab.jpg'),
@@ -219,13 +229,21 @@ def guia_de_json(g):
             if 'tabela' in b: blocos.append({'tabela': {'cab': b['tabela']['cab'], 'linhas': b['tabela']['linhas']}})
             else: blocos.append(b)
         secoes.append({'h2': s['h2'], 'blocos': blocos})
-    return {'slug': g['slug'], 'titulo_seo': g['titulo_seo'], 'descricao': g['descricao'], 'eyebrow': 'Guia',
+    artigo = g.get('tipo') == 'artigo'
+    if artigo:
+        rel = [('Trade marketing de ponta a ponta', 'trade-marketing.html'), ('FEE mensal de trade', 'fee-de-trade-marketing.html'),
+               ('Cases da 75 LAB', 'cases.html'), ('Glossário de trade marketing', 'glossario-trade-marketing.html'), ('Todos os artigos', 'blog.html')]
+        mig = [('Blog', '/blog.html'), (g['titulo'].split(':')[0], None)]
+    else:
+        rel = [('Kit Páscoa 2027 (PDF grátis)', 'kit-pascoa-2027.html'), ('Calculadora de display de PDV', 'calculadora-display-pdv.html'),
+               ('Display de PDV', 'display-de-pdv.html'), ('Realidade aumentada para PDV', 'realidade-aumentada-pdv.html'), ('Todos os guias', 'guias.html')]
+        mig = [('Guias', '/guias.html'), (g['titulo'].split(':')[0], None)]
+    return {'slug': g['slug'], 'titulo_seo': g['titulo_seo'], 'descricao': g['descricao'],
+            'eyebrow': ('Blog · ' + g.get('categoria', 'Trade marketing')) if artigo else 'Guia',
             'h1': g['titulo'], 'lead': g['descricao'], 'resumo': g['resumo'], 'secoes': secoes,
             'faq': g.get('faq', []), 'palavras_chave': g.get('palavras_chave', []), 'fontes': g.get('fontes', []),
-            'migalhas': [('Guias', '/guias.html'), (g['titulo'].split(':')[0], None)],
-            'relacionados': [('Kit Páscoa 2027 (PDF grátis)', 'kit-pascoa-2027.html'), ('Calculadora de display de PDV', 'calculadora-display-pdv.html'), ('Display de PDV', 'display-de-pdv.html'), ('Realidade aumentada para PDV', 'realidade-aumentada-pdv.html'),
-                             ('Todos os guias', 'guias.html')],
-            'prioridade': '0.7', 'data': g.get('data', HOJE)}
+            'migalhas': mig, 'relacionados': rel, 'imagem': g.get('capa') or '/img/og-75lab.jpg', 'imagem_og': g.get('capa'),
+            'prioridade': '0.8' if artigo else '0.7', 'data': g.get('data', HOJE)}
 
 
 FAQ_GUIAS = [
@@ -233,6 +251,67 @@ FAQ_GUIAS = [
     ('Quem escreve os guias?', 'O time de engenharia e trade da 75 LAB, a partir de projetos reais de display, ponta de gôndola, enxoval e estande. Cada guia traz a data da última revisão.'),
     ('Posso usar os guias em treinamento interno?', 'Pode. Cite a 75 LAB como fonte e, se precisar de uma versão com a sua marca e os seus produtos, fale com a gente.'),
 ]
+
+
+FAQ_BLOG = [
+    ('Quem escreve o blog da 75 LAB?', 'O time de trade, engenharia e estratégia da 75 LAB, com revisão dos sócios Daniel Coimbra, que veio da indústria, e Caique Becker, que veio do varejo.'),
+    ('De onde vêm os números dos artigos?', 'De pesquisas públicas, com o nome da fonte e o link ao lado de cada número, e da operação da própria 75 LAB, medida no Ariuno. Quando não há fonte confiável, o número não entra.'),
+    ('Posso sugerir um tema?', 'Pode. Mande a pergunta pelo contato ou pelo WhatsApp. As dúvidas que mais se repetem viram artigo.'),
+]
+ORDEM_CAT = ['Conceitos', 'Estratégia', 'Execução', 'Indicadores']
+
+
+def indice_blog(artigos, guias):
+    topo, rodape = molde()
+    artigos = sorted(artigos, key=lambda g: (ORDEM_CAT.index(g.get('categoria')) if g.get('categoria') in ORDEM_CAT else 9, g['slug']))
+
+    def card(g, n):
+        capa = (f'<img loading="lazy" decoding="async" src="{g["capa"]}" alt="" width="640" height="400">' if g.get('capa') else '')
+        return (f'<a class="post" href="/{g["slug"]}.html"><div class="post-capa">{capa}<b>{n:02d}</b></div><div class="post-c"><span class="k">{html.escape(g.get("categoria", "Trade marketing"))}</span>'
+                f'<h3>{html.escape(g["titulo"])}</h3><p>{html.escape(g["descricao"])}</p><span class="go">Ler o artigo →</span></div></a>')
+    dest = artigos[0] if artigos else None
+    cards = ''.join(card(g, i + 1) for i, g in enumerate(artigos))
+    chips = ''.join(f'<li>{html.escape(c)} <b>{sum(1 for g in artigos if g.get("categoria") == c)}</b></li>' for c in ORDEM_CAT if any(g.get('categoria') == c for g in artigos))
+    lg = ''.join(f'<a class="lcard" href="/{g["slug"]}.html"><span class="k">Guia de PDV</span><h3>{html.escape(g["titulo"].split(":")[0])}</h3>'
+                 f'<p>{html.escape(g["resumo"][:150].rsplit(" ", 1)[0])}...</p><span class="go">Ler guia →</span></a>' for g in guias[:6])
+    meio = f'''
+<section class="phero">
+  <div class="wrap inner">
+    <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / Blog</nav>
+    <span class="eyebrow">Blog</span>
+    <h1>Trade marketing <em>sem enrolação.</em></h1>
+    <p>O que a gente aprendeu na indústria, no varejo e em mais de 500 projetos, escrito para quem cuida de trade no dia a dia. Todo número vem com a fonte.</p>
+    <div class="acoes"><a class="btn btn--lime" href="/{dest["slug"] if dest else "guias"}.html">Começar pelo básico <span class="arr">→</span></a><a class="btn btn--fio" href="/glossario-trade-marketing.html">Abrir o glossário <span class="arr">→</span></a></div>
+  </div>
+</section>
+<section class="sec sec--paper" aria-labelledby="h-posts">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div>{M.claq('01', 'Artigos')}<h2 id="h-posts">As perguntas que <em>o trade faz.</em></h2></div>
+      <div><p>Cada artigo responde uma pergunta real de busca, com tabela, passo a passo e perguntas frequentes.</p><ul class="muro muro--p">{chips}</ul></div>
+    </div>
+    <div class="posts">{cards}</div>
+  </div>
+</section>
+<section class="sec sec--white" aria-labelledby="h-guias">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div>{M.claq('02', 'Guias de PDV')}<h2 id="h-guias">Mão na massa: <em>da peça à loja.</em></h2></div>
+      <p>Guias técnicos de display, material, ponta de gôndola, enxoval e rastreamento.</p>
+    </div>
+    <div class="lista-cards">{lg}</div>
+    <div class="cta-linha"><a class="btn" href="/guias.html">Ver todos os guias <span class="arr">→</span></a><a class="lk-seta" href="/calculadora-display-pdv.html">Calculadora de display →</a><a class="lk-seta" href="/pesquisa-operacao-pdv.html">Números da operação →</a></div>
+  </div>
+</section>
+{M.faq_html(FAQ_BLOG, 'Sobre o blog')}
+{M.chamada()}
+'''
+    open(os.path.join(RAIZ, 'blog.html'), 'w', encoding='utf-8').write(topo + meio + rodape)
+    lista = {'@type': 'Blog', '@id': SITE + '/blog.html#blog', 'name': 'Blog de trade marketing da 75 LAB', 'url': SITE + '/blog.html',
+             'publisher': {'@id': SITE + '/#org'}, 'inLanguage': 'pt-BR',
+             'blogPost': [{'@type': 'BlogPosting', 'headline': g['titulo'], 'url': f'{SITE}/{g["slug"]}.html', 'datePublished': g.get('data', HOJE)} for g in artigos]}
+    return {'titulo': 'Blog de trade marketing · 75 LAB', 'descricao': 'Artigos da 75 LAB sobre trade marketing: conceitos, JBP, calendário promocional, ações no PDV, indicadores, verba e ROI, com fonte em cada número.',
+            'prioridade': '0.9', 'migalhas': [('Blog', '/blog.html')], 'ld': [lista, faq_ld(SITE + '/blog.html', FAQ_BLOG)]}
 
 
 def indice_guias(guias):
@@ -280,7 +359,7 @@ def faq_ld(url, itens):
 
 
 def fichas(corpo, meta):
-    """Marcadores aceitos nas páginas livres: {{faq}} {{chamada}} {{form}} {{fontes}} {{whats}} {{ico:nome}} {{claq:01|Texto}} {{clientes:05|white}} {{videos:07|ink}}."""
+    """Marcadores aceitos nas páginas livres: {{faq}} {{chamada}} {{form}} {{fontes}} {{whats}} {{ico:nome}} {{claq:01|Texto}} {{clientes:05|white}} {{videos:07|ink}} {{insta:15|lime}} {{mural}}."""
     faq = [(inline(q), inline(a)) for q, a in meta.get('faq', [])]
     bloco_faq = M.faq_html(faq, meta.get('faq_titulo', 'Perguntas frequentes'), meta.get('faq_apoio', '')) if faq else ''
     fontes = ''
@@ -295,6 +374,7 @@ def fichas(corpo, meta):
     corpo = corpo.replace('{{fontes}}', fontes).replace('{{whats}}', M.whats())
     corpo = re.sub(r'\{\{clientes(?::([^|}]*)\|([^}]*))?\}\}', lambda m: M.mural_clientes(m.group(1) or '05', m.group(2) or 'white'), corpo)
     corpo = re.sub(r'\{\{videos(?::([^|}]*)\|([^}]*))?\}\}', lambda m: M.videos(m.group(1) or '07', m.group(2) or 'ink'), corpo)
+    corpo = re.sub(r'\{\{insta(?::([^|}]*)\|([^}]*))?\}\}', lambda m: M.instagram(m.group(1) or '15', m.group(2) or 'lime'), corpo)
     corpo = corpo.replace('{{mural}}', M.mural_abertura())
     corpo = re.sub(r'\{\{ico:([a-z]+)\}\}', lambda m: M.ico(m.group(1)), corpo)
     corpo = re.sub(r'\{\{claq:([^|}]+)\|([^}]+)\}\}', lambda m: M.claq(m.group(1), m.group(2)), corpo)
@@ -315,7 +395,10 @@ def main():
     guias = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(B, 'conteudo', 'guias', '*.json')))]
     for g in guias:
         extra[g['slug'] + '.html'] = pagina(guia_de_json(g), 'guia')
+    artigos = [g for g in guias if g.get('tipo') == 'artigo']
+    guias = [g for g in guias if g.get('tipo') != 'artigo']
     extra['guias.html'] = indice_guias(guias)
+    extra['blog.html'] = indice_blog(artigos, guias)
     paginas_traduzidas(extra)
     topo, rodape = molde()
 

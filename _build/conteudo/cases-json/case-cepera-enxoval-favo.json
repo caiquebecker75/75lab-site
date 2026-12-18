@@ -14,18 +14,48 @@
  "descricao": "Planejamento e enxoval de PDV da 75 LAB para a Cepêra: quatro peças em favo para a Mostarda com Mel 400 g, com 3D em medida real, AR e rastreamento.",
  "resumo": "A Cepêra é marca de molhos e condimentos, no mercado desde 1947. A 75 LAB montou um planejamento estratégico com a Mostarda com Mel 400 g como produto demonstrador e criou o enxoval Favo: quatro peças que partem da mesma célula hexagonal, do display de chão à faixa de gôndola. A proposta junta ocasião de consumo, exposição modular, execução de campo e mensuração.",
  "ficha": [
-  ["Cliente", "Cepêra"],
-  ["Produto", "Mostarda com Mel 400 g"],
-  ["Peças", "Display ilha, display maior, satélite cross-category, faixa de gôndola com stoppers"],
-  ["Materiais", "Papelão onda dupla, polionda, MDF, aço e PS em faca especial"],
-  ["Tecnologia", "3D em medida real, realidade aumentada e plano de rastreamento"],
-  ["Ano", "2026"]
+  [
+   "Cliente",
+   "Cepêra"
+  ],
+  [
+   "Produto",
+   "Mostarda com Mel 400 g"
+  ],
+  [
+   "Peças",
+   "Display ilha, display maior, satélite cross-category, faixa de gôndola com stoppers"
+  ],
+  [
+   "Materiais",
+   "Papelão onda dupla, polionda, MDF, aço e PS em faca especial"
+  ],
+  [
+   "Tecnologia",
+   "3D em medida real, realidade aumentada e plano de rastreamento"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
  ],
  "numeros": [
-  ["4", "peças com a mesma célula"],
-  ["48", "frascos no display maior"],
-  ["3", "clusters de loja, A, B e C"],
-  ["10 semanas", "do briefing à loja, prazo de referência"]
+  [
+   "4",
+   "peças com a mesma célula"
+  ],
+  [
+   "48",
+   "frascos no display maior"
+  ],
+  [
+   "3",
+   "clusters de loja, A, B e C"
+  ],
+  [
+   "10 semanas",
+   "do briefing à loja, prazo de referência"
+  ]
  ],
  "desafio": [
   "A Cepêra diz que é \"o sabor que vai com tudo!\". Na frente da gôndola, o shopper tem segundos para responder outra pergunta: vai com o quê?",
@@ -54,29 +84,108 @@
  ],
  "resultados_medidos": [],
  "imagens": [
-  {"arq": "img/cases/case-cepera-enxoval-favo/01.webp", "leg": "O enxoval Favo completo: display ilha, display maior, faixa de gôndola e satélite.", "alt": "Quatro peças de PDV em formato de favo de mel amarelo e marrom com frascos de Mostarda com Mel Cepêra, ao lado de uma gôndola cinza"},
-  {"arq": "img/cases/case-cepera-enxoval-favo/02.webp", "leg": "Display maior: seis células, 48 frascos e os pratos na testeira.", "alt": "Close do display em favo com logo Cepêra, o texto Mostarda com Mel, fotos de frango e salada e frascos nas células hexagonais"},
-  {"arq": "img/cases/case-cepera-enxoval-favo/03.webp", "leg": "Display ilha visto pelos dois lados: frango de um, salada do outro.", "alt": "Dois displays de chão em favo sobre base marrom com o logo Cepêra"},
-  {"arq": "img/cases/case-cepera-enxoval-favo/04.webp", "leg": "Vista explodida: as células empilham sobre a caixa de base.", "alt": "Display em favo com as células hexagonais separadas no ar acima da base marrom"},
-  {"arq": "img/cases/case-cepera-enxoval-favo/05.webp", "leg": "Satélite cross-category, com quatro frascos por lado.", "alt": "Peça em favo sobre haste com três hexágonos, logo Cepêra e frascos de Mostarda com Mel"},
-  {"arq": "img/cases/case-cepera-enxoval-favo/06.webp", "leg": "Faixa de gôndola com stoppers no formato do frasco.", "alt": "Prateleira de supermercado cinza com bloco de frascos amarelos, faixa O sabor que vai com tudo e dois stoppers em forma de frasco"},
-  {"arq": "img/cases/case-cepera-enxoval-favo/07.webp", "leg": "Stopper em faca especial preso ao trilho de preço.", "alt": "Stopper recortado no formato do frasco de Mostarda com Mel na ponta da prateleira"},
-  {"arq": "img/cases/case-cepera-enxoval-favo/08.webp", "leg": "Detalhe das células do display ilha com a frase da marca.", "alt": "Células hexagonais amarelas com frascos de mostarda e o texto O sabor que vai com tudo"}
+  {
+   "arq": "img/cases/case-cepera-enxoval-favo/01.webp",
+   "leg": "O enxoval Favo completo: display ilha, display maior, faixa de gôndola e satélite.",
+   "alt": "Quatro peças de PDV em formato de favo de mel amarelo e marrom com frascos de Mostarda com Mel Cepêra, ao lado de uma gôndola cinza"
+  },
+  {
+   "arq": "img/cases/case-cepera-enxoval-favo/02.webp",
+   "leg": "Display maior: seis células, 48 frascos e os pratos na testeira.",
+   "alt": "Close do display em favo com logo Cepêra, o texto Mostarda com Mel, fotos de frango e salada e frascos nas células hexagonais"
+  },
+  {
+   "arq": "img/cases/case-cepera-enxoval-favo/03.webp",
+   "leg": "Display ilha visto pelos dois lados: frango de um, salada do outro.",
+   "alt": "Dois displays de chão em favo sobre base marrom com o logo Cepêra"
+  },
+  {
+   "arq": "img/cases/case-cepera-enxoval-favo/04.webp",
+   "leg": "Vista explodida: as células empilham sobre a caixa de base.",
+   "alt": "Display em favo com as células hexagonais separadas no ar acima da base marrom"
+  },
+  {
+   "arq": "img/cases/case-cepera-enxoval-favo/05.webp",
+   "leg": "Satélite cross-category, com quatro frascos por lado.",
+   "alt": "Peça em favo sobre haste com três hexágonos, logo Cepêra e frascos de Mostarda com Mel"
+  },
+  {
+   "arq": "img/cases/case-cepera-enxoval-favo/06.webp",
+   "leg": "Faixa de gôndola com stoppers no formato do frasco.",
+   "alt": "Prateleira de supermercado cinza com bloco de frascos amarelos, faixa O sabor que vai com tudo e dois stoppers em forma de frasco"
+  },
+  {
+   "arq": "img/cases/case-cepera-enxoval-favo/07.webp",
+   "leg": "Stopper em faca especial preso ao trilho de preço.",
+   "alt": "Stopper recortado no formato do frasco de Mostarda com Mel na ponta da prateleira"
+  },
+  {
+   "arq": "img/cases/case-cepera-enxoval-favo/08.webp",
+   "leg": "Detalhe das células do display ilha com a frase da marca.",
+   "alt": "Células hexagonais amarelas com frascos de mostarda e o texto O sabor que vai com tudo"
+  }
  ],
  "modelo3d": {
   "glb": "https://projetos.75lab.com.br/ar/cepera-enxoval/enxoval.glb",
   "usdz": "https://projetos.75lab.com.br/ar/cepera-enxoval/enxoval.usdz",
   "poster": "img/cases/case-cepera-enxoval-favo/3d.webp",
-  "leg": "As quatro peças do enxoval juntas, em medida real. Abra no celular e aponte para o piso."
+  "leg": "As quatro peças do enxoval juntas, em medida real. Abra no celular e aponte para o piso.",
+  "variantes": [
+   {
+    "nome": "Enxoval completo",
+    "glb": "https://projetos.75lab.com.br/ar/cepera-enxoval/enxoval.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/cepera-enxoval/enxoval.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/cepera-enxoval/enxoval-poster.webp"
+   },
+   {
+    "nome": "Faixa de gôndola",
+    "glb": "https://projetos.75lab.com.br/ar/cepera-enxoval/faixa.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/cepera-enxoval/faixa.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/cepera-enxoval/faixa-poster.webp"
+   },
+   {
+    "nome": "Display ilha",
+    "glb": "https://projetos.75lab.com.br/ar/cepera-enxoval/ilha.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/cepera-enxoval/ilha.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/cepera-enxoval/ilha-poster.webp"
+   },
+   {
+    "nome": "Display maior",
+    "glb": "https://projetos.75lab.com.br/ar/cepera-enxoval/maior.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/cepera-enxoval/maior.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/cepera-enxoval/maior-poster.webp"
+   },
+   {
+    "nome": "Satélite",
+    "glb": "https://projetos.75lab.com.br/ar/cepera-enxoval/satelite.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/cepera-enxoval/satelite.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/cepera-enxoval/satelite-poster.webp"
+   }
+  ]
  },
  "links": [
-  {"t": "Ver o enxoval em realidade aumentada", "u": "https://projetos.75lab.com.br/ar/cepera-enxoval/"},
-  {"t": "Ver a apresentação", "u": "https://projetos.75lab.com.br/cepera/apresentacao/"}
+  {
+   "t": "Ver o enxoval em realidade aumentada",
+   "u": "https://projetos.75lab.com.br/ar/cepera-enxoval/"
+  },
+  {
+   "t": "Ver a apresentação",
+   "u": "https://projetos.75lab.com.br/cepera/apresentacao/"
+  }
  ],
  "faq": [
-  {"q": "Por que um favo de mel para vender mostarda?", "a": "Porque o produto é Mostarda com Mel e o favo vira estrutura: cada célula hexagonal é uma frente de produto. A mesma célula monta o display de chão, o satélite e a comunicação da gôndola."},
-  {"q": "Como o enxoval se adapta a lojas de tamanhos diferentes?", "a": "Por cluster. A loja A recebe o display maior, de 48 frascos. A loja B recebe a ilha, de 32. A loja C fica com a faixa de 90 cm e os stoppers, que não ocupam piso."},
-  {"q": "O 3D e a realidade aumentada substituem o protótipo?", "a": "Não. Os modelos estão em medida real e servem para aprovar forma, ocupação e circulação. Material, carga e montagem se confirmam no protótipo físico."}
+  {
+   "q": "Por que um favo de mel para vender mostarda?",
+   "a": "Porque o produto é Mostarda com Mel e o favo vira estrutura: cada célula hexagonal é uma frente de produto. A mesma célula monta o display de chão, o satélite e a comunicação da gôndola."
+  },
+  {
+   "q": "Como o enxoval se adapta a lojas de tamanhos diferentes?",
+   "a": "Por cluster. A loja A recebe o display maior, de 48 frascos. A loja B recebe a ilha, de 32. A loja C fica com a faixa de 90 cm e os stoppers, que não ocupam piso."
+  },
+  {
+   "q": "O 3D e a realidade aumentada substituem o protótipo?",
+   "a": "Não. Os modelos estão em medida real e servem para aprovar forma, ocupação e circulação. Material, carga e montagem se confirmam no protótipo físico."
+  }
  ],
  "fontes_internas": [
   "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/cepera/README.md",

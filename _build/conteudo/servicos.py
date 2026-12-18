@@ -207,7 +207,20 @@ PAGINAS = [
      'Peças instaladas por loja, com foto da fachada.',
      'Cruzamentos de rede com projeto e de dia com horário.',
      'Exportação para planilha.']},
+     {'telas': [
+     {'img': '/img/cases/case-rastreamento-de-pdv/01.webp', 'leg': 'Painel de execução com dados de demonstração: lojas positivadas, peças executadas e ritmo diário.', 'alt': 'Tela do painel Instalações da 75 LAB com filtros de projeto e período, cartões de indicadores como lojas positivadas e auditoria com foto, e um gráfico de barras do ritmo de execução.'},
+     {'img': '/img/cases/case-rastreamento-de-pdv/02.webp', 'leg': 'Link ao vivo do cliente, sem login, numa campanha de demonstração.', 'alt': 'Tela pública de acompanhamento de uma campanha de exemplo, com selo ao vivo, cartões de lojas positivadas, peças instaladas e cidades alcançadas e gráfico do ritmo de execução.'},
+     {'img': '/img/cases/case-rastreamento-de-pdv/03.webp', 'leg': 'Cruzamentos do painel: cobertura por rede, promotor próprio ou compartilhado, funil do QR e horários do campo.', 'alt': 'Tela do painel com barras de lojas por rede, gráfico de rosca de promotores, funil das leituras do QR até a auditoria completa e mapa de calor por dia e horário.'},
+     {'img': '/img/cases/case-rastreamento-de-pdv/04.webp', 'leg': 'No link do cliente: mapa das instalações, cobertura por rede e lista de lojas positivadas.', 'alt': 'Tela com trecho de mapa com marcadores verdes, barras de cobertura por rede varejista e lista de lojas com a peça instalada e a data.'}]},
      {'demo': [{'t': 'Ver a apresentação do rastreamento', 'href': 'https://projetos.75lab.com.br/rastreamento-75lab/'}]}]},
+   {'h2': 'O que o promotor vê no celular', 'blocos': [
+     {'p': 'O QR não abre um aplicativo. Abre uma página feita para aquela campanha, com a marca do cliente, as peças daquela execução e o treinamento de montagem. As telas abaixo são de uma campanha real de displays de chão. Toque para ampliar.'},
+     {'celulares': [
+     {'img': '/img/cases/case-rastreamento-de-pdv/cel-capa.webp', 't': '1. A capa da peça', 'leg': 'O QR abre a página da campanha, com as peças daquela execução e o treinamento de montagem.', 'alt': 'Tela de celular com a página Displays Whiskas e Pedigree, treinamento de montagem e execução, e a lista de peças da execução.'},
+     {'img': '/img/cases/case-rastreamento-de-pdv/cel-registro.webp', 't': '2. O registro da loja', 'leg': 'Antes da montagem, o promotor informa nome, rede, loja e a foto da fachada. A localização vem do aparelho.', 'alt': 'Tela de celular com o formulário Onde a peça está sendo instalada, com campos de nome, telefone, tipo de promotor, rede e loja.'},
+     {'img': '/img/cases/case-rastreamento-de-pdv/cel-montagem.webp', 't': '3. A ficha da peça', 'leg': 'Medidas, objetivo no ponto de venda e o passo a passo de cada peça, sem instalar aplicativo.', 'alt': 'Tela de celular com a ficha Peça 01, display polionda Whiskas e Pedigree, com altura, largura e profundidade.'},
+     {'img': '/img/cases/case-rastreamento-de-pdv/cel-video.webp', 't': '4. O vídeo de montagem', 'leg': 'O manual gravado pelo fabricante, da conferência das peças ao display em pé.', 'alt': 'Tela de celular com o vídeo de montagem passo a passo de um display de chão.'}]},
+     {'p': 'Veja o projeto completo no [case do rastreamento de PDV](/case-rastreamento-de-pdv.html) e no [case dos displays Whiskas e Pedigree](/case-mars-whiskas-pedigree-displays.html).'}]},
   ],
   'faq': [
    {'q': 'Como rastrear material de PDV?', 'a': 'O jeito mais simples é um QR em cada peça ligado a uma página de montagem. Ao instalar, o promotor registra loja, foto e localização, e cada registro vira um ponto no painel da marca.'},

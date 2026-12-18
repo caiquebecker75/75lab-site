@@ -112,7 +112,44 @@
   "glb": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/display-chao.glb",
   "usdz": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/display-chao.usdz",
   "poster": "img/cases/case-nutrire-pecas-pdv/3d.webp",
-  "leg": "Display de chão do Monello Power em tamanho real: 60 × 160 × 40 cm."
+  "leg": "Display de chão do Monello Power em tamanho real: 60 × 160 × 40 cm.",
+  "variantes": [
+   {
+    "nome": "Display de chão",
+    "glb": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/display-chao.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/display-chao.usdz"
+   },
+   {
+    "nome": "Display de balcão",
+    "glb": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/display-balcao.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/display-balcao.usdz"
+   },
+   {
+    "nome": "Ponta de gôndola",
+    "glb": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/ponta-gondola.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/ponta-gondola.usdz"
+   },
+   {
+    "nome": "Testeira",
+    "glb": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/testeira.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/testeira.usdz"
+   },
+   {
+    "nome": "Stopper",
+    "glb": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/stopper.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/stopper.usdz"
+   },
+   {
+    "nome": "Wobbler",
+    "glb": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/wobbler.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/wobbler.usdz"
+   },
+   {
+    "nome": "Adesivo de chão",
+    "glb": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/adesivo-chao.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/adesivo-chao.usdz"
+   }
+  ]
  },
  "links": [
   {

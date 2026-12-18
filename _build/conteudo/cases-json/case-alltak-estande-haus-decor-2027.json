@@ -14,18 +14,48 @@
  "descricao": "Ilha de 12 × 7 m para a Alltak na Haus Decor 2027: bancada de aplicação com 8 postos, duas testeiras suspensas e executivo técnico de 372 folhas.",
  "resumo": "A Alltak fabrica filmes adesivos para envelopamento, decoração e comunicação visual. Para a Haus Decor 2027, a 75 LAB desenhou a ilha de 12 × 7 m que apresenta o RevestFácil, revestimento vinílico adesivo para fazer você mesmo, e entregou o projeto do conceito ao executivo técnico de produção. O objetivo é a marca sair da feira lembrada como design acessível, e não como adesivo.",
  "ficha": [
-  ["Cliente", "Alltak (Alltak Decor e Revest Fácil)"],
-  ["Feira", "Haus Decor Show 2027, São Paulo Expo, pavilhão 8"],
-  ["Espaço", "Ilha de 12 × 7 m (84 m²), lote B02"],
-  ["Data", "22 a 26 de fevereiro de 2027"],
-  ["Entregas", "Conceito, 3D, apresentação de 35 telas e projeto executivo R00"],
-  ["Peças", "Bancada de aplicação, 2 testeiras suspensas, 4 cantos, 5 expositores, bar e lounge"]
+  [
+   "Cliente",
+   "Alltak (Alltak Decor e Revest Fácil)"
+  ],
+  [
+   "Feira",
+   "Haus Decor Show 2027, São Paulo Expo, pavilhão 8"
+  ],
+  [
+   "Espaço",
+   "Ilha de 12 × 7 m (84 m²), lote B02"
+  ],
+  [
+   "Data",
+   "22 a 26 de fevereiro de 2027"
+  ],
+  [
+   "Entregas",
+   "Conceito, 3D, apresentação de 35 telas e projeto executivo R00"
+  ],
+  [
+   "Peças",
+   "Bancada de aplicação, 2 testeiras suspensas, 4 cantos, 5 expositores, bar e lounge"
+  ]
  ],
  "numeros": [
-  ["84 m²", "de ilha, 12 × 7 m"],
-  ["8", "postos de aplicação na bancada"],
-  ["13", "cadernos técnicos, 372 folhas A2"],
-  ["13", "peças que voltam a trabalhar depois da feira"]
+  [
+   "84 m²",
+   "de ilha, 12 × 7 m"
+  ],
+  [
+   "8",
+   "postos de aplicação na bancada"
+  ],
+  [
+   "13",
+   "cadernos técnicos, 372 folhas A2"
+  ],
+  [
+   "13",
+   "peças que voltam a trabalhar depois da feira"
+  ]
  ],
  "desafio": [
   "Lançar o RevestFácil numa feira de design. O produto é um revestimento vinílico adesivo para fazer você mesmo, vendido em rolos em caixa, prontos para o autosserviço. A Haus Decor é uma feira de curadoria: quem visita julga a marca pelo conceito antes do preço. O estande precisava mostrar o fazer sem virar sala de aula.",
@@ -54,20 +84,61 @@
  ],
  "resultados_medidos": [],
  "imagens": [
-  {"arq": "img/cases/case-alltak-estande-haus-decor-2027/01.webp", "leg": "A ilha de 12 × 7 m vista do corredor, com as testeiras Alltak Decor e Revest Fácil suspensas.", "alt": "Render do estande Alltak na Haus Decor 2027 em perspectiva, com duas testeiras suspensas, bancada central e cantos com produto aplicado"},
-  {"arq": "img/cases/case-alltak-estande-haus-decor-2027/02.webp", "leg": "Vista de frente: as duas marcas no alto e a bancada aberta para quem passa.", "alt": "Render frontal do estande Alltak com testeiras Alltak Decor e Revest Fácil, bancada branca e expositores ao fundo"},
-  {"arq": "img/cases/case-alltak-estande-haus-decor-2027/03.webp", "leg": "A bancada de aplicação de 4,20 × 1,40 m, com LED sob o tampo e as bobinas em pé.", "alt": "Render da bancada de aplicação Revest Fácil com bobinas em pé no tampo e nichos iluminados"},
-  {"arq": "img/cases/case-alltak-estande-haus-decor-2027/04.webp", "leg": "Um posto de aplicação de perto: filme, espátula e cubos de MDF para testar.", "alt": "Render em close do tampo azul da bancada com rolos de filme adesivo e cubos de MDF revestidos"},
-  {"arq": "img/cases/case-alltak-estande-haus-decor-2027/05.webp", "leg": "Os expositores Alltak fecham o fundo, com as mesas bistrô e o balcão do bar.", "alt": "Render dos expositores aramados Revest Fácil, mesa bistrô com banquetas e balcão do bar em trapézio"},
-  {"arq": "img/cases/case-alltak-estande-haus-decor-2027/06.webp", "leg": "O canto da parede de Freijó, com prateleiras de produto e a vitrine de vidro dos filmes jateados.", "alt": "Render do canto da parede em madeira Freijó com prateleiras iluminadas e vitrine de vidro com filme jateado"},
-  {"arq": "img/cases/case-alltak-estande-haus-decor-2027/07.webp", "leg": "A testeira Revest Fácil vista por baixo: os spots ficam escondidos dentro dela.", "alt": "Render da testeira suspensa Revest Fácil vista de baixo, mostrando o quadro de metalon com trilhos de spots"},
-  {"arq": "img/cases/case-alltak-estande-haus-decor-2027/08.webp", "leg": "A planta vista de cima: aplicação no centro, apoio no fundo.", "alt": "Planta em render do estande de 12 × 7 m vista de cima, com bancada central, quatro cantos e testeiras"}
+  {
+   "arq": "img/cases/case-alltak-estande-haus-decor-2027/01.webp",
+   "leg": "A ilha de 12 × 7 m vista do corredor, com as testeiras Alltak Decor e Revest Fácil suspensas.",
+   "alt": "Render do estande Alltak na Haus Decor 2027 em perspectiva, com duas testeiras suspensas, bancada central e cantos com produto aplicado"
+  },
+  {
+   "arq": "img/cases/case-alltak-estande-haus-decor-2027/02.webp",
+   "leg": "Vista de frente: as duas marcas no alto e a bancada aberta para quem passa.",
+   "alt": "Render frontal do estande Alltak com testeiras Alltak Decor e Revest Fácil, bancada branca e expositores ao fundo"
+  },
+  {
+   "arq": "img/cases/case-alltak-estande-haus-decor-2027/03.webp",
+   "leg": "A bancada de aplicação de 4,20 × 1,40 m, com LED sob o tampo e as bobinas em pé.",
+   "alt": "Render da bancada de aplicação Revest Fácil com bobinas em pé no tampo e nichos iluminados"
+  },
+  {
+   "arq": "img/cases/case-alltak-estande-haus-decor-2027/04.webp",
+   "leg": "Um posto de aplicação de perto: filme, espátula e cubos de MDF para testar.",
+   "alt": "Render em close do tampo azul da bancada com rolos de filme adesivo e cubos de MDF revestidos"
+  },
+  {
+   "arq": "img/cases/case-alltak-estande-haus-decor-2027/05.webp",
+   "leg": "Os expositores Alltak fecham o fundo, com as mesas bistrô e o balcão do bar.",
+   "alt": "Render dos expositores aramados Revest Fácil, mesa bistrô com banquetas e balcão do bar em trapézio"
+  },
+  {
+   "arq": "img/cases/case-alltak-estande-haus-decor-2027/06.webp",
+   "leg": "O canto da parede de Freijó, com prateleiras de produto e a vitrine de vidro dos filmes jateados.",
+   "alt": "Render do canto da parede em madeira Freijó com prateleiras iluminadas e vitrine de vidro com filme jateado"
+  },
+  {
+   "arq": "img/cases/case-alltak-estande-haus-decor-2027/07.webp",
+   "leg": "A testeira Revest Fácil vista por baixo: os spots ficam escondidos dentro dela.",
+   "alt": "Render da testeira suspensa Revest Fácil vista de baixo, mostrando o quadro de metalon com trilhos de spots"
+  },
+  {
+   "arq": "img/cases/case-alltak-estande-haus-decor-2027/08.webp",
+   "leg": "A planta vista de cima: aplicação no centro, apoio no fundo.",
+   "alt": "Planta em render do estande de 12 × 7 m vista de cima, com bancada central, quatro cantos e testeiras"
+  }
  ],
  "links": [],
  "faq": [
-  {"q": "Como mostrar um produto de faça você mesmo numa feira de design sem virar sala de aula?", "a": "Com uma bancada aberta dos dois lados, e não com palestra. O visitante encosta, escolhe uma das 8 bobinas em pé, corta e aplica num cubo de MDF em um dos 8 postos. Em volta, os quatro cantos mostram o mesmo produto já aplicado em parede, pia, geladeira e móvel."},
-  {"q": "O que acontece com o estande depois da feira?", "a": "As 13 peças desmontam e voltam a trabalhar. Os expositores vão para o corredor da loja, os quatro cantos viram vitrines de showroom, um expositor com um canto e a testeira montam um estande de 4 × 3 m e a bancada vira mesa de workshop. Só o piso e as paredes da cozinha e do depósito ficam no pavilhão."},
-  {"q": "O que o projeto executivo de um estande desse porte entrega para a montadora?", "a": "Entrega o estande pronto para orçar e fabricar. São 13 cadernos técnicos com 372 folhas A2 cotadas, planos de corte, DXF, listas de materiais, os 8 pontos de suspensão com carga por ponto, a carga elétrica a pedir ao pavilhão e minutas de memorial para os responsáveis técnicos revisarem e assinarem."}
+  {
+   "q": "Como mostrar um produto de faça você mesmo numa feira de design sem virar sala de aula?",
+   "a": "Com uma bancada aberta dos dois lados, e não com palestra. O visitante encosta, escolhe uma das 8 bobinas em pé, corta e aplica num cubo de MDF em um dos 8 postos. Em volta, os quatro cantos mostram o mesmo produto já aplicado em parede, pia, geladeira e móvel."
+  },
+  {
+   "q": "O que acontece com o estande depois da feira?",
+   "a": "As 13 peças desmontam e voltam a trabalhar. Os expositores vão para o corredor da loja, os quatro cantos viram vitrines de showroom, um expositor com um canto e a testeira montam um estande de 4 × 3 m e a bancada vira mesa de workshop. Só o piso e as paredes da cozinha e do depósito ficam no pavilhão."
+  },
+  {
+   "q": "O que o projeto executivo de um estande desse porte entrega para a montadora?",
+   "a": "Entrega o estande pronto para orçar e fabricar. São 13 cadernos técnicos com 372 folhas A2 cotadas, planos de corte, DXF, listas de materiais, os 8 pontos de suspensão com carga por ponto, a carga elétrica a pedir ao pavilhão e minutas de memorial para os responsáveis técnicos revisarem e assinarem."
+  }
  ],
  "fontes_internas": [
   "Projetos/alltak-estande-haus-decor-2027/README.md e index.html (deck de 35 telas)",
@@ -82,5 +153,21 @@
   "Carga elétrica: o deck fala em 8,1 kW e 10 kVA; o executivo R00 fala em 8,3 kW típicos e pedido de 12 kVA trifásico. Não usei nenhum dos dois números no texto.",
   "Não há modelo 3D público da versão ajustada: o AR publicado (ar/alltak-stand-revest-facil) é da versão aprovada anterior, por isso não preenchi modelo3d.",
   "A opção de testeira (MDF ou tecido) e a suspensão no pavilhão 8 ainda dependiam de resposta do cliente e do pavilhão na data do executivo."
+ ],
+ "videos": [
+  {
+   "src": "video/cases/alltak-haus-decor-estande.mp4",
+   "leg": "O estande visto de frente, em 3D.",
+   "laco": true,
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "src": "video/cases/alltak-em-feira.mp4",
+   "leg": "Alltak em feira: os estandes da marca, do conceito à montagem.",
+   "w": 720,
+   "h": 1280,
+   "vertical": true
+  }
  ]
 }

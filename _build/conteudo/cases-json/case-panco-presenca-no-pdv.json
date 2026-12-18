@@ -127,7 +127,39 @@
   "glb": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/ilha-1-palete.glb",
   "usdz": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/ilha-1-palete.usdz",
   "poster": "img/cases/case-panco-presenca-no-pdv/3d.webp",
-  "leg": "Ilha de 1 palete envelopada. Gire o modelo ou abra no celular para ver no chão da loja, em tamanho real."
+  "leg": "Ilha de 1 palete envelopada. Gire o modelo ou abra no celular para ver no chão da loja, em tamanho real.",
+  "variantes": [
+   {
+    "nome": "Ilha 1 palete",
+    "glb": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/ilha-1-palete.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/ilha-1-palete.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/ilha-1-palete-poster.webp"
+   },
+   {
+    "nome": "Módulo cabeceira",
+    "glb": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/modulo-cabeceira.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/modulo-cabeceira.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/modulo-cabeceira-poster.webp"
+   },
+   {
+    "nome": "Módulo central",
+    "glb": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/modulo-central.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/modulo-central.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/modulo-central-poster.webp"
+   },
+   {
+    "nome": "Cubos",
+    "glb": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/cubo.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/cubo.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/cubo-poster.webp"
+   },
+   {
+    "nome": "Pórtico",
+    "glb": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/portico.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/portico.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/portico-poster.webp"
+   }
+  ]
  },
  "links": [
   {

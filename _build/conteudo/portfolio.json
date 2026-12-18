@@ -219,7 +219,8 @@
   "bigl": "Custo de produção · média 75 LAB",
   "story": "A 75 LAB desenvolveu o display DISPLAYS ESPECIAIS da Kelco com engenharia de materiais para impacto visual, durabilidade e custo por ponto otimizado.",
   "ph": [
-   "g17-1.jpg"
+   "g17-1.jpg",
+   "g17-2.jpg"
   ],
   "obj": "Bloquear espaço e share frente à concorrência na categoria."
  },
@@ -303,7 +304,8 @@
   "bigl": "Custo de produção · média 75 LAB",
   "story": "Para a Alltak, desenhamos o ENXOVAL REVENDA pensando o shopper na gôndola: hierarquia de informação, destaque de preço/atributo e padronização para replicar no canal.",
   "ph": [
-   "g23-1.jpg"
+   "g23-1.jpg",
+   "g23-2.jpg"
   ],
   "obj": "Cobrir o canal com um material econômico, montável e durável."
  },
@@ -379,17 +381,17 @@
  },
  {
   "id": "g29",
-  "cli": "prateleira",
-  "proj": "gondola",
+  "cli": "HIDRAMAIS",
+  "proj": "ENXOVAL INSTITUCIONAL",
   "tag": "PDV",
   "cat": "pdv",
   "big": "−25%",
   "bigl": "Custo de produção · média 75 LAB",
-  "story": "Material de ponto de venda para a prateleira (gondola): da estratégia de exposição ao projeto estrutural e à produção em escala, com leitura rápida e montagem simples para o promotor.",
+  "story": "Enxoval institucional de PDV para a Hidramais: cubo, wobbler, adesivo de chão, móbile, faixas de gôndola e stoppers, com a mesma linguagem em todas as peças.",
   "ph": [
    "g29-1.jpg"
   ],
-  "obj": "Aumentar o ticket por meio de exposição cruzada (cross-merchandising)."
+  "obj": "Marcar a presença da marca na gôndola com um kit padronizado."
  },
  {
   "id": "g30",
@@ -513,19 +515,20 @@
   "bigl": "Projetos aprovados",
   "story": "Ativação no PDV para a Dako (DISPLAY VAREJO): conceito, mecânica e produção integrados para gerar experiência no fluxo de loja e converter atenção em vendas.",
   "ph": [
-   "g38-1.jpg"
+   "g38-1.jpg",
+   "g38-2.jpg"
   ],
   "obj": "Lançar o produto com uma ação de impacto no canal."
  },
  {
   "id": "g39",
   "cli": "BEM BRASIL",
-  "proj": "PONTA DE GONDOLA",
+  "proj": "PONTA DE GÔNDOLA",
   "tag": "Ativação",
   "cat": "ativacao",
   "big": "95%",
   "bigl": "Projetos aprovados",
-  "story": "A 75 LAB acionou o hub de especialistas no PONTA DE GONDOLA da Bem Brasil — cenografia, materiais e operação — para uma ação de alto impacto no ponto de decisão.",
+  "story": "A 75 LAB acionou o hub de especialistas no PONTA DE GÔNDOLA da Bem Brasil — cenografia, materiais e operação — para uma ação de alto impacto no ponto de decisão.",
   "ph": [
    "g39-1.jpg"
   ],
@@ -604,14 +607,15 @@
  {
   "id": "g45",
   "cli": "GRUPO PEREIRA",
-  "proj": "PONTO DE EXPERIËNCIA",
+  "proj": "PONTO DE EXPERIÊNCIA",
   "tag": "Ativação",
   "cat": "ativacao",
   "big": "95%",
   "bigl": "Projetos aprovados",
-  "story": "Ativação PONTO DE EXPERIËNCIA da Grupo Pereira: do conceito à execução em campo, com materiais pensados para destacar o produto no momento da compra.",
+  "story": "Ativação PONTO DE EXPERIÊNCIA da Grupo Pereira: do conceito à execução em campo, com materiais pensados para destacar o produto no momento da compra.",
   "ph": [
-   "g45-1.jpg"
+   "g45-1.jpg",
+   "g45-2.jpg"
   ],
   "obj": "Transformar a compra em experiência para fidelizar o cliente."
  },
@@ -702,12 +706,12 @@
  {
   "id": "g52",
   "cli": "KELCO",
-  "proj": "EXPIRÊNCIA PETZ",
+  "proj": "EXPERIÊNCIA PETZ",
   "tag": "Ativação",
   "cat": "ativacao",
   "big": "95%",
   "bigl": "Projetos aprovados",
-  "story": "Para a Kelco, criamos o EXPIRÊNCIA PETZ como ponto extra temático: presença fora do corredor, comunicação da campanha e estímulo à experimentação.",
+  "story": "Para a Kelco, criamos o EXPERIÊNCIA PETZ como ponto extra temático: presença fora do corredor, comunicação da campanha e estímulo à experimentação.",
   "ph": [
    "g52-1.jpg"
   ],
@@ -954,12 +958,12 @@
  {
   "id": "g71",
   "cli": "DPSP",
-  "proj": "LANÇAMENTO  HUB",
+  "proj": "LANÇAMENTO HUB",
   "tag": "Brindes",
   "cat": "promo",
   "big": "2.500+",
   "bigl": "PDVs ativados simultâneos",
-  "story": "Para a Dpsp, o LANÇAMENTO  HUB combinou incentivo e comunicação no PDV, com materiais de apoio à força de vendas e ao shopper.",
+  "story": "Para a Dpsp, o LANÇAMENTO HUB combinou incentivo e comunicação no PDV, com materiais de apoio à força de vendas e ao shopper.",
   "ph": [
    "g71-1.jpg"
   ],
@@ -1174,5 +1178,75 @@
    "g86-1.jpg"
   ],
   "obj": "Ocupar a sazonalidade com um tema dedicado de PDV."
+ },
+ {
+  "id": "g87",
+  "cli": "WHIRLPOOL",
+  "proj": "ELETROLAR",
+  "tag": "Stand",
+  "cat": "stand",
+  "big": "",
+  "bigl": "",
+  "story": "Dois estandes para a Whirlpool na Eletrolar, um da Brastemp e um da Consul: volumetria, comunicação visual e exposição de linha branca pensadas para o fluxo da feira.",
+  "ph": [
+   "g87-1.jpg"
+  ],
+  "obj": "Apresentar as duas marcas na feira com identidade própria em cada estande."
+ },
+ {
+  "id": "g88",
+  "cli": "O BOTICÁRIO",
+  "proj": "PANTOGRÁFICO",
+  "tag": "PDV",
+  "cat": "pdv",
+  "big": "",
+  "bigl": "",
+  "story": "Peça de ponto de venda para o lançamento de Hadiya, de O Boticário: comunicação de lançamento aplicada ao material de loja.",
+  "ph": [
+   "g88-1.jpg"
+  ],
+  "obj": "Dar destaque ao lançamento dentro da loja."
+ },
+ {
+  "id": "g89",
+  "cli": "HERSHEY'S",
+  "proj": "PONTA DE GÔNDOLA",
+  "tag": "Ativação",
+  "cat": "ativacao",
+  "big": "",
+  "bigl": "",
+  "story": "Ponta de gôndola Hershey's Experience: estrutura cenográfica com a barra de chocolate como forma, para ocupar a ponta e parar o shopper no corredor.",
+  "ph": [
+   "g89-1.jpg"
+  ],
+  "obj": "Transformar a ponta de gôndola em ponto de experiência da marca."
+ },
+ {
+  "id": "g90",
+  "cli": "GRUPO PEREIRA",
+  "proj": "QUIOSQUE NOBRATTA",
+  "tag": "Ativação",
+  "cat": "ativacao",
+  "big": "",
+  "bigl": "",
+  "story": "Quiosque de degustação e venda da linha Nobratta, carne angus exclusiva do Comper: identidade aplicada, estrutura modular e uniforme da equipe.",
+  "ph": [
+   "g90-1.jpg"
+  ],
+  "obj": "Apresentar a marca própria de carnes com degustação dentro da loja."
+ },
+ {
+  "id": "g91",
+  "cli": "BOMBAY",
+  "proj": "EMBALAGEM PRESS KIT",
+  "tag": "Embalagem",
+  "cat": "pdv",
+  "big": "",
+  "bigl": "",
+  "story": "Embalagem de press kit para Bombay Sapphire: caixa com abertura em duas abas que revela a garrafa no centro.",
+  "ph": [
+   "g91-1.jpg"
+  ],
+  "obj": "Entregar a garrafa a convidados e imprensa com uma abertura que valoriza o produto."
  }
 ]

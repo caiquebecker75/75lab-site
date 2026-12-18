@@ -106,7 +106,64 @@
   "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/creatina.glb",
   "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/creatina.usdz",
   "poster": "img/cases/case-ftw-vitrine-virtual/3d.webp",
-  "leg": "Creatina Monohidratada 300 g em 3D, levantada do packshot oficial. Medidas de referência, não de fabricação"
+  "leg": "Creatina Monohidratada 300 g em 3D, levantada do packshot oficial. Medidas de referência, não de fabricação",
+  "variantes": [
+   {
+    "nome": "Creatina",
+    "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/creatina.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/creatina.usdz"
+   },
+   {
+    "nome": "Whey",
+    "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/whey.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/whey.usdz"
+   },
+   {
+    "nome": "Whey Nerd",
+    "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/wheynerd.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/wheynerd.usdz"
+   },
+   {
+    "nome": "BCAA",
+    "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/bcaa.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/bcaa.usdz"
+   },
+   {
+    "nome": "Glutamina",
+    "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/glutamina.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/glutamina.usdz"
+   },
+   {
+    "nome": "Carnitina",
+    "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/carnitina.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/carnitina.usdz"
+   },
+   {
+    "nome": "Pré-treino",
+    "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/preworkout.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/preworkout.usdz"
+   },
+   {
+    "nome": "Thermo",
+    "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/thermo.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/thermo.usdz"
+   },
+   {
+    "nome": "Multivit",
+    "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/multivit.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/multivit.usdz"
+   },
+   {
+    "nome": "Joint",
+    "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/joint.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/joint.usdz"
+   },
+   {
+    "nome": "Delicious",
+    "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/delicious.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/delicious.usdz"
+   }
+  ]
  },
  "links": [
   {

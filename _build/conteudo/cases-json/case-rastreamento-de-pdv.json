@@ -129,5 +129,35 @@
   "Não há número público de campanhas, lojas ou peças rastreadas para usar como resultado medido.",
   "Nenhum deck entrou em links: a versão da 75 LAB mostra preço e as versões de parceiros trazem nomes e telefones de pessoas.",
   "As telas de celular (página de montagem e registro) mostram marca de cliente e ficaram fora das imagens."
- ]
+ ],
+ "celulares": {
+  "titulo": "O que o QR abre no celular.",
+  "sub": "Quatro telas da página de montagem, na ordem em que o promotor passa por elas. Toque para ampliar.",
+  "telas": [
+   {
+    "arq": "img/cases/case-rastreamento-de-pdv/cel-capa.webp",
+    "t": "1. A capa da peça",
+    "leg": "O QR abre a página da campanha, com as peças daquela execução e o treinamento de montagem.",
+    "alt": "Tela de celular com a página Displays Whiskas e Pedigree, treinamento de montagem e execução, e a lista de peças da execução."
+   },
+   {
+    "arq": "img/cases/case-rastreamento-de-pdv/cel-registro.webp",
+    "t": "2. O registro da loja",
+    "leg": "Antes da montagem, o promotor informa nome, rede, loja e a foto da fachada. A localização vem do aparelho.",
+    "alt": "Tela de celular com o formulário Onde a peça está sendo instalada, com campos de nome, telefone, tipo de promotor, rede e loja."
+   },
+   {
+    "arq": "img/cases/case-rastreamento-de-pdv/cel-montagem.webp",
+    "t": "3. A ficha da peça",
+    "leg": "Medidas, objetivo no ponto de venda e o passo a passo de cada peça, sem instalar aplicativo.",
+    "alt": "Tela de celular com a ficha Peça 01, display polionda Whiskas e Pedigree, com altura, largura e profundidade."
+   },
+   {
+    "arq": "img/cases/case-rastreamento-de-pdv/cel-video.webp",
+    "t": "4. O vídeo de montagem",
+    "leg": "O manual gravado pelo fabricante, da conferência das peças ao display em pé.",
+    "alt": "Tela de celular com o vídeo de montagem passo a passo de um display de chão."
+   }
+  ]
+ }
 }

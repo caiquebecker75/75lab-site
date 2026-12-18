@@ -84,10 +84,10 @@ def _zoom(img, classe=''):
 
 
 _RAIOS = (5, 4, 4, 5, 4, 4, 5, 4)   # capa, números, atos, galeria, ordem, tinta, letra, efeito
-_ORDENS = (('faixa', 'kbig', 'frase', 'trilha', 'desafio', 'tela1', 'solucao', 'b3d', 'par', 'execucao', 'tela2', 'resultados', 'galeria'),
-           ('frase', 'faixa', 'trilha', 'desafio', 'tela1', 'kbig', 'solucao', 'par', 'b3d', 'execucao', 'resultados', 'tela2', 'galeria'),
-           ('trilha', 'kbig', 'faixa', 'desafio', 'frase', 'solucao', 'tela1', 'b3d', 'execucao', 'par', 'resultados', 'tela2', 'galeria'),
-           ('faixa', 'frase', 'trilha', 'desafio', 'tela1', 'solucao', 'kbig', 'par', 'execucao', 'b3d', 'tela2', 'resultados', 'galeria'))
+_ORDENS = (('faixa', 'kbig', 'frase', 'trilha', 'desafio', 'tela1', 'solucao', 'b3d', 'filme', 'cel', 'par', 'execucao', 'tela2', 'resultados', 'galeria'),
+           ('frase', 'faixa', 'trilha', 'desafio', 'tela1', 'kbig', 'solucao', 'par', 'b3d', 'filme', 'cel', 'execucao', 'resultados', 'tela2', 'galeria'),
+           ('trilha', 'kbig', 'faixa', 'desafio', 'frase', 'solucao', 'tela1', 'b3d', 'filme', 'cel', 'execucao', 'par', 'resultados', 'tela2', 'galeria'),
+           ('faixa', 'frase', 'trilha', 'desafio', 'tela1', 'solucao', 'kbig', 'par', 'execucao', 'b3d', 'filme', 'cel', 'tela2', 'resultados', 'galeria'))
 
 
 def _composicao(i):
@@ -158,13 +158,42 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
     if m3.get('glb'):
         poster = '/' + m3['poster'] if m3.get('poster') and os.path.exists(os.path.join(RAIZ, m3['poster'])) else '/' + capa['arq']
         ios = f' ios-src="{e(m3["usdz"])}"' if m3.get('usdz') else ''
+        varia = ''
+        if m3.get('variantes'):
+            bts = ''.join(
+                f'<button type="button" class="k3d-v{" on" if i == 0 else ""}" aria-pressed="{"true" if i == 0 else "false"}" data-glb="{e(v["glb"])}"'
+                f' data-usdz="{e(v.get("usdz", ""))}" data-poster="{e(v.get("poster", ""))}">{e(v["nome"])}</button>'
+                for i, v in enumerate(m3['variantes']))
+            varia = f'<div class="k3d-vs" role="group" aria-label="Versões da peça em 3D">{bts}</div>'
         bloco3d = f'''<section class="k3d" aria-labelledby="t3d">
   <div class="wrap k3d-grid">
     <div>{M.claq('3D', 'Gire, aproxime, leve para a loja')}<h2 id="t3d">A peça de verdade, em 3D.</h2>
       <p>{e(limpa(m3.get('leg') or 'Este é o modelo usado para aprovar o projeto. No celular, toque em ver na loja e a peça aparece em tamanho real no seu espaço.'))}</p></div>
-    <div><div class="k3d-palco"><model-viewer data-mv src="{e(m3['glb'])}"{ios} poster="{e(poster)}" alt="Modelo 3D: {e(proj)} para {e(cli)}" camera-controls auto-rotate rotation-per-second="18deg" shadow-intensity="1" ar ar-modes="webxr scene-viewer quick-look" loading="lazy" reveal="auto" touch-action="pan-y"><img slot="poster" src="{e(poster)}" alt="{e(proj)} para {e(cli)}" loading="lazy"></model-viewer></div><p class="k3d-leg"><span>Modelo 3D do projeto</span><span>Arraste para girar</span></p></div>
+    <div><div class="k3d-palco"><model-viewer data-mv src="{e(m3['glb'])}"{ios} poster="{e(poster)}" alt="Modelo 3D: {e(proj)} para {e(cli)}" camera-controls auto-rotate rotation-per-second="18deg" shadow-intensity="1" ar ar-modes="webxr scene-viewer quick-look" loading="lazy" reveal="auto" touch-action="pan-y"><img slot="poster" src="{e(poster)}" alt="{e(proj)} para {e(cli)}" loading="lazy"></model-viewer></div>{varia}<p class="k3d-leg"><span>{'Troque a versão e gire' if varia else 'Modelo 3D do projeto'}</span><span>Arraste para girar</span></p></div>
   </div>
 </section>'''
+    filme = ''
+    vids = [v for v in c.get('videos', []) if os.path.exists(os.path.join(RAIZ, v['src']))]
+    if vids:
+        def _vid(v):
+            laco = v.get('laco')
+            attr = 'muted loop playsinline preload="none" data-laco' if laco else 'controls playsinline preload="none"'
+            pos = v['src'][:-4] + '.webp'
+            return (f'<figure class="kv{" kv--v" if v.get("vertical") else ""}{" kv--laco" if laco else ""}">'
+                    f'<video {attr} poster="/{e(pos)}" width="{v.get("w", 1280)}" height="{v.get("h", 720)}" aria-label="{e(limpa(v["leg"]))}"><source src="/{e(v["src"])}" type="video/mp4"></video>'
+                    f'<figcaption>{M.ico("play")}<span>{e(limpa(v["leg"]))}</span></figcaption></figure>')
+        n_v = len(vids)
+        filme = (f'<section class="kfilme kfilme--{min(n_v, 4)}" id="filme" aria-labelledby="tfilme"><div class="wrap">'
+                 f'<div class="kfilme-cab">{M.claq("PLAY", "Em movimento")}<h2 id="tfilme">{"O projeto em vídeo." if n_v == 1 else "O projeto em movimento."}</h2></div>'
+                 f'<div class="kfilme-g">{"".join(_vid(v) for v in vids)}</div></div></section>')
+    cel = ''
+    if c.get('celulares'):
+        cc = c['celulares']
+        figs = ''.join(
+            f'<figure class="cel"><a href="/{e(t["arq"])}" data-zoom data-leg="{e(limpa(t["leg"]))}"><img loading="lazy" decoding="async" src="/{e(t["arq"])}" alt="{e(limpa(t["alt"]))}" width="760" height="1645"></a>'
+            f'<figcaption><b>{e(limpa(t["t"]))}</b><span>{e(limpa(t["leg"]))}</span></figcaption></figure>' for t in cc['telas'])
+        cel = (f'<section class="kcel" aria-labelledby="tcel"><div class="wrap"><div class="kfilme-cab">{M.claq("QR", "Na mão do promotor")}'
+               f'<h2 id="tcel">{e(limpa(cc["titulo"]))}</h2><p>{e(limpa(cc["sub"]))}</p></div><div class="cels">{figs}</div></div></section>')
     par = ''
     if len(resto) >= 2:
         par = _par(pega(), pega())
@@ -199,7 +228,7 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
     trilha = ('<nav class="ktrilha" aria-label="O case em quatro passos"><div class="wrap"><ol>' + ''.join(
         f'<li><a href="#{k}"><span class="ktrilha-n">{n:02d}</span>{M.ico(_ICO_ATO[k])}<b>{rot}</b><span>{e(_frase1(lst[0]) if lst else "")}</span></a></li>'
         for n, (k, rot, lst) in enumerate(passos, 1)) + '</ol></div></nav>')
-    blocos = {'faixa': faixa, 'kbig': kbig, 'frase': frase, 'trilha': trilha, 'b3d': bloco3d, 'par': par, 'galeria': galeria,
+    blocos = {'faixa': faixa, 'kbig': kbig, 'frase': frase, 'trilha': trilha, 'b3d': bloco3d, 'filme': filme, 'cel': cel, 'par': par, 'galeria': galeria,
               'tela1': _tela(i1, 'Vista 01') if i1 else '', 'tela2': _tela(i2, 'Vista 02') if i2 else '',
               'desafio': f'''<section class="kato kato--white" id="desafio" aria-labelledby="t1">
   <div class="wrap kato-grid">
@@ -264,18 +293,33 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
     return miolo, reg
 
 
-def rolo(cases_pub, n=10):
-    """Quadros do rolo de cases da home."""
-    q = ''.join(
-        f'<a class="quadro" href="/{c["slug"]}.html"><img loading="lazy" src="/{e(c["imagens"][0]["arq"])}" alt="{e(limpa(c["imagens"][0].get("alt") or c["titulo"]))}">'
-        f'<div class="quadro-c"><span class="n">{e(limpa(c["cliente"]))} · {e(limpa(c.get("categoria", "")))}</span>{_selo_mini(c)}<h3>{e(limpa(c["projeto"]))}</h3>'
-        f'<p>{e(limpa(c["resumo"]))[:120].rsplit(" ", 1)[0]}...</p><span class="go">Ver o case →</span></div></a>' for c in cases_pub[:n])
-    q += ('<a class="quadro" href="/case-ngv-display-universal.html"><img loading="lazy" src="/img/cases/ngv-ilha.webp" alt="Ilha de quatro faces da NGV" style="object-fit:contain">'
-          '<div class="quadro-c"><span class="n">NGV · Material de PDV</span><h3>Um display para quatro marcas</h3><p>Display Universal adaptado para quatro marcas, ilha de quatro faces e estande, tudo em AR.</p><span class="go">Ver o case →</span></div></a>'
-          '<a class="quadro" href="/case-alltak-revest-facil.html"><img loading="lazy" src="/img/cases/alltak-r05.webp" alt="Estande Revest Fácil da Alltak" style="object-fit:contain">'
-          '<div class="quadro-c"><span class="n">Alltak · Estande</span><h3>Estande Revest Fácil</h3><p>Estande de 12 por 7 metros aprovado em AR e modo imersivo antes da construção.</p><span class="go">Ver o case →</span></div></a>'
-          '<a class="quadro" href="/cases.html"><div class="quadro-c" style="justify-content:center;min-height:300px"><span class="n">Acervo</span><h3>Mais 84 trabalhos</h3><p>Display, ponta de gôndola, enxoval, estande, evento e promoção.</p><span class="go">Abrir o portfólio →</span></div></a>')
-    return q
+_VITRINE = ('mars-whiskas-pedigree-displays', 'movplan-stand-b01', 'seara-gondola-ideal', 'ngv-stand-conexao-farma-2027', 'president-display-fatiados',
+            'alltak-estande-haus-decor-2027', 'scala-flow-display-gravitacional', 'fini-display-universal', 'panasonic-modulo-lavanderia',
+            'parmalat-fit-hub-ilha-360', 'snickers-separador-de-compras', 'panco-estacao-cafe-da-manha', 'bombril-limpol-perfumes-kv-a-gondola',
+            'cepera-enxoval-favo', 'friboi-churrasco-verao-carnaval', 'ketel-one-botanical-pdv', 'coop-aceleracao-trade', 'cafe-com-deus-pai-display-balcao',
+            'nutrify-lab', 'rastreamento-de-pdv')
+
+
+def rolo(cases_pub, n=20):
+    """Carrossel de cases da home: um cartão por case, na ordem da vitrine."""
+    por = {c['slug']: c for c in cases_pub}
+    lista = [por['case-' + s] for s in _VITRINE if 'case-' + s in por][:n]
+    total = len(lista) + 1
+
+    def slide(i, c):
+        img = c['imagens'][0]
+        extra = ''.join(f'<i>{t}</i>' for t, ok in (('Vídeo', c.get('videos')), ('3D', (c.get('modelo3d') or {}).get('glb'))) if ok)
+        return (f'<a class="slide" href="/{c["slug"]}.html" aria-label="{e(limpa(c["cliente"]))}: {e(limpa(c["projeto"]))}">'
+                f'<span class="slide-f"><img loading="lazy" decoding="async" src="/{e(img["arq"])}" alt="{e(limpa(img.get("alt") or c["titulo"]))}">'
+                f'<span class="slide-n" aria-hidden="true">{i:02d}</span></span>'
+                f'<div class="slide-c"><span class="slide-k">{e(limpa(c.get("categoria", "")))} · {e(str(c.get("ano", "")))}{extra}</span>'
+                f'<b class="slide-cli">{e(limpa(c["cliente"]))}</b><span class="slide-p">{e(limpa(c["projeto"]))}</span>'
+                f'<span class="go">Ver o case <span class="arr">→</span></span></div></a>')
+    q = ''.join(slide(i, c) for i, c in enumerate(lista, 1))
+    q += (f'<a class="slide slide--fim" href="/cases.html"><div class="slide-c"><span class="slide-k">Portfólio</span>'
+          f'<b class="slide-cli">Todos os {len(cases_pub)} cases</b><span class="slide-p">Display, gôndola, enxoval, estande, digital e estratégia de trade.</span>'
+          f'<span class="go">Abrir a área de cases <span class="arr">→</span></span></div></a>')
+    return q.replace('<!--TOTAL-->', f'{total:02d}')
 
 
 # ---------- portfólio ----------
@@ -302,7 +346,7 @@ def portfolio(cases_pub):
                     f'<div class="dcase-c"><span class="n">{e(c)}</span><h3>{e(p)}</h3><p>{e(d)}</p></div></a>' for s, c, p, d, i in fixos)
     botoes = ''.join(f'<button type="button" data-filtro="{k}" aria-pressed="{"true" if k == "all" else "false"}">{n}</button>' for k, n in CATS)
     cards = ''.join(
-        f'<article class="acase" data-cat="{e(a["cat"])}"><img loading="lazy" src="/img/{e(a["ph"][0])}" alt="{e(a["cli"])}{": " + e(a["proj"]) if a["proj"] else ""}, {e(a["tag"]).lower()}" width="1200" height="675">'
+        f'<article class="acase" data-cat="{e(a["cat"])}"><a class="acase-z" href="/img/{e(a["ph"][0])}" data-zoom data-leg="{e(a["cli"])}{": " + e(a["proj"]) if a["proj"] else ""}"><img loading="lazy" decoding="async" src="/img/{e(a["ph"][0])}" alt="{e(a["cli"])}{": " + e(a["proj"]) if a["proj"] else ""}, {e(a["tag"]).lower()}" width="1200" height="675"></a>'
         f'<div class="acase-c"><span class="n">{e(a["tag"])}</span><h3>{e(a["cli"])}{" · " + e(a["proj"]) if a["proj"] else ""}</h3><p>{e(limpa(a["story"]))}</p></div></article>'
         for a in acervo)
     n_dest = len(cases_pub) + len(fixos)

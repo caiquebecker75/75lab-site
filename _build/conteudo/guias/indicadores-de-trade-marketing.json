@@ -1,0 +1,207 @@
+{
+ "slug": "indicadores-de-trade-marketing",
+ "tipo": "artigo",
+ "categoria": "Indicadores",
+ "titulo": "Indicadores de trade marketing: os 9 KPIs que valem acompanhar, com fórmula",
+ "titulo_seo": "Indicadores de trade marketing: 9 KPIs · 75 LAB",
+ "descricao": "Os principais indicadores de trade marketing com fórmula: ruptura, OSA, share de gôndola, positivação, sell-in, sell-out, cobertura, ponto extra e ROI.",
+ "resumo": "Os principais indicadores de trade marketing são ruptura, OSA (disponibilidade em gôndola), share de gôndola, positivação, sell-in, sell-out, cobertura de estoque, execução de ponto extra e ROI de ação. Juntos, eles respondem a quatro perguntas: o produto está na loja, tem o espaço combinado, está vendendo e a ação pagou o que custou. Cada um tem uma fórmula simples, e o que dá valor ao número é medir sempre com o mesmo critério.",
+ "secoes": [
+  {
+   "h2": "Para que servem os indicadores de trade",
+   "blocos": [
+    {
+     "p": "Trade marketing cuida do que acontece com a marca dentro do canal de venda: sortimento, espaço, preço, exposição e ativação. Os indicadores existem para dizer se isso está acontecendo na loja e se o dinheiro investido voltou. Quem está chegando ao assunto pode começar por [o que é trade marketing](/o-que-e-trade-marketing.html)."
+    },
+    {
+     "p": "A medição ainda é o ponto fraco da área. Em pesquisa da Abratrade de novembro de 2026, com 62 respondentes, só 15,1% disseram medir ROI com critério padronizado, e a maturidade média em mensuração ficou em 3,24, numa escala até 5. O caminho para sair dessa média passa por poucos indicadores, com fórmula fechada e a mesma base todo mês."
+    }
+   ]
+  },
+  {
+   "h2": "Tabela: indicador, fórmula e para que serve",
+   "blocos": [
+    {
+     "tabela": {
+      "cab": [
+       "Indicador",
+       "Fórmula",
+       "Para que serve"
+      ],
+      "linhas": [
+       [
+        "Ruptura",
+        "itens em falta ÷ itens do sortimento auditados × 100",
+        "Mostra quanto do sortimento o shopper não encontrou na gôndola"
+       ],
+       [
+        "OSA (disponibilidade em gôndola)",
+        "itens disponíveis na gôndola ÷ itens do sortimento auditados × 100",
+        "Mostra quanto do sortimento estava disponível para compra"
+       ],
+       [
+        "Share de gôndola",
+        "frentes ou centímetros lineares da marca ÷ total da categoria × 100",
+        "Compara o espaço da marca com o da categoria e com o que foi combinado"
+       ],
+       [
+        "Positivação",
+        "lojas com o item ÷ lojas da base × 100",
+        "Mede em quantas lojas da base o produto está presente"
+       ],
+       [
+        "Sell-in",
+        "volume ou valor vendido pela indústria ao varejo ou ao distribuidor no período",
+        "Mostra o que entrou no canal"
+       ],
+       [
+        "Sell-out",
+        "volume ou valor vendido pelo varejo ao shopper no período",
+        "Mostra o que saiu da loja"
+       ],
+       [
+        "Cobertura de estoque",
+        "estoque atual ÷ venda média diária (resultado em dias)",
+        "Diz por quantos dias o estoque aguenta no ritmo atual de venda"
+       ],
+       [
+        "Execução de ponto extra",
+        "pontos extras montados conforme o combinado ÷ pontos extras negociados × 100",
+        "Mostra quanto do que foi negociado virou exposição de fato"
+       ],
+       [
+        "ROI de ação",
+        "(margem incremental menos custo da ação) ÷ custo da ação × 100",
+        "Diz se a ação devolveu mais margem do que custou"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Os termos usados aqui estão definidos no [glossário de trade marketing](/glossario-trade-marketing.html)."
+    }
+   ]
+  },
+  {
+   "h2": "Disponibilidade: ruptura e OSA",
+   "blocos": [
+    {
+     "p": "Ruptura é a falta do produto no ponto em que o shopper procura. OSA, de on-shelf availability, é o lado contrário: quanto do sortimento estava disponível na gôndola. Medidos na mesma auditoria e na mesma base, os dois somam 100%."
+    },
+    {
+     "p": "O cuidado está na definição de falta. Produto que está no depósito e fora da gôndola conta como ruptura para o shopper, mesmo com estoque no sistema. Por isso vale separar a ruptura de gôndola, vista na loja, da ruptura de estoque, vista no sistema. A base da conta precisa ser o sortimento que deveria estar naquela loja, e não o catálogo inteiro."
+    },
+    {
+     "p": "Como referência de mercado, a Neogrid apurou ruptura média de 12,28% em 2025, contra 13,09% em 2024. Use o número para se situar e compare a sua marca principalmente com o seu próprio histórico, por rede e por loja."
+    }
+   ]
+  },
+  {
+   "h2": "Presença e espaço: positivação e share de gôndola",
+   "blocos": [
+    {
+     "p": "Positivação responde se o produto chegou às lojas. A conta é o número de lojas com o item dividido pelo número de lojas da base. Dá para olhar por SKU, por linha ou pelo sortimento mínimo combinado. Algumas equipes comerciais usam o mesmo nome para clientes que compraram no período, o que é uma medida de sell-in. Deixem escrito qual das duas vocês usam."
+    },
+    {
+     "p": "Share de gôndola mede o espaço. Conta-se o número de frentes ou os centímetros lineares da marca e divide-se pelo total da categoria. O centímetro linear é mais justo quando as embalagens têm larguras muito diferentes. O número ganha sentido ao lado de duas referências: o espaço combinado com a rede e a participação da marca na venda da categoria. Espaço abaixo da participação em venda é argumento para negociar."
+    }
+   ]
+  },
+  {
+   "h2": "Venda e estoque: sell-in, sell-out e cobertura",
+   "blocos": [
+    {
+     "p": "Sell-in é o que a indústria vende para o canal. Sell-out é o que o canal vende para o shopper. O primeiro fecha a meta do mês da indústria. O segundo mostra se o produto girou. Quando o sell-in cresce por muito tempo acima do sell-out, o estoque do cliente incha e o pedido seguinte encolhe."
+    },
+    {
+     "p": "A cobertura liga os dois. Divida o estoque atual pela venda média diária e o resultado é o número de dias que o estoque aguenta. Um exemplo hipotético: uma loja com 600 unidades e venda média de 40 por dia tem 15 dias de cobertura. Cobertura curta antes de uma ação promocional é ruptura anunciada. Cobertura longa demais é capital parado e risco de vencimento. No [JBP](/jbp-joint-business-plan-como-fazer.html), cobertura e sell-out entram no mesmo plano que volume e verba."
+    }
+   ]
+  },
+  {
+   "h2": "Execução e retorno: ponto extra e ROI de ação",
+   "blocos": [
+    {
+     "p": "Execução de ponto extra compara o que foi negociado com o que está montado. Conta como executado o ponto extra que está na loja certa, no período certo, com a peça completa e com produto. Ponta paga e vazia fica fora do numerador."
+    },
+    {
+     "p": "Esse indicador depende de evidência por loja. Um estudo de Zeng, Agarwal e Stamatopoulos, publicado em 2024 na Manufacturing & Service Operations Management, acompanhou com sensores cerca de 15 mil displays de uma grande rede dos Estados Unidos e mostrou que um terço nunca foi instalado. Na 75 LAB, a gente trata isso na origem: cada peça sai com QR code e registra loja, data e foto da montagem. O processo está em [rastreamento de material de PDV](/rastreamento-material-pdv.html)."
+    },
+    {
+     "p": "O ROI fecha a conta. Some a margem que a ação gerou acima do que a loja venderia sem ela, tire o custo total da ação e divida pelo custo. Linha de base, loja controle e custo completo estão detalhados no artigo sobre [verba de trade e ROI](/verba-de-trade-marketing-e-roi.html)."
+    }
+   ]
+  },
+  {
+   "h2": "Como montar o painel de indicadores",
+   "blocos": [
+    {
+     "passos": [
+      "**Escolha poucos.** Um ou dois indicadores por pergunta: disponibilidade, espaço, venda e retorno.",
+      "**Escreva a fórmula e a base.** Qual sortimento, quais lojas, qual período. A definição fica num documento que comercial, trade e agência usam.",
+      "**Defina a fonte e a frequência.** Auditoria de loja, dado do varejo, base de sell-out ou registro de montagem. Ruptura pede leitura frequente. Share de gôndola aceita leitura mais espaçada.",
+      "**Fixe meta e responsável.** Cada indicador precisa de uma meta e de um nome que age quando ele sai da faixa.",
+      "**Leve para o ritual.** O painel é a pauta da revisão mensal com o cliente e da reunião interna."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Erros comuns de medição",
+   "blocos": [
+    {
+     "lista": [
+      "Mudar a base de lojas ou de SKUs de um mês para o outro e comparar os números como se fossem iguais.",
+      "Calcular ruptura sobre o catálogo inteiro em vez do sortimento que deveria estar em cada loja.",
+      "Comemorar sell-in sem olhar sell-out e cobertura.",
+      "Contar ponto extra pela nota de pagamento, sem evidência de montagem.",
+      "Calcular ROI sobre o faturamento da ação em vez da margem incremental.",
+      "Acompanhar indicadores demais e não agir sobre nenhum."
+     ]
+    },
+    {
+     "p": "Se vocês querem ajuda para definir o painel ou para dar evidência à execução, a [75 LAB](/trade-marketing.html) faz esse trabalho por projeto ou dentro de um [FEE mensal](/fee-de-trade-marketing.html)."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quais são os principais indicadores de trade marketing?",
+   "a": "Ruptura, OSA (disponibilidade em gôndola), share de gôndola, positivação, sell-in, sell-out, cobertura de estoque, execução de ponto extra e ROI de ação. Eles cobrem disponibilidade, espaço, venda e retorno do investimento."
+  },
+  {
+   "q": "Como calcular a ruptura de gôndola?",
+   "a": "Divida o número de itens em falta pelo número de itens do sortimento auditados e multiplique por 100. A base deve ser o sortimento que deveria estar naquela loja, e a auditoria precisa olhar a gôndola, não só o estoque do sistema."
+  },
+  {
+   "q": "Qual a diferença entre ruptura e OSA?",
+   "a": "Ruptura mede o que faltou e OSA mede o que estava disponível na gôndola. Quando os dois são medidos na mesma auditoria e sobre o mesmo sortimento, somam 100%."
+  },
+  {
+   "q": "Como calcular o share de gôndola?",
+   "a": "Conte as frentes ou meça os centímetros lineares da marca, divida pelo total da categoria e multiplique por 100. Compare o resultado com o espaço combinado com a rede e com a participação da marca na venda da categoria."
+  },
+  {
+   "q": "Qual a diferença entre sell-in e sell-out?",
+   "a": "Sell-in é a venda da indústria para o varejo ou distribuidor. Sell-out é a venda do varejo para o shopper. Sell-in acima do sell-out por muito tempo acumula estoque no cliente, e a cobertura em dias mostra esse desequilíbrio."
+  }
+ ],
+ "palavras_chave": [
+  "indicadores de trade marketing",
+  "KPIs de trade marketing",
+  "ruptura de gôndola",
+  "OSA",
+  "share de gôndola",
+  "positivação",
+  "sell-in e sell-out",
+  "cobertura de estoque"
+ ],
+ "fontes": [
+  "Abratrade, pesquisa sobre mensuração de resultados do trade marketing, 2026. [Giro News](https://gironews.com/negocios/pesquisa-abratrade-aponta-baixa-maturidade-na-mensuracao-de-resultados-do-trade-marketing/)",
+  "Neogrid, dados de ruptura de 2025. [Giro News](https://gironews.com/supermercado/ruptura-sobe-em-dezembro-aponta-neogrid/)",
+  "Zeng, Agarwal e Stamatopoulos, 2024. Manufacturing & Service Operations Management."
+ ],
+ "data": "2026-12-18",
+ "capa": "/img/cases/case-rastreamento-de-pdv/01.webp"
+}

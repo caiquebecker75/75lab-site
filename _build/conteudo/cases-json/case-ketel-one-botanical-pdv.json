@@ -14,18 +14,48 @@
  "descricao": "Planejamento e enxoval de PDV da 75 LAB para Ketel One Botanical: cinco peças em 3D para três tamanhos de loja, com AR, clusterização e rastreio.",
  "resumo": "Ketel One é a vodca do portfólio da Diageo ligada à coquetelaria. Por iniciativa própria, a 75 LAB escreveu um planejamento estratégico para a marca no varejo e criou, com a linha Botanical, um enxoval de cinco peças de PDV em 3D. A proposta mostra como estratégia, criação, produção, execução e inteligência de campo trabalham juntas.",
  "ficha": [
-  ["Marca", "Ketel One, Diageo"],
-  ["Linha", "Ketel One Botanical, três sabores"],
-  ["Peças", "Display Garrafa, versão maior, display de chão em polionda, glorifier de balcão e kit gôndola"],
-  ["Materiais", "Metalon, PS, aramado, polionda, PET cristal e LED"],
-  ["Tecnologia", "3D em medida real, AR, clusterização e rastreio de peça"],
-  ["Ano", "2026"]
+  [
+   "Marca",
+   "Ketel One, Diageo"
+  ],
+  [
+   "Linha",
+   "Ketel One Botanical, três sabores"
+  ],
+  [
+   "Peças",
+   "Display Garrafa, versão maior, display de chão em polionda, glorifier de balcão e kit gôndola"
+  ],
+  [
+   "Materiais",
+   "Metalon, PS, aramado, polionda, PET cristal e LED"
+  ],
+  [
+   "Tecnologia",
+   "3D em medida real, AR, clusterização e rastreio de peça"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
  ],
  "numeros": [
-  ["5", "peças no enxoval"],
-  ["3", "tamanhos de loja: A, B e C"],
-  ["60", "garrafas no display maior"],
-  ["0", "colisões entre garrafa e estrutura no 3D"]
+  [
+   "5",
+   "peças no enxoval"
+  ],
+  [
+   "3",
+   "tamanhos de loja: A, B e C"
+  ],
+  [
+   "60",
+   "garrafas no display maior"
+  ],
+  [
+   "0",
+   "colisões entre garrafa e estrutura no 3D"
+  ]
  ],
  "desafio": [
   "A 75 LAB queria abrir uma conversa com a Diageo com algo real no lugar de um deck de credenciais. Ninguém pediu: o projeto é uma iniciativa proativa, sem briefing formal, manual visual ou dados de loja.",
@@ -54,28 +84,103 @@
  ],
  "resultados_medidos": [],
  "imagens": [
-  {"arq": "img/cases/case-ketel-one-botanical-pdv/01.webp", "leg": "Três peças do enxoval: Display Garrafa, display de chão em polionda e a versão maior com a coluna dos sabores.", "alt": "Três displays de chão creme e verde da Ketel One Botanical com garrafas, recorte em forma de garrafa e flores ilustradas"},
-  {"arq": "img/cases/case-ketel-one-botanical-pdv/02.webp", "leg": "Glorifier de balcão: uma garrafa por sabor sobre discos de luz.", "alt": "Peça de balcão creme com o logo Ketel One Botanical, três garrafas e flores e frutas recortadas na base"},
-  {"arq": "img/cases/case-ketel-one-botanical-pdv/03.webp", "leg": "Kit gôndola: faixa com a marca e a frase, e stopper com a garrafa em faca especial.", "alt": "Prateleiras com garrafas Ketel One Botanical, faixa O frescor em sua melhor expressão e stopper em forma de garrafa"},
-  {"arq": "img/cases/case-ketel-one-botanical-pdv/04.webp", "leg": "O bloco na gôndola de 100 cm, com uma régua de cor por sabor.", "alt": "Gôndola branca com três prateleiras de garrafas Ketel One Botanical, réguas rosa, verde e laranja e dois stoppers"},
-  {"arq": "img/cases/case-ketel-one-botanical-pdv/05.webp", "leg": "Testeira do display de polionda: o logo livre dentro da coroa floral em faca especial.", "alt": "Testeira recortada com flores, toranja, pêssego e pepino ilustrados em volta do logo Ketel One Botanical, acima de garrafas"},
-  {"arq": "img/cases/case-ketel-one-botanical-pdv/06.webp", "leg": "Estudo do conceito: as três garrafas no jardim.", "alt": "Três garrafas Ketel One Botanical sobre base verde com plantas e arco de flores e frutas ao fundo"},
-  {"arq": "img/cases/case-ketel-one-botanical-pdv/07.webp", "leg": "As três garrafas de 700 ml modeladas a partir da foto oficial.", "alt": "Três garrafas transparentes de Ketel One Botanical com rótulos florais sobre fundo claro"}
+  {
+   "arq": "img/cases/case-ketel-one-botanical-pdv/01.webp",
+   "leg": "Três peças do enxoval: Display Garrafa, display de chão em polionda e a versão maior com a coluna dos sabores.",
+   "alt": "Três displays de chão creme e verde da Ketel One Botanical com garrafas, recorte em forma de garrafa e flores ilustradas"
+  },
+  {
+   "arq": "img/cases/case-ketel-one-botanical-pdv/02.webp",
+   "leg": "Glorifier de balcão: uma garrafa por sabor sobre discos de luz.",
+   "alt": "Peça de balcão creme com o logo Ketel One Botanical, três garrafas e flores e frutas recortadas na base"
+  },
+  {
+   "arq": "img/cases/case-ketel-one-botanical-pdv/03.webp",
+   "leg": "Kit gôndola: faixa com a marca e a frase, e stopper com a garrafa em faca especial.",
+   "alt": "Prateleiras com garrafas Ketel One Botanical, faixa O frescor em sua melhor expressão e stopper em forma de garrafa"
+  },
+  {
+   "arq": "img/cases/case-ketel-one-botanical-pdv/04.webp",
+   "leg": "O bloco na gôndola de 100 cm, com uma régua de cor por sabor.",
+   "alt": "Gôndola branca com três prateleiras de garrafas Ketel One Botanical, réguas rosa, verde e laranja e dois stoppers"
+  },
+  {
+   "arq": "img/cases/case-ketel-one-botanical-pdv/05.webp",
+   "leg": "Testeira do display de polionda: o logo livre dentro da coroa floral em faca especial.",
+   "alt": "Testeira recortada com flores, toranja, pêssego e pepino ilustrados em volta do logo Ketel One Botanical, acima de garrafas"
+  },
+  {
+   "arq": "img/cases/case-ketel-one-botanical-pdv/06.webp",
+   "leg": "Estudo do conceito: as três garrafas no jardim.",
+   "alt": "Três garrafas Ketel One Botanical sobre base verde com plantas e arco de flores e frutas ao fundo"
+  },
+  {
+   "arq": "img/cases/case-ketel-one-botanical-pdv/07.webp",
+   "leg": "As três garrafas de 700 ml modeladas a partir da foto oficial.",
+   "alt": "Três garrafas transparentes de Ketel One Botanical com rótulos florais sobre fundo claro"
+  }
  ],
  "modelo3d": {
   "glb": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p04.glb",
   "usdz": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p04.usdz",
   "poster": "img/cases/case-ketel-one-botanical-pdv/3d.webp",
-  "leg": "Glorifier de balcão, 54 × 58,5 × 24 cm. Gire o modelo ou abra no celular para ver em tamanho real."
+  "leg": "Glorifier de balcão, 54 × 58,5 × 24 cm. Gire o modelo ou abra no celular para ver em tamanho real.",
+  "variantes": [
+   {
+    "nome": "Glorifier de balcão",
+    "glb": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p04.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p04.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p04-poster.webp"
+   },
+   {
+    "nome": "Display Garrafa",
+    "glb": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p01.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p01.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p01-poster.webp"
+   },
+   {
+    "nome": "Display Garrafa, versão maior",
+    "glb": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p02.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p02.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p02-poster.webp"
+   },
+   {
+    "nome": "Display de chão em polionda",
+    "glb": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p03.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p03.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p03-poster.webp"
+   },
+   {
+    "nome": "Kit gôndola: faixa e stoppers",
+    "glb": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p05.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p05.usdz",
+    "poster": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/p05-poster.webp"
+   }
+  ]
  },
  "links": [
-  {"t": "Ver as cinco peças em realidade aumentada", "u": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/"},
-  {"t": "Ver o planejamento", "u": "https://projetos.75lab.com.br/ketelone/"}
+  {
+   "t": "Ver as cinco peças em realidade aumentada",
+   "u": "https://projetos.75lab.com.br/ar/diageo-ketelone-botanical/"
+  },
+  {
+   "t": "Ver o planejamento",
+   "u": "https://projetos.75lab.com.br/ketelone/"
+  }
  ],
  "faq": [
-  {"q": "A Diageo pediu este projeto?", "a": "Não. É uma iniciativa proativa da 75 LAB, feita para abrir conversa com algo concreto. Não houve briefing formal, e SKU, canais e ativos de marca ficam a validar com a Diageo."},
-  {"q": "Como o enxoval muda de uma loja grande para uma pequena?", "a": "Por cluster. A loja A recebe o Display Garrafa, de 48 ou 60 garrafas. A loja B recebe o display de chão em polionda, de 36. A loja C fica com o glorifier de balcão e o kit gôndola."},
-  {"q": "Como saber se as garrafas cabem e ficam firmes antes do protótipo?", "a": "O 3D usa a garrafa de 700 ml em medida real e passa por uma verificação automática de colisão e de apoio. As medidas da garrafa ainda precisam ser confirmadas com o produto em mãos."}
+  {
+   "q": "A Diageo pediu este projeto?",
+   "a": "Não. É uma iniciativa proativa da 75 LAB, feita para abrir conversa com algo concreto. Não houve briefing formal, e SKU, canais e ativos de marca ficam a validar com a Diageo."
+  },
+  {
+   "q": "Como o enxoval muda de uma loja grande para uma pequena?",
+   "a": "Por cluster. A loja A recebe o Display Garrafa, de 48 ou 60 garrafas. A loja B recebe o display de chão em polionda, de 36. A loja C fica com o glorifier de balcão e o kit gôndola."
+  },
+  {
+   "q": "Como saber se as garrafas cabem e ficam firmes antes do protótipo?",
+   "a": "O 3D usa a garrafa de 700 ml em medida real e passa por uma verificação automática de colisão e de apoio. As medidas da garrafa ainda precisam ser confirmadas com o produto em mãos."
+  }
  ],
  "fontes_internas": [
   "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/ketelone/README.md",

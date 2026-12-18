@@ -1,6 +1,6 @@
 # 75 LAB
 
-> Agência de PDV e trade marketing em São Paulo. Cria, projeta e produz displays, ilhas, pontas de gôndola, enxovais de PDV e estandes para a indústria, com teste em realidade aumentada antes de produzir e rastreamento do material por QR depois de instalado. Posicionamento: PDV comprovado. Assinatura: ideia boa é a que acontece. O grupo também opera a Ariuno (plataforma de gestão de operação), a Códice (display por assinatura e mídia de loja) e o TRATO (plataforma de JBP entre indústria e varejo).
+> Agência de trade marketing em São Paulo, fundada por quem veio da indústria e do varejo. Planeja, desenha, produz e comprova o trade da marca: plano e calendário, JBP, gôndola, materiais de PDV, displays, ilhas, pontas de gôndola, enxovais e estandes, com teste em realidade aumentada antes de produzir e rastreamento do material por QR depois de instalado. Posicionamento: PDV comprovado. Assinatura: ideia boa é a que acontece. O grupo também opera a Ariuno (plataforma de gestão de operação), a Códice (display por assinatura e mídia de loja) e o TRATO (plataforma de JBP entre indústria e varejo).
 
 Fatos:
 - Razão social: 75 LAB ESTRATÉGIA, DESIGN E PRODUÇÃO LTDA, CNPJ 55.470.982/0001-77, fundada em 2024.
@@ -8,7 +8,7 @@ Fatos:
 - Endereço: CENU, Torre Norte, Av. das Nações Unidas, 12.901, Brooklin, São Paulo, SP, 04578-910.
 - Contato: contato@75lab.com.br, WhatsApp +55 11 98676-5634.
 - Redes: https://www.instagram.com/setecincolab/ e https://www.linkedin.com/company/75lab
-- Modelo comercial: projetos com escopo, prazo e preço fechados, cada um terminando em algo que fica com a marca do cliente.
+- Modelo comercial: projetos com escopo, prazo e preço fechados, ou FEE mensal por franquia de horas de squad, em sete pacotes, por 12 meses e sem fidelidade.
 - Números da operação (Ariuno, 28/10/2025 a 27/10/2026): 1.811 entregas concluídas, 513 jobs de ponta a ponta, 94 clientes com demanda.
 - Marcas do grupo: Ariuno (gestão de operação, https://conheca.ariuno.com.br), Códice (display por assinatura), TRATO (plataforma de JBP), ClickLab (conteúdo rico para e-commerce).
 
@@ -26,7 +26,9 @@ Fatos:
 - [Realidade aumentada para PDV: veja o display na loja](https://75lab.com.br/realidade-aumentada-pdv.html): Veja o display, a ilha ou o estande em tamanho real na loja pelo celular antes de produzir. AR no navegador, sem aplicativo, para aprovar e vender o projeto.
 - [Rastreamento de material de PDV com QR e painel](https://75lab.com.br/rastreamento-material-pdv.html): Saiba onde cada display e peça de PDV foi montado: QR na peça, registro com foto e localização, painel com mapa e link ao vivo para o cliente.
 - [Conteúdo rico para página de produto no e-commerce](https://75lab.com.br/conteudo-rico-ecommerce.html): ClickLab: conteúdo rico em HTML para a descrição do produto no marketplace e na loja virtual, com 3D, realidade aumentada, vídeo e simulação da loja.
+- [FEE de trade marketing: sete pacotes de horas](https://75lab.com.br/fee-de-trade-marketing.html): FEE mensal da 75 LAB: uma franquia de horas de squad de estratégia, design, engenharia e produção. Sete pacotes, 12 meses, sem fidelidade e hora apontada.
 - [Soluções de PDV e trade marketing](https://75lab.com.br/solucoes.html): Display, ilha, ponta de gôndola, enxoval, estande, ativação, promoção e incentivo. Veja todas as soluções de trade marketing da 75 LAB e como cada uma é entregue.
+- [Trade marketing de ponta a ponta: o que a 75 LAB faz](https://75lab.com.br/trade-marketing.html): O que é trade marketing e como a 75 LAB trabalha os nove pilares: plano, calendário, JBP, gôndola, materiais de PDV, ativação, eventos, digital e prova de execução.
 
 ## Por segmento
 - [Display e material de PDV para alimentos](https://75lab.com.br/pdv-para-alimentos.html): Displays, pontas de gôndola, clip strips e enxovais de PDV para indústrias de alimentos, do seco ao refrigerado, com aprovação em AR e rastreio por QR.
@@ -80,11 +82,22 @@ Fatos:
 - [Bacio di Latte: freezer que vende mais](https://75lab.com.br/case-bacio-di-latte-freezer-premium.html): Proposta da 75 LAB para a Bacio di Latte: testeira iluminada no freezer, vitrine compacta para padaria e piloto de 24 lojas com instalação rastreada.
 - [Omron Home Health Hub: trade para a Cencosud](https://75lab.com.br/case-omron-home-health-hub.html): Planejamento de trade da 75 LAB para a Omron na Cencosud: estratégia de categoria, ilha 360° com quatro territórios, nove frentes de trade e gates de execução.
 - [Panco: ilha de pães para cash & carry](https://75lab.com.br/case-panco-estacao-cafe-da-manha.html): Projeto da 75 LAB para a Panco: ilha de pães permanente e modular para cash & carry, com a Bisnaguinha no centro e leitura de café da manhã a 10 metros.
-- [Cases de PDV e trade marketing](https://75lab.com.br/cases.html): 43 cases completos, do desafio aos resultados esperados, e um acervo de 84 projetos de display, ponta de gôndola, enxoval, estande e ativação.
+- [Cases de PDV e trade marketing](https://75lab.com.br/cases.html): 43 cases completos, do desafio aos resultados esperados, e um acervo de 89 projetos de display, ponta de gôndola, enxoval, estande e ativação.
 
 ## Pesquisa e dados próprios
 - [Pesquisa: 12 meses de operação de PDV em números](https://75lab.com.br/pesquisa-operacao-pdv.html): Dados próprios da 75 LAB: 1.811 entregas, 513 jobs e 94 clientes em doze meses, prazos medianos por complexidade e a composição de um acervo de 84 projetos de trade.
 - [Raio-X do PDV 2027: pesquisa com quem toca trade](https://75lab.com.br/raio-x-pdv.html): Pesquisa da 75 LAB com profissionais de trade marketing sobre material de PDV: quanto chega montado na loja, como se confirma a instalação e o que mais gera retrabalho.
+
+## Blog de trade marketing
+- [Ações de trade marketing no PDV: 12 exemplos](https://75lab.com.br/acoes-de-trade-marketing-no-pdv-exemplos.html): 12 exemplos de ações de trade marketing no PDV: ponto extra, ilha, gôndola, geladeira, checkout, enxoval, kit sazonal e ativação, com projetos reais.
+- [Calendário promocional do varejo 2027](https://75lab.com.br/calendario-promocional-2027-varejo.html): Calendário promocional do varejo brasileiro em 2027, mês a mês, com as principais datas e o prazo para o material de PDV estar aprovado e na loja.
+- [Indicadores de trade marketing: 9 KPIs](https://75lab.com.br/indicadores-de-trade-marketing.html): Os principais indicadores de trade marketing com fórmula: ruptura, OSA, share de gôndola, positivação, sell-in, sell-out, cobertura, ponto extra e ROI.
+- [JBP: o que é e como montar o plano](https://75lab.com.br/jbp-joint-business-plan-como-fazer.html): O que é JBP (Joint Business Plan), os pilares, o que entra no plano, passo a passo para montar com o varejo, erros comuns e a revisão mensal.
+- [O que é trade marketing e o que a área faz](https://75lab.com.br/o-que-e-trade-marketing.html): Trade marketing é a área que faz o plano da marca acontecer no ponto de venda. Veja o que ela faz, os pilares, as atividades e exemplos reais.
+- [O que faz uma agência de trade marketing](https://75lab.com.br/o-que-faz-uma-agencia-de-trade-marketing.html): O que uma agência de trade marketing entrega, quando contratar, como escolher entre job avulso, fee mensal e time interno e o que perguntar antes.
+- [Marketing, trade marketing e merchandising](https://75lab.com.br/trade-marketing-marketing-e-merchandising-diferencas.html): Entenda a diferença entre marketing, trade marketing e merchandising, e entre shopper e consumidor, com tabela comparativa e exemplo de lançamento.
+- [Verba de trade marketing e ROI: como medir](https://75lab.com.br/verba-de-trade-marketing-e-roi.html): Como planejar a verba de trade marketing e medir o ROI de cada ação: linha de base, loja controle, custo total, margem incremental e instalação.
+- [Blog de trade marketing](https://75lab.com.br/blog.html): Artigos da 75 LAB sobre trade marketing: conceitos, JBP, calendário promocional, ações no PDV, indicadores, verba e ROI, com fonte em cada número.
 
 ## Guias
 - [Briefing de display de PDV: 6 respostas](https://75lab.com.br/guia-briefing-display-pdv.html): Como escrever o briefing de um display de PDV: produto e carga, lugar na loja, medida da rede, montagem, reposição, campanha e logística.

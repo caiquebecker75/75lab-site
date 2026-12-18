@@ -1129,6 +1129,185 @@
   ],
   "precisa_3d": false
  },
+ "acoes-de-trade-marketing-no-pdv-exemplos.html": {
+  "titulo": "Ações de trade marketing no PDV: 12 exemplos · 75 LAB",
+  "descricao": "12 exemplos de ações de trade marketing no PDV: ponto extra, ilha, gôndola, geladeira, checkout, enxoval, kit sazonal e ativação, com projetos reais.",
+  "prioridade": "0.8",
+  "lang": "pt",
+  "imagem": "/img/cases/case-parmalat-fit-hub-ilha-360/01.webp",
+  "tipo": "article",
+  "ld": [
+   {
+    "@type": "BlogPosting",
+    "@id": "https://75lab.com.br/acoes-de-trade-marketing-no-pdv-exemplos.html#artigo",
+    "headline": "Ações de trade marketing no PDV: 12 exemplos com projetos reais",
+    "description": "12 exemplos de ações de trade marketing no PDV: ponto extra, ilha, gôndola, geladeira, checkout, enxoval, kit sazonal e ativação, com projetos reais.",
+    "author": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "publisher": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "pt-BR",
+    "mainEntityOfPage": "https://75lab.com.br/acoes-de-trade-marketing-no-pdv-exemplos.html",
+    "image": "https://75lab.com.br/img/cases/case-parmalat-fit-hub-ilha-360/01.webp",
+    "citation": [
+     "Skim, pesquisa com 7.232 consumidores, 2025. Meio & Mensagem",
+     "Neogrid, índice de ruptura, 2025. Giro News",
+     "Abratrade, pesquisa de maturidade na mensuração de resultados, 2026. Giro News",
+     "Zeng, Agarwal e Stamatopoulos, 2024. Manufacturing & Service Operations Management."
+    ],
+    "keywords": "ações de trade marketing, ações de trade marketing no PDV, exemplos de trade marketing, ações no ponto de venda, ponto extra, display de PDV, ativação no PDV, material de PDV"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/acoes-de-trade-marketing-no-pdv-exemplos.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que são ações de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "São as iniciativas que a indústria faz no canal de venda para o produto ser encontrado, entendido e escolhido pelo shopper. No PDV, incluem ponto extra, organização de gôndola, material de comunicação, oferta, ativação e ambientação."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quais são exemplos de ações de trade marketing no PDV?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Display de ponto extra, ilha, ponta de gôndola, organizador de prateleira ou de geladeira, peça de checkout, display de balcão, enxoval de PDV, kit sazonal, ambientação de loja e ativação com experimentação ou amostra."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que é ponto extra no supermercado?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É a exposição do produto fora do lugar habitual da categoria, como um display de chão, uma ilha ou uma ponta de gôndola. Costuma ser negociado com a rede por período e usado para lançamento, oferta e produto de giro."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como medir o resultado de uma ação no PDV?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Primeiro confirme a execução, com registro por loja de foto, data e localização. Depois compare o sell-out das lojas com a ação com o de lojas parecidas sem a ação, no mesmo período, e acompanhe ruptura e preço praticado."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre display, ilha e enxoval de PDV?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Display é uma peça que expõe produto, em geral no chão ou no balcão. Ilha é uma estrutura solta no salão, acessada por todos os lados. Enxoval é o conjunto de peças de uma mesma campanha, pensado para cobrir pontos e tamanhos de loja diferentes."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Blog",
+    "/blog.html"
+   ],
+   [
+    "Ações de trade marketing no PDV",
+    "/acoes-de-trade-marketing-no-pdv-exemplos.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "calendario-promocional-2027-varejo.html": {
+  "titulo": "Calendário promocional do varejo 2027 · 75 LAB",
+  "descricao": "Calendário promocional do varejo brasileiro em 2027, mês a mês, com as principais datas e o prazo para o material de PDV estar aprovado e na loja.",
+  "prioridade": "0.8",
+  "lang": "pt",
+  "imagem": "/img/cases/case-friboi-churrasco-verao-carnaval/02.webp",
+  "tipo": "article",
+  "ld": [
+   {
+    "@type": "BlogPosting",
+    "@id": "https://75lab.com.br/calendario-promocional-2027-varejo.html#artigo",
+    "headline": "Calendário promocional do varejo 2027: datas e prazos do material de PDV",
+    "description": "Calendário promocional do varejo brasileiro em 2027, mês a mês, com as principais datas e o prazo para o material de PDV estar aprovado e na loja.",
+    "author": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "publisher": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "pt-BR",
+    "mainEntityOfPage": "https://75lab.com.br/calendario-promocional-2027-varejo.html",
+    "image": "https://75lab.com.br/img/cases/case-friboi-churrasco-verao-carnaval/02.webp",
+    "citation": [
+     "Skim, estudo com 7.232 consumidores, 2025. Meio & Mensagem"
+    ],
+    "keywords": "calendário promocional 2027, datas comemorativas varejo 2027, calendário do varejo 2027, datas sazonais trade marketing, Black Friday 2027, Páscoa 2027, prazo de material de PDV, calendário de trade marketing"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/calendario-promocional-2027-varejo.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Quais são as principais datas promocionais do varejo em 2027?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Volta às aulas (janeiro e fevereiro), Carnaval (9 de fevereiro), Dia do Consumidor (15 de março), Páscoa (28 de março), Dia das Mães (9 de maio), Dia dos Namorados (12 de junho), festas juninas (junho), Dia dos Pais (8 de agosto), Dia das Crianças (12 de outubro), Black Friday (26 de novembro), Natal (25 de dezembro) e verão com Réveillon."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quando é a Páscoa em 2027?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A Páscoa de 2027 cai no domingo, 28 de março. O Carnaval é na terça-feira, 9 de fevereiro, e na maioria das redes a área de Páscoa sobe logo depois dele."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quando é a Black Friday em 2027?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A Black Friday de 2027 cai na sexta-feira, 26 de novembro. Pela regra prática de 3 a 4 semanas, o material de PDV deve estar na loja entre 29 de outubro e 5 de novembro."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Com quanto tempo de antecedência o material de PDV deve estar na loja?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Como regra prática da operação da 75 LAB, cerca de 3 a 4 semanas antes da data. O prazo varia por rede e por peça, e a Páscoa é exceção, porque a área costuma subir logo depois do Carnaval."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quando começar o projeto de um display para uma data sazonal?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "De 8 a 12 semanas antes da data, pela regra prática da 75 LAB. Peças mais simples ficam perto das 8 semanas, e peças mais complexas ou para muitas lojas pedem as 12. Confirme a janela de montagem com cada rede."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Blog",
+    "/blog.html"
+   ],
+   [
+    "Calendário promocional do varejo 2027",
+    "/calendario-promocional-2027-varejo.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
  "guia-briefing-display-pdv.html": {
   "titulo": "Briefing de display de PDV: 6 respostas · 75 LAB",
   "descricao": "Como escrever o briefing de um display de PDV: produto e carga, lugar na loja, medida da rede, montagem, reposição, campanha e logística.",
@@ -1997,6 +2176,547 @@
   ],
   "precisa_3d": false
  },
+ "indicadores-de-trade-marketing.html": {
+  "titulo": "Indicadores de trade marketing: 9 KPIs · 75 LAB",
+  "descricao": "Os principais indicadores de trade marketing com fórmula: ruptura, OSA, share de gôndola, positivação, sell-in, sell-out, cobertura, ponto extra e ROI.",
+  "prioridade": "0.8",
+  "lang": "pt",
+  "imagem": "/img/cases/case-rastreamento-de-pdv/01.webp",
+  "tipo": "article",
+  "ld": [
+   {
+    "@type": "BlogPosting",
+    "@id": "https://75lab.com.br/indicadores-de-trade-marketing.html#artigo",
+    "headline": "Indicadores de trade marketing: os 9 KPIs que valem acompanhar, com fórmula",
+    "description": "Os principais indicadores de trade marketing com fórmula: ruptura, OSA, share de gôndola, positivação, sell-in, sell-out, cobertura, ponto extra e ROI.",
+    "author": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "publisher": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "pt-BR",
+    "mainEntityOfPage": "https://75lab.com.br/indicadores-de-trade-marketing.html",
+    "image": "https://75lab.com.br/img/cases/case-rastreamento-de-pdv/01.webp",
+    "citation": [
+     "Abratrade, pesquisa sobre mensuração de resultados do trade marketing, 2026. Giro News",
+     "Neogrid, dados de ruptura de 2025. Giro News",
+     "Zeng, Agarwal e Stamatopoulos, 2024. Manufacturing & Service Operations Management."
+    ],
+    "keywords": "indicadores de trade marketing, KPIs de trade marketing, ruptura de gôndola, OSA, share de gôndola, positivação, sell-in e sell-out, cobertura de estoque"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/indicadores-de-trade-marketing.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Quais são os principais indicadores de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Ruptura, OSA (disponibilidade em gôndola), share de gôndola, positivação, sell-in, sell-out, cobertura de estoque, execução de ponto extra e ROI de ação. Eles cobrem disponibilidade, espaço, venda e retorno do investimento."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como calcular a ruptura de gôndola?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Divida o número de itens em falta pelo número de itens do sortimento auditados e multiplique por 100. A base deve ser o sortimento que deveria estar naquela loja, e a auditoria precisa olhar a gôndola, não só o estoque do sistema."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre ruptura e OSA?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Ruptura mede o que faltou e OSA mede o que estava disponível na gôndola. Quando os dois são medidos na mesma auditoria e sobre o mesmo sortimento, somam 100%."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como calcular o share de gôndola?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Conte as frentes ou meça os centímetros lineares da marca, divida pelo total da categoria e multiplique por 100. Compare o resultado com o espaço combinado com a rede e com a participação da marca na venda da categoria."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre sell-in e sell-out?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sell-in é a venda da indústria para o varejo ou distribuidor. Sell-out é a venda do varejo para o shopper. Sell-in acima do sell-out por muito tempo acumula estoque no cliente, e a cobertura em dias mostra esse desequilíbrio."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Blog",
+    "/blog.html"
+   ],
+   [
+    "Indicadores de trade marketing",
+    "/indicadores-de-trade-marketing.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "jbp-joint-business-plan-como-fazer.html": {
+  "titulo": "JBP: o que é e como montar o plano · 75 LAB",
+  "descricao": "O que é JBP (Joint Business Plan), os pilares, o que entra no plano, passo a passo para montar com o varejo, erros comuns e a revisão mensal.",
+  "prioridade": "0.8",
+  "lang": "pt",
+  "imagem": "/img/grupo/trato-resumo.webp",
+  "tipo": "article",
+  "ld": [
+   {
+    "@type": "BlogPosting",
+    "@id": "https://75lab.com.br/jbp-joint-business-plan-como-fazer.html#artigo",
+    "headline": "JBP (Joint Business Plan): o que é e como montar o plano com o varejo",
+    "description": "O que é JBP (Joint Business Plan), os pilares, o que entra no plano, passo a passo para montar com o varejo, erros comuns e a revisão mensal.",
+    "author": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "publisher": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "pt-BR",
+    "mainEntityOfPage": "https://75lab.com.br/jbp-joint-business-plan-como-fazer.html",
+    "image": "https://75lab.com.br/img/grupo/trato-resumo.webp",
+    "citation": [
+     "Neogrid, dados de ruptura de 2025. Giro News",
+     "Abratrade, pesquisa sobre mensuração de resultados do trade marketing, 2026. Giro News"
+    ],
+    "keywords": "JBP, joint business plan, o que é JBP, como fazer JBP, plano conjunto de negócios, JBP indústria e varejo, plataforma de JBP, trade marketing"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/jbp-joint-business-plan-como-fazer.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que significa JBP?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "JBP é a sigla de Joint Business Plan, o plano conjunto de negócios entre indústria e varejo. É um plano de um ciclo, em geral de doze meses, com metas comuns e compromissos dos dois lados em volume, preço, promoção, verba, estoque e execução."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre JBP e negociação comercial?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A negociação comercial trata do pedido, do preço e do desconto de um período curto. O JBP cobre o ciclo inteiro, parte de um objetivo comum para a categoria e é acompanhado em revisões periódicas, com números que os dois lados reconhecem."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que deve ter em um JBP?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Objetivo comum, metas de sell-in e sell-out, política de preço e margem dos dois lados, calendário promocional, verba contratual e de trade por ação, plano de estoque e cobertura, plano de execução em loja, premissas escritas e datas de revisão."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quem participa do JBP?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Na indústria, comercial, trade marketing e financeiro, com apoio de logística. No varejo, o comprador ou gestor da categoria e a operação de loja. Cada frente do plano precisa de um responsável de cada lado."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "De quanto em quanto tempo o JBP deve ser revisado?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A prática mais comum é uma revisão mensal do plano contra o realizado e uma revisão trimestral mais longa, que reabre premissas e redistribui verba. O importante é marcar as datas no fechamento do plano."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Blog",
+    "/blog.html"
+   ],
+   [
+    "JBP (Joint Business Plan)",
+    "/jbp-joint-business-plan-como-fazer.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "o-que-e-trade-marketing.html": {
+  "titulo": "O que é trade marketing e o que a área faz · 75 LAB",
+  "descricao": "Trade marketing é a área que faz o plano da marca acontecer no ponto de venda. Veja o que ela faz, os pilares, as atividades e exemplos reais.",
+  "prioridade": "0.8",
+  "lang": "pt",
+  "imagem": "/img/cases/case-mars-whiskas-pedigree-displays/01.webp",
+  "tipo": "article",
+  "ld": [
+   {
+    "@type": "BlogPosting",
+    "@id": "https://75lab.com.br/o-que-e-trade-marketing.html#artigo",
+    "headline": "O que é trade marketing e o que a área faz, com exemplos",
+    "description": "Trade marketing é a área que faz o plano da marca acontecer no ponto de venda. Veja o que ela faz, os pilares, as atividades e exemplos reais.",
+    "author": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "publisher": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "pt-BR",
+    "mainEntityOfPage": "https://75lab.com.br/o-que-e-trade-marketing.html",
+    "image": "https://75lab.com.br/img/cases/case-mars-whiskas-pedigree-displays/01.webp",
+    "citation": [
+     "Skim, pesquisa com 7.232 consumidores, 2025. Meio & Mensagem",
+     "Neogrid, índice de ruptura, 2025. Giro News",
+     "Abratrade, pesquisa de maturidade na mensuração de resultados, 2026. Giro News",
+     "IAB Brasil, Digital AdSpend 2026. Propmark",
+     "Zeng, Agarwal e Stamatopoulos, 2024. Manufacturing & Service Operations Management."
+    ],
+    "keywords": "trade marketing o que é, o que é trade marketing, o que faz trade marketing, pilares do trade marketing, atividades de trade marketing, exemplos de trade marketing, sell-in e sell-out, shopper"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/o-que-e-trade-marketing.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É a área da indústria que cuida do canal de venda. Ela negocia com o varejo e define sortimento, preço, exposição e promoção para que o produto seja encontrado e comprado no ponto de venda."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que faz um profissional de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Planeja ações por canal, monta o calendário promocional com as redes, desenvolve material de PDV, orienta a equipe de campo, administra a verba de trade e acompanha indicadores como sell-out, ruptura e execução em loja."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quais são os pilares do trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Os mais usados são sortimento, preço, exposição, promoção, execução e relacionamento com o canal. Cada empresa organiza de um jeito, mas as perguntas são as mesmas: o produto está na loja, com o preço combinado, visível e com motivo para ser comprado."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Trade marketing fica em marketing ou em vendas?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Depende da empresa. Em algumas a área responde a marketing, em outras a vendas, e há casos de diretoria própria. A função é a mesma: ligar o plano da marca à negociação com o canal e à execução na loja."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre sell-in e sell-out?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sell-in é a venda da indústria para o varejo. Sell-out é a venda do varejo para o shopper. O trade marketing trabalha para que o estoque vendido à rede saia da loja."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Blog",
+    "/blog.html"
+   ],
+   [
+    "O que é trade marketing e o que a área faz, com exemplos",
+    "/o-que-e-trade-marketing.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "o-que-faz-uma-agencia-de-trade-marketing.html": {
+  "titulo": "O que faz uma agência de trade marketing · 75 LAB",
+  "descricao": "O que uma agência de trade marketing entrega, quando contratar, como escolher entre job avulso, fee mensal e time interno e o que perguntar antes.",
+  "prioridade": "0.8",
+  "lang": "pt",
+  "imagem": "/img/cases/case-coop-aceleracao-trade/01.webp",
+  "tipo": "article",
+  "ld": [
+   {
+    "@type": "BlogPosting",
+    "@id": "https://75lab.com.br/o-que-faz-uma-agencia-de-trade-marketing.html#artigo",
+    "headline": "O que faz uma agência de trade marketing e quando contratar",
+    "description": "O que uma agência de trade marketing entrega, quando contratar, como escolher entre job avulso, fee mensal e time interno e o que perguntar antes.",
+    "author": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "publisher": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "pt-BR",
+    "mainEntityOfPage": "https://75lab.com.br/o-que-faz-uma-agencia-de-trade-marketing.html",
+    "image": "https://75lab.com.br/img/cases/case-coop-aceleracao-trade/01.webp",
+    "citation": [
+     "Abratrade, pesquisa de maturidade na mensuração de resultados, 2026. Giro News",
+     "Zeng, Agarwal e Stamatopoulos, 2024. Manufacturing & Service Operations Management."
+    ],
+    "keywords": "agência de trade marketing, o que faz uma agência de trade marketing, quando contratar agência de trade, fee mensal de trade marketing, como escolher agência de trade marketing, job avulso ou fee mensal, agência de PDV"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/o-que-faz-uma-agencia-de-trade-marketing.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que faz uma agência de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Ajuda a indústria a vender mais dentro do canal. Planeja ações por rede, cria campanhas para a loja, projeta e produz material de PDV, organiza ativações e acompanha a execução e o resultado no ponto de venda."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre agência de trade marketing e agência de publicidade?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A agência de publicidade fala com o consumidor por meio de mídia e conteúdo. A agência de trade trabalha o ponto de venda: adapta a campanha para a loja, projeta as peças, lida com as regras de cada rede e acompanha a execução."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quando vale a pena contratar uma agência de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Quando o time interno não dá conta do calendário promocional, quando as peças aprovadas chegam diferentes à loja, quando falta comprovação de instalação ou quando a área não consegue mostrar o retorno da verba de trade."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que é fee mensal em agência de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É um contrato contínuo em que a empresa paga um valor mensal por um pacote de horas ou de entregas. Serve para demanda constante, porque o time da agência já conhece a marca, as redes e os prazos, e responde mais rápido do que em projetos avulsos."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como escolher uma agência de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Verifique se o time tem experiência de indústria ou de varejo, se a agência projeta a peça com engenharia, como aprova antes de produzir, como comprova a instalação loja a loja e quais indicadores entrega. Peça para ver um projeto parecido do começo ao fim."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Blog",
+    "/blog.html"
+   ],
+   [
+    "O que faz uma agência de trade marketing e quando contratar",
+    "/o-que-faz-uma-agencia-de-trade-marketing.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "trade-marketing-marketing-e-merchandising-diferencas.html": {
+  "titulo": "Marketing, trade marketing e merchandising · 75 LAB",
+  "descricao": "Entenda a diferença entre marketing, trade marketing e merchandising, e entre shopper e consumidor, com tabela comparativa e exemplo de lançamento.",
+  "prioridade": "0.8",
+  "lang": "pt",
+  "imagem": "/img/cases/case-bombril-limpol-perfumes-kv-a-gondola/02.webp",
+  "tipo": "article",
+  "ld": [
+   {
+    "@type": "BlogPosting",
+    "@id": "https://75lab.com.br/trade-marketing-marketing-e-merchandising-diferencas.html#artigo",
+    "headline": "Marketing, trade marketing e merchandising: qual a diferença",
+    "description": "Entenda a diferença entre marketing, trade marketing e merchandising, e entre shopper e consumidor, com tabela comparativa e exemplo de lançamento.",
+    "author": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "publisher": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "pt-BR",
+    "mainEntityOfPage": "https://75lab.com.br/trade-marketing-marketing-e-merchandising-diferencas.html",
+    "image": "https://75lab.com.br/img/cases/case-bombril-limpol-perfumes-kv-a-gondola/02.webp",
+    "citation": [
+     "Skim, pesquisa com 7.232 consumidores, 2025. Meio & Mensagem",
+     "Neogrid, índice de ruptura, 2025. Giro News",
+     "Zeng, Agarwal e Stamatopoulos, 2024. Manufacturing & Service Operations Management."
+    ],
+    "keywords": "diferença entre marketing e trade marketing, trade marketing e merchandising, o que é merchandising, shopper e consumidor, marketing x trade marketing, merchandising no PDV, trade marketing"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/trade-marketing-marketing-e-merchandising-diferencas.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre marketing e trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Marketing fala com o consumidor e constrói a marca. Trade marketing trabalha o canal de venda: negocia com o varejo e define sortimento, preço, exposição e promoção para que o shopper encontre e compre o produto na loja."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre trade marketing e merchandising?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Trade marketing é a área que planeja e negocia a presença da marca em cada canal. Merchandising é a execução desse plano dentro da loja: montar a exposição, abastecer, precificar e instalar o material de PDV."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre shopper e consumidor?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Consumidor é quem usa o produto. Shopper é quem compra. Podem ser a mesma pessoa ou pessoas diferentes, como o tutor que compra a ração que o cão consome. O marketing cuida do consumidor e o trade cuida do shopper."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Merchandising faz parte do trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sim. No varejo, o merchandising é a frente de execução do trade marketing no ponto de venda. Ele põe em prática o planograma, a exposição e o material definidos pelo trade."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Promotor de vendas é trade marketing ou merchandising?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O promotor executa o merchandising: abastece, organiza a gôndola, confere preço e monta o material. Ele segue o plano definido pela área de trade marketing, que é quem negocia o espaço e define o que vai em cada loja."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Blog",
+    "/blog.html"
+   ],
+   [
+    "Marketing, trade marketing e merchandising",
+    "/trade-marketing-marketing-e-merchandising-diferencas.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "verba-de-trade-marketing-e-roi.html": {
+  "titulo": "Verba de trade marketing e ROI: como medir · 75 LAB",
+  "descricao": "Como planejar a verba de trade marketing e medir o ROI de cada ação: linha de base, loja controle, custo total, margem incremental e instalação.",
+  "prioridade": "0.8",
+  "lang": "pt",
+  "imagem": "/img/cases/case-rastreamento-de-pdv/03.webp",
+  "tipo": "article",
+  "ld": [
+   {
+    "@type": "BlogPosting",
+    "@id": "https://75lab.com.br/verba-de-trade-marketing-e-roi.html#artigo",
+    "headline": "Verba de trade marketing: como planejar e medir o ROI de cada ação",
+    "description": "Como planejar a verba de trade marketing e medir o ROI de cada ação: linha de base, loja controle, custo total, margem incremental e instalação.",
+    "author": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "publisher": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "inLanguage": "pt-BR",
+    "mainEntityOfPage": "https://75lab.com.br/verba-de-trade-marketing-e-roi.html",
+    "image": "https://75lab.com.br/img/cases/case-rastreamento-de-pdv/03.webp",
+    "citation": [
+     "IAB Brasil, Digital AdSpend 2026. Propmark",
+     "Abratrade, pesquisa sobre mensuração de resultados do trade marketing, 2026. Giro News",
+     "Zeng, Agarwal e Stamatopoulos, 2024. Manufacturing & Service Operations Management.",
+     "Skim, estudo com 7.232 consumidores, 2025. Meio & Mensagem"
+    ],
+    "keywords": "verba de trade marketing, ROI de trade marketing, como medir ação de trade, margem incremental, loja controle, linha de base, investimento em trade marketing, rastreamento de material de PDV"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/verba-de-trade-marketing-e-roi.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Como calcular o ROI de uma ação de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Use a fórmula ROI = (margem incremental menos custo da ação) ÷ custo da ação. A margem incremental é a venda acima da linha de base multiplicada pela margem de contribuição do produto. O custo inclui verba paga à rede, desconto, material, frete, montagem e retirada."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que é verba de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É o investimento da indústria no canal de venda para o produto ser comprado, exposto e vendido na loja. Inclui verba contratual com as redes, ações negociadas como ponto extra e tabloide, material de PDV e a operação de montagem e manutenção."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que é linha de base em uma ação promocional?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É a venda que a loja teria sem a ação. Costuma ser estimada pela média das semanas anteriores sem promoção e, em categorias sazonais, também pelo mesmo período do ano anterior. O incremento é medido em relação a ela."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Para que serve a loja controle?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Lojas controle são lojas parecidas com as da ação que não recebem a ação. A variação de venda delas no período mostra o que teria acontecido de qualquer forma, por clima, preço ou sazonalidade, e esse efeito é descontado do resultado."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Por que rastrear a instalação do material de PDV?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque peça que não foi montada entra no custo e não gera venda. Sem saber quais lojas instalaram, o resultado das lojas com peça se mistura com o das lojas sem peça, e o ROI calculado deixa de representar a ação."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Blog",
+    "/blog.html"
+   ],
+   [
+    "Verba de trade marketing",
+    "/verba-de-trade-marketing-e-roi.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
  "guias.html": {
   "titulo": "Guias práticos de PDV e trade marketing · 75 LAB",
   "descricao": "Guias da 75 LAB sobre display de PDV, materiais, estabilidade, executivo técnico, realidade aumentada e rastreamento de material de PDV.",
@@ -2034,6 +2754,110 @@
       "acceptedAnswer": {
        "@type": "Answer",
        "text": "Pode. Cite a 75 LAB como fonte e, se precisar de uma versão com a sua marca e os seus produtos, fale com a gente."
+      }
+     }
+    ]
+   }
+  ],
+  "precisa_3d": false
+ },
+ "blog.html": {
+  "titulo": "Blog de trade marketing · 75 LAB",
+  "descricao": "Artigos da 75 LAB sobre trade marketing: conceitos, JBP, calendário promocional, ações no PDV, indicadores, verba e ROI, com fonte em cada número.",
+  "prioridade": "0.9",
+  "migalhas": [
+   [
+    "Blog",
+    "/blog.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "Blog",
+    "@id": "https://75lab.com.br/blog.html#blog",
+    "name": "Blog de trade marketing da 75 LAB",
+    "url": "https://75lab.com.br/blog.html",
+    "publisher": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "inLanguage": "pt-BR",
+    "blogPost": [
+     {
+      "@type": "BlogPosting",
+      "headline": "O que é trade marketing e o que a área faz, com exemplos",
+      "url": "https://75lab.com.br/o-que-e-trade-marketing.html",
+      "datePublished": "2026-12-18"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "Marketing, trade marketing e merchandising: qual a diferença",
+      "url": "https://75lab.com.br/trade-marketing-marketing-e-merchandising-diferencas.html",
+      "datePublished": "2026-12-18"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "JBP (Joint Business Plan): o que é e como montar o plano com o varejo",
+      "url": "https://75lab.com.br/jbp-joint-business-plan-como-fazer.html",
+      "datePublished": "2026-12-18"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "O que faz uma agência de trade marketing e quando contratar",
+      "url": "https://75lab.com.br/o-que-faz-uma-agencia-de-trade-marketing.html",
+      "datePublished": "2026-12-18"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "Verba de trade marketing: como planejar e medir o ROI de cada ação",
+      "url": "https://75lab.com.br/verba-de-trade-marketing-e-roi.html",
+      "datePublished": "2026-12-18"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "Ações de trade marketing no PDV: 12 exemplos com projetos reais",
+      "url": "https://75lab.com.br/acoes-de-trade-marketing-no-pdv-exemplos.html",
+      "datePublished": "2026-12-18"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "Calendário promocional do varejo 2027: datas e prazos do material de PDV",
+      "url": "https://75lab.com.br/calendario-promocional-2027-varejo.html",
+      "datePublished": "2026-12-18"
+     },
+     {
+      "@type": "BlogPosting",
+      "headline": "Indicadores de trade marketing: os 9 KPIs que valem acompanhar, com fórmula",
+      "url": "https://75lab.com.br/indicadores-de-trade-marketing.html",
+      "datePublished": "2026-12-18"
+     }
+    ]
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/blog.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Quem escreve o blog da 75 LAB?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O time de trade, engenharia e estratégia da 75 LAB, com revisão dos sócios Daniel Coimbra, que veio da indústria, e Caique Becker, que veio do varejo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "De onde vêm os números dos artigos?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "De pesquisas públicas, com o nome da fonte e o link ao lado de cada número, e da operação da própria 75 LAB, medida no Ariuno. Quando não há fonte confiável, o número não entra."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Posso sugerir um tema?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pode. Mande a pergunta pelo contato ou pelo WhatsApp. As dúvidas que mais se repetem viram artigo."
       }
      }
     ]
@@ -3631,7 +4455,7 @@
     "/case-cafe-com-deus-pai-display-balcao.html"
    ]
   ],
-  "precisa_3d": false
+  "precisa_3d": true
  },
  "case-scala-flow-display-gravitacional.html": {
   "titulo": "Scala Flow, display gravitacional de requeijão · 75 LAB",
@@ -5707,7 +6531,7 @@
  },
  "cases.html": {
   "titulo": "Cases de PDV e trade marketing · 75 LAB",
-  "descricao": "43 cases completos, do desafio aos resultados esperados, e um acervo de 84 projetos de display, ponta de gôndola, enxoval, estande e ativação.",
+  "descricao": "43 cases completos, do desafio aos resultados esperados, e um acervo de 89 projetos de display, ponta de gôndola, enxoval, estande e ativação.",
   "prioridade": "0.9",
   "migalhas": [
    [
@@ -7132,6 +7956,128 @@
   "noindex": false,
   "precisa_3d": false
  },
+ "fee-de-trade-marketing.html": {
+  "titulo": "FEE de trade marketing: sete pacotes de horas · 75 LAB",
+  "descricao": "FEE mensal da 75 LAB: uma franquia de horas de squad de estratégia, design, engenharia e produção. Sete pacotes, 12 meses, sem fidelidade e hora apontada.",
+  "tipo": "website",
+  "prioridade": "0.9",
+  "migalhas": [
+   [
+    "Trade marketing",
+    "/trade-marketing.html"
+   ],
+   [
+    "FEE mensal",
+    "/fee-de-trade-marketing.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "Service",
+    "@id": "https://75lab.com.br/fee-de-trade-marketing.html#servico",
+    "name": "FEE de trade marketing",
+    "serviceType": "Atendimento mensal de trade marketing por franquia de horas",
+    "description": "Franquia mensal de horas de squad de estratégia, design, engenharia e produção de trade marketing, em sete pacotes, por 12 meses e sem fidelidade.",
+    "provider": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "areaServed": {
+     "@type": "Country",
+     "name": "Brasil"
+    },
+    "url": "https://75lab.com.br/fee-de-trade-marketing.html"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/fee-de-trade-marketing.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é o FEE de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É um contrato mensal em que a marca reserva uma franquia de horas do squad da 75 LAB: estratégia, design, engenharia e produção. Em vez de orçar job a job, o time já conhece a marca e começa cada demanda com uma estimativa de horas aprovada por vocês."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quais são os pacotes?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "São sete: ZERO, sem franquia e sob demanda; PP, com 15 horas por mês; P, com 25; M, com 40; G, com 80; GG, com 120; e Enterprise, com 600 horas por mês. Quanto maior a franquia, menor o preço da hora."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que entra na franquia?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Tudo o que é pensar e desenhar: leitura de canal, calendário, conceito e key visual, arte-final de PDV, enxoval, modelagem 3D, engenharia de estrutura, planta técnica, realidade aumentada, cotação e gestão de fornecedores, sistemas de controle e rastreio de peça."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que não entra na franquia?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Fabricação das peças e matéria-prima, fretes e instalação, mídia e verba de campo, imagens, fontes, licenças e cachês, e deslocamentos fora da Grande São Paulo. Tudo isso é cotado e aprovado à parte, e a 75 LAB responde pelo preço e pelo prazo que cotou."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "As horas não usadas passam para o mês seguinte?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. A franquia é mensal e não acumula. Se sobrar hora todo mês, o pacote está grande: vocês podem descer de degrau com 30 dias de aviso."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Tem fidelidade ou multa?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. O contrato é de 12 meses, sem fidelidade e sem multa rescisória. Para sair, basta aviso de 30 dias por escrito. O prazo existe para o time conhecer a operação de vocês."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como eu sei quantas horas foram usadas?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Todo trabalho sob FEE roda no Ariuno, a plataforma de gestão da 75 LAB. A hora é apontada por tarefa, por quem executa. Vocês veem o saldo da franquia ao longo do mês e recebem o extrato por job e por pessoa junto com a fatura."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Posso mudar de pacote no meio do contrato?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pode. Subir vale no mês seguinte ao pedido, sem reiniciar a vigência e sem multa. Descer segue o aviso de 30 dias. Quando o excedente se repete, a própria 75 LAB propõe o degrau seguinte, que sai mais barato."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quanto custa cada pacote?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O valor vai na proposta, depois de um diagnóstico da demanda do ano, que não tem custo. A proposta vale por 30 dias. Peçam a tabela pelo contato ou pelo WhatsApp."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "De quem são os direitos das peças?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Da marca. Os direitos são cedidos após o pagamento do mês, e o sigilo vale durante e depois do contrato."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": "/img/grupo/ariuno-horas.webp",
+  "noindex": false,
+  "precisa_3d": false
+ },
  "glossario-trade-marketing.html": {
   "titulo": "Glossário de trade marketing e PDV: 65 termos · 75 LAB",
   "descricao": "O que é ponta de gôndola, planograma, enxoval de PDV, clip strip, ruptura, sell-out, wobbler e mais 58 termos de trade marketing e ponto de venda, em linguagem direta.",
@@ -7927,8 +8873,8 @@
   "precisa_3d": false
  },
  "index.html": {
-  "titulo": "75 LAB · Agência de PDV e trade marketing em São Paulo",
-  "descricao": "Displays, ilhas, pontas de gôndola, enxovais e estandes com engenharia, teste em realidade aumentada antes de produzir e rastreio depois de instalado. PDV comprovado.",
+  "titulo": "75 LAB · Agência de trade marketing em São Paulo",
+  "descricao": "Agência de trade marketing fundada por quem veio da indústria e do varejo: plano de trade, JBP, gôndola, materiais de PDV, estandes e a prova de execução na loja.",
   "tipo": "website",
   "prioridade": "1.0",
   "migalhas": [],
@@ -7942,7 +8888,15 @@
       "name": "O que a 75 LAB faz?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "A 75 LAB é uma agência de PDV e trade marketing de São Paulo. A gente cria, projeta e produz displays, ilhas, pontas de gôndola, enxovais de PDV e estandes para a indústria. Cada peça é aprovada em realidade aumentada antes de produzir e sai da fábrica com QR para registrar onde foi montada."
+       "text": "A 75 LAB é uma agência de trade marketing de São Paulo, fundada por um sócio que veio da indústria e outro que veio do varejo. A gente planeja, desenha, produz e comprova o trade da marca: plano e calendário, JBP com o varejo, gôndola e ponto extra, materiais de PDV, displays, enxovais e estandes. Cada peça é aprovada em realidade aumentada antes de produzir e sai da fábrica com QR para registrar onde foi montada. Veja trade marketing de ponta a ponta."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre trade marketing e marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O marketing constrói a marca para o consumidor. O trade marketing cuida de como essa marca chega e aparece no canal de venda: negociação com o varejo, calendário, sortimento, gôndola, ponto extra e material de PDV. O público do trade é o shopper, a pessoa que decide na frente da prateleira. Leia o que é trade marketing."
       }
      },
      {
@@ -7958,7 +8912,7 @@
       "name": "Como a 75 LAB cobra?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "Por projeto, com escopo, prazo e preço fechados. A produção é comprada direto do fornecedor certo para cada peça, sem taxa de agência somada ao custo gráfico. Para quem tem demanda contínua, o desenho do contrato é combinado caso a caso."
+       "text": "De duas formas. Por projeto, com escopo, prazo e preço fechados, e a produção comprada direto do fornecedor certo para cada peça, sem taxa de agência somada ao custo gráfico. Ou por FEE mensal, uma franquia de horas de squad para quem tem demanda contínua, em sete pacotes. Veja como funciona o FEE."
       }
      },
      {
@@ -8493,6 +9447,116 @@
       "acceptedAnswer": {
        "@type": "Answer",
        "text": "Por projeto, com escopo, prazo e preço fechados. A produção é vendida direto pelo fornecedor da rede 75 Partners, sem markup oculto. Demanda contínua é combinada caso a caso."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
+ },
+ "trade-marketing.html": {
+  "titulo": "Trade marketing de ponta a ponta: o que a 75 LAB faz",
+  "descricao": "O que é trade marketing e como a 75 LAB trabalha os nove pilares: plano, calendário, JBP, gôndola, materiais de PDV, ativação, eventos, digital e prova de execução.",
+  "tipo": "website",
+  "prioridade": "0.95",
+  "migalhas": [
+   [
+    "Trade marketing",
+    "/trade-marketing.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "Service",
+    "@id": "https://75lab.com.br/trade-marketing.html#servico",
+    "name": "Trade marketing",
+    "serviceType": "Agência de trade marketing",
+    "description": "Estratégia, design, engenharia e produção de trade marketing para a indústria e para o varejo: plano de trade, calendário promocional, JBP, gôndola e categoria, materiais de PDV, ativação, estandes, trade digital e prova de execução.",
+    "provider": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "areaServed": {
+     "@type": "Country",
+     "name": "Brasil"
+    },
+    "url": "https://75lab.com.br/trade-marketing.html"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/trade-marketing.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Trade marketing é a área que cuida de como a marca chega, aparece e vende no canal de venda. Ela liga o marketing, que fala com o consumidor, ao comercial, que negocia com o varejo. Na prática, define calendário, sortimento, espaço na gôndola, ponto extra, material de PDV e a execução em loja. Veja o artigo o que é trade marketing."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que faz o trade marketing no dia a dia?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Planeja as ações por canal e por cliente, negocia espaço e verba com o varejo, encomenda e distribui os materiais de PDV, acompanha a execução nas lojas e mede o resultado em sell-out, ruptura e presença. É a área que responde se a campanha aconteceu de verdade no ponto de venda."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre marketing, trade marketing e merchandising?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O marketing constrói a marca e fala com o consumidor. O trade marketing leva essa marca para o canal e fala com o varejo e com o shopper. O merchandising é a parte do trade que acontece dentro da loja: exposição, material e abastecimento. Comparação completa em marketing, trade marketing e merchandising."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que faz uma agência de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Ela planeja, cria e executa as ações da marca no canal. Na 75 LAB isso vai do plano de trade e do calendário até o projeto, a produção e o rastreio do material de PDV, passando por JBP, gôndola, estandes e conteúdo para o e-commerce. Leia o que faz uma agência de trade marketing."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quando vale contratar uma agência de trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Quando o time interno não dá conta do calendário, quando o material chega atrasado ou não é montado, quando falta engenharia para a peça ficar de pé, ou quando ninguém consegue mostrar o que foi executado em cada loja. Também vale em lançamento e em entrada em canal novo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A 75 LAB atende só a indústria ou também o varejo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Os dois. Para a indústria, a gente cuida do plano, do material e da execução da marca no canal. Para o varejo, organiza categoria, comunicação de loja e mídia no ponto de venda. Os sócios vieram um de cada lado: Daniel Coimbra da indústria e Caique Becker do varejo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A 75 LAB coloca gente na loja?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Quando o projeto pede instalação, abastecimento ou manutenção, a gente contrata e coordena parceiros homologados, e cada peça montada é registrada por QR com loja, data e foto. O registro fica em um painel que a marca acompanha. Veja rastreamento de material de PDV."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como medir o resultado de uma ação de trade?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Antes de começar, combine o objetivo e o indicador: sell-out, ruptura, share de gôndola, positivação ou presença do material. Durante, registre o que foi executado em cada loja. Depois, compare com a linha de base e com lojas que não receberam a ação. Passo a passo em verba de trade e ROI e em indicadores de trade marketing."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como a 75 LAB cobra?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Por projeto, com escopo, prazo e preço fechados, ou por FEE mensal, uma franquia de horas de squad para quem tem demanda contínua. Em produção, a compra é feita direto do fornecedor certo para cada peça. Veja como funciona o FEE."
       }
      }
     ]

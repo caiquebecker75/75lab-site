@@ -20,8 +20,9 @@ FATOS = {
     'fundacao': '2024',
     'email': 'contato@75lab.com.br',
     'telefone': '+55-11-98676-5634',
-    'descricao': ('Agência de PDV e trade marketing em São Paulo. Cria, projeta e produz displays, '
-                  'ilhas, pontas de gôndola, enxovais de PDV e estandes para a indústria, com teste em '
+    'descricao': ('Agência de trade marketing em São Paulo, fundada por quem veio da indústria e do varejo. '
+                  'Planeja, desenha, produz e comprova o trade da marca: plano e calendário, JBP, gôndola, '
+                  'materiais de PDV, displays, enxovais e estandes, com teste em '
                   'realidade aumentada antes de produzir e rastreamento do material depois de instalado. '
                   'O grupo também opera a Ariuno (plataforma de gestão de operação), a Códice (display por '
                   'assinatura) e o TRATO (plataforma de JBP entre indústria e varejo).'),
@@ -177,22 +178,23 @@ def robots():
 def llms(extra):
     """llms.txt: o site em uma página, para quem responde perguntas com IA."""
     grupos = [('Grupo 75 LAB', lambda a: a in ('grupo.html', 'ariuno-plataforma-de-gestao.html', 'codice-display-por-assinatura.html', 'trato-plataforma-de-jbp.html')),
-              ('Serviços', lambda a: a in ('solucoes.html', 'display-de-pdv.html', 'ilha-e-ponta-de-gondola.html', 'enxoval-de-pdv.html', 'estandes.html', 'realidade-aumentada-pdv.html', 'rastreamento-material-pdv.html', 'conteudo-rico-ecommerce.html')),
+              ('Serviços', lambda a: a in ('trade-marketing.html', 'fee-de-trade-marketing.html', 'solucoes.html', 'display-de-pdv.html', 'ilha-e-ponta-de-gondola.html', 'enxoval-de-pdv.html', 'estandes.html', 'realidade-aumentada-pdv.html', 'rastreamento-material-pdv.html', 'conteudo-rico-ecommerce.html')),
               ('Por segmento', lambda a: a.startswith('pdv-para-')),
               ('Cases', lambda a: a.startswith('case-') or a == 'cases.html'),
               ('Pesquisa e dados próprios', lambda a: a in ('pesquisa-operacao-pdv.html', 'raio-x-pdv.html')),
+              ('Blog de trade marketing', lambda a: a == 'blog.html' or ((extra.get(a) or {}).get('migalhas') or [['']])[0][0] == 'Blog'),
               ('Guias', lambda a: a.startswith('guia')),
               ('Ferramentas e referência', lambda a: a in ('calculadora-display-pdv.html', 'glossario-trade-marketing.html', 'kit-pascoa-2027.html', 'displays-por-categoria.html') or a.startswith('display-para-')),
               ('Institucional', lambda a: a in ('sobre.html', 'midia.html', 'imprensa.html', 'contato.html'))]
     l = ['# 75 LAB', '',
-         '> Agência de PDV e trade marketing em São Paulo. Cria, projeta e produz displays, ilhas, pontas de gôndola, enxovais de PDV e estandes para a indústria, com teste em realidade aumentada antes de produzir e rastreamento do material por QR depois de instalado. Posicionamento: PDV comprovado. Assinatura: ideia boa é a que acontece. O grupo também opera a Ariuno (plataforma de gestão de operação), a Códice (display por assinatura e mídia de loja) e o TRATO (plataforma de JBP entre indústria e varejo).',
+         '> Agência de trade marketing em São Paulo, fundada por quem veio da indústria e do varejo. Planeja, desenha, produz e comprova o trade da marca: plano e calendário, JBP, gôndola, materiais de PDV, displays, ilhas, pontas de gôndola, enxovais e estandes, com teste em realidade aumentada antes de produzir e rastreamento do material por QR depois de instalado. Posicionamento: PDV comprovado. Assinatura: ideia boa é a que acontece. O grupo também opera a Ariuno (plataforma de gestão de operação), a Códice (display por assinatura e mídia de loja) e o TRATO (plataforma de JBP entre indústria e varejo).',
          '', 'Fatos:',
          f"- Razão social: {FATOS['razao']}, CNPJ {FATOS['cnpj']}, fundada em {FATOS['fundacao']}.",
          '- Sócios: Daniel Coimbra (cofundador e CEO, veio da indústria) e Caique Becker (cofundador e Head de Trade, veio do varejo).',
          '- Endereço: CENU, Torre Norte, Av. das Nações Unidas, 12.901, Brooklin, São Paulo, SP, 04578-910.',
          f"- Contato: {FATOS['email']}, WhatsApp +55 11 98676-5634.",
          '- Redes: https://www.instagram.com/setecincolab/ e https://www.linkedin.com/company/75lab',
-         '- Modelo comercial: projetos com escopo, prazo e preço fechados, cada um terminando em algo que fica com a marca do cliente.',
+         '- Modelo comercial: projetos com escopo, prazo e preço fechados, ou FEE mensal por franquia de horas de squad, em sete pacotes, por 12 meses e sem fidelidade.',
          '- Números da operação (Ariuno, 28/10/2025 a 27/10/2026): 1.811 entregas concluídas, 513 jobs de ponta a ponta, 94 clientes com demanda.',
          '- Marcas do grupo: Ariuno (gestão de operação, https://conheca.ariuno.com.br), Códice (display por assinatura), TRATO (plataforma de JBP), ClickLab (conteúdo rico para e-commerce).', '']
     usados = set()
