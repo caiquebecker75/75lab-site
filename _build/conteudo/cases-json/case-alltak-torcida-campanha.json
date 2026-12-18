@@ -1,0 +1,132 @@
+{
+  "ano": "2026",
+  "publicar": true,
+  "slug": "case-alltak-torcida-campanha",
+  "cliente": "Alltak",
+  "projeto": "Torcida Alltak: campanha para o ano de mundial",
+  "categoria": "Promoção e campanha",
+  "segmento": "Casa e construção",
+  "status": "em-producao",
+  "cor": "#0A1F6B",
+  "titulo": "Torcida Alltak: o instalador ganhou uma camisa para vestir",
+  "titulo_seo": "Torcida Alltak: campanha de futebol 2026 · 75 LAB",
+  "descricao": "A 75 LAB criou a Torcida Alltak para o ano de mundial de futebol: escudo próprio, pôster, tabela de jogos, copo, camiseta, bandeirola e adesivo de carro.",
+  "resumo": "Em ano de mundial, toda marca quer falar de futebol, e quase nenhuma pode usar símbolo oficial. A 75 LAB criou para a Alltak uma torcida própria, com escudo, grito e kit de peças para clientes, revendedores e aplicadores. O símbolo sai da caveira da marca, e a festa acontece dentro da loja.",
+  "ficha": [
+    [
+      "Cliente",
+      "Alltak"
+    ],
+    [
+      "Público",
+      "Clientes, revendedores e aplicadores de vinil"
+    ],
+    [
+      "Peças",
+      "Pôster A3, tabela de jogos, copos, copo térmico, camiseta, bandeirola, bola e adesivos"
+    ],
+    [
+      "Chamadas",
+      "For ALL fans e Aqui é Brasil! #ALL IN"
+    ],
+    [
+      "Escopo",
+      "Conceito, identidade, peças e arte final da tabela"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "2",
+      "paletas: azul da marca e verde-amarela"
+    ],
+    [
+      "10",
+      "tipos de peça com a mesma identidade"
+    ],
+    [
+      "A3 e A4",
+      "formatos da tabela de jogos"
+    ]
+  ],
+  "desafio": [
+    "A loja de revenda e a oficina param para ver jogo. É um momento de conversa, e a marca quer estar na parede e no balcão.",
+    "O limite é conhecido: nome de torneio, taça e escudo de seleção têm dono. A campanha precisava ser futebol sem depender de nada disso."
+  ],
+  "solucao": [
+    "A saída foi fundar uma torcida. O escudo Torcida Alltak tem a mão da marca no topo e a caveira repetida no fundo, como estampa de arquibancada. O papel rasgado nas bordas traz o clima de cartaz de rua.",
+    "O For ALL, que já é da marca, virou For ALL fans. O grito é Aqui é Brasil!, com #ALL IN embaixo.",
+    "A gente desenhou duas versões. A azul conversa com a identidade da Alltak o ano inteiro. A verde-amarela é para o dia de jogo."
+  ],
+  "execucao": [
+    "A peça central é a tabela de jogos. Ela existe como pôster para a parede da loja, folheto de bolso, A4 aberto e A5 fechado, e versão digital. No verso, um QR code leva ao catálogo.",
+    "Em volta da tabela entra o kit: copo de papel, copo térmico, camiseta, bandeirola para o teto da loja, bola, adesivo redondo e adesivo de para-choque. Adesivo, aliás, é o idioma desse público.",
+    "A arte final da tabela foi fechada em março de 2026, nos formatos A3 e A4."
+  ],
+  "resultados_esperados": [
+    "Tabela na parede da loja durante toda a competição, com a marca à vista.",
+    "Aplicador usando camiseta e adesivo porque gostou da peça.",
+    "Catálogo aberto pelo QR code em um momento de conversa."
+  ],
+  "faq": [
+    {
+      "q": "Por que não citar o nome do torneio?",
+      "a": "Porque nome, taça e mascote são marcas registradas e exigem licença. Uma torcida própria fica livre de risco e ainda pertence à marca."
+    },
+    {
+      "q": "Por que fazer duas paletas?",
+      "a": "A azul serve o ano inteiro e combina com a loja já vestida. A verde-amarela entra quando o clima é de jogo."
+    },
+    {
+      "q": "A tabela funciona em que tamanho?",
+      "a": "Em A3 na parede, em A4 dobrado no bolso e em versão digital para mandar por mensagem."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-alltak-torcida-campanha/01.webp",
+      "leg": "Visual verde-amarelo: escudo próprio, papel rasgado e a caveira como estampa.",
+      "alt": "Arte azul com o escudo Torcida Alltak e bordas rasgadas com estampa verde e amarela"
+    },
+    {
+      "arq": "img/cases/case-alltak-torcida-campanha/02.webp",
+      "leg": "Pôsteres com o escudo e o grito da torcida.",
+      "alt": "Dois pôsteres azuis, um com o escudo Torcida Alltak e outro com a frase Aqui é Brasil"
+    },
+    {
+      "arq": "img/cases/case-alltak-torcida-campanha/03.webp",
+      "leg": "Tabela de jogos em formato de bolso.",
+      "alt": "Folheto azul dobrado com o escudo Torcida Alltak e o título Tabela dos Campeões"
+    },
+    {
+      "arq": "img/cases/case-alltak-torcida-campanha/04.webp",
+      "leg": "Copo de papel com o escudo e a caveira.",
+      "alt": "Dois copos, um azul com o escudo e outro amarelo com a caveira verde"
+    },
+    {
+      "arq": "img/cases/case-alltak-torcida-campanha/05.webp",
+      "leg": "Camiseta com escudo no peito e grito nas costas.",
+      "alt": "Frente e costas de camiseta amarela com a marca Torcida Alltak"
+    },
+    {
+      "arq": "img/cases/case-alltak-torcida-campanha/06.webp",
+      "leg": "Bandeirola para o teto da revenda.",
+      "alt": "Três bandeirolas penduradas com caveira e escudo em azul, verde e amarelo"
+    },
+    {
+      "arq": "img/cases/case-alltak-torcida-campanha/07.webp",
+      "leg": "Adesivo de para-choque: a campanha sai da loja com o carro.",
+      "alt": "Adesivo horizontal com a frase Aqui é Brasil e o mesmo adesivo aplicado em um carro branco"
+    },
+    {
+      "arq": "img/cases/case-alltak-torcida-campanha/08.webp",
+      "leg": "A versão azul, na paleta da marca.",
+      "alt": "Arte azul com o escudo Torcida Alltak e bordas rasgadas em azul-claro"
+    }
+  ],
+  "resultados_medidos": [],
+  "links": []
+}

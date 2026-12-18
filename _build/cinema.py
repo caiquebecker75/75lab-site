@@ -29,6 +29,12 @@ def cores(cor):
     return f'--cor:{cor};--cor-t:{"#000" if l > .32 else "#fff"};--cor-c:{cor if l > .16 else "#fff"}'
 
 
+def rotulo_status(c):
+    """Projeto de ano passado com arte e executivo fechados não está mais 'em produção'."""
+    if c.get('status') == 'em-producao' and '2026' not in str(c.get('ano')) and '2027' not in str(c.get('ano')):
+        return 'Pronto para produção'
+    return {'entregue': 'Projeto entregue', 'em-producao': 'Em produção', 'proposta': 'Projeto proposto'}.get(c.get('status'), 'Projeto')
+
 def carregar_cases():
     """Lê os JSON, valida o mínimo e separa publicados de rascunhos."""
     pub, ras, erros = [], [], []
@@ -113,7 +119,7 @@ def _frase1(txt):
 def _selo_mini(c):
     if c.get('status') == 'entregue':
         return ''
-    return '<i class="kselo kselo--mini">' + {'em-producao': 'Em produção', 'proposta': 'Projeto proposto'}.get(c.get('status'), 'Projeto') + '</i>'
+    return '<i class="kselo kselo--mini">' + rotulo_status(c) + '</i>'
 
 
 def _paras(lista):
@@ -140,7 +146,7 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
     capa = im[0]
     resto = im[1:]
     pega = lambda: resto.pop(0) if resto else None
-    status = {'entregue': 'Projeto entregue', 'em-producao': 'Em produção', 'proposta': 'Projeto proposto'}.get(c.get('status'), 'Projeto')
+    status = rotulo_status(c)
     ficha = [(limpa(k), limpa(v)) for k, v in c.get('ficha', [])][:5] + [('Situação', status)]
     todas = list(im)
     ficha_html = ''.join(f'<div>{M.ico(_ICO_FICHA.get(k.lower().strip(), "check"))}<dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k, v in ficha)

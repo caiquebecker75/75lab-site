@@ -1,0 +1,140 @@
+{
+  "slug": "case-kelco-displays-keldog-kelcat-pipicat",
+  "cliente": "Kelco Pet Care",
+  "projeto": "Displays e peças de PDV 2025",
+  "categoria": "Material de PDV",
+  "segmento": "Pet",
+  "ano": "2025",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#E8308A",
+  "titulo": "Kelco: dois displays, um para o petisco e outro para o pacote pesado",
+  "titulo_seo": "Displays Keldog, Kelcat e Pipicat · 75 LAB",
+  "descricao": "Displays de chão para Keldog, Kelcat e Pipicat: um leve, com gancheira para petisco, e outro reforçado para granulado. Do 3D ao executivo de produção.",
+  "resumo": "Petisco e granulado sanitário ficam no mesmo corredor, mas pedem móveis opostos. Para a Kelco Pet Care, a 75 LAB desenhou em 2025 dois displays de metal: um leve e compartilhado por Keldog e Kelcat, outro reforçado para Pipicat. O projeto inclui versão em papelão, clip strip, stopper e bobina.",
+  "ficha": [
+    [
+      "Cliente",
+      "Kelco Pet Care"
+    ],
+    [
+      "Marcas",
+      "Keldog, Kelcat e Pipicat"
+    ],
+    [
+      "Escopo",
+      "Projeto 3D, arte e executivo de produção"
+    ],
+    [
+      "Display Keldog e Kelcat",
+      "Tubo de aço 15 x 15 mm, gancheiras e prateleiras aramadas removíveis"
+    ],
+    [
+      "Display Pipicat",
+      "Tubo de aço 30 x 30 mm, prateleiras em chapa e base em MDF"
+    ],
+    [
+      "Outras peças",
+      "Display de papelão, clip strip, stopper e bobina de forração"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "3",
+      "marcas atendidas"
+    ],
+    [
+      "2",
+      "displays com executivo"
+    ],
+    [
+      "25 kg",
+      "de carga prevista por prateleira Pipicat"
+    ],
+    [
+      "11",
+      "folhas de desenho técnico"
+    ]
+  ],
+  "desafio": [
+    "A Kelco tem três marcas no corredor pet, com embalagens muito diferentes. O petisco de Keldog e Kelcat é leve, pequeno e fica melhor pendurado. O granulado Pipicat vem em pacote grande e pesado.",
+    "Um display único não serviria para os dois casos. Também era preciso que cão e gato dividissem o mesmo móvel sem confundir o tutor, que procura primeiro o animal e depois o produto."
+  ],
+  "solucao": [
+    "O display de petisco foi dividido ao meio. Um lado é rosa e fala de gato, o outro é amarelo e fala de cão. Quem chega por qualquer corredor vê logo a marca do seu animal.",
+    "Nele, três gancheiras recebem os sachês pendurados e duas prateleiras aramadas ficam com o produto apoiado. Todas são removíveis, então a loja muda o abastecimento sem ferramenta especial.",
+    "O display Pipicat segue outra lógica. As prateleiras são em chapa dobrada com reforço e encaixam em cremalheira, com altura regulável. A base de madeira tem um para-choque tubular, que protege o móvel do carrinho."
+  ],
+  "execucao": [
+    "Os dois displays têm executivo de produção, com vistas, cortes e detalhes de solda e encaixe. São quatro folhas para Keldog e Kelcat e sete para Pipicat.",
+    "A comunicação é em PS de 1 mm e entra em perfis no formato J, soldados na estrutura. Para trocar a campanha, basta deslizar a placa. O acabamento é em pintura eletrostática, branca em um e azul no outro.",
+    "Para ações mais curtas, o mesmo desenho ganhou uma versão em papelão micro-ondulado, com quatro prateleiras. Clip strip, stopper e bobina levam as marcas para os outros pontos do corredor."
+  ],
+  "resultados_esperados": [
+    "Móvel adequado ao peso e ao formato de cada produto.",
+    "Troca de campanha feita só pela placa, com a mesma estrutura.",
+    "Leitura rápida de cão e gato no mesmo ponto extra."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-kelco-displays-keldog-kelcat-pipicat/01.webp",
+      "leg": "Display de metal dividido entre Kelcat e Keldog, visto dos dois lados.",
+      "alt": "Imagem 3D de dois displays de chão com lateral rosa Kelcat e lateral amarela Keldog, abastecidos com petiscos."
+    },
+    {
+      "arq": "img/cases/case-kelco-displays-keldog-kelcat-pipicat/02.webp",
+      "leg": "Display Pipicat, com prateleiras para pacotes pesados e base de madeira.",
+      "alt": "Imagem 3D de display azul Pipicat com pacotes de granulado sanitário, testeira e base em madeira com para-choque."
+    },
+    {
+      "arq": "img/cases/case-kelco-displays-keldog-kelcat-pipicat/03.webp",
+      "leg": "Versão em papelão do display Kelcat e Keldog, para ações mais curtas.",
+      "alt": "Imagem 3D de dois displays de papelão Kelcat e Keldog com quatro prateleiras."
+    },
+    {
+      "arq": "img/cases/case-kelco-displays-keldog-kelcat-pipicat/04.webp",
+      "leg": "Clip strip Kelcat, preso à prateleira.",
+      "alt": "Imagem 3D de gôndola cinza com tira vertical de sachês Kelcat e testeira rosa."
+    },
+    {
+      "arq": "img/cases/case-kelco-displays-keldog-kelcat-pipicat/05.webp",
+      "leg": "Stopper Pipicat para sinalizar a categoria no corredor.",
+      "alt": "Imagem 3D de dois stoppers azuis e amarelos Pipicat com foto de gato na gôndola."
+    },
+    {
+      "arq": "img/cases/case-kelco-displays-keldog-kelcat-pipicat/06.webp",
+      "leg": "Bobina de forração com as marcas lado a lado.",
+      "alt": "Maquete digital de bobina impressa com os logos Pipicat, em azul, e Kelcat, em rosa."
+    },
+    {
+      "arq": "img/cases/case-kelco-displays-keldog-kelcat-pipicat/07.webp",
+      "leg": "Executivo do display Pipicat: vistas frontal e lateral.",
+      "alt": "Desenho técnico com vistas frontal e lateral do display Pipicat e medidas em milímetros."
+    },
+    {
+      "arq": "img/cases/case-kelco-displays-keldog-kelcat-pipicat/08.webp",
+      "leg": "Executivo do display Keldog e Kelcat: gancheiras e prateleira aramada.",
+      "alt": "Desenho técnico com cortes das gancheiras e da prateleira aramada, com medidas em milímetros."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Por que dois displays diferentes?",
+      "a": "Porque o petisco é leve e vai pendurado, e o granulado é pesado. O display Pipicat prevê 25 kg por prateleira e usa tubo mais grosso."
+    },
+    {
+      "q": "Como a comunicação é trocada?",
+      "a": "As placas de PS de 1 mm deslizam em perfis no formato J, soldados na estrutura. Não é preciso trocar o móvel."
+    },
+    {
+      "q": "Existe versão em papelão?",
+      "a": "Sim. O display de Keldog e Kelcat tem uma versão em micro-ondulado, com quatro prateleiras, para ações de prazo curto."
+    }
+  ]
+}

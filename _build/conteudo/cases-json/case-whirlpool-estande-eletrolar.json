@@ -1,0 +1,136 @@
+{
+  "slug": "case-whirlpool-estande-eletrolar",
+  "cliente": "Whirlpool",
+  "projeto": "Estande Brastemp e Consul na Eletrolar",
+  "categoria": "Estande",
+  "segmento": "Eletro",
+  "ano": "2024",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#E5642B",
+  "titulo": "Whirlpool na Eletrolar: duas marcas debaixo da mesma marquise",
+  "titulo_seo": "Estande Brastemp e Consul na Eletrolar · 75 LAB",
+  "descricao": "Projeto de estande de dois andares para Brastemp e Consul na feira Eletrolar: marquise única, cozinhas montadas, salas de reunião, lounge, bar e foto.",
+  "resumo": "Brastemp e Consul são marcas da mesma empresa e têm personalidades bem diferentes. Para a feira Eletrolar, a 75 LAB projetou um estande de dois andares que respeita as duas. Uma marquise contínua une o espaço, e cada lado tem sua cor, sua cozinha e seu lugar para foto.",
+  "ficha": [
+    [
+      "Cliente",
+      "Whirlpool"
+    ],
+    [
+      "Marcas",
+      "Brastemp e Consul"
+    ],
+    [
+      "Evento",
+      "Eletrolar, feira do setor de eletro"
+    ],
+    [
+      "Escopo",
+      "Conceito e projeto 3D do estande"
+    ],
+    [
+      "Ambientes",
+      "Exposição, cozinhas, salas de reunião, lounge, bar, vitrine e espaços para foto"
+    ],
+    [
+      "Ano",
+      "2024"
+    ]
+  ],
+  "numeros": [
+    [
+      "2",
+      "andares"
+    ],
+    [
+      "2",
+      "marcas no mesmo estande"
+    ],
+    [
+      "2",
+      "cozinhas montadas"
+    ],
+    [
+      "2",
+      "espaços para foto"
+    ]
+  ],
+  "desafio": [
+    "A Eletrolar reúne a indústria e os compradores do varejo de eletro. O estande precisa vender, receber reunião e ainda mostrar muitos produtos. Com tudo isso, o espaço facilmente vira um depósito bonito.",
+    "Aqui havia mais uma exigência: duas marcas. Brastemp e Consul deveriam aparecer como parte da mesma empresa, cada uma com sua cor e seu jeito, e com circulação livre entre elas."
+  ],
+  "solucao": [
+    "O elemento de união é a marquise. Ela atravessa o estande inteiro, muda de laranja para verde e mostra de longe onde começa cada marca. O visitante passa de um lado para o outro sem porta nem corredor apertado.",
+    "Cada marca tem seu espaço, com cozinha montada. O comprador vê o eletrodoméstico no lugar em que ele vai ser usado. A cozinha funcional permite receber convidados com preparo na hora.",
+    "O segundo andar tira a conversa do meio do movimento, com um lounge e vista para a feira. As salas de reunião são separadas por marca."
+  ],
+  "execucao": [
+    "O projeto em 3D cobre o estande por fora e por dentro. Estão resolvidos a exposição, as duas cozinhas, as salas de reunião, o bar, o lounge e o estoque.",
+    "A comunicação usa painel de LED, painel com luz por trás, totens e vitrine. Esses pontos podem mudar de conteúdo durante a feira.",
+    "Há um espaço para foto por marca. No lado Consul, parede verde e neon; no lado Brastemp, um cenário com personagem."
+  ],
+  "resultados_esperados": [
+    "Circulação mais livre entre as duas marcas.",
+    "Cor e personalidade de Brastemp e Consul reconhecidas de longe.",
+    "Mais tempo de conversa com compradores, em salas e lounge dentro do próprio estande."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-whirlpool-estande-eletrolar/01.webp",
+      "leg": "Vista geral: dois andares sob uma única marquise.",
+      "alt": "Imagem 3D de estande de dois andares com marquise laranja e verde para Brastemp e Consul."
+    },
+    {
+      "arq": "img/cases/case-whirlpool-estande-eletrolar/02.webp",
+      "leg": "Lado Brastemp, com os eletrodomésticos em exposição.",
+      "alt": "Imagem 3D do lado Brastemp do estande, com eletrodomésticos e painel da marca."
+    },
+    {
+      "arq": "img/cases/case-whirlpool-estande-eletrolar/03.webp",
+      "leg": "Lado Consul, com cor e linguagem próprias.",
+      "alt": "Imagem 3D do lado Consul do estande, com produtos e painel da marca."
+    },
+    {
+      "arq": "img/cases/case-whirlpool-estande-eletrolar/04.webp",
+      "leg": "Cozinha Brastemp, para ver o produto no ambiente.",
+      "alt": "Imagem 3D de cozinha montada com produtos Brastemp."
+    },
+    {
+      "arq": "img/cases/case-whirlpool-estande-eletrolar/05.webp",
+      "leg": "Cozinha Consul e espaço para foto, com parede verde e neon.",
+      "alt": "Imagem 3D de cozinha Consul com parede de plantas e letreiro de neon."
+    },
+    {
+      "arq": "img/cases/case-whirlpool-estande-eletrolar/06.webp",
+      "leg": "Espaço para foto da Brastemp.",
+      "alt": "Imagem 3D de cenário para fotos da Brastemp com personagem puxando um trenó."
+    },
+    {
+      "arq": "img/cases/case-whirlpool-estande-eletrolar/07.webp",
+      "leg": "Lounge no segundo andar, para reunião e descanso.",
+      "alt": "Imagem 3D de lounge com sofás e mesas no segundo andar do estande."
+    },
+    {
+      "arq": "img/cases/case-whirlpool-estande-eletrolar/08.webp",
+      "leg": "Bar no lado Consul.",
+      "alt": "Imagem 3D de bar com identidade Consul dentro do estande."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Como colocar duas marcas no mesmo estande?",
+      "a": "O projeto usa uma marquise única para unir o espaço e dá a cada marca cor, cozinha, sala de reunião e espaço para foto próprios."
+    },
+    {
+      "q": "O que tem no estande?",
+      "a": "Exposição de produtos, cozinhas montadas, salas de reunião, bar, lounge no segundo andar, vitrine, totens e painel de LED."
+    },
+    {
+      "q": "O estande foi montado?",
+      "a": "As imagens são do projeto em 3D apresentado em novembro de 2024."
+    }
+  ]
+}

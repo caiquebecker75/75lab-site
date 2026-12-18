@@ -1,0 +1,118 @@
+{
+  "slug": "case-go-electric-picape-adesivada",
+  "cliente": "Go Electric",
+  "projeto": "Adesivação de picape elétrica da frota",
+  "categoria": "Material de PDV",
+  "segmento": "Serviços",
+  "ano": "2025",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#7AC143",
+  "titulo": "Go Electric: a picape da equipe virou demonstração de recarga",
+  "titulo_seo": "Go Electric: picape elétrica adesivada · 75 LAB",
+  "descricao": "A 75 LAB criou a adesivação da picape elétrica da Go Electric: feixes de luz na carroceria, marca no capô e nas portas e arte final planificada por peça.",
+  "resumo": "A Go Electric vende infraestrutura de recarga e roda em uma picape 100% elétrica. A 75 LAB transformou o carro em mídia: feixes de luz verdes atravessam a lataria cinza, a marca fica no capô e nas portas e a traseira diz o que a empresa faz. A arte foi fechada em planos separados, por peça da carroceria, para o aplicador.",
+  "ficha": [
+    [
+      "Cliente",
+      "Go Electric e-mobility"
+    ],
+    [
+      "Veículo",
+      "Picape elétrica da frota"
+    ],
+    [
+      "Áreas",
+      "Capô, duas laterais e traseira"
+    ],
+    [
+      "Mensagem",
+      "100% elétrico, a referência em recarga"
+    ],
+    [
+      "Entrega",
+      "Criação, aplicação em 3D e arte final planificada"
+    ]
+  ],
+  "numeros": [
+    [
+      "4",
+      "áreas adesivadas: capô, laterais e traseira"
+    ],
+    [
+      "2",
+      "rodadas de criação até a versão final"
+    ],
+    [
+      "1",
+      "frase na lateral, para ler em movimento"
+    ]
+  ],
+  "desafio": [
+    "Carro de empresa costuma virar cartão de visita ampliado: logo, telefone, site, lista de serviço. Na rua, em movimento, ninguém lê.",
+    "No caso da Go Electric havia um argumento melhor. A empresa instala carregadores e o carro que chega na obra é elétrico. O adesivo precisava contar isso sem esconder a picape, que já chama atenção sozinha."
+  ],
+  "solucao": [
+    "A gente usou a própria lataria cinza como fundo. Feixes de luz verdes nascem na traseira, cruzam as portas e terminam no capô, como energia passando pelo carro. O adesivo fica nas partes que importam e a pintura original respira.",
+    "A informação é curta. Marca Go Electric nas portas e no capô, e perto da traseira um selo de plugue com a frase \"100% elétrico, a referência em recarga\". É o que dá para ler em um semáforo.",
+    "O QR code ficou só na traseira, onde faz sentido: quem está parado atrás, no posto ou no estacionamento, tem tempo de apontar o celular."
+  ],
+  "execucao": [
+    "A primeira rodada testou a intensidade dos feixes. Na segunda, o verde ganhou brilho perto das caçambas e a marca subiu para a linha das maçanetas, longe da curva do para-lama.",
+    "A arte foi aplicada em quatro vistas do veículo, frente, traseira e as duas diagonais, para o cliente aprovar vendo o carro inteiro e não um desenho plano.",
+    "Depois, cada área virou um arquivo planificado em escala: capô, lateral direita, lateral esquerda e traseira, com recorte de portas, maçanetas e caixas de roda marcado para o aplicador."
+  ],
+  "resultados_esperados": [
+    "Marca reconhecida na rua e na chegada à obra.",
+    "O carro como prova do que a empresa vende.",
+    "Aplicação sem surpresa, com arte separada por peça da carroceria."
+  ],
+  "faq": [
+    {
+      "q": "Quanto texto cabe em um carro adesivado?",
+      "a": "Pouco. A lateral precisa ser entendida em dois ou três segundos: marca e uma frase. Contato e QR code ficam na traseira, onde o outro motorista para."
+    },
+    {
+      "q": "Precisa envelopar o veículo inteiro?",
+      "a": "Não. Usar a cor original como fundo e adesivar só parte da carroceria reduz material e facilita remover depois."
+    },
+    {
+      "q": "O que o aplicador recebe?",
+      "a": "Um arquivo por área do carro, em escala, com portas, maçanetas e caixas de roda marcadas. Assim ele corta e alinha sem adaptar a arte na hora."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-go-electric-picape-adesivada/01.webp",
+      "leg": "A lateral da picape, com os feixes verdes e a frase perto da traseira.",
+      "alt": "Picape cinza de lado com faixas de luz verdes, logo Go Electric na porta e o texto 100% elétrico"
+    },
+    {
+      "arq": "img/cases/case-go-electric-picape-adesivada/02.webp",
+      "leg": "Vista de trás em diagonal, com o selo de recarga e a marca na porta.",
+      "alt": "Picape cinza vista em diagonal com feixes verdes e selo 100% elétrico, a referência em recarga"
+    },
+    {
+      "arq": "img/cases/case-go-electric-picape-adesivada/03.webp",
+      "leg": "O outro lado do carro, com a luz terminando no capô.",
+      "alt": "Lateral da picape com grafismo verde e logo Go Electric na porta dianteira"
+    },
+    {
+      "arq": "img/cases/case-go-electric-picape-adesivada/04.webp",
+      "leg": "A marca no capô, vista de frente.",
+      "alt": "Capô de picape com grafismo verde claro e o logo Go Electric e-mobility entre dois raios"
+    },
+    {
+      "arq": "img/cases/case-go-electric-picape-adesivada/05.webp",
+      "leg": "Arte final da lateral, planificada com portas e caixas de roda marcadas.",
+      "alt": "Desenho técnico da lateral da picape com o grafismo verde e os logos posicionados"
+    },
+    {
+      "arq": "img/cases/case-go-electric-picape-adesivada/06.webp",
+      "leg": "Arte final do capô.",
+      "alt": "Arte planificada do capô em cinza e verde com o logo Go Electric e-mobility"
+    }
+  ],
+  "links": [],
+  "resultados_medidos": []
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "case-pague-menos-recomece-bem",
+  "cliente": "Pague Menos Supermercados",
+  "projeto": "Campanha Recomece Bem",
+  "categoria": "Promoção e campanha",
+  "segmento": "Varejo",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#F26A21",
+  "titulo": "Pague Menos: o ano começa com um pin no mapa da economia",
+  "titulo_seo": "Campanha Recomece Bem Pague Menos · 75 LAB",
+  "descricao": "Campanha de início de ano para o Pague Menos Supermercados: um pin em 3D que leva à economia, do totem na entrada ao corredor, ao aplicativo e à mídia.",
+  "resumo": "Janeiro é mês de conta para pagar e de vontade de mudar. Para o Pague Menos Supermercados, a 75 LAB criou a campanha Recomece Bem, que junta as duas coisas. Um pin de mapa em 3D vira o sinal da economia e acompanha o cliente da entrada da loja até o celular.",
+  "ficha": [
+    [
+      "Cliente",
+      "Pague Menos Supermercados"
+    ],
+    [
+      "Campanha",
+      "Recomece Bem"
+    ],
+    [
+      "Período previsto",
+      "Dezembro de 2024 a março de 2025"
+    ],
+    [
+      "Escopo",
+      "Conceito, imagem principal, peças de loja, aplicativo e mídia"
+    ],
+    [
+      "Peças",
+      "10 formatos, entre loja e digital"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "10",
+      "formatos de peça"
+    ],
+    [
+      "4",
+      "fases de campanha"
+    ],
+    [
+      "20%",
+      "de aumento na venda de combos, como meta"
+    ],
+    [
+      "10%",
+      "de crescimento da base, como meta"
+    ]
+  ],
+  "desafio": [
+    "No começo do ano, o orçamento da família aperta, e todo supermercado fala de desconto. O Pague Menos precisava de uma campanha que também falasse de recomeço, sem perder a clareza de oferta.",
+    "O objetivo não era só atrair gente. A rede queria vender mais combos e fazer o cliente voltar, com loja, aplicativo e mídia contando a mesma história."
+  ],
+  "solucao": [
+    "O símbolo da campanha é um pin de localização com a marca dentro. Ele aponta onde está a economia. Na imagem principal, o pin aparece em 3D ao lado de um carrinho com os descontos e da frase \"Seu início de ano com carrinho cheio de economia!\".",
+    "Dentro da loja, o pin vira caminho. Adesivos com pegadas guiam pelo corredor com a frase Siga em frente para mais economia.",
+    "Os combos facilitam a conta. Em vez de comparar item por item, o cliente leva um conjunto pronto para o mês."
+  ],
+  "execucao": [
+    "A campanha foi desdobrada em dez formatos: totem de LED, banner aéreo, flyer, adesivo de corredor, stopper, folheto digital, cupom, banner de aplicativo, aplicação em ilhas e anúncios on-line.",
+    "O display de piso traz um QR que abre o jornal de ofertas no celular. Assim, o folheto continua atualizado sem nova impressão.",
+    "O plano tem quatro fases: pré-lançamento em dezembro, lançamento em janeiro, expansão em fevereiro e revisão em março."
+  ],
+  "resultados_esperados": [
+    "Aumento de 20% na venda de combos, meta definida no projeto.",
+    "Crescimento de 10% na base de clientes, meta definida no projeto.",
+    "Cliente que entende a campanha em qualquer ponto de contato, da porta da loja ao aplicativo."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-pague-menos-recomece-bem/01.webp",
+      "leg": "Imagem principal: o pin da marca com o carrinho cheio de descontos.",
+      "alt": "Arte laranja com pin roxo Recomece Bem, carrinho de compras e mulher de camisa jeans."
+    },
+    {
+      "arq": "img/cases/case-pague-menos-recomece-bem/02.webp",
+      "leg": "Totem de LED na entrada, com o desconto em destaque.",
+      "alt": "Totem de LED com a campanha Recomece Bem e o texto até 30% de desconto."
+    },
+    {
+      "arq": "img/cases/case-pague-menos-recomece-bem/03.webp",
+      "leg": "Banner aéreo para as ilhas de itens essenciais.",
+      "alt": "Banner aéreo com a frase Essenciais para o mês todo com preços que cabem no seu bolso."
+    },
+    {
+      "arq": "img/cases/case-pague-menos-recomece-bem/04.webp",
+      "leg": "Adesivos redondos com pegadas, que guiam pelo corredor até as ofertas.",
+      "alt": "Corredor de supermercado com adesivos de chão redondos com pegadas roxas e a frase Siga em frente para mais economia."
+    },
+    {
+      "arq": "img/cases/case-pague-menos-recomece-bem/05.webp",
+      "leg": "Display de piso com QR para o jornal de ofertas no celular.",
+      "alt": "Displays de piso laranja com código QR e a campanha Recomece Bem."
+    },
+    {
+      "arq": "img/cases/case-pague-menos-recomece-bem/06.webp",
+      "leg": "Banner dentro do aplicativo do supermercado.",
+      "alt": "Tela de celular com banner da campanha Recomece Bem."
+    },
+    {
+      "arq": "img/cases/case-pague-menos-recomece-bem/07.webp",
+      "leg": "Banners de mídia on-line com a mesma linguagem.",
+      "alt": "Notebook com banners digitais da campanha Recomece Bem."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que é a campanha Recomece Bem?",
+      "a": "É a campanha de início de ano criada pela 75 LAB para o Pague Menos Supermercados, com um pin de mapa como símbolo da economia."
+    },
+    {
+      "q": "Quais peças de loja foram criadas?",
+      "a": "Totem de LED, banner aéreo, adesivo de corredor, stopper, display de piso com QR e aplicação em ilhas."
+    },
+    {
+      "q": "Os percentuais são resultado da campanha?",
+      "a": "Não. O aumento de 20% em combos e de 10% na base são metas do projeto."
+    }
+  ]
+}

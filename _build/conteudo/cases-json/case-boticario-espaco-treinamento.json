@@ -1,0 +1,136 @@
+{
+  "slug": "case-boticario-espaco-treinamento",
+  "cliente": "Grupo Boticário",
+  "projeto": "Espaço de treinamento modular",
+  "categoria": "Material de PDV",
+  "segmento": "Beleza e moda",
+  "ano": "2025",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#5E2257",
+  "titulo": "Grupo Boticário: uma sala de treinamento que troca de marca",
+  "titulo_seo": "Espaço de treinamento Grupo Boticário · 75 LAB",
+  "descricao": "Espaço de treinamento modular do Grupo Boticário: mesa, expositor, totem, painel e tapete que trocam de marca a cada ciclo. Veja o projeto e a montagem.",
+  "resumo": "O Grupo Boticário treina equipes de várias marcas no mesmo espaço. A 75 LAB projetou um conjunto de móveis brancos e neutros que recebe a cara de cada marca por peças trocáveis. O mesmo expositor serve para O Boticário em um ciclo e para Eudora no outro, como mostra a montagem de maio de 2025.",
+  "ficha": [
+    [
+      "Cliente",
+      "Grupo Boticário"
+    ],
+    [
+      "Marcas no projeto",
+      "O Boticário, Eudora, Quem Disse, Berenice? e O.U.i"
+    ],
+    [
+      "Montagem",
+      "Maio de 2025, com Eudora"
+    ],
+    [
+      "Peças",
+      "Mesa, expositor, totem de tela, painel, tapete e móbiles"
+    ],
+    [
+      "Estrutura",
+      "Tubo de aço 20 x 20 mm com pintura eletrostática branca"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "4",
+      "marcas no mesmo sistema"
+    ],
+    [
+      "2",
+      "tamanhos de cenário"
+    ],
+    [
+      "40\"",
+      "de tela no totem"
+    ],
+    [
+      "1,87 m",
+      "de altura do expositor"
+    ]
+  ],
+  "desafio": [
+    "Cada ciclo de treinamento tem uma marca e um produto diferentes. Montar um cenário novo a cada vez gasta tempo, enche o estoque e gera descarte. Usar sempre a mesma sala neutra deixa o treinamento sem clima.",
+    "O espaço também muda de tamanho conforme a turma. O conjunto precisava ser fácil de montar, de mover e de guardar depois."
+  ],
+  "solucao": [
+    "O projeto separa o que fica do que muda. A base é branca e única para todas as marcas: mesa e expositor. O que muda são as placas, os boxes, o painel de fundo, o tapete e os móbiles de teto.",
+    "O expositor aceita várias montagens. Ele pode receber box da marca, baú de estoque, espelho com luz, prateleiras ou placa de comunicação. A equipe combina os módulos conforme o que vai ensinar.",
+    "Há dois cenários de referência. O G resolve uma turma menor, com um expositor e uma mesa. O GG usa mais expositores e duas mesas."
+  ],
+  "execucao": [
+    "As peças saíram do 3D com desenho técnico. A mesa tem 860 x 400 x 1000 mm, em tubo de 20 x 20 mm com pintura eletrostática branca e pés niveladores. O expositor mede 860 x 400 x 1870 mm e anda sobre rodízios com trava.",
+    "O box de estoque tem porta pivotante, o espelho mede 750 x 550 mm e as prateleiras são em chapa dobrada. O totem foi desenhado para tela de 40 polegadas.",
+    "Na montagem de maio de 2025, o espaço foi vestido para Eudora. Painel curvo, frente da mesa, box, placas e tapete receberam a marca, e a estrutura branca ficou igual à do projeto."
+  ],
+  "resultados_esperados": [
+    "Troca de marca entre ciclos sem refazer o mobiliário.",
+    "Menos descarte, porque só a comunicação é substituída.",
+    "Treinamento em um ambiente parecido com o da loja, com produto à mão."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-boticario-espaco-treinamento/01.webp",
+      "leg": "O espaço montado para Eudora: painel, mesa, expositores e tapete.",
+      "alt": "Foto de sala de treinamento com painel roxo Eudora, mesa branca com frente roxa, dois expositores e tapete com o logo da marca."
+    },
+    {
+      "arq": "img/cases/case-boticario-espaco-treinamento/02.webp",
+      "leg": "Outro ângulo da montagem, com o expositor de prateleiras à esquerda.",
+      "alt": "Foto em ângulo do espaço Eudora, com estante branca de prateleiras, painel curvo roxo, mesa e tapete caramelo."
+    },
+    {
+      "arq": "img/cases/case-boticario-espaco-treinamento/03.webp",
+      "leg": "Projeto 3D do cenário G, para O Boticário.",
+      "alt": "Imagem 3D de cenário O Boticário com painel verde, expositor branco, mesa, totem de tela e tapete."
+    },
+    {
+      "arq": "img/cases/case-boticario-espaco-treinamento/04.webp",
+      "leg": "Projeto 3D do cenário GG, para Eudora, com mais expositores e duas mesas.",
+      "alt": "Imagem 3D de cenário Eudora com painel roxo, expositores dos dois lados, duas mesas e cavalete."
+    },
+    {
+      "arq": "img/cases/case-boticario-espaco-treinamento/05.webp",
+      "leg": "Expositor com box da marca, espelho com luz, placa e baú de estoque.",
+      "alt": "Imagem 3D de expositor branco com caixa verde O Boticário no topo, espelho iluminado, placa de produto e baú."
+    },
+    {
+      "arq": "img/cases/case-boticario-espaco-treinamento/06.webp",
+      "leg": "Totem de tela sobre rodízios, com carenagem na cor da marca.",
+      "alt": "Imagem 3D de totem de TV verde O Boticário sobre base com rodízios."
+    },
+    {
+      "arq": "img/cases/case-boticario-espaco-treinamento/07.webp",
+      "leg": "Desenho técnico do totem, para tela de 40 polegadas.",
+      "alt": "Desenho técnico com vistas e medidas em milímetros de um totem para tela de 40 polegadas."
+    },
+    {
+      "arq": "img/cases/case-boticario-espaco-treinamento/08.webp",
+      "leg": "Desenho técnico do expositor, com 1,87 m de altura.",
+      "alt": "Desenho técnico com vistas e medidas em milímetros de um expositor em tubo com rodízios."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que é um espaço de treinamento modular?",
+      "a": "É uma sala com móveis fixos e neutros que recebem a identidade de cada marca por placas, boxes e painéis trocáveis."
+    },
+    {
+      "q": "Quais peças fazem parte do projeto?",
+      "a": "Mesa, expositor com rodízios, totem para tela de 40 polegadas, painel de fundo, tapete e móbiles de teto."
+    },
+    {
+      "q": "O projeto foi executado?",
+      "a": "Sim. As duas primeiras fotos desta página mostram a montagem para Eudora, em maio de 2025. As demais imagens são do projeto."
+    }
+  ]
+}

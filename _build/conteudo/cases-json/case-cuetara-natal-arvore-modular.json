@@ -1,0 +1,127 @@
+{
+  "slug": "case-cuetara-natal-arvore-modular",
+  "cliente": "Cuétara",
+  "projeto": "Natal Cuétara",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2024",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#B3202C",
+  "titulo": "Cuétara: uma árvore de Natal que muda conforme a loja",
+  "titulo_seo": "Display de Natal Cuétara em árvore modular · 75 LAB",
+  "descricao": "Display de Natal modular para a Cuétara: uma árvore que vira ilha, meia parede ou ponta de gôndola, com estoque na base, stopper e wobbler para a prateleira.",
+  "resumo": "Natal pede presença na loja, mas cada loja tem um espaço diferente e a data dura poucas semanas. Para a Cuétara, a 75 LAB projetou uma árvore de prateleiras que se divide. Inteira, ela é ilha; pela metade, encosta na parede; com um módulo no meio, vira um display grande.",
+  "ficha": [
+    [
+      "Cliente",
+      "Cuétara"
+    ],
+    [
+      "Campanha",
+      "Neste Natal o bom é compartilhar"
+    ],
+    [
+      "Lojas",
+      "Empórios e supermercados de alto padrão"
+    ],
+    [
+      "Peças",
+      "Árvore P, display G, ponta de gôndola, divisor de categoria e wobbler"
+    ],
+    [
+      "Material previsto",
+      "MDF ou micro-ondulado, com luz em neon flex"
+    ],
+    [
+      "Ano",
+      "2024"
+    ]
+  ],
+  "numeros": [
+    [
+      "3",
+      "módulos no display grande"
+    ],
+    [
+      "2",
+      "tamanhos, P e G"
+    ],
+    [
+      "3",
+      "posições: ilha, parede e ponta de gôndola"
+    ]
+  ],
+  "desafio": [
+    "Empório e supermercado de alto padrão têm pouco espaço livre no fim do ano. O lojista aceita um ponto extra, desde que caiba e não atrapalhe. Uma peça única deixaria muitas lojas de fora.",
+    "O material de Natal também tem vida curta. Precisava chamar atenção, ter custo contido e sair da loja sem trabalho depois da data."
+  ],
+  "solucao": [
+    "A árvore é o próprio display. As prateleiras formam a silhueta, e o produto faz o papel do enfeite. A frase da campanha, \"Neste Natal o bom é compartilhar.\", combina com biscoito para levar a uma visita.",
+    "O projeto parte de meia árvore. Duas metades juntas fazem a versão P, redonda, para ilha. Com um módulo central entre elas, a peça vira a versão G. Uma metade sozinha serve para parede ou ponta de gôndola.",
+    "A linha em neon flex desenha o contorno com luz e ajuda a peça a ser vista de longe."
+  ],
+  "execucao": [
+    "O projeto foi apresentado em 3D, com o display vazio, abastecido e separado em módulos. Assim o cliente entende a peça e a montagem.",
+    "A base tem gaveta para estoque, e a reposição sai dali. O material pode ser MDF, para quem quer guardar a peça, ou micro-ondulado, para descarte simples.",
+    "Na prateleira, divisor de categoria e wobbler redondo repetem a identidade e ligam o ponto natural ao ponto extra."
+  ],
+  "resultados_esperados": [
+    "Presença de Natal em lojas de tamanhos diferentes com um só projeto.",
+    "Reposição feita com o estoque da própria base.",
+    "Descarte ou armazenagem fácil depois da data."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-cuetara-natal-arvore-modular/01.webp",
+      "leg": "Display grande abastecido: duas meias árvores e um módulo central.",
+      "alt": "Imagem 3D de display de Natal em forma de árvore, abastecido com produtos Cuétara."
+    },
+    {
+      "arq": "img/cases/case-cuetara-natal-arvore-modular/02.webp",
+      "leg": "Árvore pequena, redonda, para ilha.",
+      "alt": "Imagem 3D de árvore de Natal redonda com prateleiras abastecidas de biscoitos."
+    },
+    {
+      "arq": "img/cases/case-cuetara-natal-arvore-modular/03.webp",
+      "leg": "A árvore redonda inteira e aberta em duas metades, que também encostam na parede.",
+      "alt": "Imagem 3D de uma árvore display vermelha ao lado da mesma peça aberta em duas metades."
+    },
+    {
+      "arq": "img/cases/case-cuetara-natal-arvore-modular/04.webp",
+      "leg": "Display grande sem produto, com as prateleiras à vista.",
+      "alt": "Imagem 3D do display de Natal vazio, com prateleiras em forma de árvore."
+    },
+    {
+      "arq": "img/cases/case-cuetara-natal-arvore-modular/05.webp",
+      "leg": "Os três módulos separados: duas árvores e o centro.",
+      "alt": "Imagem 3D do display aberto em três módulos."
+    },
+    {
+      "arq": "img/cases/case-cuetara-natal-arvore-modular/06.webp",
+      "leg": "Divisor de categoria para a gôndola.",
+      "alt": "Divisor de gôndola de Natal da Cuétara entre produtos."
+    },
+    {
+      "arq": "img/cases/case-cuetara-natal-arvore-modular/07.webp",
+      "leg": "Wobblers redondos da campanha.",
+      "alt": "Wobblers redondos com a campanha de Natal da Cuétara."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Como funciona a árvore modular?",
+      "a": "São duas meias árvores e um módulo central. Juntas, as metades formam uma ilha; separadas, servem para parede ou ponta de gôndola; com o centro, viram um display grande."
+    },
+    {
+      "q": "De que material ela é feita?",
+      "a": "O projeto prevê MDF ou papelão micro-ondulado, com iluminação em neon flex."
+    },
+    {
+      "q": "Para que tipo de loja foi pensada?",
+      "a": "Para empórios e supermercados de alto padrão, que têm pouco espaço livre no fim do ano."
+    }
+  ]
+}

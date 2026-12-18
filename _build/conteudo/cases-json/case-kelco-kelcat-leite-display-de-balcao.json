@@ -1,0 +1,111 @@
+{
+  "slug": "case-kelco-kelcat-leite-display-de-balcao",
+  "cliente": "Kelco Pet Care",
+  "projeto": "Display de balcão Kelcat Leite",
+  "categoria": "Material de PDV",
+  "segmento": "Pet",
+  "ano": "2025",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#F0145A",
+  "titulo": "Kelcat Leite: o lançamento que cabe ao lado do caixa",
+  "titulo_seo": "Display de balcão Kelcat Leite · 75 LAB",
+  "descricao": "Display de balcão para o lançamento de Kelcat Leite, da Kelco Pet Care: compacto, com mascote recortado na frente e duas fileiras de produto à mão no caixa.",
+  "resumo": "Kelcat Leite é um leite próprio para gatos, com zero lactose, da Kelco Pet Care. Para o lançamento, a 75 LAB desenhou em 2025 um display de balcão pequeno, feito para o caixa do pet shop. O mascote da marca sai recortado da faixa e explica o produto em um olhar.",
+  "ficha": [
+    [
+      "Cliente",
+      "Kelco Pet Care"
+    ],
+    [
+      "Marca",
+      "Kelcat"
+    ],
+    [
+      "Produto",
+      "Kelcat Leite, embalagem de 80 ml"
+    ],
+    [
+      "Escopo",
+      "Arte e projeto 3D do display"
+    ],
+    [
+      "Formato",
+      "Balcão e checkout"
+    ],
+    [
+      "Faixa frontal",
+      "20 x 6 cm"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "20 cm",
+      "de frente, para caber no balcão"
+    ],
+    [
+      "2",
+      "fileiras de produto"
+    ],
+    [
+      "80 ml",
+      "por embalagem"
+    ]
+  ],
+  "desafio": [
+    "Leite para gato ainda é novidade para muita gente. O tutor costuma ouvir que gato não pode tomar leite, e o produto precisava responder a isso antes de ser pego na mão.",
+    "O ponto escolhido foi o balcão, onde sobra pouco espaço e a decisão é rápida. A peça tinha que ser pequena, estável e clara."
+  ],
+  "solucao": [
+    "O display usa a própria embalagem como mensagem. As duas fileiras de bisnagas rosa formam um bloco de cor, e o fundo alto traz o nome do produto com o selo de novidade.",
+    "A faixa da frente resolve a dúvida do tutor. Ela diz que é um leite próprio para gatos, com 0% de lactose, e que ajuda na hidratação. O mascote bebendo o produto fica entre as duas informações.",
+    "O logo em forma de coração e o mascote passam do contorno da peça. Esse recorte dá volume a um display que, de lado, é bem simples."
+  ],
+  "execucao": [
+    "O desenho parte de uma única peça dobrada, que faz o fundo e a base. A faixa frontal entra por fora e segura o produto.",
+    "As artes foram preparadas em medida final: 20 x 25,5 cm para o fundo e 20 x 6 cm para a faixa. Os dois arquivos seguem a identidade da embalagem, com o rosa da marca e a onda de leite.",
+    "O projeto foi apresentado em 3D, com a peça cheia e vazia, para conferir a leitura antes da produção."
+  ],
+  "resultados_esperados": [
+    "Primeira compra por impulso no caixa do pet shop.",
+    "Dúvida sobre lactose respondida pela própria peça.",
+    "Lançamento presente em lojas sem espaço para ponto extra no chão."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-kelco-kelcat-leite-display-de-balcao/01.webp",
+      "leg": "Display de balcão abastecido, com duas fileiras de produto.",
+      "alt": "Imagem 3D de display de balcão rosa e creme com embalagens Kelcat Leite e mascote de gato."
+    },
+    {
+      "arq": "img/cases/case-kelco-kelcat-leite-display-de-balcao/02.webp",
+      "leg": "A peça sem produto, de frente e de lado, com a faixa frontal recortada.",
+      "alt": "Imagem 3D de dois displays Kelcat Leite vazios, vistos de frente e de lado."
+    },
+    {
+      "arq": "img/cases/case-kelco-kelcat-leite-display-de-balcao/03.webp",
+      "leg": "Vista lateral: uma peça contínua forma o fundo e a base.",
+      "alt": "Imagem 3D lateral do display Kelcat Leite, com fundo alto, base e faixa frontal com o mascote."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que é o Kelcat Leite?",
+      "a": "É um leite próprio para gatos, com 0% de lactose, da marca Kelcat, da Kelco Pet Care."
+    },
+    {
+      "q": "Por que um display de balcão?",
+      "a": "Porque a embalagem é pequena e o caixa é um bom lugar para apresentar uma novidade. A peça tem 20 cm de frente."
+    },
+    {
+      "q": "As imagens são fotos?",
+      "a": "Não. São imagens em 3D do projeto, com as artes finais aplicadas."
+    }
+  ]
+}

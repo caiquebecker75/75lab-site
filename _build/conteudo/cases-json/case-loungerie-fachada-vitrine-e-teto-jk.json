@@ -1,0 +1,129 @@
+{
+  "ano": "2026",
+  "publicar": true,
+  "slug": "case-loungerie-fachada-vitrine-e-teto-jk",
+  "cliente": "Loungerie",
+  "projeto": "Loja do JK: fachada, vitrine e teto sem reforma",
+  "categoria": "Material de PDV",
+  "segmento": "Beleza e moda",
+  "status": "proposta",
+  "cor": "#1B1A1C",
+  "titulo": "Loungerie: fachada, vitrine e teto novos sem fechar a loja",
+  "titulo_seo": "Loungerie: fachada e vitrine da loja do JK · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a loja da Loungerie no JK: teto com cor nova em vinil, fachada e vitrine em um bloco só e duas saídas para esconder o backlight.",
+  "resumo": "A loja da Loungerie no JK pedia atualização, e fechar para obra custa venda. A 75 LAB propôs três frentes que andam separadas: teto com cor nova por envelopamento, fachada e vitrine lidas como um bloco só e um jeito de esconder as costas do backlight que o público via de dentro.",
+  "ficha": [
+    [
+      "Cliente",
+      "Loungerie"
+    ],
+    [
+      "Local",
+      "Loja JK, São Paulo"
+    ],
+    [
+      "Frentes",
+      "Envelopamento do teto, fachada e vitrine"
+    ],
+    [
+      "Versões",
+      "V1 cenográfica e V2 clean"
+    ],
+    [
+      "Escopo",
+      "Visita técnica, conceito, projeto 3D e especificação de materiais"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "3",
+      "frentes que podem andar separadas"
+    ],
+    [
+      "2",
+      "versões de vitrine"
+    ],
+    [
+      "3",
+      "pontos de troca por campanha na V1"
+    ]
+  ],
+  "desafio": [
+    "A fachada tinha ficado datada perto das vizinhas de corredor. O logo aparecia pouco e a vitrine e a entrada pareciam duas coisas diferentes.",
+    "Dentro da loja, outro incômodo. Quem olhava para a vitrine pelo lado de dentro via as costas do backlight, com fio à mostra. E o teto claro brigava com o resto do ambiente, todo escuro.",
+    "A condição era clara: nada de obra longa, cheiro de tinta ou porta fechada."
+  ],
+  "solucao": [
+    "Para o teto, envelopamento em vinil. Muda a cor sem reforma, sem cheiro e sem parar a venda.",
+    "Na fachada, vitrine e entrada viram um bloco único. O logo cresce, vai para o centro e passa a ser lido de longe no corredor.",
+    "A V1 transforma a vitrine em cenário. Lâminas articuladas fecham o fundo e recebem adesivo da campanha. Cada troca mexe em três pontos: fundo, imagem central e vidro. No verso, para quem está dentro da loja, entra comunicação da marca.",
+    "A V2 aproveita o que já existe. Um segundo backlight fica de costas para o primeiro, e a luz fala com os dois lados. Os fios somem no meio."
+  ],
+  "execucao": [
+    "O projeto começou com visita técnica à loja. As duas versões foram desenhadas sobre o espaço real, com vista do corredor e vista de dentro.",
+    "Cada uma tem especificação própria. Na V1, revestimento liso cor chumbo, um pouco mais leve que o preto atual, e faixas de LED nas laterais da vitrine. Na V2, a cor da fachada continua, os blocos de capitonê ganham courino preto e trilhos com spots direcionam a luz aos manequins.",
+    "As imagens mostram a mesma fachada com duas campanhas diferentes. É o teste que importa: a estrutura fica, a história muda."
+  ],
+  "resultados_esperados": [
+    "Fachada lida de longe, no mesmo nível das lojas vizinhas.",
+    "Troca de campanha resolvida com adesivo e imagem, sem mexer em estrutura.",
+    "Vitrine que também comunica para quem já entrou."
+  ],
+  "faq": [
+    {
+      "q": "Envelopar o teto é melhor que pintar?",
+      "a": "Para loja aberta, costuma ser. O vinil muda a cor sem cheiro e sem tempo de secagem, então a operação não para."
+    },
+    {
+      "q": "Qual a diferença entre as duas versões de vitrine?",
+      "a": "A V1 fecha o fundo com lâminas e vira cenário a cada campanha. A V2 mantém a vitrine aberta e resolve o problema com dois backlights encostados."
+    },
+    {
+      "q": "Dá para fazer por etapas?",
+      "a": "Dá. Teto, fachada e vitrine são frentes separadas. Cada uma melhora a loja sozinha."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-loungerie-fachada-vitrine-e-teto-jk/01.webp",
+      "leg": "V1: fachada em bloco único, logo grande e vitrine cenográfica. Projeto 3D.",
+      "alt": "Fachada escura da Loungerie com letreiro branco e vitrine clara com manequins dourados"
+    },
+    {
+      "arq": "img/cases/case-loungerie-fachada-vitrine-e-teto-jk/02.webp",
+      "leg": "O teto claro da loja, área que recebe o envelopamento.",
+      "alt": "Teto bege de uma loja com paredes escuras, trilhos de luz e mezanino"
+    },
+    {
+      "arq": "img/cases/case-loungerie-fachada-vitrine-e-teto-jk/03.webp",
+      "leg": "A mesma estrutura com outra campanha no fundo da vitrine.",
+      "alt": "Fachada da Loungerie com vitrine de fundo azul e manequins dourados"
+    },
+    {
+      "arq": "img/cases/case-loungerie-fachada-vitrine-e-teto-jk/04.webp",
+      "leg": "V1 por dentro: o verso das lâminas vira comunicação da marca.",
+      "alt": "Interior da loja com painel iluminado de campanha e bustos com lingerie"
+    },
+    {
+      "arq": "img/cases/case-loungerie-fachada-vitrine-e-teto-jk/05.webp",
+      "leg": "Visão de dentro para o corredor, com a vitrine fechada atrás.",
+      "alt": "Interior escuro da loja com mesas de produto, painel iluminado e saída para o shopping"
+    },
+    {
+      "arq": "img/cases/case-loungerie-fachada-vitrine-e-teto-jk/06.webp",
+      "leg": "V2: cor atual mantida, logo no centro e vitrine aberta.",
+      "alt": "Fachada preta da Loungerie com blocos de capitonê nas laterais e manequins na vitrine"
+    },
+    {
+      "arq": "img/cases/case-loungerie-fachada-vitrine-e-teto-jk/07.webp",
+      "leg": "V2 por dentro: o segundo backlight fala com quem já entrou.",
+      "alt": "Vista interna da vitrine com painel iluminado voltado para dentro da loja"
+    }
+  ],
+  "resultados_medidos": [],
+  "links": []
+}

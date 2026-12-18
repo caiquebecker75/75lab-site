@@ -1,0 +1,128 @@
+{
+  "ano": "2026",
+  "publicar": true,
+  "slug": "case-cba-natal-compartilhar-e-celebrar",
+  "cliente": "CBA",
+  "projeto": "Natal 2026: Compartilhar é Celebrar",
+  "categoria": "Promoção e campanha",
+  "segmento": "Alimentos",
+  "status": "em-producao",
+  "cor": "#FF5A0A",
+  "titulo": "CBA: o contorno do logo virou a estampa do Natal inteiro",
+  "titulo_seo": "CBA: campanha e embalagens de Natal 2026 · 75 LAB",
+  "descricao": "A 75 LAB tirou do contorno do logo da CBA uma estampa própria e vestiu o Natal 2026: embalagens de cesta, sacola, portal, fita, pallet e infoshade.",
+  "resumo": "Cesta de Natal é presente de empresa, e quem recebe vê primeiro a embalagem. A 75 LAB criou para a CBA a campanha Compartilhar é Celebrar, com uma estampa que nasce do contorno do próprio logo. A mesma estampa vai da caixa de presente à capa do pallet.",
+  "ficha": [
+    [
+      "Cliente",
+      "CBA"
+    ],
+    [
+      "Ocasião",
+      "Natal 2026"
+    ],
+    [
+      "Peças",
+      "Embalagens em cone, octógono e lata, sacola, fita, portal, catálogo, capa de pallet e infoshade"
+    ],
+    [
+      "Escopo",
+      "Conceito, identidade da campanha, estampa, embalagens e peças de apoio"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "3",
+      "formatos de embalagem de presente"
+    ],
+    [
+      "1",
+      "forma de origem para toda a estampa"
+    ],
+    [
+      "2",
+      "versões de cor da campanha, azul e vermelha"
+    ]
+  ],
+  "desafio": [
+    "Natal tem um problema de vestiário: todo mundo usa verde, vermelho e dourado. A cesta de uma empresa fica parecida com a da outra, e a marca que montou tudo aquilo some.",
+    "A CBA precisava de uma campanha que fosse Natal à primeira vista e CBA à segunda. E que funcionasse em peças muito diferentes, da fita adesiva ao portal."
+  ],
+  "solucao": [
+    "A gente começou pelo que a marca já tinha. O logo da CBA mora dentro de uma forma alongada de cantos redondos. Essa forma, repetida e cortada, virou uma grade. A grade virou estampa.",
+    "Dentro de cada módulo entra um desenho simples: sino, presente, árvore, taças, aperto de mão em forma de coração. Azul e laranja da marca seguram a identidade e o dourado traz a festa.",
+    "A chamada Compartilhar é Celebrar vem com a assinatura Transformando presença em celebração. Fala com quem dá e com quem recebe a cesta."
+  ],
+  "execucao": [
+    "As embalagens saíram em três formatos: cone, que lembra uma árvore, octógono, que lembra uma bola de Natal, e lata redonda. As três usam a estampa como faixa e deixam o azul liso para a chamada respirar.",
+    "Para o ponto de contato, a gente desenhou portal de entrada com piso, sacola, fita de fechamento e capa de pallet. O infoshade traz uma aba de puxar: por fora, a campanha; por dentro, as opções de cesta.",
+    "O visual da campanha foi aprovado em fevereiro de 2026. Existe também uma versão vermelha, para quando a peça pede um Natal mais tradicional."
+  ],
+  "resultados_esperados": [
+    "Cesta reconhecida como CBA antes de alguém ler o nome.",
+    "Uma estampa que a equipe aplica em peça nova sem redesenhar a campanha.",
+    "Catálogo, embalagem e transporte falando a mesma língua."
+  ],
+  "faq": [
+    {
+      "q": "Por que usar a forma do logo como base?",
+      "a": "Porque ela já pertence à marca. A estampa fica própria, e a campanha pode mudar de cor ou de tema no ano seguinte sem perder o parentesco."
+    },
+    {
+      "q": "O que é o infoshade?",
+      "a": "É uma peça de parede com lâmina retrátil. Fechada, mostra a campanha. Puxada para baixo, abre a informação das cestas."
+    },
+    {
+      "q": "A campanha funciona em embalagem pequena?",
+      "a": "Funciona. A estampa é modular: em peça pequena entram poucos módulos grandes, em peça grande entra a grade completa."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-cba-natal-compartilhar-e-celebrar/01.webp",
+      "leg": "Lata, cone e octógono: três formatos de presente com a mesma estampa.",
+      "alt": "Três embalagens azuis e laranja da CBA com ícones de Natal sobre fundo laranja"
+    },
+    {
+      "arq": "img/cases/case-cba-natal-compartilhar-e-celebrar/02.webp",
+      "leg": "De onde vem a estampa: logo, contorno do logo, grade.",
+      "alt": "Sequência com o logo CBA, a forma alongada do contorno e uma grade feita com essa forma"
+    },
+    {
+      "arq": "img/cases/case-cba-natal-compartilhar-e-celebrar/03.webp",
+      "leg": "Visual principal, com azul e laranja da marca e dourado de festa.",
+      "alt": "Arte com a frase Compartilhar é Celebrar e módulos com sino, presente, árvore e taças"
+    },
+    {
+      "arq": "img/cases/case-cba-natal-compartilhar-e-celebrar/04.webp",
+      "leg": "O octógono lembra uma bola de Natal e tem alça de fita.",
+      "alt": "Duas caixas em forma de octógono azuis com faixa estampada e alça laranja"
+    },
+    {
+      "arq": "img/cases/case-cba-natal-compartilhar-e-celebrar/05.webp",
+      "leg": "Sacola com a estampa nas laterais e a chamada no centro.",
+      "alt": "Sacola azul com alças laranja e a frase Compartilhar é Celebrar"
+    },
+    {
+      "arq": "img/cases/case-cba-natal-compartilhar-e-celebrar/06.webp",
+      "leg": "Portal de entrada com piso, para receber o público. Simulação 3D.",
+      "alt": "Portal em arco azul e laranja com figura humana cinza passando por baixo"
+    },
+    {
+      "arq": "img/cases/case-cba-natal-compartilhar-e-celebrar/07.webp",
+      "leg": "Infoshade fechado. A aba laranja puxa a lâmina com as opções de cesta.",
+      "alt": "Placa de parede azul e laranja com uma aba escrita Puxe na parte de baixo"
+    },
+    {
+      "arq": "img/cases/case-cba-natal-compartilhar-e-celebrar/08.webp",
+      "leg": "Capa de pallet: a campanha continua no transporte e no estoque.",
+      "alt": "Pallet de madeira coberto por capa azul com a estampa de Natal"
+    }
+  ],
+  "resultados_medidos": [],
+  "links": []
+}

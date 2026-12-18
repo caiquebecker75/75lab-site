@@ -1,0 +1,116 @@
+{
+  "slug": "case-grupo-bun-60-anos",
+  "cliente": "Grupo Bun",
+  "projeto": "Festa de 60 anos",
+  "categoria": "Evento",
+  "segmento": "Pet",
+  "ano": "2025",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#221E4A",
+  "titulo": "Grupo Bun: 60 anos de três empresas em uma festa só",
+  "titulo_seo": "Enxoval da festa de 60 anos do Grupo Bun · 75 LAB",
+  "descricao": "Enxoval da festa de 60 anos do Grupo Bun, dono de Bentonit União, Buntech e Kelco: backdrop, linha do tempo de 4 metros, banner, cubos e móbile redondo.",
+  "resumo": "O Grupo Bun nasceu em 1965 e hoje reúne a Bentonit União, a Buntech e a Kelco Pet Care. Para a comemoração dos 60 anos, em 2025, a 75 LAB criou o enxoval da festa. As peças juntam as três empresas em uma mesma identidade e contam a história do grupo em um painel de quatro metros.",
+  "ficha": [
+    [
+      "Cliente",
+      "Grupo Bun"
+    ],
+    [
+      "Empresas",
+      "Bentonit União, Buntech e Kelco Pet Care"
+    ],
+    [
+      "Ocasião",
+      "60 anos do grupo"
+    ],
+    [
+      "Escopo",
+      "Arte das peças da festa"
+    ],
+    [
+      "Peças",
+      "Backdrop, painel de linha do tempo, banner, cubo e móbile"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "60",
+      "anos de história"
+    ],
+    [
+      "3",
+      "empresas na mesma identidade"
+    ],
+    [
+      "18",
+      "marcos na linha do tempo"
+    ],
+    [
+      "5",
+      "tipos de peça"
+    ]
+  ],
+  "desafio": [
+    "Um grupo com três empresas tem três logos, três públicos e equipes em várias cidades. Na festa, todo mundo precisava se sentir da mesma casa, sem perder o nome com que trabalha todo dia.",
+    "Havia também muita história para contar. São seis décadas de fábricas, mudanças e novas empresas, e ninguém lê um texto longo em uma festa."
+  ],
+  "solucao": [
+    "O selo de 60 anos comanda a identidade. Ele aparece em branco e prata sobre azul-marinho, com destaque maior que o dos logos. As três empresas entram juntas, no mesmo tamanho e na mesma linha.",
+    "A frase \"Nosso jeito de fazer\", com quatro ícones, se repete nas peças e fala do que as empresas têm em comum.",
+    "A história virou um caminho. No painel de 4 x 2 m, 18 marcos de 1965 a 2025 ficam ligados por uma linha contínua, com uma foto em cada ponto e poucas palavras."
+  ],
+  "execucao": [
+    "O backdrop de 2 x 2 m usa quadrados alternados em azul e cinza, para que o selo apareça em qualquer enquadramento de foto. O banner de 80 x 200 cm recebe as pessoas na entrada, com fotos das equipes.",
+    "Nas mesas, o cubo traz o selo na frente, a frase na lateral e uma empresa em cada tampa. No teto, o móbile tem o selo de um lado e um mosaico de fotos do outro.",
+    "As artes foram preparadas em medida de impressão, e cada peça foi apresentada também em simulação."
+  ],
+  "resultados_esperados": [
+    "Equipes das três empresas reconhecidas na mesma festa.",
+    "História do grupo contada em poucos minutos, em frente ao painel.",
+    "Fotos da comemoração com o selo de 60 anos sempre visível."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-grupo-bun-60-anos/01.webp",
+      "leg": "Backdrop quadriculado de 2 x 2 m, com o selo de 60 anos e as três empresas.",
+      "alt": "Maquete digital de backdrop azul-marinho e cinza com logos Grupo Bun 60 anos, Bun, Buntech e Kelco."
+    },
+    {
+      "arq": "img/cases/case-grupo-bun-60-anos/02.webp",
+      "leg": "Cubos de mesa, com uma empresa em cada tampa.",
+      "alt": "Maquete digital de três cubos azul-marinho com o selo Bun 60 anos e a frase Nosso jeito de fazer."
+    },
+    {
+      "arq": "img/cases/case-grupo-bun-60-anos/03.webp",
+      "leg": "Banner de boas-vindas, de 80 x 200 cm, com fotos das equipes.",
+      "alt": "Maquete digital de banner de chão azul-marinho com a frase Sejam bem-vindos e fotos de equipes em círculos."
+    },
+    {
+      "arq": "img/cases/case-grupo-bun-60-anos/04.webp",
+      "leg": "Móbile redondo com o selo dos 60 anos.",
+      "alt": "Maquete digital de móbile redondo azul-marinho com o logo Grupo Bun 60 anos em branco e prata."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que é o Grupo Bun?",
+      "a": "É o grupo formado por Bentonit União, Buntech e Kelco Pet Care. Ele completou 60 anos em 2025."
+    },
+    {
+      "q": "Quais peças a 75 LAB criou?",
+      "a": "Backdrop de 2 x 2 m, painel de linha do tempo de 4 x 2 m, banner de boas-vindas, cubo de mesa e móbile."
+    },
+    {
+      "q": "As imagens são da festa?",
+      "a": "Não. São simulações com as artes das peças."
+    }
+  ]
+}

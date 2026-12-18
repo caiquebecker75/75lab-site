@@ -1,0 +1,131 @@
+{
+  "slug": "case-hidramais-loja-perfeita",
+  "cliente": "Hidramais",
+  "projeto": "Loja Perfeita Hidramais",
+  "categoria": "Material de PDV",
+  "segmento": "Beleza e moda",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#C49470",
+  "titulo": "Hidramais: uma família de peças para guiar a compra no corredor",
+  "titulo_seo": "Loja Perfeita Hidramais: peças de PDV · 75 LAB",
+  "descricao": "Projeto de loja perfeita para a Hidramais: faixa, stopper, wobbler, cubo e adesivo de chão com a mesma identidade, do ponto natural ao checkout da loja.",
+  "resumo": "A Hidramais é uma marca brasileira de cuidados com a pele, com loções, sabonetes líquidos e óleos para uso em casa e profissional. Em 2025, a 75 LAB visitou lojas e projetou um conjunto de peças para levar ao varejo a conversa que a marca já tem fora dele. Cada peça tem um lugar e uma função na jornada.",
+  "ficha": [
+    [
+      "Cliente",
+      "Hidramais"
+    ],
+    [
+      "Público",
+      "Mulheres de 25 a 45 anos e profissionais de estética"
+    ],
+    [
+      "Escopo",
+      "Visita a lojas, jornada de compra, identidade para PDV e peças"
+    ],
+    [
+      "Peças",
+      "Faixa, cubo, stopper, wobbler, adesivo de chão, móbile, parede modular e display de balcão"
+    ],
+    [
+      "Prazo previsto",
+      "6 semanas, em quatro etapas"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "3",
+      "pontos da jornada na loja"
+    ],
+    [
+      "8",
+      "tipos de peça"
+    ],
+    [
+      "6",
+      "semanas de cronograma previsto"
+    ]
+  ],
+  "desafio": [
+    "No corredor de cuidados com a pele, as embalagens são parecidas e a compradora decide em pouco tempo. A Hidramais queria presença própria nessa prateleira e queria também explicar o que faz.",
+    "A marca fala com dois públicos: a mulher que cuida da pele em casa e a profissional que usa o produto no atendimento. A comunicação de loja precisava servir para as duas sem ficar genérica."
+  ],
+  "solucao": [
+    "A 75 LAB começou pela visita às lojas e separou a jornada em três pontos. No ponto natural, a peça identifica e explica. No ponto extra, a marca aparece inteira. No checkout, ela lembra.",
+    "A identidade para PDV usa poucos elementos: logo, tons de caramelo e marrom, linhas brancas, foto de mulheres de perfis diferentes e frases curtas, como Beleza que inspira. Com a mesma base, a faixa pequena e o cubo grande são reconhecidos como a mesma marca."
+  ],
+  "execucao": [
+    "Para o ponto natural foram criados faixa de gôndola, cubo, stopper, wobbler e adesivo de chão. O adesivo traz a frase Aqui tem Hidramais e marca o lugar antes de a pessoa olhar para a prateleira.",
+    "Para o ponto extra, a proposta prevê móbile e parede modular. No checkout entra um display de balcão, para o tamanho menor e a compra de última hora.",
+    "O cronograma previsto tem quatro etapas, de uma, uma, duas e duas semanas."
+  ],
+  "resultados_esperados": [
+    "Marca reconhecida no corredor antes da leitura do rótulo.",
+    "Compradora com mais informação para escolher entre loção, sabonete e óleo.",
+    "Mesma identidade em lojas de tamanhos diferentes, com peças que entram conforme o espaço."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-hidramais-loja-perfeita/01.webp",
+      "leg": "Gôndola com stoppers, faixas e adesivo de chão trabalhando juntos.",
+      "alt": "Imagem 3D de gôndola branca com dois stoppers verticais, três faixas e adesivo de chão Hidramais."
+    },
+    {
+      "arq": "img/cases/case-hidramais-loja-perfeita/02.webp",
+      "leg": "Cubos para ponta e ilha, com uma mensagem em cada face.",
+      "alt": "Três cubos promocionais da Hidramais com fotos e textos da marca."
+    },
+    {
+      "arq": "img/cases/case-hidramais-loja-perfeita/03.webp",
+      "leg": "Faixa de gôndola em tom caramelo, com as linhas da identidade.",
+      "alt": "Faixa de gôndola Hidramais em tom caramelo com linhas brancas."
+    },
+    {
+      "arq": "img/cases/case-hidramais-loja-perfeita/04.webp",
+      "leg": "Faixa com a frase Beleza que inspira.",
+      "alt": "Faixa de gôndola Hidramais com a frase Beleza que inspira."
+    },
+    {
+      "arq": "img/cases/case-hidramais-loja-perfeita/05.webp",
+      "leg": "Wobbler redondo, para sair da linha da prateleira.",
+      "alt": "Wobbler redondo da Hidramais preso à prateleira."
+    },
+    {
+      "arq": "img/cases/case-hidramais-loja-perfeita/06.webp",
+      "leg": "Adesivo de chão no corredor: Aqui tem Hidramais.",
+      "alt": "Corredor de loja em preto e branco com adesivo de chão colorido Aqui tem Hidramais."
+    },
+    {
+      "arq": "img/cases/case-hidramais-loja-perfeita/07.webp",
+      "leg": "Stopper com mulheres de perfis diferentes.",
+      "alt": "Stopper vertical da Hidramais com foto de quatro mulheres."
+    },
+    {
+      "arq": "img/cases/case-hidramais-loja-perfeita/08.webp",
+      "leg": "Base visual usada em todas as peças: logo, cores, frase e foto.",
+      "alt": "Painel com logo, paleta de cores, frase e fotografia da Hidramais."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que é uma loja perfeita?",
+      "a": "É a definição de como a marca deve aparecer em cada ponto da loja: o que entra na prateleira, no ponto extra e no checkout, e com qual mensagem."
+    },
+    {
+      "q": "Quais peças foram projetadas para a Hidramais?",
+      "a": "Faixa de gôndola, cubo, stopper, wobbler, adesivo de chão, móbile, parede modular e display de balcão."
+    },
+    {
+      "q": "As imagens são de lojas reais?",
+      "a": "Não. São simulações do projeto apresentado em 2025."
+    }
+  ]
+}

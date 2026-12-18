@@ -1,0 +1,112 @@
+{
+  "slug": "case-unilever-omo-display-cash-and-carry",
+  "cliente": "Unilever",
+  "projeto": "Display OMO para cash and carry",
+  "categoria": "Material de PDV",
+  "segmento": "Limpeza",
+  "ano": "2024",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#1B3FA0",
+  "titulo": "OMO no atacarejo: um display que vende a unidade e a caixa",
+  "titulo_seo": "Display OMO para cash and carry · 75 LAB",
+  "descricao": "Display modular para OMO em lojas de cash and carry: prateleira regulável, área para caixa fechada, capa de pallet e laterais que trocam de marca Unilever.",
+  "resumo": "No atacarejo, a mesma pessoa pode levar uma embalagem ou uma caixa fechada. A 75 LAB visitou lojas do canal e projetou para OMO um display que atende as duas compras. A estrutura é modular, apoia em pallet e troca de marca com a testeira, o frontal e as laterais.",
+  "ficha": [
+    [
+      "Cliente",
+      "Unilever"
+    ],
+    [
+      "Marca",
+      "OMO"
+    ],
+    [
+      "Canal",
+      "Cash and carry"
+    ],
+    [
+      "Escopo",
+      "Visita a lojas, conceito e projeto 3D do display"
+    ],
+    [
+      "Outras marcas na mesma estrutura",
+      "Comfort, Dove e Rexona"
+    ],
+    [
+      "Ano",
+      "2024"
+    ]
+  ],
+  "numeros": [
+    [
+      "3",
+      "prateleiras reguláveis"
+    ],
+    [
+      "4",
+      "marcas na mesma estrutura"
+    ],
+    [
+      "2",
+      "formas de compra: unidade e caixa"
+    ]
+  ],
+  "desafio": [
+    "O cash and carry tem regras próprias. As embalagens são grandes, muitas ficam deitadas, e boa parte do público leva a caixa fechada. Um display pensado para supermercado não dá conta desse volume.",
+    "A operação também é outra. A mercadoria chega em pallet, o corredor é largo e a reposição precisa ser rápida. A peça tinha que entrar nessa rotina sem atrapalhar."
+  ],
+  "solucao": [
+    "O display tem dois andares de compra. Em cima, prateleiras com regulagem de altura recebem a embalagem em pé ou deitada. Embaixo, uma área aberta guarda a caixa fechada, que também serve de estoque.",
+    "Os módulos se conectam. Dois deles ficam de costas um para o outro sobre o mesmo pallet e viram uma ilha com venda dos dois lados.",
+    "A marca está em três peças trocáveis: testeira, frontal e lateral. A mesma estrutura pode ser de OMO em um mês e de Comfort, Dove ou Rexona no outro."
+  ],
+  "execucao": [
+    "O projeto partiu da visita às lojas e da lista do que o canal exige. Depois vieram o modelo em 3D, abastecido, e a vista técnica com as partes identificadas.",
+    "A base recebe capa de pallet, que esconde a madeira e dá acabamento. A abertura frontal deixa o repositor trabalhar de frente, sem girar a peça.",
+    "O display faz parte de um kit pensado para a jornada no atacarejo, com painel de entrada, placas, faixas e saia de pallet retrátil."
+  ],
+  "resultados_esperados": [
+    "Uma peça só para vender unidade e caixa fechada.",
+    "Reposição mais rápida, com estoque no próprio display.",
+    "Estrutura aproveitada por mais de uma marca, trocando só a comunicação."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-unilever-omo-display-cash-and-carry/01.webp",
+      "leg": "Display OMO abastecido: embalagens nas prateleiras e caixa fechada embaixo.",
+      "alt": "Imagem 3D de display azul OMO com três prateleiras abastecidas e caixas fechadas na parte de baixo."
+    },
+    {
+      "arq": "img/cases/case-unilever-omo-display-cash-and-carry/02.webp",
+      "leg": "Dois módulos de costas um para o outro, separados e já unidos sobre um único pallet.",
+      "alt": "Imagem 3D de displays OMO em duas versões, com módulos costas com costas sobre pallet."
+    },
+    {
+      "arq": "img/cases/case-unilever-omo-display-cash-and-carry/03.webp",
+      "leg": "Vista técnica: abertura frontal, prateleira regulável, área de caixas e capa de pallet.",
+      "alt": "Vista técnica do display com notas sobre estrutura modular, prateleiras reguláveis e base com capa de pallet."
+    },
+    {
+      "arq": "img/cases/case-unilever-omo-display-cash-and-carry/04.webp",
+      "leg": "A estrutura OMO e, ao lado, os painéis de Comfort, Dove e Rexona prontos para a troca.",
+      "alt": "Imagem 3D do display OMO com três painéis soltos ao lado, das marcas Comfort, Dove e Rexona."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que muda em um display para cash and carry?",
+      "a": "Ele precisa receber embalagem grande, caixa fechada e pallet. Por isso o projeto tem prateleira regulável, área de caixas e base com capa de pallet."
+    },
+    {
+      "q": "A estrutura serve para outras marcas?",
+      "a": "Sim. Testeira, frontal e lateral são trocáveis. O projeto mostra painéis de OMO, Comfort, Dove e Rexona para a mesma estrutura."
+    },
+    {
+      "q": "O display foi produzido?",
+      "a": "As imagens são do projeto em 3D apresentado em 2024."
+    }
+  ]
+}

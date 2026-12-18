@@ -1,0 +1,108 @@
+{
+  "slug": "case-ciranda-cultural-magia-da-aprendizagem",
+  "cliente": "Ciranda Cultural",
+  "projeto": "A Magia da Aprendizagem Começa com Ciranda",
+  "categoria": "Estratégia de trade",
+  "segmento": "Varejo",
+  "ano": "2024",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#2D6CC0",
+  "titulo": "Ciranda Cultural: trocar atividade por cadastro, sem pegadinha",
+  "titulo_seo": "Ciranda Cultural: CRM e cadastro em eventos · 75 LAB",
+  "descricao": "Plano para a Ciranda Cultural conhecer melhor as famílias que compram seus livros: ativação em evento, página de cadastro, kit de atividades e CRM por fases.",
+  "resumo": "Uma editora vende muito por livrarias e redes, e por isso conhece pouco quem leva o livro para casa. Em dezembro de 2024, a 75 LAB apresentou à Ciranda Cultural um plano para criar essa relação direta. Ele começa em um espaço de ativação e em uma página simples, e chega ao CRM em cinco fases.",
+  "ficha": [
+    [
+      "Cliente",
+      "Ciranda Cultural"
+    ],
+    [
+      "Campanha",
+      "A Magia da Aprendizagem Começa com Ciranda"
+    ],
+    [
+      "Escopo",
+      "Estratégia de captação, jornada, espaço de ativação e página de cadastro"
+    ],
+    [
+      "Recompensa",
+      "Kit de Atividades Ciranda"
+    ],
+    [
+      "Ano",
+      "2024"
+    ]
+  ],
+  "numeros": [
+    [
+      "5",
+      "fases do plano"
+    ],
+    [
+      "4",
+      "frentes de trabalho"
+    ],
+    [
+      "1",
+      "kit de atividades por cadastro"
+    ]
+  ],
+  "desafio": [
+    "A Ciranda Cultural participa de feiras e eventos e encontra muitas famílias nesses dias. O desafio era não perder o contato quando o evento acaba. Faltava um caminho para captar o cadastro e continuar a conversa.",
+    "Também não adiantava juntar contato sem uso. O plano precisava dizer o que a família ganha, o que a editora aprende e o que acontece depois do primeiro formulário."
+  ],
+  "solucao": [
+    "A regra do projeto é a troca justa. A família deixa poucos dados e recebe algo útil na hora: oferta, conteúdo educativo ou o Kit de Atividades Ciranda. O formulário é curto, para ser preenchido no celular ou no totem.",
+    "No evento, a troca ganha forma de espaço. Um arco colorido chama a criança para O Mundo Encantado de Ciranda, com mesas de atividade e puffs, enquanto o adulto faz o cadastro no totem da entrada.",
+    "Fora do evento, a campanha A Magia da Aprendizagem Começa com Ciranda leva à página de cadastro. A mensagem é a mesma nos dois lugares."
+  ],
+  "execucao": [
+    "O plano foi dividido em cinco fases: abertura do funil, ganhos rápidos, CRM, jornada e personas, e plataformas próprias da marca. Cada fase usa o que a anterior ensinou.",
+    "O trabalho foi organizado em quatro frentes, com entregas curtas: ganhos rápidos, ativações para famílias, ações para o público profissional e marca.",
+    "A 75 LAB desenhou o espaço de ativação em 3D e a página de cadastro em tela, para o cliente avaliar a experiência completa antes de produzir."
+  ],
+  "resultados_esperados": [
+    "Cadastro de famílias feito com consentimento e com algo em troca.",
+    "Contato que continua depois da feira, com conteúdo de acordo com a idade da criança.",
+    "Uma base própria para a editora entender quem compra e o que procura."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-ciranda-cultural-magia-da-aprendizagem/01.webp",
+      "leg": "Espaço de ativação com arco, cerca ondulada, grama, puffs e mesas para as crianças.",
+      "alt": "Imagem 3D de espaço infantil com cerca ondulada azul e rosa, arco O Mundo Encantado de Ciranda, puffs azuis e mesas."
+    },
+    {
+      "arq": "img/cases/case-ciranda-cultural-magia-da-aprendizagem/02.webp",
+      "leg": "Vista de frente: o totem de cadastro fica logo na entrada.",
+      "alt": "Imagem 3D frontal de um arco colorido da Ciranda com totem de tela ao lado."
+    },
+    {
+      "arq": "img/cases/case-ciranda-cultural-magia-da-aprendizagem/03.webp",
+      "leg": "Vista do fundo, com as três mesas de atividade.",
+      "alt": "Imagem 3D do espaço infantil visto por trás, com três mesas e puffs sobre grama."
+    },
+    {
+      "arq": "img/cases/case-ciranda-cultural-magia-da-aprendizagem/04.webp",
+      "leg": "Página de cadastro que entrega um Kit de Atividades em troca dos dados.",
+      "alt": "Dois notebooks com a campanha A Magia da Aprendizagem Começa com Ciranda e uma página de cadastro."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Por que uma editora precisa de CRM?",
+      "a": "Porque boa parte da venda passa por livrarias e redes, que ficam com o contato do cliente. Com cadastro próprio, a editora pode falar com a família e conhecer seus interesses."
+    },
+    {
+      "q": "O que a família ganha ao se cadastrar?",
+      "a": "No projeto, um Kit de Atividades Ciranda, além de ofertas e conteúdo educativo. O cadastro é curto e a recompensa é entregue na hora."
+    },
+    {
+      "q": "O plano vale só para eventos?",
+      "a": "Não. O espaço físico e a página na internet usam a mesma campanha, para captar cadastro em feira, em loja parceira e nas redes."
+    }
+  ]
+}

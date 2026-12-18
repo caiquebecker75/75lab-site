@@ -1,0 +1,125 @@
+{
+  "slug": "case-petz-ponta-de-gondola-novidades-e-validade",
+  "cliente": "Petz",
+  "projeto": "Pontas de gôndola de lançamentos e de validade próxima",
+  "categoria": "Material de PDV",
+  "segmento": "Pet",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#1A5FB4",
+  "titulo": "Petz: duas pontas de gôndola, o que chegou e o que precisa sair",
+  "titulo_seo": "Petz: ponta de gôndola de novidades · 75 LAB",
+  "descricao": "A 75 LAB propôs para a Petz duas pontas de gôndola com a mesma estrutura: uma para lançamentos e outra para produtos com validade próxima, por cor.",
+  "resumo": "Na loja pet, o lançamento some no meio da prateleira e o produto perto do vencimento vira cesto de saldo. A 75 LAB propôs para a Petz dois espaços fixos na ponta de gôndola, com a mesma estrutura e vozes diferentes: Novidades Petz, em azul, e Oportunidades Petz, em creme e laranja. O segundo usa faixas coloridas para dizer quanto tempo o produto ainda tem.",
+  "ficha": [
+    [
+      "Cliente",
+      "Petz"
+    ],
+    [
+      "Espaços",
+      "Novidades Petz e Oportunidades Petz"
+    ],
+    [
+      "Estrutura",
+      "Ponta de gôndola com testeira, laterais, fundo e faixas de prateleira"
+    ],
+    [
+      "Ritmo",
+      "Troca quinzenal dos produtos em destaque"
+    ],
+    [
+      "Implantação proposta",
+      "Piloto em 10 lojas, depois metade da rede e rede toda"
+    ],
+    [
+      "Entrega",
+      "Estratégia, conceito visual, 3D e artes das peças"
+    ]
+  ],
+  "numeros": [
+    [
+      "2",
+      "espaços com a mesma estrutura"
+    ],
+    [
+      "4",
+      "cores de faixa para indicar a validade"
+    ],
+    [
+      "15 dias",
+      "de ciclo para trocar os destaques"
+    ],
+    [
+      "10",
+      "lojas no piloto proposto"
+    ]
+  ],
+  "desafio": [
+    "Quem tem pet gosta de descobrir coisa nova, e boa parte da compra acontece sem lista. Só que o lançamento entra na loja no mesmo lugar e com a mesma cara do produto de sempre.",
+    "Do outro lado está o estoque que precisa girar. Produto com validade próxima costuma ir para um cesto com etiqueta de desconto, longe da categoria, e passa a impressão de sobra. A rede perde margem e o cliente desconfia.",
+    "A Petz queria três resultados: mais fluxo no corredor, espaço que a indústria queira ocupar e menos dias de estoque parado."
+  ],
+  "solucao": [
+    "A gente separou as duas conversas e deu um endereço fixo para cada uma. A ponta Novidades Petz convida: \"Descubra o que há de mais inovador para o seu pet\". A ponta Oportunidades Petz é direta: produtos selecionados com preço especial para consumo imediato, com um selo de relógio escrito validade próxima.",
+    "As duas usam a mesma estrutura de ponta de gôndola. O que muda é cor, título e faixa de prateleira. Azul com os bichos espiando pela borda nas novidades, creme e laranja nas oportunidades. O cliente aprende a diferença na segunda visita.",
+    "Na ponta de validade, as faixas de prateleira fazem o trabalho do vendedor. Verde é de 30 a 45 dias, amarelo de 15 a 30, laranja de 7 a 15 e vermelho menos de 7. A frase é a mesma em todas: \"Economia com responsabilidade\". Sem letra miúda e sem susto em casa.",
+    "Os personagens, cachorro, gato, peixe e exóticos, saem do guia da marca e ajudam o tutor a se achar. Um QR code na lateral leva para o site da Petz, para quem quer saber mais ou reservar."
+  ],
+  "execucao": [
+    "O projeto foi modelado sobre a gôndola padrão da rede, com testeira, laterais, fundo de prateleira e faixa. A proposta é modular: a loja menor usa só testeira e faixas, a maior leva o conjunto completo.",
+    "A curadoria também foi desenhada. Troca quinzenal de produtos em destaque, separação por categoria (alimentação, higiene, acessórios), espaço para marca própria e ligação com as datas do calendário.",
+    "O plano de implantação anda em três passos: piloto em 10 lojas de formatos e regiões diferentes por um a dois meses, metade da rede entre o terceiro e o sexto mês, rede toda até o décimo segundo. Em cada passo, ajuste de layout e comunicação com o que a loja ensinou.",
+    "Os indicadores ficaram definidos antes de começar: venda dos lançamentos, tempo de permanência na ponta, conversão, pesquisa com cliente e dias de estoque."
+  ],
+  "resultados_esperados": [
+    "Lançamento visto por quem passa, e não só por quem procura.",
+    "Produto com validade próxima girando antes de virar perda, com informação clara para o cliente.",
+    "Um espaço com regra e calendário, que a rede pode oferecer para a indústria.",
+    "Implantação medida loja a loja antes de ir para a rede inteira."
+  ],
+  "faq": [
+    {
+      "q": "Como vender produto com validade próxima sem passar imagem de sobra?",
+      "a": "Com lugar fixo, linguagem clara e cor. O cliente vê o prazo na faixa da prateleira, entende por que o preço é melhor e decide. Cesto misturado esconde a informação e gera desconfiança."
+    },
+    {
+      "q": "Por que começar com 10 lojas?",
+      "a": "Para acertar mix, altura e comunicação com lojas de perfis diferentes antes de produzir para a rede. O piloto mostra o que a planilha não mostra: onde o cliente para e o que ele ignora."
+    },
+    {
+      "q": "A indústria pode patrocinar esse espaço?",
+      "a": "Pode. A ponta de novidades tem ciclo quinzenal e regra de curadoria, então vira um espaço com data e critério para lançamento, que a rede negocia com cada fornecedor."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-petz-ponta-de-gondola-novidades-e-validade/01.webp",
+      "leg": "As duas pontas de gôndola: Novidades Petz em azul e Oportunidades Petz em creme e laranja.",
+      "alt": "Duas pontas de gôndola lado a lado, uma azul escrita Novidades Petz e outra creme escrita Oportunidades Petz"
+    },
+    {
+      "arq": "img/cases/case-petz-ponta-de-gondola-novidades-e-validade/02.webp",
+      "leg": "Testeira de Novidades Petz, com os personagens da marca espiando pelas bordas.",
+      "alt": "Painel azul com o texto Novidades Petz, descubra o que há de mais inovador para o seu pet, e ilustrações de bichos"
+    },
+    {
+      "arq": "img/cases/case-petz-ponta-de-gondola-novidades-e-validade/03.webp",
+      "leg": "Testeira de Oportunidades Petz, com o selo de validade próxima.",
+      "alt": "Painel creme com o texto Oportunidades Petz e um selo vermelho com relógio escrito validade próxima"
+    },
+    {
+      "arq": "img/cases/case-petz-ponta-de-gondola-novidades-e-validade/04.webp",
+      "leg": "De perto: testeira, lateral com QR code e faixas de prateleira.",
+      "alt": "Detalhe das duas pontas de gôndola com prateleiras, laterais ilustradas e faixas coloridas"
+    },
+    {
+      "arq": "img/cases/case-petz-ponta-de-gondola-novidades-e-validade/05.webp",
+      "leg": "As faixas de prateleira: duas para novidades e quatro cores para indicar o prazo de validade.",
+      "alt": "Seis faixas horizontais finas em azul, creme, verde, amarelo, laranja e vermelho com textos da Petz"
+    }
+  ],
+  "links": [],
+  "resultados_medidos": []
+}
