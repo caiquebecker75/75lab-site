@@ -3569,6 +3569,80 @@
   ],
   "precisa_3d": true
  },
+ "case-agricola-famosa-trade-piloto.html": {
+  "titulo": "Melão Famosa: piloto de trade e degustação · 75 LAB",
+  "descricao": "A 75 LAB criou o key visual Garantia de Doçura na Origem do Melão Famosa, o enxoval leve de hortifrúti, o sales kit e a degustação feita dentro da loja.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-agricola-famosa-trade-piloto/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-agricola-famosa-trade-piloto.html#case",
+    "name": "Melão Famosa: a doçura virou mensagem de loja e prova na bandeja",
+    "headline": "Melão Famosa: a doçura virou mensagem de loja e prova na bandeja",
+    "description": "A 75 LAB criou o key visual Garantia de Doçura na Origem do Melão Famosa, o enxoval leve de hortifrúti, o sales kit e a degustação feita dentro da loja.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Agrícola Famosa"
+    },
+    "genre": "Promoção e campanha",
+    "image": [
+     "https://75lab.com.br/img/cases/case-agricola-famosa-trade-piloto/01.webp",
+     "https://75lab.com.br/img/cases/case-agricola-famosa-trade-piloto/02.webp",
+     "https://75lab.com.br/img/cases/case-agricola-famosa-trade-piloto/03.webp",
+     "https://75lab.com.br/img/cases/case-agricola-famosa-trade-piloto/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-agricola-famosa-trade-piloto.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto entregue"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-agricola-famosa-trade-piloto.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que o key visual nasceu da embalagem e não de uma campanha nova?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque a embalagem já trazia a promessa certa e é ela que o shopper leva para casa. O ponto de venda repete a mesma frase, com as mesmas cores, e cada contato reforça o anterior."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O enxoval funciona em loja que não aceita display grande?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Funciona. Régua, wobbler, cartaz, pirulito e forração se apoiam na banca, no pallet ou na caixa que a loja já usa. Nada exige obra nem equipamento novo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que a degustação mede além de amostras servidas?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O formulário registra se o cliente gostou, como sentiu a doçura, se já conhecia a marca, como recebeu o preço e se levou a fruta."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Agrícola Famosa",
+    "/case-agricola-famosa-trade-piloto.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
  "case-allmana-guia-de-marca.html": {
   "titulo": "Allmana: guia de marca para agência de eventos · 75 LAB",
   "descricao": "Guia de marca da Allmana feito pela 75 LAB: essência, tom de voz, arquétipo, manifesto, cinco cores por área, ícones, grafismos e aplicações em 16 capítulos.",
@@ -9340,6 +9414,80 @@
   ],
   "precisa_3d": false
  },
+ "case-agricola-famosa-sao-luiz-piloto-melao.html": {
+  "titulo": "Melão Famosa no São Luiz: piloto de trade · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Agrícola Famosa: piloto exclusivo do Melão Famosa no São Luiz, com 5 lojas, 4 semanas, 6 peças de banca, degustação e metas de giro.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-agricola-famosa-sao-luiz-piloto-melao.html#case",
+    "name": "Melão Famosa: um piloto de trade feito só para a rede São Luiz",
+    "headline": "Melão Famosa: um piloto de trade feito só para a rede São Luiz",
+    "description": "Proposta da 75 LAB para a Agrícola Famosa: piloto exclusivo do Melão Famosa no São Luiz, com 5 lojas, 4 semanas, 6 peças de banca, degustação e metas de giro.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Agrícola Famosa"
+    },
+    "genre": "Estratégia de trade",
+    "image": [
+     "https://75lab.com.br/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/01.webp",
+     "https://75lab.com.br/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/02.webp",
+     "https://75lab.com.br/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/03.webp",
+     "https://75lab.com.br/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-agricola-famosa-sao-luiz-piloto-melao.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-agricola-famosa-sao-luiz-piloto-melao.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que a marca da rede aparece mais do que a marca da fruta?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque é isso que mantém a peça na loja. A rede assina a recomendação e fala com o cliente, a Famosa entra perto da fruta, na tag e nos selos, para comprovar origem e qualidade."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como o piloto seria medido?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Por quatro indicadores: giro contra a base e contra uma loja de controle, ruptura da banca, execução das peças nas cinco lojas e giro da bandeja sobre o melão inteiro. As metas são recalibradas depois da primeira semana."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que este case mostra?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A proposta completa do piloto: a estratégia, o key visual exclusivo para a rede e o estudo das peças de banca. As imagens são estudos de aplicação, e não fotos de loja."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Agrícola Famosa",
+    "/case-agricola-famosa-sao-luiz-piloto-melao.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
  "case-coop-aceleracao-trade.html": {
   "titulo": "Coop: Pacote de Aceleração de Trade · 75 LAB",
   "descricao": "Proposta da 75 LAB para a Coop: ciclo trimestral que transforma espaços, canais e calendário da rede em oferta de trade vendável para a indústria.",
@@ -10378,7 +10526,7 @@
  },
  "cases.html": {
   "titulo": "Cases de PDV e trade marketing · 75 LAB",
-  "descricao": "95 cases completos, do desafio aos resultados esperados, e um acervo de 89 projetos de display, ponta de gôndola, enxoval, estande e ativação.",
+  "descricao": "97 cases completos, do desafio aos resultados esperados, e um acervo de 89 projetos de display, ponta de gôndola, enxoval, estande e ativação.",
   "prioridade": "0.9",
   "migalhas": [
    [
@@ -10393,7 +10541,7 @@
     "name": "Cases de PDV e trade marketing da 75 LAB",
     "mainEntity": {
      "@type": "ItemList",
-     "numberOfItems": 95,
+     "numberOfItems": 97,
      "itemListElement": [
       {
        "@type": "ListItem",
@@ -10602,354 +10750,366 @@
       {
        "@type": "ListItem",
        "position": 35,
+       "url": "https://75lab.com.br/case-agricola-famosa-trade-piloto.html",
+       "name": "Agrícola Famosa: Trade piloto: Garantia de Doçura e degustação em loja"
+      },
+      {
+       "@type": "ListItem",
+       "position": 36,
        "url": "https://75lab.com.br/case-evino-corta-gotas.html",
        "name": "Evino: Corta-gotas colecionáveis e bolsas para vinho"
       },
       {
        "@type": "ListItem",
-       "position": 36,
+       "position": 37,
        "url": "https://75lab.com.br/case-pronta-brandbook-interativo.html",
        "name": "PRONTA: Brandbook interativo"
       },
       {
        "@type": "ListItem",
-       "position": 37,
+       "position": 38,
        "url": "https://75lab.com.br/case-3-maos-display-balcao.html",
        "name": "3 Mãos: Display de balcão para livros infantis"
       },
       {
        "@type": "ListItem",
-       "position": 38,
+       "position": 39,
        "url": "https://75lab.com.br/case-lg-cashback-geladeiras.html",
        "name": "LG: Campanha Cashback de geladeiras"
       },
       {
        "@type": "ListItem",
-       "position": 39,
+       "position": 40,
        "url": "https://75lab.com.br/case-lactalis-davo-oratorio-ambientacao.html",
        "name": "Lactalis: Ambientação de cinco espaços no D'avó Oratório"
       },
       {
        "@type": "ListItem",
-       "position": 40,
+       "position": 41,
        "url": "https://75lab.com.br/case-go-electric-estande-expopostos-2026.html",
        "name": "Go Electric: Estande na ExpoPostos & Conveniência 2026"
       },
       {
        "@type": "ListItem",
-       "position": 41,
+       "position": 42,
        "url": "https://75lab.com.br/case-rede-americas-congresso-oncologia-2026.html",
        "name": "Rede Américas: 6º Congresso Oncologia Américas 2026: conceito, KV e enxoval"
       },
       {
        "@type": "ListItem",
-       "position": 42,
+       "position": 43,
        "url": "https://75lab.com.br/case-abras-jantar-dia-dos-supermercados.html",
        "name": "ABRAS: Jantar Dia dos Supermercados"
       },
       {
        "@type": "ListItem",
-       "position": 43,
+       "position": 44,
        "url": "https://75lab.com.br/case-anhembi-super-craque-da-limpeza.html",
        "name": "Anhembi: Trade marketing da campanha de Copa, Super Craque da limpeza"
       },
       {
        "@type": "ListItem",
-       "position": 44,
+       "position": 45,
        "url": "https://75lab.com.br/case-aperol-spritz-lata-off-trade.html",
        "name": "Aperol: Aperol Spritz lata no off trade"
       },
       {
        "@type": "ListItem",
-       "position": 45,
+       "position": 46,
        "url": "https://75lab.com.br/case-bem-brasil-pop-up-store.html",
        "name": "Bem Brasil: Pop Up Store"
       },
       {
        "@type": "ListItem",
-       "position": 46,
+       "position": 47,
        "url": "https://75lab.com.br/case-ciranda-cultural-displays-modulares.html",
        "name": "Ciranda Cultural: Displays modulares e materiais de PDV"
       },
       {
        "@type": "ListItem",
-       "position": 47,
+       "position": 48,
        "url": "https://75lab.com.br/case-galbani-da-geladeira-a-mesa.html",
        "name": "Galbani (Lactalis): Planejamento de trade 2027, Da geladeira à mesa"
       },
       {
        "@type": "ListItem",
-       "position": 48,
+       "position": 49,
        "url": "https://75lab.com.br/case-panco-presenca-no-pdv.html",
        "name": "Panco: Presença no PDV por categoria"
       },
       {
        "@type": "ListItem",
-       "position": 49,
+       "position": 50,
        "url": "https://75lab.com.br/case-parmalat-fit-linha-de-displays.html",
        "name": "Parmalat Fit (Lactalis): Linha de displays e pontos de experiência para o PDV"
       },
       {
        "@type": "ListItem",
-       "position": 50,
+       "position": 51,
        "url": "https://75lab.com.br/case-vitafor-estrategia-e-enxoval-de-pdv.html",
        "name": "Vitafor: Estratégia de PDV e enxoval"
       },
       {
        "@type": "ListItem",
-       "position": 51,
+       "position": 52,
        "url": "https://75lab.com.br/case-cabral-sousa-display-modular-mondelez.html",
        "name": "Cabral & Sousa: Display modular Mondelez"
       },
       {
        "@type": "ListItem",
-       "position": 52,
+       "position": 53,
        "url": "https://75lab.com.br/case-ninho-gondola-ideal.html",
        "name": "Ninho: Jogo Monte sua gôndola ideal"
       },
       {
        "@type": "ListItem",
-       "position": 53,
+       "position": 54,
        "url": "https://75lab.com.br/case-nutrire-pecas-pdv.html",
        "name": "Nutrire: Monello Power no ponto de venda"
       },
       {
        "@type": "ListItem",
-       "position": 54,
+       "position": 55,
        "url": "https://75lab.com.br/case-president-expositor-parmesao-festval.html",
        "name": "Président (Lactalis): Expositor de chão do parmesão"
       },
       {
        "@type": "ListItem",
-       "position": 55,
+       "position": 56,
        "url": "https://75lab.com.br/case-tirol-biociclos-visibilidade-pdv.html",
        "name": "Tirol: BioCiclos + Proteína: visibilidade no PDV"
       },
       {
        "@type": "ListItem",
-       "position": 56,
+       "position": 57,
        "url": "https://75lab.com.br/case-purina-pro-plan-sistema-de-ciencia.html",
        "name": "Nestlé Purina Pro Plan: Sistema de Ciência Pro Plan"
       },
       {
        "@type": "ListItem",
-       "position": 57,
+       "position": 58,
        "url": "https://75lab.com.br/case-whirlpool-roadshow-best-friday.html",
        "name": "Whirlpool: Roadshow Best Friday"
       },
       {
        "@type": "ListItem",
-       "position": 58,
+       "position": 59,
        "url": "https://75lab.com.br/case-copafer-black-friday-kit-pdv.html",
        "name": "Copafer: Kit de PDV da Black Friday"
       },
       {
        "@type": "ListItem",
-       "position": 59,
+       "position": 60,
        "url": "https://75lab.com.br/case-ftw-vitrine-virtual.html",
        "name": "FTW: Vitrine virtual de e-commerce"
       },
       {
        "@type": "ListItem",
-       "position": 60,
+       "position": 61,
        "url": "https://75lab.com.br/case-premier-pet-pdv-de-guerrilha.html",
        "name": "Premier Pet: PDV de Guerrilha"
       },
       {
        "@type": "ListItem",
-       "position": 61,
+       "position": 62,
        "url": "https://75lab.com.br/case-riachuelo-pool-codes.html",
        "name": "Riachuelo: POOL Codes: marca e visual merchandising"
       },
       {
        "@type": "ListItem",
-       "position": 62,
+       "position": 63,
        "url": "https://75lab.com.br/case-bacio-di-latte-freezer-premium.html",
        "name": "Bacio di Latte: Expansão no PDV premium: testeira de freezer e vitrine compacta"
       },
       {
        "@type": "ListItem",
-       "position": 63,
+       "position": 64,
        "url": "https://75lab.com.br/case-baston-pro-inset-parreira-pega-e-leva.html",
        "name": "Baston: Pro Inset, parreira pega e leva"
       },
       {
        "@type": "ListItem",
-       "position": 64,
+       "position": 65,
        "url": "https://75lab.com.br/case-omron-home-health-hub.html",
        "name": "Omron Healthcare: Home Health Hub"
       },
       {
        "@type": "ListItem",
-       "position": 65,
+       "position": 66,
        "url": "https://75lab.com.br/case-steck-sala-inteligente.html",
        "name": "Steck: Sala inteligente: ambiente de casa conectada na loja"
       },
       {
        "@type": "ListItem",
-       "position": 66,
+       "position": 67,
        "url": "https://75lab.com.br/case-alltak-estande-future-print-2025.html",
        "name": "Alltak: Estande de lançamento da nova marca na Future Print 2025"
       },
       {
        "@type": "ListItem",
-       "position": 67,
+       "position": 68,
        "url": "https://75lab.com.br/case-tcl-multidoor-enxoval-pdv.html",
        "name": "TCL: Plano de comunicação e enxoval de PDV do Multidoor"
       },
       {
        "@type": "ListItem",
-       "position": 68,
+       "position": 69,
        "url": "https://75lab.com.br/case-allmana-radar-newsletter.html",
        "name": "Allmana: Newsletter #Radar Allmana"
       },
       {
        "@type": "ListItem",
-       "position": 69,
+       "position": 70,
        "url": "https://75lab.com.br/case-new-order-estande-yes-movel-show-2027.html",
        "name": "Grupo New Order: Estande Nardelli e Fogatti na YES Móvel Show 2027"
       },
       {
        "@type": "ListItem",
-       "position": 70,
+       "position": 71,
        "url": "https://75lab.com.br/case-kelco-reuniao-de-ciclo-va-e-venca.html",
        "name": "Kelco Pet Care: Reunião de Ciclo 2025: Vá e Vença!"
       },
       {
        "@type": "ListItem",
-       "position": 71,
+       "position": 72,
        "url": "https://75lab.com.br/case-loungerie-merchandising-plug-and-play.html",
        "name": "Loungerie: Estratégia de displays e merchandising plug and play"
       },
       {
        "@type": "ListItem",
-       "position": 72,
+       "position": 73,
+       "url": "https://75lab.com.br/case-agricola-famosa-sao-luiz-piloto-melao.html",
+       "name": "Agrícola Famosa: Piloto exclusivo do Melão Famosa no São Luiz"
+      },
+      {
+       "@type": "ListItem",
+       "position": 74,
        "url": "https://75lab.com.br/case-evino-copa-do-mundo-dos-vinhos.html",
        "name": "Evino: A Copa do Mundo dos Vinhos"
       },
       {
        "@type": "ListItem",
-       "position": 73,
+       "position": 75,
        "url": "https://75lab.com.br/case-pronta-site-institucional.html",
        "name": "PRONTA: Site institucional prontabrasil.com.br"
       },
       {
        "@type": "ListItem",
-       "position": 74,
+       "position": 76,
        "url": "https://75lab.com.br/case-3-maos-familia-de-displays.html",
        "name": "3 Mãos: Família de displays em comodato para livros infantis"
       },
       {
        "@type": "ListItem",
-       "position": 75,
+       "position": 77,
        "url": "https://75lab.com.br/case-lg-tamanhos-de-nos-evento-geladeiras.html",
        "name": "LG: Tamanhos de Nós, evento de lançamento de geladeiras"
       },
       {
        "@type": "ListItem",
-       "position": 76,
+       "position": 78,
        "url": "https://75lab.com.br/case-lactalis-gondola-ideal.html",
        "name": "Lactalis: Jogo Monte sua gôndola ideal"
       },
       {
        "@type": "ListItem",
-       "position": 77,
+       "position": 79,
        "url": "https://75lab.com.br/case-alltak-estande-haus-decor-2025.html",
        "name": "Alltak: Estande Haus Decor 2025"
       },
       {
        "@type": "ListItem",
-       "position": 78,
+       "position": 80,
        "url": "https://75lab.com.br/case-tcl-calendario-trade-2027.html",
        "name": "TCL: Calendário sazonal e estratégia de trade 2027"
       },
       {
        "@type": "ListItem",
-       "position": 79,
+       "position": 81,
        "url": "https://75lab.com.br/case-allmana-area-de-cases.html",
        "name": "Allmana: Nova área de Cases do site"
       },
       {
        "@type": "ListItem",
-       "position": 80,
+       "position": 82,
        "url": "https://75lab.com.br/case-grupo-pereira-estacoes-de-degustacao.html",
        "name": "Grupo Pereira: Estações de Degustação e Churrasco"
       },
       {
        "@type": "ListItem",
-       "position": 81,
+       "position": 83,
        "url": "https://75lab.com.br/case-kelco-keldog-embalagem-com-nome.html",
        "name": "Kelco: Keldog, embalagem com o nome do pet"
       },
       {
        "@type": "ListItem",
-       "position": 82,
+       "position": 84,
        "url": "https://75lab.com.br/case-loungerie-vitrine-de-ocasiao.html",
        "name": "Loungerie: Programa Vitrine de Ocasião"
       },
       {
        "@type": "ListItem",
-       "position": 83,
+       "position": 85,
        "url": "https://75lab.com.br/case-alltak-novo-site.html",
        "name": "Alltak: Novo site alltak.com.br"
       },
       {
        "@type": "ListItem",
-       "position": 84,
+       "position": 86,
        "url": "https://75lab.com.br/case-tcl-multidoor-vitrine-digital.html",
        "name": "TCL: Vitrine digital e carrossel do Multidoor (Click Lab)"
       },
       {
        "@type": "ListItem",
-       "position": 85,
+       "position": 87,
        "url": "https://75lab.com.br/case-alltak-disco-de-ouro-2026.html",
        "name": "Alltak: Disco de Ouro 2026: VIP Wrap Party 25 anos"
       },
       {
        "@type": "ListItem",
-       "position": 86,
+       "position": 88,
        "url": "https://75lab.com.br/case-alltak-lancamento-evolution-pro.html",
        "name": "Alltak: Lançamento da linha Evolution Pro"
       },
       {
        "@type": "ListItem",
-       "position": 87,
+       "position": 89,
        "url": "https://75lab.com.br/case-alltak-encontro-pro-experts-rsvp.html",
        "name": "Alltak: RSVP do Encontro Pro-Experts 2026"
       },
       {
        "@type": "ListItem",
-       "position": 88,
+       "position": 90,
        "url": "https://75lab.com.br/case-alltak-manual-de-merchandising.html",
        "name": "Alltak: Manual de merchandising"
       },
       {
        "@type": "ListItem",
-       "position": 89,
+       "position": 91,
        "url": "https://75lab.com.br/case-alltak-showroom-zarvos.html",
        "name": "Alltak: Showroom Alltak Decor na Galeria Zarvos"
       },
       {
        "@type": "ListItem",
-       "position": 90,
+       "position": 92,
        "url": "https://75lab.com.br/case-alltak-terca-do-instalador.html",
        "name": "Alltak: Terça do Instalador: postura na obra"
       },
       {
        "@type": "ListItem",
-       "position": 91,
+       "position": 93,
        "url": "https://75lab.com.br/case-alltak-catalogos-de-amostras.html",
        "name": "Alltak: Catálogos de amostras Decor, Wraps e Signs"
       },
       {
        "@type": "ListItem",
-       "position": 92,
+       "position": 94,
        "url": "https://75lab.com.br/case-alltak-caixa-sem-grampo.html",
        "name": "Alltak: Caixa do rolo sem grampo"
       },
       {
        "@type": "ListItem",
-       "position": 93,
+       "position": 95,
        "url": "https://75lab.com.br/case-alltak-enxoval-por-cluster-de-revenda.html",
        "name": "Alltak: Clusterização de revendas e enxoval de PDV"
       }
@@ -10965,7 +11125,7 @@
       "name": "Quantos cases a 75 LAB tem publicados?",
       "acceptedAnswer": {
        "@type": "Answer",
-       "text": "São 95 cases com página própria, com desafio, solução, execução e resultados esperados, e um acervo de 89 trabalhos de material de PDV, ativações, estandes, eventos, promoções, campanhas e digital."
+       "text": "São 97 cases com página própria, com desafio, solução, execução e resultados esperados, e um acervo de 89 trabalhos de material de PDV, ativações, estandes, eventos, promoções, campanhas e digital."
       }
      },
      {
