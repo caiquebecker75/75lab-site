@@ -1,0 +1,127 @@
+{
+  "slug": "case-aiqfome-programa-de-selos",
+  "cliente": "Aiqfome",
+  "projeto": "Programa de selos digitais",
+  "categoria": "Promoção e campanha",
+  "segmento": "Serviços",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#6A1B9A",
+  "titulo": "Aiqfome: cada pedido vale um selo, e a cartela mora no WhatsApp",
+  "titulo_seo": "Aiqfome: programa de selos digitais · 75 LAB",
+  "descricao": "A 75 LAB desenhou para o Aiqfome um programa de selos digitais que roda pelo WhatsApp: o cliente manda a nota, junta selos e troca por brindes da marca.",
+  "resumo": "O Aiqfome é uma plataforma de delivery forte em cidades do interior. A 75 LAB propôs um programa de fidelidade em que cada pedido vira selo em uma cartela digital. Tudo acontece pelo WhatsApp, sem baixar outro aplicativo, e o cliente troca a cartela por brindes com a cara do mascote.",
+  "ficha": [
+    [
+      "Cliente",
+      "Aiqfome"
+    ],
+    [
+      "Mecânica",
+      "Cartela de selos digital, com resgate por faixa"
+    ],
+    [
+      "Canal",
+      "WhatsApp e carteira digital na web"
+    ],
+    [
+      "Brindes",
+      "Bolsa com caixa de som, headset, garrafa térmica e item de entrada"
+    ],
+    [
+      "Escopo",
+      "Mecânica, jornada, key visual, brindes, regulamento e plano de implantação"
+    ],
+    [
+      "Fases",
+      "Planejamento, setup, importação e início"
+    ]
+  ],
+  "numeros": [
+    [
+      "4",
+      "passos do pedido ao brinde"
+    ],
+    [
+      "15 a 80",
+      "selos, conforme o brinde"
+    ],
+    [
+      "4",
+      "brindes na escada de resgate"
+    ],
+    [
+      "4",
+      "etapas de implantação"
+    ]
+  ],
+  "desafio": [
+    "Entregar rápido e ter cardápio no celular virou o básico do delivery. Quem pede compara taxa e promoção, e troca de aplicativo sem pensar. O que falta é um motivo para voltar.",
+    "O programa também não podia mexer no que já funciona. Qualquer campanha ligada direto no sistema de pedidos vira risco em dia de pico, e ninguém baixa um segundo aplicativo só para juntar selo."
+  ],
+  "solucao": [
+    "Desenhamos o programa como uma camada à parte. O pedido continua no aplicativo do Aiqfome, e os selos vivem fora dele, em uma operação isolada. Se a campanha tiver um pico de acesso, o pedido de ninguém trava.",
+    "A cartela já começa com um progresso dado. É um princípio conhecido de comportamento: quem recebe um empurrão no início tende a ir até o fim. Quando a cartela fecha, o ciclo recomeça na compra seguinte.",
+    "Os brindes sobem em escada, com 15, 25, 40 e 80 selos. O primeiro chega cedo, para a pessoa confiar no programa. O último é uma bolsa com caixa de som embutida, peça que dá vontade de mostrar."
+  ],
+  "execucao": [
+    "A jornada tem quatro passos. O cliente recebe uma notificação e acha um QR Code na sacola. Pelo WhatsApp, dá o consentimento e manda a foto do cupom. A nota é validada, o mascote preenche a cartela na tela e, na meta, o sistema pede o endereço e o brinde segue para casa.",
+    "Criamos o key visual da campanha, a tela da cartela e quatro brindes nas cores da marca, com o mascote como desenho principal. O tom das mensagens segue o jeito de falar do Aiqfome.",
+    "O plano separa o que é da agência e o que é do cliente em cada etapa: planejamento em 30 dias, setup em 60, importação dos brindes em 60 a 90 e início em 30. Entram aí regulamento, proteção de dados, testes contra fraude, armazenagem e prestação de contas."
+  ],
+  "resultados_esperados": [
+    "Aumento do ticket médio de quem está perto de fechar a cartela.",
+    "Volume diário de notas enviadas, que mostra se a jornada está fácil.",
+    "Taxa de resgate, para medir quem chega até o brinde.",
+    "Leitura por região, para saber quais cidades respondem melhor."
+  ],
+  "faq": [
+    {
+      "q": "Por que fazer o programa de selos pelo WhatsApp?",
+      "a": "Porque o cliente já tem o aplicativo aberto. Ele aponta a câmera para o QR Code da sacola, manda a foto do cupom e recebe o selo na mesma conversa, sem cadastro em outra loja de aplicativos."
+    },
+    {
+      "q": "Como um programa de selos evita fraude?",
+      "a": "Cada nota é validada antes de virar selo, e o caso que o sistema não lê vai para conferência de uma pessoa. O plano previa ainda testes com notas falsas e rasgadas antes do lançamento."
+    },
+    {
+      "q": "Como escolher os brindes de uma campanha de fidelidade?",
+      "a": "Em escada. O primeiro precisa chegar rápido para a pessoa acreditar, e o último precisa ser desejado o bastante para sustentar meses de compra. Aqui são quatro faixas, de 15 a 80 selos."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-aiqfome-programa-de-selos/01.webp",
+      "leg": "O key visual da campanha: a cartela na tela e a promessa em uma linha.",
+      "alt": "Peça roxa com celular mostrando selos do aiqfome e a frase Ganhe selos no aiqfome"
+    },
+    {
+      "arq": "img/cases/case-aiqfome-programa-de-selos/02.webp",
+      "leg": "A cartela digital: o selo entra com animação e a barra mostra quanto falta.",
+      "alt": "Celular com cartela de selos roxos e um dedo tocando no selo novo"
+    },
+    {
+      "arq": "img/cases/case-aiqfome-programa-de-selos/03.webp",
+      "leg": "O brinde maior, com 80 selos: bolsa com caixa de som embutida.",
+      "alt": "Duas bolsas cilíndricas, branca e roxa, com o mascote e um alto-falante no bolso"
+    },
+    {
+      "arq": "img/cases/case-aiqfome-programa-de-selos/04.webp",
+      "leg": "Headset para quem junta 40 selos.",
+      "alt": "Dois fones de ouvido com o mascote do aiqfome, um branco e um roxo"
+    },
+    {
+      "arq": "img/cases/case-aiqfome-programa-de-selos/05.webp",
+      "leg": "Garrafa térmica com medidor de temperatura, com 25 selos.",
+      "alt": "Garrafas térmicas brancas e roxa com o mascote e alça lateral"
+    },
+    {
+      "arq": "img/cases/case-aiqfome-programa-de-selos/06.webp",
+      "leg": "A escada completa de resgate, de 15 a 80 selos.",
+      "alt": "Quatro grupos de brindes alinhados com a quantidade de selos de cada um"
+    }
+  ],
+  "links": [],
+  "resultados_medidos": []
+}

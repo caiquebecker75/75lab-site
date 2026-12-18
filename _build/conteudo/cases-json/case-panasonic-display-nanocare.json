@@ -135,5 +135,14 @@
     }
   ],
   "resultados_medidos": [],
-  "links": []
+  "links": [],
+  "videos": [
+    {
+      "src": "video/cases/panasonic-nanocare-giro.mp4",
+      "leg": "Giro do display na versão iluminada, com o secador suspenso e a tela na parede.",
+      "laco": true,
+      "w": 1000,
+      "h": 800
+    }
+  ]
 }

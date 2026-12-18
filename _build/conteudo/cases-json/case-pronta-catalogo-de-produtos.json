@@ -1,0 +1,137 @@
+{
+  "slug": "case-pronta-catalogo-de-produtos",
+  "cliente": "PRONTA",
+  "projeto": "Catálogo digital de produtos para o varejo",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Beleza e moda",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#7B3B77",
+  "titulo": "PRONTA: um catálogo feito para o comprador abrir no celular",
+  "titulo_seo": "PRONTA: catálogo digital de produtos · 75 LAB",
+  "descricao": "A 75 LAB refez o catálogo de produtos da PRONTA em formato de tela de celular: um produto por página, foto grande e a ficha que o comprador do varejo usa.",
+  "resumo": "A PRONTA é uma marca de acessórios de cabelo. A 75 LAB refez o catálogo que a marca usa para vender ao varejo. São 37 páginas na proporção da tela do celular. Cada página de produto tem nome, medida, imagem grande e uma tabela com cor, quantidade por pack, caixa master e códigos.",
+  "ficha": [
+    [
+      "Cliente",
+      "PRONTA"
+    ],
+    [
+      "Entrega",
+      "Catálogo digital de produtos"
+    ],
+    [
+      "Formato",
+      "Vertical, 1080 x 1920 pixels"
+    ],
+    [
+      "Extensão",
+      "37 páginas"
+    ],
+    [
+      "Público",
+      "Comprador do varejo"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "37",
+      "páginas no catálogo final"
+    ],
+    [
+      "1",
+      "produto em destaque por página"
+    ],
+    [
+      "7",
+      "dados por item na tabela"
+    ],
+    [
+      "9:16",
+      "proporção da tela do celular"
+    ]
+  ],
+  "desafio": [
+    "Vender acessório de cabelo para o varejo é vender muitos itens pequenos. O mesmo prendedor muda de cor, de tamanho e de código. Quem compra precisa ver o produto e achar o dado certo sem pedir ajuda.",
+    "A PRONTA já tinha um catálogo, anterior à identidade nova. O material precisava acompanhar a marca e servir ao representante, que muitas vezes mostra tudo pelo telefone."
+  ],
+  "solucao": [
+    "A gente trocou a página de papel pela tela. O catálogo é vertical, na proporção do celular. Ninguém precisa dar zoom para ver a foto nem virar o aparelho.",
+    "Cada página apresenta um produto. No alto vem o nome, com a medida logo abaixo. No meio, a peça aparece em três ângulos ou em conjunto. Embaixo fica a tabela.",
+    "A tabela tem uma linha por cor, com a foto da embalagem. Ela traz material, cor, peças por pack, quantidade na caixa master, NCM, código de barras e código da caixa. É o que o comprador precisa para cadastrar o item."
+  ],
+  "execucao": [
+    "O visual segue o brandbook da marca: fundo lilás claro, título em roxo e a estrela dourada no canto. A estrutura se repete em todas as páginas de produto, de prendedor grande a elástico de silicone.",
+    "O catálogo passou por rodadas de ajuste com a cliente. Entraram trocas de cor do produto em destaque, correção de imagem de embalagem e atualização dos contatos.",
+    "Cada página também foi guardada em arquivo aberto. Assim dá para trocar um item ou criar uma página nova sem refazer o catálogo."
+  ],
+  "resultados_esperados": [
+    "Apresentação da linha pelo celular, sem impressão.",
+    "Produto e ficha de cadastro na mesma tela.",
+    "Comparação rápida entre cores do mesmo item.",
+    "Atualização por página quando a linha mudar."
+  ],
+  "faq": [
+    {
+      "q": "O que um catálogo para o varejo precisa ter?",
+      "a": "Foto clara, medida, cores, quantidade por embalagem, caixa master e códigos. No catálogo da PRONTA, tudo isso fica na mesma página do produto."
+    },
+    {
+      "q": "Por que fazer o catálogo na vertical?",
+      "a": "Porque é assim que ele costuma ser aberto: no celular, durante uma visita ou por mensagem. Na vertical, a página ocupa a tela inteira."
+    },
+    {
+      "q": "Dá para atualizar sem refazer tudo?",
+      "a": "Dá, quando cada produto tem a própria página e a estrutura se repete. Troca a foto e a tabela, e o resto continua igual."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-pronta-catalogo-de-produtos/01.webp",
+      "leg": "Quatro páginas do catálogo, todas com a mesma estrutura.",
+      "alt": "Quatro páginas verticais do catálogo PRONTA lado a lado, com prendedor coração, elásticos coloridos, prendedor azul e elástico com pérola"
+    },
+    {
+      "arq": "img/cases/case-pronta-catalogo-de-produtos/02.webp",
+      "leg": "Nome, medida e o produto em três ângulos.",
+      "alt": "Página do prendedor coração em cor tartaruga, com título roxo e estrela dourada"
+    },
+    {
+      "arq": "img/cases/case-pronta-catalogo-de-produtos/03.webp",
+      "leg": "O prendedor de quatro dentes, visto de frente, de lado e por cima.",
+      "alt": "Página do prendedor 4 dentes azul em três posições sobre fundo lilás claro"
+    },
+    {
+      "arq": "img/cases/case-pronta-catalogo-de-produtos/04.webp",
+      "leg": "Nos kits, a peça aparece em conjunto.",
+      "alt": "Página do kit de elásticos pretos com pérolas brancas"
+    },
+    {
+      "arq": "img/cases/case-pronta-catalogo-de-produtos/05.webp",
+      "leg": "Kit com dez elásticos, com as cores à mostra.",
+      "alt": "Página do kit elástico com 10 unidades em azul, coral e lilás"
+    },
+    {
+      "arq": "img/cases/case-pronta-catalogo-de-produtos/06.webp",
+      "leg": "O prendedor grande, com a textura de corda em destaque.",
+      "alt": "Página do prendedor borboleta corda preto em três posições"
+    },
+    {
+      "arq": "img/cases/case-pronta-catalogo-de-produtos/07.webp",
+      "leg": "A tabela traz o que o comprador usa para cadastrar o item.",
+      "alt": "Detalhe da tabela com colunas de cor, quantidade por pack, caixa master, NCM e códigos"
+    },
+    {
+      "arq": "img/cases/case-pronta-catalogo-de-produtos/08.webp",
+      "leg": "Do prendedor básico ao mini: a estrutura se repete.",
+      "alt": "Quatro páginas do catálogo com prendedor arco, prendedor básico, elástico de silicone e prendedor mini"
+    }
+  ],
+  "resultados_medidos": [],
+  "links": []
+}

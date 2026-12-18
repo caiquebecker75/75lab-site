@@ -133,5 +133,25 @@
     }
   ],
   "resultados_medidos": [],
-  "links": []
+  "links": [],
+  "modelo3d": {
+    "glb": "https://projetos.75lab.com.br/ar/ngv-display-savedent/opcao-2.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/ngv-display-savedent/opcao-2.usdz",
+    "poster": "img/cases/case-ngv-display-savedent/3d-opcao-2.webp",
+    "leg": "As duas opções do display. Gire o modelo ou abra no celular para ver em tamanho real.",
+    "variantes": [
+      {
+        "nome": "Opção 2, com arte trocável",
+        "glb": "https://projetos.75lab.com.br/ar/ngv-display-savedent/opcao-2.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/ngv-display-savedent/opcao-2.usdz",
+        "poster": "img/cases/case-ngv-display-savedent/3d-opcao-2.webp"
+      },
+      {
+        "nome": "Opção 1, como o display atual",
+        "glb": "https://projetos.75lab.com.br/ar/ngv-display-savedent/opcao-1.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/ngv-display-savedent/opcao-1.usdz",
+        "poster": "img/cases/case-ngv-display-savedent/3d-opcao-1.webp"
+      }
+    ]
+  }
 }
