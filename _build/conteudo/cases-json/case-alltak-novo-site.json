@@ -1,91 +1,144 @@
 {
- "slug": "case-alltak-novo-site",
- "cliente": "Alltak",
- "projeto": "Novo site alltak.com.br",
- "categoria": "Digital e tecnologia",
- "segmento": "Casa e construção",
- "ano": "2026",
- "status": "entregue",
- "publicar": true,
- "motivo_publicar": "Site público, no ar em alltak.com.br desde 09/11/2026, e Alltak está na lista de clientes liberados para citação. O texto não cita valores, pessoas nem ferramentas internas.",
- "cor": "#0080FF",
- "titulo": "Alltak: o site novo que virou catálogo vivo de 320 cores",
- "titulo_seo": "Case Alltak: novo site com 320 cores · 75 LAB",
- "descricao": "A 75 LAB reconstruiu o alltak.com.br: mais de 320 cores com foto e boletim técnico, três idiomas, migração completa do site antigo e manual para o cliente.",
- "resumo": "A Alltak fabrica filmes adesivos para envelopamento, decoração e comunicação visual, nas frentes Wraps, Decor e Signs. A 75 LAB reconstruiu o alltak.com.br do zero, migrou todo o conteúdo do site antigo e pôs o novo no ar em novembro de 2026. O site deixou de ser vitrine e virou ferramenta: o instalador e o lojista acham a cor, baixam o boletim técnico e encontram onde comprar.",
- "ficha": [
-  ["Cliente", "Alltak (Wraps, Decor e Signs)"],
-  ["Entrega", "Site institucional e catálogo de cores, em português, inglês e espanhol"],
-  ["No ar", "alltak.com.br, desde 09/11/2026"],
-  ["Migração", "Mais de 220 endereços do site antigo, com redirecionamento"],
-  ["Apoio", "Estratégia de lançamento, manual de autonomia e treinamento da equipe"],
-  ["Ano", "2026"]
- ],
- "numeros": [
-  ["320+", "cores com foto do produto aplicado, acabamento e código"],
-  ["220+", "endereços do site antigo migrados com rota e conteúdo"],
-  ["3", "idiomas: português, inglês e espanhol"],
-  ["31", "instaladores Pro Expert com página própria"]
- ],
- "desafio": [
-  "O site antigo da Alltak era um acervo grande e difícil de manter: mais de 220 páginas, posts e eventos acumulados ao longo dos anos. Trocar de site sem perder esse conteúdo, nem os links que já circulavam, era a primeira condição.",
-  "O portfólio também pedia outra lógica. São centenas de cores em três frentes, e quem compra é técnico: instalador, lojista e arquiteto querem ver a cor aplicada, o código e o boletim, não um texto institucional. O material estava espalhado em catálogos em PDF.",
-  "E havia o dia seguinte. Boletim técnico troca, loja entra e sai da lista, linha nova é lançada. A equipe da Alltak precisava atualizar isso sem depender de programador."
- ],
- "solucao": [
-  "Um site em código próprio, com a identidade oficial da marca: azul, azul-marinho, creme e preto, o trapézio como forma de assinatura e a caveira da Alltak. A home abre com os lançamentos em carrossel e leva direto às três frentes: Wraps, Decor e Signs.",
-  "O centro do site é a página Cores. Mais de 320 cores com foto do produto aplicado, acabamento e código, com filtro por linha e por família e busca por nome ou código. Cada linha tem página própria com descrição oficial, galeria de cores, especificações e boletim técnico para baixar.",
-  "Em volta disso, o que o canal usa no dia a dia. Onde Comprar por estado e cidade, com lojas no Brasil e em outros países. Instaladores Pro Expert, cursos, notícias e uma central de downloads com catálogos, logos, perfis de cor e materiais do instalador. Para a linha Decor, um simulador de ambientes.",
-  "Cada download de catálogo passa por um cadastro curto. O lead cai na hora numa planilha do time comercial, com nome, empresa, cidade e material baixado."
- ],
- "execucao": [
-  "A migração foi feita por rotina reproduzível e auditada, não na mão. Um relatório confere endereço por endereço se a rota nova existe e se o conteúdo veio junto. Cada URL antiga ganhou redirecionamento permanente para a nova, para o site não perder o que já tinha conquistado no Google.",
-  "As cores saíram dos catálogos oficiais de 2026, com nome, código, acabamento e imagem. O conteúdo das linhas foi traduzido para inglês e espanhol, e o site troca descrição e especificações conforme o idioma.",
-  "Antes de ir para o domínio oficial, o site rodou em ambiente de teste para o cliente revisar. A virada foi em 09/11/2026. Na semana seguinte o cliente mandou uma planilha de correções com 16 itens, e todos estavam conferidos no ar em 19/11.",
-  "Depois do lançamento veio a autonomia. A 75 LAB escreveu o manual do site e preparou o treinamento da equipe. Lojas ficam numa planilha e boletins, catálogos e imagens de cor numa pasta compartilhada, e uma rotina de publicação leva as mudanças ao ar com verificação automática."
- ],
- "resultados_esperados": [
-  "Instalador, lojista e arquiteto achando a cor certa, com código e boletim, em poucos cliques.",
-  "Nenhum link antigo quebrado depois da troca de site, preservando o tráfego de busca.",
-  "Leads de download chegando identificados ao time comercial, com o material que cada um baixou.",
-  "Equipe da Alltak atualizando lojas, boletins e catálogos sem abrir chamado para cada troca.",
-  "Lançamentos de linha entrando no ar na mesma semana em que são aprovados, como aconteceu com as novidades Decor de novembro."
- ],
- "resultados_medidos": [
-  "Mais de 220 endereços do site antigo com rota nova e conteúdo verificados, e nenhum arquivo faltando. Fonte: relatório de auditoria da migração do projeto.",
-  "16 de 16 itens da planilha de correções pós-lançamento do cliente conferidos no ar em 19/11/2026. Fonte: registro do projeto."
- ],
- "imagens": [
-  {"arq": "img/cases/case-alltak-novo-site/01.webp", "leg": "O carrossel da home com o lançamento Evolution Pro, na cor Acid Lemon.", "alt": "Tela da home do site Alltak com banner de lançamento da linha Evolution Pro e um carro envelopado em verde limão"},
-  {"arq": "img/cases/case-alltak-novo-site/02.webp", "leg": "A abertura do site: For All Surfaces, com o botão em trapézio da marca.", "alt": "Tela de abertura do site Alltak com o título For All Surfaces em branco e azul sobre fundo preto com caveiras"},
-  {"arq": "img/cases/case-alltak-novo-site/03.webp", "leg": "A página Cores: filtro por linha e família, busca por nome ou código.", "alt": "Tela da página Cores do site Alltak com abas Wraps, Decor e Signs e grade de bobinas coloridas"},
-  {"arq": "img/cases/case-alltak-novo-site/04.webp", "leg": "A linha Evolution Pro dentro do catálogo: 21 cores, ficha e boletim técnico.", "alt": "Tela do site Alltak filtrada na linha Evolution Pro, com descrição, botão de boletim técnico e cinco bobinas de cor"},
-  {"arq": "img/cases/case-alltak-novo-site/05.webp", "leg": "Produtos organizados por aplicação, começando pelo automotivo.", "alt": "Tela da página Produtos do site Alltak com a categoria Automotivo, suas linhas e a foto de uma picape preta"},
-  {"arq": "img/cases/case-alltak-novo-site/06.webp", "leg": "Onde Comprar: a rede de lojas por estado e cidade.", "alt": "Tela da página Onde Comprar do site Alltak com filtro por estado e cartões de lojas"},
-  {"arq": "img/cases/case-alltak-novo-site/07.webp", "leg": "A central de catálogos: o download libera depois de um cadastro rápido.", "alt": "Tela da página Catálogos do site Alltak com as capas dos catálogos Wraps, Decor e Signs 2026"}
- ],
- "links": [
-  {"t": "Visitar alltak.com.br", "u": "https://alltak.com.br/"}
- ],
- "faq": [
-  {"q": "Como trocar de site sem perder o conteúdo e o Google do site antigo?", "a": "Migrando tudo com auditoria e redirecionando cada endereço antigo. No projeto da Alltak, mais de 220 URLs foram conferidas uma a uma, com rota nova e conteúdo preservado, e cada link antigo aponta de forma permanente para a página nova."},
-  {"q": "A equipe do cliente consegue atualizar o site sozinha?", "a": "Consegue, no que muda toda semana. Lojas ficam numa planilha, e boletins técnicos, catálogos e imagens de cor numa pasta compartilhada. O que mexe em estrutura, como página nova, linha nova e tradução, passa pela 75 LAB. O manual do site e o treinamento explicam essa divisão."},
-  {"q": "Para que serve um catálogo de cores online para quem vende adesivo?", "a": "Serve para o instalador e o lojista decidirem sem pedir amostra a cada dúvida. Cada cor aparece com foto do produto aplicado, acabamento e código, dentro da linha certa, com o boletim técnico a um clique. O download de catálogo ainda identifica o lead para o comercial."}
- ],
- "fontes_internas": [
-  "memory/site-alltak.md (reconstrução, migração de 01/10/2026, EN/ES de 09/10, virada de 09/11/2026, correções de 19/11, lançamentos Decor de 27/11)",
-  "memory/manual-site-alltak.md e Projetos/manual-site-alltak/index.html (manual versão 2, novembro de 2026)",
-  "memory/alltak-leads-recebedor.md (cadastro de download gravando em planilha)",
-  "Projetos/alltak-site/README.md, migracao/MIGRACAO.md, src/App.tsx e src/data",
-  "Projetos/alltak-estrategia-lancamento-site e alltak-novo-site-lancamento (decks de estratégia de lançamento, setembro de 2026)",
-  "Capturas de tela de alltak.com.br feitas em 18/12/2026 e Projetos/alltak-fee-2027/assets/site.jpg"
- ],
- "duvidas": [
-  "Contagem da migração varia entre as fontes: a memória fala em 222 URLs, o MIGRACAO.md em 223 mapeadas e 221 de 221 verificadas. Usei 'mais de 220'.",
-  "Os dois decks de estratégia de lançamento (setembro de 2026) trazem plano de campanha e cenários de investimento. Não achei evidência de que a campanha rodou, então a estratégia aparece só na ficha, sem detalhe, e os decks ficaram fora dos links.",
-  "As rotas /visualizador e /simulador respondem 'página não encontrada' em produção em 18/12/2026. Por isso o visualizador de envelopamento em 3D ficou fora do texto; citei só o simulador de ambientes da página Decoração.",
-  "O manual versão 2 descreve atualização por planilha e pasta do Drive com publicação a cada hora; a memória descreve a versão anterior, por edição direta. Segui a versão 2 e não citei a frequência.",
-  "Não há dado de tráfego, leads ou vendas depois do lançamento. Resultados medidos ficaram só nos dois números de entrega.",
-  "O manual é de uso interno da Alltak: não coloquei o link."
- ]
+  "slug": "case-alltak-novo-site",
+  "cliente": "Alltak",
+  "projeto": "Novo site alltak.com.br",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Casa e construção",
+  "ano": "2026",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#0080FF",
+  "titulo": "Alltak: o site novo que virou catálogo vivo de 320 cores",
+  "titulo_seo": "Case Alltak: novo site com 320 cores · 75 LAB",
+  "descricao": "A 75 LAB reconstruiu o alltak.com.br: mais de 320 cores com foto e boletim técnico, três idiomas, migração completa do site antigo e manual para o cliente.",
+  "resumo": "A Alltak fabrica filmes adesivos para envelopamento, decoração e comunicação visual, nas frentes Wraps, Decor e Signs. A 75 LAB reconstruiu o alltak.com.br do zero, migrou todo o conteúdo do site antigo e pôs o novo no ar em novembro de 2026. O site deixou de ser vitrine e virou ferramenta: o instalador e o lojista acham a cor, baixam o boletim técnico e encontram onde comprar.",
+  "ficha": [
+    [
+      "Cliente",
+      "Alltak (Wraps, Decor e Signs)"
+    ],
+    [
+      "Entrega",
+      "Site institucional e catálogo de cores, em português, inglês e espanhol"
+    ],
+    [
+      "No ar",
+      "alltak.com.br, desde 09/11/2026"
+    ],
+    [
+      "Migração",
+      "Mais de 220 endereços do site antigo, com redirecionamento"
+    ],
+    [
+      "Apoio",
+      "Estratégia de lançamento, manual de autonomia e treinamento da equipe"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "320+",
+      "cores com foto do produto aplicado, acabamento e código"
+    ],
+    [
+      "220+",
+      "endereços do site antigo migrados com rota e conteúdo"
+    ],
+    [
+      "3",
+      "idiomas: português, inglês e espanhol"
+    ],
+    [
+      "31",
+      "instaladores Pro Expert com página própria"
+    ]
+  ],
+  "desafio": [
+    "O site antigo da Alltak era um acervo grande e difícil de manter: mais de 220 páginas, posts e eventos acumulados ao longo dos anos. Trocar de site sem perder esse conteúdo, nem os links que já circulavam, era a primeira condição.",
+    "O portfólio também pedia outra lógica. São centenas de cores em três frentes, e quem compra é técnico: instalador, lojista e arquiteto querem ver a cor aplicada, o código e o boletim, não um texto institucional. O material estava espalhado em catálogos em PDF.",
+    "E havia o dia seguinte. Boletim técnico troca, loja entra e sai da lista, linha nova é lançada. A equipe da Alltak precisava atualizar isso sem depender de programador."
+  ],
+  "solucao": [
+    "Um site em código próprio, com a identidade oficial da marca: azul, azul-marinho, creme e preto, o trapézio como forma de assinatura e a caveira da Alltak. A home abre com os lançamentos em carrossel e leva direto às três frentes: Wraps, Decor e Signs.",
+    "O centro do site é a página Cores. Mais de 320 cores com foto do produto aplicado, acabamento e código, com filtro por linha e por família e busca por nome ou código. Cada linha tem página própria com descrição oficial, galeria de cores, especificações e boletim técnico para baixar.",
+    "Em volta disso, o que o canal usa no dia a dia. Onde Comprar por estado e cidade, com lojas no Brasil e em outros países. Instaladores Pro Expert, cursos, notícias e uma central de downloads com catálogos, logos, perfis de cor e materiais do instalador. Para a linha Decor, um simulador de ambientes.",
+    "Cada download de catálogo passa por um cadastro curto. O lead cai na hora numa planilha do time comercial, com nome, empresa, cidade e material baixado."
+  ],
+  "execucao": [
+    "A migração foi feita por rotina reproduzível e auditada, não na mão. Um relatório confere endereço por endereço se a rota nova existe e se o conteúdo veio junto. Cada URL antiga ganhou redirecionamento permanente para a nova, para o site não perder o que já tinha conquistado no Google.",
+    "As cores saíram dos catálogos oficiais de 2026, com nome, código, acabamento e imagem. O conteúdo das linhas foi traduzido para inglês e espanhol, e o site troca descrição e especificações conforme o idioma.",
+    "Antes de ir para o domínio oficial, o site rodou em ambiente de teste para o cliente revisar. A virada foi em 09/11/2026. Na semana seguinte o cliente mandou uma planilha de correções com 16 itens, e todos estavam conferidos no ar em 19/11.",
+    "Depois do lançamento veio a autonomia. A 75 LAB escreveu o manual do site e preparou o treinamento da equipe. Lojas ficam numa planilha e boletins, catálogos e imagens de cor numa pasta compartilhada, e uma rotina de publicação leva as mudanças ao ar com verificação automática."
+  ],
+  "resultados_esperados": [
+    "Instalador, lojista e arquiteto achando a cor certa, com código e boletim, em poucos cliques.",
+    "Nenhum link antigo quebrado depois da troca de site, preservando o tráfego de busca.",
+    "Leads de download chegando identificados ao time comercial, com o material que cada um baixou.",
+    "Equipe da Alltak atualizando lojas, boletins e catálogos sem abrir chamado para cada troca.",
+    "Lançamentos de linha entrando no ar na mesma semana em que são aprovados, como aconteceu com as novidades Decor de novembro."
+  ],
+  "resultados_medidos": [
+    "Mais de 220 endereços do site antigo com rota nova e conteúdo verificados, e nenhum arquivo faltando. Fonte: relatório de auditoria da migração do projeto.",
+    "16 de 16 itens da planilha de correções pós-lançamento do cliente conferidos no ar em 19/11/2026. Fonte: registro do projeto."
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-alltak-novo-site/01.webp",
+      "leg": "O carrossel da home com o lançamento Evolution Pro, na cor Acid Lemon.",
+      "alt": "Tela da home do site Alltak com banner de lançamento da linha Evolution Pro e um carro envelopado em verde limão"
+    },
+    {
+      "arq": "img/cases/case-alltak-novo-site/02.webp",
+      "leg": "A abertura do site: For All Surfaces, com o botão em trapézio da marca.",
+      "alt": "Tela de abertura do site Alltak com o título For All Surfaces em branco e azul sobre fundo preto com caveiras"
+    },
+    {
+      "arq": "img/cases/case-alltak-novo-site/03.webp",
+      "leg": "A página Cores: filtro por linha e família, busca por nome ou código.",
+      "alt": "Tela da página Cores do site Alltak com abas Wraps, Decor e Signs e grade de bobinas coloridas"
+    },
+    {
+      "arq": "img/cases/case-alltak-novo-site/04.webp",
+      "leg": "A linha Evolution Pro dentro do catálogo: 21 cores, ficha e boletim técnico.",
+      "alt": "Tela do site Alltak filtrada na linha Evolution Pro, com descrição, botão de boletim técnico e cinco bobinas de cor"
+    },
+    {
+      "arq": "img/cases/case-alltak-novo-site/05.webp",
+      "leg": "Produtos organizados por aplicação, começando pelo automotivo.",
+      "alt": "Tela da página Produtos do site Alltak com a categoria Automotivo, suas linhas e a foto de uma picape preta"
+    },
+    {
+      "arq": "img/cases/case-alltak-novo-site/06.webp",
+      "leg": "Onde Comprar: a rede de lojas por estado e cidade.",
+      "alt": "Tela da página Onde Comprar do site Alltak com filtro por estado e cartões de lojas"
+    },
+    {
+      "arq": "img/cases/case-alltak-novo-site/07.webp",
+      "leg": "A central de catálogos: o download libera depois de um cadastro rápido.",
+      "alt": "Tela da página Catálogos do site Alltak com as capas dos catálogos Wraps, Decor e Signs 2026"
+    }
+  ],
+  "links": [
+    {
+      "t": "Visitar alltak.com.br",
+      "u": "https://alltak.com.br/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como trocar de site sem perder o conteúdo e o Google do site antigo?",
+      "a": "Migrando tudo com auditoria e redirecionando cada endereço antigo. No projeto da Alltak, mais de 220 URLs foram conferidas uma a uma, com rota nova e conteúdo preservado, e cada link antigo aponta de forma permanente para a página nova."
+    },
+    {
+      "q": "A equipe do cliente consegue atualizar o site sozinha?",
+      "a": "Consegue, no que muda toda semana. Lojas ficam numa planilha, e boletins técnicos, catálogos e imagens de cor numa pasta compartilhada. O que mexe em estrutura, como página nova, linha nova e tradução, passa pela 75 LAB. O manual do site e o treinamento explicam essa divisão."
+    },
+    {
+      "q": "Para que serve um catálogo de cores online para quem vende adesivo?",
+      "a": "Serve para o instalador e o lojista decidirem sem pedir amostra a cada dúvida. Cada cor aparece com foto do produto aplicado, acabamento e código, dentro da linha certa, com o boletim técnico a um clique. O download de catálogo ainda identifica o lead para o comercial."
+    }
+  ]
 }

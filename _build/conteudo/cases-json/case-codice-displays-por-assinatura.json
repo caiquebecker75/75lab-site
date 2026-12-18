@@ -1,0 +1,190 @@
+{
+  "slug": "case-codice-displays-por-assinatura",
+  "cliente": "Códice",
+  "projeto": "Displays por assinatura para o varejo",
+  "categoria": "Material de PDV",
+  "segmento": "Varejo",
+  "ano": "2026",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#061B49",
+  "titulo": "Códice: o display que a loja assina e aluga para as marcas",
+  "titulo_seo": "Códice: displays por assinatura no varejo · 75 LAB",
+  "descricao": "A 75 LAB cuida do trade e da tecnologia da Códice: displays modulares que a rede assina e aluga para as marcas, com prova de que a campanha ficou no ar.",
+  "resumo": "A Códice é um programa de displays por assinatura para redes de varejo. A rede assina os displays, vende o espaço para as marcas mês a mês e a plataforma mostra que a campanha ficou no ar. Os displays são fabricados pela NEOBAND, e a 75 LAB cuida do trade e da tecnologia: a plataforma, a apresentação para o varejo e os sete formatos em 3D e realidade aumentada.",
+  "ficha": [
+    [
+      "Marca",
+      "Códice"
+    ],
+    [
+      "Fabricação dos displays",
+      "NEOBAND"
+    ],
+    [
+      "Papel da 75 LAB",
+      "Trade e tecnologia: plataforma, apresentação, 3D e realidade aumentada"
+    ],
+    [
+      "Para quem",
+      "Redes de varejo que vendem espaço de loja para as marcas"
+    ],
+    [
+      "Formatos",
+      "7, montados com o mesmo módulo, de 90 a 170 cm de altura"
+    ],
+    [
+      "Planos",
+      "Essencial, Sense e Media"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "7",
+      "formatos montados com o mesmo módulo"
+    ],
+    [
+      "4",
+      "passos: assinar, vender a cota, trocar a arte e provar"
+    ],
+    [
+      "3",
+      "planos, do display com QR ao display com sensor"
+    ],
+    [
+      "1",
+      "contrato para display, instalação, manutenção e plataforma"
+    ]
+  ],
+  "desafio": [
+    "O espaço da loja vale dinheiro, mas quase nunca vira receita organizada. Segundo o IAB Brasil, o investimento das marcas em retail media cresceu 37% em um ano. E a pesquisa do POPAI Brasil usada na apresentação aponta que 76% das compras em hiper e supermercados são decididas dentro da loja.",
+    "O que trava é a prova. Um estudo publicado em 2024 na Manufacturing & Service Operations Management colocou sensor em quase 15 mil displays de marcas, em 4.786 lojas dos Estados Unidos. Deu que 29% nunca foram montados, e os que foram ficaram de pé, em média, 62% do período combinado.",
+    "Sem prova de que o display ficou no ar, a marca paga pouco pelo ponto. E do lado da rede, comprar o móvel significa pagar display, instalação e manutenção e ainda ficar com ele parado no balanço."
+  ],
+  "solucao": [
+    "A Códice inverte a conta. A rede assina os displays, escolhe as lojas e os formatos, e a Códice entrega, instala e cuida de cada um. Depois a rede vende cotas para as marcas: uma cota é o direito de ocupar um display por um mês, e o preço quem define é a rede.",
+    "O display não tem tela. A comunicação da marca é impressa: testeira e painéis encaixam no móvel e saem sem ferramenta. Quando a campanha acaba, o móvel fica na loja e muda só a arte.",
+    "São sete formatos montados com o mesmo módulo. Vai da torre de 170 × 62 × 65 cm, para ponta de gôndola e corredor, à ilha de quatro módulos, vista de todos os lados do corredor. As ilhas baixas, de 90 cm, aparecem bem sem fechar a visão da loja.",
+    "A prova vem de dois lugares. Cada display tem um QR que a equipe lê com o celular para registrar instalação, visita e troca, com foto e localização. Nos planos com sensor, um módulo na base conta quem para na frente e por quanto tempo e avisa quando o display sai do ar."
+  ],
+  "execucao": [
+    "O trabalho é dividido em três. A NEOBAND fabrica os displays, a 75 LAB cuida do trade e da tecnologia, e a Códice vende e opera, com contrato, entrega, instalação, manutenção e relatórios. Para a rede é um contrato só.",
+    "A plataforma é onde a rede enxerga o programa. O painel mostra a ocupação da semana e o que precisa de atenção. O inventário de mídia traz cada display, semana a semana, como livre, reservado ou vendido, e o mapa mostra onde cada um está e se está no ar.",
+    "Para quem vai à loja existe o modo campo. A pessoa lê o QR da etiqueta, escolhe entre instalar, remover, fazer a visita de rotina ou atender manutenção e segue a conferência até as fotos. Já a tela de sensores mostra quantas pessoas pararam diante dos displays, por quanto tempo, e o clima de cada loja.",
+    "Os sete formatos foram para 3D e realidade aumentada, para a rede ver o display em tamanho real no próprio corredor. A apresentação para o varejo tem 15 telas, com os displays em 3D, as telas da plataforma e um simulador em que a rede testa lojas, displays por loja e agenda vendida. A entrada é sem piloto: conversa de 30 minutos, proposta por loja e displays no ar."
+  ],
+  "resultados_esperados": [
+    "Espaço de loja vendido como mídia, mês a mês, com o preço da cota definido pela rede.",
+    "Marca com prova de que a campanha entrou: instalação e troca registradas pelo QR, com foto e localização.",
+    "Troca de campanha sem trocar o móvel. Só a comunicação impressa muda.",
+    "Rede sem display próprio para comprar, instalar e manter.",
+    "Nos planos com sensor, dado de quantas pessoas pararam diante do display e aviso quando ele sai do ar."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-codice-displays-por-assinatura/01.webp",
+      "leg": "Imagem conceito da ilha de quatro módulos no corredor: o registro é feito pelo celular, no QR do display.",
+      "alt": "Ilha de displays preta com painéis coloridos e prateleiras de produtos no corredor de um supermercado, e um homem agachado apontando o celular para o QR code na base"
+    },
+    {
+      "arq": "img/cases/case-codice-displays-por-assinatura/02.webp",
+      "leg": "Imagem conceito da troca: o painel da campanha antiga sai e o novo encaixa no mesmo móvel, sem ferramenta.",
+      "alt": "Mulher de camisa polo encaixando um painel lateral impresso em um display de quatro prateleiras, com o painel antigo encostado ao lado, em um corredor de supermercado"
+    },
+    {
+      "arq": "img/cases/case-codice-displays-por-assinatura/03.webp",
+      "leg": "Os sete formatos com o mesmo módulo: torre, duplo, ilha de quatro módulos, ilha de duas frentes, ilha baixa, baixa com aéreo e baixa com torre.",
+      "alt": "Sete renders de displays pretos com painéis azuis e a marca Códice: quatro modelos altos na fileira de cima e três ilhas baixas na fileira de baixo"
+    },
+    {
+      "arq": "img/cases/case-codice-displays-por-assinatura/04.webp",
+      "leg": "Sensores das lojas: quantas pessoas pararam diante dos displays, por quanto tempo, e o clima da loja. Tela de demonstração, com dados fictícios.",
+      "alt": "Tela da plataforma Códice chamada Sensores das lojas, com cartões de pessoas que pararam, atenção por pessoa, temperatura média e umidade média"
+    },
+    {
+      "arq": "img/cases/case-codice-displays-por-assinatura/05.webp",
+      "leg": "Mapa da frota: onde está cada display e se ele está operando. Tela de demonstração, com redes e lojas fictícias.",
+      "alt": "Tela da plataforma Códice com mapa da região de São Paulo, marcadores verdes e vermelhos com o número de displays e uma lista de lojas à esquerda"
+    },
+    {
+      "arq": "img/cases/case-codice-displays-por-assinatura/06.webp",
+      "leg": "Modo campo: a equipe escolhe o trabalho, lê o QR da etiqueta e segue a conferência até as fotos.",
+      "alt": "Tela Modo campo da plataforma Códice com quatro etapas, as opções instalar display, remover display, visita de rotina e atender manutenção, e o botão Ler QR com a câmera"
+    }
+  ],
+  "modelo3d": {
+    "glb": "https://projetos.75lab.com.br/ar/codice-display-universal/ilha.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/codice-display-universal/ilha.usdz",
+    "poster": "img/cases/case-codice-displays-por-assinatura/3d.webp",
+    "leg": "Ilha de quatro módulos, 111 × 112 × 170 cm. Gire o modelo ou abra no celular para ver em tamanho real.",
+    "variantes": [
+      {
+        "nome": "Ilha de 4 módulos",
+        "glb": "https://projetos.75lab.com.br/ar/codice-display-universal/ilha.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/codice-display-universal/ilha.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/codice-display-universal/ilha-poster.webp"
+      },
+      {
+        "nome": "Torre",
+        "glb": "https://projetos.75lab.com.br/ar/codice-display-universal/torre.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/codice-display-universal/torre.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/codice-display-universal/torre-poster.webp"
+      },
+      {
+        "nome": "Duplo",
+        "glb": "https://projetos.75lab.com.br/ar/codice-display-universal/duplo.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/codice-display-universal/duplo.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/codice-display-universal/duplo-poster.webp"
+      },
+      {
+        "nome": "Ilha com frentes",
+        "glb": "https://projetos.75lab.com.br/ar/codice-display-universal/ilha-frentes.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/codice-display-universal/ilha-frentes.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/codice-display-universal/ilha-frentes-poster.webp"
+      },
+      {
+        "nome": "Baixa",
+        "glb": "https://projetos.75lab.com.br/ar/codice-display-universal/baixa.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/codice-display-universal/baixa.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/codice-display-universal/baixa-poster.webp"
+      },
+      {
+        "nome": "Baixa com aéreo",
+        "glb": "https://projetos.75lab.com.br/ar/codice-display-universal/baixa-aereo.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/codice-display-universal/baixa-aereo.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/codice-display-universal/baixa-aereo-poster.webp"
+      },
+      {
+        "nome": "Baixa com torre",
+        "glb": "https://projetos.75lab.com.br/ar/codice-display-universal/baixa-torre.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/codice-display-universal/baixa-torre.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/codice-display-universal/baixa-torre-poster.webp"
+      }
+    ]
+  },
+  "links": [
+    {
+      "t": "Ver os formatos em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/ar/codice-display-universal/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "O display da Códice tem tela?",
+      "a": "Não. A comunicação é impressa e trocada na loja: testeira e painéis encaixam no móvel e saem sem ferramenta. O móvel continua no lugar e só a arte muda a cada campanha."
+    },
+    {
+      "q": "Quem define quanto a marca paga pelo espaço?",
+      "a": "A rede. Ela assina os displays e vende cotas para as marcas, e uma cota é um mês de um display. O preço da cota é decisão da rede, e a plataforma mostra o que está livre, reservado ou vendido."
+    },
+    {
+      "q": "Como a marca sabe que a campanha ficou no ar?",
+      "a": "Pelo registro na plataforma. A instalação e a troca são registradas pelo QR do display, com foto e localização. Nos planos com sensor, a marca ainda vê quantas pessoas pararam na frente e recebe aviso se o display sair do ar."
+    }
+  ]
+}

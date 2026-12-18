@@ -1,192 +1,175 @@
 {
- "slug": "case-president-expositor-parmesao-festval",
- "cliente": "Président (Lactalis)",
- "projeto": "Expositor de chão do parmesão",
- "categoria": "Material de PDV",
- "segmento": "Alimentos",
- "ano": "2026",
- "status": "proposta",
- "publicar": true,
- "motivo_publicar": "Proposta em avaliação: versão ainda não escolhida, arte e amostra não aprovadas. O material cita a rede varejista e usa foto real da loja, o que pede autorização.",
- "cor": "#E22726",
- "titulo": "Président: três versões de expositor para o parmesão na Festval",
- "titulo_seo": "Président, expositor de chão do parmesão · 75 LAB",
- "descricao": "Proposta da 75 LAB para o parmesão Président: expositor de chão de 1,40 m em MDF, aramado e metalon, com executivo, simulação na loja e realidade aumentada.",
- "resumo": "A Président, marca da Lactalis, expõe o parmesão em um aramado vermelho nas lojas da rede Festval. A 75 LAB propôs um novo expositor de chão em três versões de material, todas com a mesma planta, e levou as três ao 3D, à realidade aumentada e ao executivo. A ideia é dar mais marca, mais ordem e mais valor percebido no mesmo pedaço de corredor.",
- "ficha": [
-  [
-   "Cliente",
-   "Président, Lactalis"
+  "slug": "case-president-expositor-parmesao-festval",
+  "cliente": "Président (Lactalis)",
+  "projeto": "Expositor de chão do parmesão",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#E22726",
+  "titulo": "Président: três versões de expositor para o parmesão na Festval",
+  "titulo_seo": "Président, expositor de chão do parmesão · 75 LAB",
+  "descricao": "Proposta da 75 LAB para o parmesão Président: expositor de chão de 1,40 m em MDF, aramado e metalon, com executivo, simulação na loja e realidade aumentada.",
+  "resumo": "A Président, marca da Lactalis, expõe o parmesão em um aramado vermelho nas lojas da rede Festval. A 75 LAB propôs um novo expositor de chão em três versões de material, todas com a mesma planta, e levou as três ao 3D, à realidade aumentada e ao executivo. A ideia é dar mais marca, mais ordem e mais valor percebido no mesmo pedaço de corredor.",
+  "ficha": [
+    [
+      "Cliente",
+      "Président, Lactalis"
+    ],
+    [
+      "Canal",
+      "Supermercado, rede Festval"
+    ],
+    [
+      "Peça",
+      "Expositor de chão de 1.400 x 400 x 300 mm"
+    ],
+    [
+      "Versões",
+      "MDF, aramado e metalon"
+    ],
+    [
+      "Entregas",
+      "Conceito, 3D, AR, simulação na loja e projeto executivo"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Canal",
-   "Supermercado, rede Festval"
+  "numeros": [
+    [
+      "3",
+      "versões de material com a mesma planta"
+    ],
+    [
+      "1,40 m",
+      "de altura em 40 x 30 cm de piso"
+    ],
+    [
+      "2 + 9",
+      "prateleiras e ganchos, cada item com lugar fixo"
+    ],
+    [
+      "25",
+      "lojas no lote previsto para a rede"
+    ]
   ],
-  [
-   "Peça",
-   "Expositor de chão de 1.400 x 400 x 300 mm"
+  "desafio": [
+    "Hoje o parmesão Président fica em um aramado vermelho no corredor. Ele cumpre a função de expor, mas não vende o parmesão como produto premium. Os ganchos ficam sobrecarregados e o ralado vira pilha, sem ordem de gramatura.",
+    "A marca aparece só no topo, em uma placa pequena. O cartaz lateral é de papel, amassa e desbota. Um cesto único mistura pedaços e outros itens, com etiquetas presas ao arame.",
+    "E tem o entorno. O arame vermelho tem cara de promoção e destoa do padrão de madeira e luz da loja. O novo expositor precisava resolver isso sem ocupar mais chão."
   ],
-  [
-   "Versões",
-   "MDF, aramado e metalon"
+  "solucao": [
+    "A proposta é um padrão com três acabamentos. As três versões têm a mesma planta e a mesma organização: muda o material, e com ele o visual, a durabilidade e o peso. Todas ocupam 1,40 m de altura em 40 x 30 cm de piso.",
+    "A organização é fixa. Duas prateleiras recebem o Coração do Queijo e o parmesão em pedaço, e nove ganchos recebem o ralado de 100 g e de 50 g. A marca aparece em três alturas, na testeira, na lateral e no rodapé, e cada prateleira tem faixa pronta para a etiqueta eletrônica.",
+    "O MDF tem madeira clara, laterais em curva e testeira em arco, e conversa com o mobiliário da loja. O aramado preto é a evolução direta do atual, o mais leve, com ganchos e cestos que mudam de lugar na tela. O metalon tem quadro de tubo de aço com acabamento amadeirado e ganchos dourados, pensado para corredor de alto tráfego."
   ],
-  [
-   "Entregas",
-   "Conceito, 3D, AR, simulação na loja e projeto executivo"
+  "execucao": [
+    "O trabalho começou com quatro conceitos e uma versão foi retirada no caminho. As três que ficaram foram modeladas em 3D a partir do próprio executivo, sem modelo paralelo. O que o cliente vê na tela é o que ele vê no celular e o que vai para a fábrica.",
+    "A verificação estrutural mudou o desenho em relação aos conceitos. Entrou um lastro de aço na base, porque sem ele a peça não cumpria o critério de 10° de inclinação. O gancho passou de 5 para 6 mm de diâmetro, por causa do limite de flecha com o gancho cheio.",
+    "Na versão em MDF, o estudo de chapa também mexeu nas medidas. Laterais de 1.360 mm com coroa de 40 mm na testeira fazem o lote caber em 7 chapas em vez de 9. A curva frontal espelhada deixa duas laterais encaixadas uma contra a outra, sem sobra.",
+    "Para a decisão, a gente montou cada versão sobre a foto real do ponto na loja, com a câmera encaixada no lugar do expositor atual. As três também estão em realidade aumentada, em tamanho real, com um QR por versão. O deck fecha com um comparativo lado a lado e os próximos passos: escolher a versão, aprovar arte e amostra, produzir e instalar."
   ],
-  [
-   "Ano",
-   "2026"
-  ]
- ],
- "numeros": [
-  [
-   "3",
-   "versões de material com a mesma planta"
+  "resultados_esperados": [
+    "Parmesão exposto por tipo e gramatura, com lugar fixo para cada item, no lugar da pilha nos ganchos.",
+    "Marca Président visível em três alturas do expositor, não só no topo.",
+    "Visual alinhado ao mobiliário da loja, sem cara de promoção.",
+    "Mesma área de piso do expositor atual: 40 x 30 cm.",
+    "Escolha da versão com base em comparativo de estrutura, percepção premium, durabilidade, leveza e troca de comunicação."
   ],
-  [
-   "1,40 m",
-   "de altura em 40 x 30 cm de piso"
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-president-expositor-parmesao-festval/01.webp",
+      "leg": "As três versões lado a lado, com as cotas: MDF, aramado preto e metalon amadeirado.",
+      "alt": "Três renders de expositores de chão Président com cotas de 140 cm de altura, 40 cm de largura e 30 cm de profundidade, abastecidos com queijo parmesão"
+    },
+    {
+      "arq": "img/cases/case-president-expositor-parmesao-festval/02.webp",
+      "leg": "No corredor: o aramado vermelho atual e a simulação das versões MDF e metalon sobre a mesma foto do ponto.",
+      "alt": "Três imagens do mesmo corredor de supermercado: à esquerda o expositor aramado vermelho atual, ao centro e à direita a simulação dos novos expositores Président"
+    },
+    {
+      "arq": "img/cases/case-president-expositor-parmesao-festval/03.webp",
+      "leg": "Versão MDF: testeira em arco com o logo e emblema na lateral.",
+      "alt": "Render em close da testeira vermelha em arco com logo Président sobre estrutura de madeira clara"
+    },
+    {
+      "arq": "img/cases/case-president-expositor-parmesao-festval/04.webp",
+      "leg": "Versão MDF: prateleiras de pedaços e do Coração do Queijo, com faixa de comunicação na frente.",
+      "alt": "Render das duas prateleiras do expositor de madeira com embalagens e potes de queijo Président e fundo vermelho"
+    },
+    {
+      "arq": "img/cases/case-president-expositor-parmesao-festval/05.webp",
+      "leg": "Vista explodida da versão MDF: laterais, costas, prateleiras, saia e testeira.",
+      "alt": "Render do expositor de madeira com as peças afastadas, mostrando laterais curvas, painel vermelho de costas com ganchos e prateleiras"
+    },
+    {
+      "arq": "img/cases/case-president-expositor-parmesao-festval/06.webp",
+      "leg": "Plano de corte: laterais espelhadas encaixadas na chapa, com as saias no topo.",
+      "alt": "Desenho de plano de corte de uma chapa com laterais curvas encaixadas duas a duas e sete saias alinhadas"
+    },
+    {
+      "arq": "img/cases/case-president-expositor-parmesao-festval/07.webp",
+      "leg": "Versão aramado preto: tela, ganchos, cesto e painel lateral ilustrado.",
+      "alt": "Render do expositor aramado preto Président com painel lateral vermelho, prateleiras de arame e sachês de parmesão ralado nos ganchos"
+    }
   ],
-  [
-   "2 + 9",
-   "prateleiras e ganchos, cada item com lugar fixo"
-  ],
-  [
-   "25",
-   "lojas no lote previsto para a rede"
-  ]
- ],
- "desafio": [
-  "Hoje o parmesão Président fica em um aramado vermelho no corredor. Ele cumpre a função de expor, mas não vende o parmesão como produto premium. Os ganchos ficam sobrecarregados e o ralado vira pilha, sem ordem de gramatura.",
-  "A marca aparece só no topo, em uma placa pequena. O cartaz lateral é de papel, amassa e desbota. Um cesto único mistura pedaços e outros itens, com etiquetas presas ao arame.",
-  "E tem o entorno. O arame vermelho tem cara de promoção e destoa do padrão de madeira e luz da loja. O novo expositor precisava resolver isso sem ocupar mais chão."
- ],
- "solucao": [
-  "A proposta é um padrão com três acabamentos. As três versões têm a mesma planta e a mesma organização: muda o material, e com ele o visual, a durabilidade e o peso. Todas ocupam 1,40 m de altura em 40 x 30 cm de piso.",
-  "A organização é fixa. Duas prateleiras recebem o Coração do Queijo e o parmesão em pedaço, e nove ganchos recebem o ralado de 100 g e de 50 g. A marca aparece em três alturas, na testeira, na lateral e no rodapé, e cada prateleira tem faixa pronta para a etiqueta eletrônica.",
-  "O MDF tem madeira clara, laterais em curva e testeira em arco, e conversa com o mobiliário da loja. O aramado preto é a evolução direta do atual, o mais leve, com ganchos e cestos que mudam de lugar na tela. O metalon tem quadro de tubo de aço com acabamento amadeirado e ganchos dourados, pensado para corredor de alto tráfego."
- ],
- "execucao": [
-  "O trabalho começou com quatro conceitos e uma versão foi retirada no caminho. As três que ficaram foram modeladas em 3D a partir do próprio executivo, sem modelo paralelo. O que o cliente vê na tela é o que ele vê no celular e o que vai para a fábrica.",
-  "A verificação estrutural mudou o desenho em relação aos conceitos. Entrou um lastro de aço na base, porque sem ele a peça não cumpria o critério de 10° de inclinação. O gancho passou de 5 para 6 mm de diâmetro, por causa do limite de flecha com o gancho cheio.",
-  "Na versão em MDF, o estudo de chapa também mexeu nas medidas. Laterais de 1.360 mm com coroa de 40 mm na testeira fazem o lote caber em 7 chapas em vez de 9. A curva frontal espelhada deixa duas laterais encaixadas uma contra a outra, sem sobra.",
-  "Para a decisão, a gente montou cada versão sobre a foto real do ponto na loja, com a câmera encaixada no lugar do expositor atual. As três também estão em realidade aumentada, em tamanho real, com um QR por versão. O deck fecha com um comparativo lado a lado e os próximos passos: escolher a versão, aprovar arte e amostra, produzir e instalar."
- ],
- "resultados_esperados": [
-  "Parmesão exposto por tipo e gramatura, com lugar fixo para cada item, no lugar da pilha nos ganchos.",
-  "Marca Président visível em três alturas do expositor, não só no topo.",
-  "Visual alinhado ao mobiliário da loja, sem cara de promoção.",
-  "Mesma área de piso do expositor atual: 40 x 30 cm.",
-  "Escolha da versão com base em comparativo de estrutura, percepção premium, durabilidade, leveza e troca de comunicação."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {
-   "arq": "img/cases/case-president-expositor-parmesao-festval/01.webp",
-   "leg": "As três versões lado a lado, com as cotas: MDF, aramado preto e metalon amadeirado.",
-   "alt": "Três renders de expositores de chão Président com cotas de 140 cm de altura, 40 cm de largura e 30 cm de profundidade, abastecidos com queijo parmesão"
-  },
-  {
-   "arq": "img/cases/case-president-expositor-parmesao-festval/02.webp",
-   "leg": "No corredor: o aramado vermelho atual e a simulação das versões MDF e metalon sobre a mesma foto do ponto.",
-   "alt": "Três imagens do mesmo corredor de supermercado: à esquerda o expositor aramado vermelho atual, ao centro e à direita a simulação dos novos expositores Président"
-  },
-  {
-   "arq": "img/cases/case-president-expositor-parmesao-festval/03.webp",
-   "leg": "Versão MDF: testeira em arco com o logo e emblema na lateral.",
-   "alt": "Render em close da testeira vermelha em arco com logo Président sobre estrutura de madeira clara"
-  },
-  {
-   "arq": "img/cases/case-president-expositor-parmesao-festval/04.webp",
-   "leg": "Versão MDF: prateleiras de pedaços e do Coração do Queijo, com faixa de comunicação na frente.",
-   "alt": "Render das duas prateleiras do expositor de madeira com embalagens e potes de queijo Président e fundo vermelho"
-  },
-  {
-   "arq": "img/cases/case-president-expositor-parmesao-festval/05.webp",
-   "leg": "Vista explodida da versão MDF: laterais, costas, prateleiras, saia e testeira.",
-   "alt": "Render do expositor de madeira com as peças afastadas, mostrando laterais curvas, painel vermelho de costas com ganchos e prateleiras"
-  },
-  {
-   "arq": "img/cases/case-president-expositor-parmesao-festval/06.webp",
-   "leg": "Plano de corte: laterais espelhadas encaixadas na chapa, com as saias no topo.",
-   "alt": "Desenho de plano de corte de uma chapa com laterais curvas encaixadas duas a duas e sete saias alinhadas"
-  },
-  {
-   "arq": "img/cases/case-president-expositor-parmesao-festval/07.webp",
-   "leg": "Versão aramado preto: tela, ganchos, cesto e painel lateral ilustrado.",
-   "alt": "Render do expositor aramado preto Président com painel lateral vermelho, prateleiras de arame e sachês de parmesão ralado nos ganchos"
-  }
- ],
- "modelo3d": {
-  "glb": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr01.glb",
-  "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr01.usdz",
-  "poster": "img/cases/case-president-expositor-parmesao-festval/3d.webp",
-  "leg": "Versão MDF abastecida. Gire na tela ou abra no celular para ver no chão em tamanho real.",
-  "variantes": [
-   {
-    "nome": "Madeira Curva",
+  "modelo3d": {
     "glb": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr01.glb",
     "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr01.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr01-poster.webp"
-   },
-   {
-    "nome": "Madeira e Dourado",
-    "glb": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr03.glb",
-    "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr03.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr03-poster.webp"
-   },
-   {
-    "nome": "Aramado Preto",
-    "glb": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr04.glb",
-    "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr04.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr04-poster.webp"
-   }
+    "poster": "img/cases/case-president-expositor-parmesao-festval/3d.webp",
+    "leg": "Versão MDF abastecida. Gire na tela ou abra no celular para ver no chão em tamanho real.",
+    "variantes": [
+      {
+        "nome": "Madeira Curva",
+        "glb": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr01.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr01.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr01-poster.webp"
+      },
+      {
+        "nome": "Madeira e Dourado",
+        "glb": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr03.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr03.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr03-poster.webp"
+      },
+      {
+        "nome": "Aramado Preto",
+        "glb": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr04.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr04.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/pr04-poster.webp"
+      }
+    ]
+  },
+  "links": [
+    {
+      "t": "Ver em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre as três versões do expositor Président?",
+      "a": "Só o material muda: MDF amadeirado, arame de aço preto ou tubo de aço com pintura amadeirada. A planta, as duas prateleiras, os nove ganchos e as três posições de marca são iguais nas três."
+    },
+    {
+      "q": "O novo expositor ocupa mais espaço no corredor?",
+      "a": "Não. As três versões têm 1,40 m de altura em 40 x 30 cm de piso, o mesmo pedaço de corredor do expositor atual."
+    },
+    {
+      "q": "Como aprovar um expositor sem ter a peça física?",
+      "a": "Com realidade aumentada e simulação na loja. Cada versão abre no celular em tamanho real, por QR, e foi montada sobre a foto real do ponto para comparar antes e depois."
+    }
+  ],
+  "videos": [
+    {
+      "src": "video/cases/president-tres-displays.mp4",
+      "leg": "Três displays Président, do executivo à realidade aumentada.",
+      "w": 720,
+      "h": 1280,
+      "vertical": true
+    }
   ]
- },
- "links": [
-  {
-   "t": "Ver em realidade aumentada",
-   "u": "https://projetos.75lab.com.br/ar/lactalis-president-displays-parmesao/"
-  }
- ],
- "faq": [
-  {
-   "q": "Qual a diferença entre as três versões do expositor Président?",
-   "a": "Só o material muda: MDF amadeirado, arame de aço preto ou tubo de aço com pintura amadeirada. A planta, as duas prateleiras, os nove ganchos e as três posições de marca são iguais nas três."
-  },
-  {
-   "q": "O novo expositor ocupa mais espaço no corredor?",
-   "a": "Não. As três versões têm 1,40 m de altura em 40 x 30 cm de piso, o mesmo pedaço de corredor do expositor atual."
-  },
-  {
-   "q": "Como aprovar um expositor sem ter a peça física?",
-   "a": "Com realidade aumentada e simulação na loja. Cada versão abre no celular em tamanho real, por QR, e foi montada sobre a foto real do ponto para comparar antes e depois."
-  }
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/president-expositor-versoes/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/president-expositor-versoes/README.md",
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/president-expositor-festval/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/president-displays-parmesao/pacote-resumo/LEIA-ME_GERAL.txt",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/lactalis-president-displays-parmesao/",
-  "~/.claude/projects/-Users-caiquebecker/memory/president-displays-parmesao.md"
- ],
- "duvidas": [
-  "É proposta: não há registro de versão escolhida, amostra aprovada ou produção.",
-  "Confirmar se pode citar a rede Festval e usar a foto real do corredor, que mostra produtos de outras marcas ao fundo.",
-  "O estudo de chapa (7 chapas em vez de 9, lote de 25) vem da página da primeira versão em MDF, de outubro. Conferir se vale para a versão final PR01.",
-  "A página de outubro fala em 6 ganchos e o deck de novembro em 9: usei o deck, que é mais recente.",
-  "Pendências abertas com a Lactalis: sachês de ralado sem furo para gancho e fração de 180 g com armazenagem refrigerada.",
-  "As imagens de ambientação da página de outubro ficaram de fora por serem ilustrativas. Os decks e a página de produto têm aviso de proposta e não entraram em links."
- ],
- "videos": [
-  {
-   "src": "video/cases/president-tres-displays.mp4",
-   "leg": "Três displays Président, do executivo à realidade aumentada.",
-   "w": 720,
-   "h": 1280,
-   "vertical": true
-  }
- ]
 }

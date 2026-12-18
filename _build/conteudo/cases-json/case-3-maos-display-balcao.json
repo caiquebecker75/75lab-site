@@ -1,175 +1,159 @@
 {
- "slug": "case-3-maos-display-balcao",
- "cliente": "3 Mãos",
- "projeto": "Display de balcão para livros infantis",
- "categoria": "Material de PDV",
- "segmento": "Varejo",
- "ano": "2026",
- "status": "em-producao",
- "publicar": true,
- "motivo_publicar": "Projeto e executivo técnico prontos em novembro de 2026, mas sem evidência de que o display já foi produzido ou de que a marca liberou a divulgação. Publicar quando houver peça física e autorização.",
- "cor": "#9876EA",
- "titulo": "3 Mãos: display de balcão para livros que monta em 30 segundos",
- "titulo_seo": "3 Mãos: display de balcão em 3 peças, sem cola · 75 LAB",
- "descricao": "Display de balcão da 3 Mãos para livros infantis: 3 peças numa faca só, encaixe sem cola, polionda ou papelão e executivo técnico de 7 folhas. Projeto 75 LAB.",
- "resumo": "A 3 Mãos é uma marca de livros infantis. A 75 LAB projetou o display de balcão da marca: três peças planas que se encaixam sem cola e sem ferramenta, com capacidade para livros grandes atrás e pocket books na frente. O projeto foi entregue com 3D, vista explodida animada e executivo técnico pronto para corte.",
- "ficha": [
-  [
-   "Cliente",
-   "3 Mãos"
+  "slug": "case-3-maos-display-balcao",
+  "cliente": "3 Mãos",
+  "projeto": "Display de balcão para livros infantis",
+  "categoria": "Material de PDV",
+  "segmento": "Varejo",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#9876EA",
+  "titulo": "3 Mãos: display de balcão para livros que monta em 30 segundos",
+  "titulo_seo": "3 Mãos: display de balcão em 3 peças, sem cola · 75 LAB",
+  "descricao": "Display de balcão da 3 Mãos para livros infantis: 3 peças numa faca só, encaixe sem cola, polionda ou papelão e executivo técnico de 7 folhas. Projeto 75 LAB.",
+  "resumo": "A 3 Mãos é uma marca de livros infantis. A 75 LAB projetou o display de balcão da marca: três peças planas que se encaixam sem cola e sem ferramenta, com capacidade para livros grandes atrás e pocket books na frente. O projeto foi entregue com 3D, vista explodida animada e executivo técnico pronto para corte.",
+  "ficha": [
+    [
+      "Cliente",
+      "3 Mãos"
+    ],
+    [
+      "Categoria",
+      "Livros infantis"
+    ],
+    [
+      "Peça",
+      "Display de balcão encaixável"
+    ],
+    [
+      "Medidas",
+      "210 × 163 × 296 mm"
+    ],
+    [
+      "Material",
+      "Polionda de 3 mm ou papelão microondulado"
+    ],
+    [
+      "Entrega",
+      "3D, vista explodida e executivo técnico em 7 folhas A3"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Categoria",
-   "Livros infantis"
+  "numeros": [
+    [
+      "3",
+      "peças numa faca só"
+    ],
+    [
+      "30 s",
+      "de montagem, sem cola e sem ferramenta"
+    ],
+    [
+      "9",
+      "displays por chapa de 2 × 1 m"
+    ],
+    [
+      "7",
+      "folhas A3 de executivo técnico"
+    ]
   ],
-  [
-   "Peça",
-   "Display de balcão encaixável"
+  "desafio": [
+    "A 3 Mãos, marca de livros infantis, precisava expor no balcão dois formatos ao mesmo tempo: os livros maiores, de até 16 × 23 cm, e os pocket books, de até 10 × 14 cm. E o logo tinha de continuar visível com o display cheio.",
+    "A tiragem é pequena, de 50 unidades. Isso pede uma peça que aproveite bem a chapa e que possa ser cortada em mesa digital, sem depender de faca.",
+    "O display também precisava chegar plano à loja. E ser montado no balcão por quem estiver ali, sem cola e sem ferramenta."
   ],
-  [
-   "Medidas",
-   "210 × 163 × 296 mm"
+  "solucao": [
+    "A gente resolveu o display em três peças que saem do mesmo arquivo de corte. O corpo é a base com as duas laterais dobradas nos vincos. O fundo-testeira desce por dentro e esconde as abas nas laterais. A frente é um rodapé com duas abas que atravessam as laterais e travam o conjunto.",
+    "Os livros grandes ficam atrás e os pocket books na frente, em duas colunas, direto na base. A testeira sobe acima dos livros, com faca especial: as mãos do logo saem do recorte.",
+    "Por dentro, uma moldura em arco desce contínua até a base. As laterais levam o logo e a frase da marca, De mãos dadas com a imaginação. A mesma faca e a mesma arte servem para polionda de 3 mm ou papelão microondulado."
   ],
-  [
-   "Material",
-   "Polionda de 3 mm ou papelão microondulado"
+  "execucao": [
+    "O projeto foi modelado em 3D e apresentado numa página com giro de 360 graus, versão abastecida, versão sem produtos e vista explodida animada. A montagem aparece em quatro passos: dobrar as laterais, encaixar a frente, descer o fundo-testeira e abastecer.",
+    "O executivo técnico tem sete folhas A3: memorial e ficha técnica, vistas gerais cotadas, uma folha para cada peça com os detalhes de encaixe, sequência de montagem e plano de corte. Os rasgos têm 1 mm de folga sobre a espessura do material e os vincos correm paralelos ao canal da polionda, para a dobra sair limpa.",
+    "Antes de fechar o desenho, a gente comparou três formas de montar o display. A de três peças conjugadas rende 9 displays por chapa de 2000 × 1000 mm, contra 3 na versão de peça única. Para as 50 unidades, são 6 chapas de polionda.",
+    "As medidas foram lidas do modelo 3D. O próximo passo previsto no executivo é a prova física antes da produção."
   ],
-  [
-   "Entrega",
-   "3D, vista explodida e executivo técnico em 7 folhas A3"
+  "resultados_esperados": [
+    "Montagem em cerca de 30 segundos no balcão, sem cola e sem ferramenta.",
+    "Dois formatos de livro no mesmo display, com o logo sempre acima dos livros.",
+    "Produção das 50 unidades com 6 chapas de polionda, cerca de um terço do material que a versão de peça única pediria.",
+    "Mesmo arquivo de corte e mesma arte para polionda ou papelão, o que mantém as duas opções de substrato abertas."
   ],
-  [
-   "Ano",
-   "2026"
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-3-maos-display-balcao/01.webp",
+      "leg": "Display montado, sem produtos: lateral com logo e frase da marca.",
+      "alt": "Render do display de balcão 3 Mãos em lilás e amarelo, com testeira recortada no formato do logo das três mãos e frente com mãozinhas ilustradas."
+    },
+    {
+      "arq": "img/cases/case-3-maos-display-balcao/02.webp",
+      "leg": "Vista de frente: a moldura em arco desce contínua até a base.",
+      "alt": "Render frontal do display 3 Mãos vazio, com fundo creme emoldurado em arco e rodapé lilás com a frase De mãos dadas com a imaginação."
+    },
+    {
+      "arq": "img/cases/case-3-maos-display-balcao/03.webp",
+      "leg": "Faca especial na testeira: as mãos do logo saem do recorte.",
+      "alt": "Detalhe da testeira do display com o logo 3 Mãos, três mãos coloridas sorrindo e duas nuvens brancas."
+    },
+    {
+      "arq": "img/cases/case-3-maos-display-balcao/04.webp",
+      "leg": "A aba da frente atravessa a lateral e trava o corpo.",
+      "alt": "Detalhe do canto do display mostrando a aba lilás do rodapé passando pelo rasgo da lateral."
+    },
+    {
+      "arq": "img/cases/case-3-maos-display-balcao/05.webp",
+      "leg": "Vista explodida: corpo, fundo-testeira e frente, as três peças planas.",
+      "alt": "Render das três peças do display separadas: o corpo amarelo aberto, a frente lilás e o fundo com a testeira suspenso acima."
+    },
+    {
+      "arq": "img/cases/case-3-maos-display-balcao/06.webp",
+      "leg": "Passo da montagem: laterais dobradas e fundo-testeira descendo.",
+      "alt": "Render do display parcialmente montado, com base e laterais em pé e o fundo-testeira sendo encaixado por cima."
+    },
+    {
+      "arq": "img/cases/case-3-maos-display-balcao/07.webp",
+      "leg": "Folha do executivo técnico com as vistas cotadas em milímetros.",
+      "alt": "Desenho técnico com vista frontal, vista lateral e planta do display, com cotas de 210, 163 e 296 mm, e um render pequeno da peça."
+    },
+    {
+      "arq": "img/cases/case-3-maos-display-balcao/08.webp",
+      "leg": "Plano de corte: 9 displays completos numa chapa de 2000 × 1000 mm.",
+      "alt": "Desenho de uma chapa com as peças encaixadas lado a lado: corpos em amarelo, frentes em lilás e fundos em rosa."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "De que material é o display de balcão da 3 Mãos?",
+      "a": "Polionda de 3 mm ou papelão microondulado com couché laminado. A faca e a arte são as mesmas nas duas opções. Só muda a largura do rasgo de encaixe, que acompanha a espessura do material."
+    },
+    {
+      "q": "Quantos livros e de que tamanho cabem no display?",
+      "a": "Atrás cabem livros de até 16 × 23 cm. Na frente vão duas colunas de pocket books de até 10 × 14 cm. O display montado mede 210 × 163 × 296 mm."
+    },
+    {
+      "q": "Por que três peças em vez de uma peça única?",
+      "a": "Porque aproveita melhor a chapa. Na comparação do executivo, as três peças conjugadas rendem 9 displays por chapa de 2 × 1 m, contra 3 na peça única, e a montagem continua sem cola."
+    }
+  ],
+  "videos": [
+    {
+      "src": "video/cases/3-maos-giro.mp4",
+      "leg": "O display de balcão em giro completo.",
+      "laco": true,
+      "w": 1000,
+      "h": 800
+    },
+    {
+      "src": "video/cases/3-maos-vista-explodida.mp4",
+      "leg": "Vista explodida: as partes que formam a peça.",
+      "laco": true,
+      "w": 1180,
+      "h": 590
+    }
   ]
- ],
- "numeros": [
-  [
-   "3",
-   "peças numa faca só"
-  ],
-  [
-   "30 s",
-   "de montagem, sem cola e sem ferramenta"
-  ],
-  [
-   "9",
-   "displays por chapa de 2 × 1 m"
-  ],
-  [
-   "7",
-   "folhas A3 de executivo técnico"
-  ]
- ],
- "desafio": [
-  "A 3 Mãos, marca de livros infantis, precisava expor no balcão dois formatos ao mesmo tempo: os livros maiores, de até 16 × 23 cm, e os pocket books, de até 10 × 14 cm. E o logo tinha de continuar visível com o display cheio.",
-  "A tiragem é pequena, de 50 unidades. Isso pede uma peça que aproveite bem a chapa e que possa ser cortada em mesa digital, sem depender de faca.",
-  "O display também precisava chegar plano à loja. E ser montado no balcão por quem estiver ali, sem cola e sem ferramenta."
- ],
- "solucao": [
-  "A gente resolveu o display em três peças que saem do mesmo arquivo de corte. O corpo é a base com as duas laterais dobradas nos vincos. O fundo-testeira desce por dentro e esconde as abas nas laterais. A frente é um rodapé com duas abas que atravessam as laterais e travam o conjunto.",
-  "Os livros grandes ficam atrás e os pocket books na frente, em duas colunas, direto na base. A testeira sobe acima dos livros, com faca especial: as mãos do logo saem do recorte.",
-  "Por dentro, uma moldura em arco desce contínua até a base. As laterais levam o logo e a frase da marca, De mãos dadas com a imaginação. A mesma faca e a mesma arte servem para polionda de 3 mm ou papelão microondulado."
- ],
- "execucao": [
-  "O projeto foi modelado em 3D e apresentado numa página com giro de 360 graus, versão abastecida, versão sem produtos e vista explodida animada. A montagem aparece em quatro passos: dobrar as laterais, encaixar a frente, descer o fundo-testeira e abastecer.",
-  "O executivo técnico tem sete folhas A3: memorial e ficha técnica, vistas gerais cotadas, uma folha para cada peça com os detalhes de encaixe, sequência de montagem e plano de corte. Os rasgos têm 1 mm de folga sobre a espessura do material e os vincos correm paralelos ao canal da polionda, para a dobra sair limpa.",
-  "Antes de fechar o desenho, a gente comparou três formas de montar o display. A de três peças conjugadas rende 9 displays por chapa de 2000 × 1000 mm, contra 3 na versão de peça única. Para as 50 unidades, são 6 chapas de polionda.",
-  "As medidas foram lidas do modelo 3D. O próximo passo previsto no executivo é a prova física antes da produção."
- ],
- "resultados_esperados": [
-  "Montagem em cerca de 30 segundos no balcão, sem cola e sem ferramenta.",
-  "Dois formatos de livro no mesmo display, com o logo sempre acima dos livros.",
-  "Produção das 50 unidades com 6 chapas de polionda, cerca de um terço do material que a versão de peça única pediria.",
-  "Mesmo arquivo de corte e mesma arte para polionda ou papelão, o que mantém as duas opções de substrato abertas."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {
-   "arq": "img/cases/case-3-maos-display-balcao/01.webp",
-   "leg": "Display montado, sem produtos: lateral com logo e frase da marca.",
-   "alt": "Render do display de balcão 3 Mãos em lilás e amarelo, com testeira recortada no formato do logo das três mãos e frente com mãozinhas ilustradas."
-  },
-  {
-   "arq": "img/cases/case-3-maos-display-balcao/02.webp",
-   "leg": "Vista de frente: a moldura em arco desce contínua até a base.",
-   "alt": "Render frontal do display 3 Mãos vazio, com fundo creme emoldurado em arco e rodapé lilás com a frase De mãos dadas com a imaginação."
-  },
-  {
-   "arq": "img/cases/case-3-maos-display-balcao/03.webp",
-   "leg": "Faca especial na testeira: as mãos do logo saem do recorte.",
-   "alt": "Detalhe da testeira do display com o logo 3 Mãos, três mãos coloridas sorrindo e duas nuvens brancas."
-  },
-  {
-   "arq": "img/cases/case-3-maos-display-balcao/04.webp",
-   "leg": "A aba da frente atravessa a lateral e trava o corpo.",
-   "alt": "Detalhe do canto do display mostrando a aba lilás do rodapé passando pelo rasgo da lateral."
-  },
-  {
-   "arq": "img/cases/case-3-maos-display-balcao/05.webp",
-   "leg": "Vista explodida: corpo, fundo-testeira e frente, as três peças planas.",
-   "alt": "Render das três peças do display separadas: o corpo amarelo aberto, a frente lilás e o fundo com a testeira suspenso acima."
-  },
-  {
-   "arq": "img/cases/case-3-maos-display-balcao/06.webp",
-   "leg": "Passo da montagem: laterais dobradas e fundo-testeira descendo.",
-   "alt": "Render do display parcialmente montado, com base e laterais em pé e o fundo-testeira sendo encaixado por cima."
-  },
-  {
-   "arq": "img/cases/case-3-maos-display-balcao/07.webp",
-   "leg": "Folha do executivo técnico com as vistas cotadas em milímetros.",
-   "alt": "Desenho técnico com vista frontal, vista lateral e planta do display, com cotas de 210, 163 e 296 mm, e um render pequeno da peça."
-  },
-  {
-   "arq": "img/cases/case-3-maos-display-balcao/08.webp",
-   "leg": "Plano de corte: 9 displays completos numa chapa de 2000 × 1000 mm.",
-   "alt": "Desenho de uma chapa com as peças encaixadas lado a lado: corpos em amarelo, frentes em lilás e fundos em rosa."
-  }
- ],
- "links": [],
- "faq": [
-  {
-   "q": "De que material é o display de balcão da 3 Mãos?",
-   "a": "Polionda de 3 mm ou papelão microondulado com couché laminado. A faca e a arte são as mesmas nas duas opções. Só muda a largura do rasgo de encaixe, que acompanha a espessura do material."
-  },
-  {
-   "q": "Quantos livros e de que tamanho cabem no display?",
-   "a": "Atrás cabem livros de até 16 × 23 cm. Na frente vão duas colunas de pocket books de até 10 × 14 cm. O display montado mede 210 × 163 × 296 mm."
-  },
-  {
-   "q": "Por que três peças em vez de uma peça única?",
-   "a": "Porque aproveita melhor a chapa. Na comparação do executivo, as três peças conjugadas rendem 9 displays por chapa de 2 × 1 m, contra 3 na peça única, e a montagem continua sem cola."
-  }
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/3maos-display-balcao/apresentacao/index.html (medidas, capacidade, substrato, passos de montagem)",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/3maos-display-balcao/apresentacao/executivo/f1.webp (ficha técnica), f2.webp (vistas cotadas), f7.webp (aproveitamento e plano de corte)",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/README.md (linha do projeto)",
-  "~/.claude/projects/-Users-caiquebecker/memory/gerador-assinatura-3maos.md (marca de livros infantis, paleta oficial)"
- ],
- "duvidas": [
-  "Não há evidência de que os displays foram produzidos. O executivo é de novembro de 2026 e pede prova física antes da produção.",
-  "Confirmar com o Caique a relação com a marca 3 Mãos e se ela pode aparecer como cliente no site.",
-  "As imagens do display abastecido mostram capas de livros de outras editoras, usadas só para ilustrar. Ficaram fora do case por direito autoral. Se a 3 Mãos mandar capas próprias, dá para trocar a capa do case.",
-  "A apresentação publicada traz preço-alvo por unidade na folha 1 do executivo, por isso não entrou em links.",
-  "A página da apresentação diz 295 mm de altura e o executivo diz 296 mm. Usei o executivo.",
-  "Não existe .glb nem .usdz do display na pasta, só quadros de giro e de explosão. Sem modelo3d.",
-  "As imagens de origem têm 1000 px de largura. A capa ficou abaixo dos 1920 px."
- ],
- "videos": [
-  {
-   "src": "video/cases/3-maos-giro.mp4",
-   "leg": "O display de balcão em giro completo.",
-   "laco": true,
-   "w": 1000,
-   "h": 800
-  },
-  {
-   "src": "video/cases/3-maos-vista-explodida.mp4",
-   "leg": "Vista explodida: as partes que formam a peça.",
-   "laco": true,
-   "w": 1180,
-   "h": 590
-  }
- ]
 }

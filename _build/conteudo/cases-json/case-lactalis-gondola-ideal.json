@@ -1,155 +1,139 @@
 {
- "slug": "case-lactalis-gondola-ideal",
- "cliente": "Lactalis",
- "projeto": "Jogo Monte sua gôndola ideal",
- "categoria": "Digital e tecnologia",
- "segmento": "Alimentos",
- "ano": "2026",
- "status": "proposta",
- "publicar": true,
- "motivo_publicar": "Versão do jogo da Seara adaptada pela 75 LAB para a Lactalis Brasil. O jogo está no ar, mas não há registro de pedido, aprovação ou uso pelo cliente, e os índices são base de referência. Fica como rascunho até a confirmação.",
- "cor": "#004B85",
- "titulo": "Lactalis: quatro marcas disputando a mesma geladeira",
- "titulo_seo": "Jogo Monte sua gôndola ideal da Lactalis · 75 LAB",
- "descricao": "Jogo de convenção criado pela 75 LAB para a Lactalis Brasil: 101 SKUs de Parmalat, Président, Itambé e Elegê, três formatos de loja e diagnóstico de execução.",
- "resumo": "A 75 LAB criou para a Lactalis Brasil uma versão do jogo Monte sua gôndola ideal, pensada para espaço de convenção. O participante recebe uma loja e monta a geladeira com 101 SKUs reais de Parmalat, Président, Itambé e Elegê. No fim, vê o diagnóstico de execução, os gaps de positivação e a comparação com o planograma de referência.",
- "ficha": [
-  [
-   "Cliente",
-   "Lactalis Brasil"
+  "slug": "case-lactalis-gondola-ideal",
+  "cliente": "Lactalis",
+  "projeto": "Jogo Monte sua gôndola ideal",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#004B85",
+  "titulo": "Lactalis: quatro marcas disputando a mesma geladeira",
+  "titulo_seo": "Jogo Monte sua gôndola ideal da Lactalis · 75 LAB",
+  "descricao": "Jogo de convenção criado pela 75 LAB para a Lactalis Brasil: 101 SKUs de Parmalat, Président, Itambé e Elegê, três formatos de loja e diagnóstico de execução.",
+  "resumo": "A 75 LAB criou para a Lactalis Brasil uma versão do jogo Monte sua gôndola ideal, pensada para espaço de convenção. O participante recebe uma loja e monta a geladeira com 101 SKUs reais de Parmalat, Président, Itambé e Elegê. No fim, vê o diagnóstico de execução, os gaps de positivação e a comparação com o planograma de referência.",
+  "ficha": [
+    [
+      "Cliente",
+      "Lactalis Brasil"
+    ],
+    [
+      "Marcas",
+      "Parmalat, Président, Itambé e Elegê"
+    ],
+    [
+      "Canal",
+      "Espaço de convenção"
+    ],
+    [
+      "Entrega",
+      "Jogo web, diagnóstico de execução e painel de dados"
+    ],
+    [
+      "Catálogo",
+      "101 SKUs reais em 14 categorias"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Marcas",
-   "Parmalat, Président, Itambé e Elegê"
+  "numeros": [
+    [
+      "101",
+      "SKUs reais no catálogo"
+    ],
+    [
+      "4",
+      "marcas do grupo na mesma gôndola"
+    ],
+    [
+      "14",
+      "categorias de laticínios"
+    ],
+    [
+      "3",
+      "formatos de loja para executar"
+    ]
   ],
-  [
-   "Canal",
-   "Espaço de convenção"
+  "desafio": [
+    "Na Lactalis a conversa de execução não é de uma marca só. Parmalat, Président, Itambé e Elegê dividem a mesma geladeira, e o espaço é limitado. O jogo tinha que colocar essa disputa na mão do participante.",
+    "São 14 categorias de laticínios, do leite UHT aos queijos especiais, passando por requeijão, manteiga, iogurte e sobremesa. O que não pode faltar muda com a loja. Pack grande e queijo importado, por exemplo, não giram na loja de vizinhança, e no atacarejo a embalagem de consumo individual perde espaço para o pack.",
+    "A experiência também tinha que deixar dado. O cadastro vem antes do jogo e fica gravado na hora, então quem desiste no meio continua na base."
   ],
-  [
-   "Entrega",
-   "Jogo web, diagnóstico de execução e painel de dados"
+  "solucao": [
+    "Adaptamos o Monte sua gôndola ideal ao portfólio do grupo. O participante se cadastra, escolhe entre loja de vizinhança, com 24 espaços, supermercado de bairro ou atacarejo, com 32 espaços cada, e abre a geladeira. O catálogo traz 101 SKUs reais: 38 de Itambé, 28 de Président, 19 de Parmalat e 16 de Elegê.",
+    "O catálogo filtra por marca e por categoria, com busca por nome. A montagem é no arraste: o produto vai do catálogo para o espaço escolhido, muda de lugar entre os espaços e sai da gôndola quando é solto fora dela. Um toque simples posiciona no primeiro vão livre, e o cronômetro dá 5 minutos.",
+    "O resultado é uma nota de 0 a 1000 em quatro blocos: positivação do obrigatório, cobertura das necessidades do shopper, espaço proporcional à venda e qualidade do mix. A tela compara a geladeira montada com o planograma de referência do formato e mostra o share de espaço de cada categoria contra a referência de venda. O ranking do evento fecha a partida."
   ],
-  [
-   "Catálogo",
-   "101 SKUs reais em 14 categorias"
+  "execucao": [
+    "O jogo usa o mesmo motor e o mesmo painel da versão criada para a Seara, com a identidade da Lactalis: os dois azuis amostrados do logo oficial e a fonte Poppins, a do site do grupo. Na tela o móvel deixa de ser freezer e vira geladeira.",
+    "Nome e imagem de cada produto vêm dos sites oficiais das quatro marcas, com EAN quando a marca publica. Cada SKU ganhou um papel na categoria e uma classificação por formato de loja, do obrigatório ao fora do formato.",
+    "A coleta tem três modos: no próprio aparelho, para totem único, em banco na nuvem com painel ao vivo ou em planilha do Google. O painel mostra cadastros, gôndolas montadas, pontuação média, os obrigatórios mais esquecidos, os SKUs mais escolhidos e o desempenho por formato. A base sai em CSV e JSON."
   ],
-  [
-   "Ano",
-   "2026"
+  "resultados_esperados": [
+    "Colocar o participante para decidir, na prática, quanto espaço cada marca e cada categoria do grupo merece em cada formato de loja.",
+    "Entregar a cada pessoa o próprio diagnóstico: nota de 0 a 1000, gaps de obrigatórios e comparação com o planograma de referência.",
+    "Formar a base de contatos do evento, com cadastro obrigatório gravado antes da partida.",
+    "Mostrar no painel quais obrigatórios o público mais esquece e como cada formato de loja pontua.",
+    "Rodar sobre sell-out real quando os números da Lactalis entrarem no lugar da base de referência, sem refazer o jogo."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-lactalis-gondola-ideal/01.webp",
+      "leg": "Geladeira do supermercado de bairro com 29 de 32 espaços ocupados e o catálogo das quatro marcas ao lado.",
+      "alt": "Tela do jogo da Lactalis com a gôndola virtual cheia de leites, leite condensado, queijos e requeijão, e a lista de produtos com filtros por marca à direita."
+    },
+    {
+      "arq": "img/cases/case-lactalis-gondola-ideal/02.webp",
+      "leg": "Abertura do jogo na identidade da Lactalis Brasil, citando Parmalat, Président, Itambé e Elegê.",
+      "alt": "Tela azul com o logo Lactalis Brasil, o título Monte sua gôndola ideal e o botão Começar agora."
+    },
+    {
+      "arq": "img/cases/case-lactalis-gondola-ideal/03.webp",
+      "leg": "Escolha do formato de loja: vizinhança com 24 espaços, supermercado de bairro e atacarejo com 32.",
+      "alt": "Tela Qual loja você vai executar com três cartões de formato de loja, o do supermercado de bairro selecionado, e o botão Abrir a gôndola."
+    },
+    {
+      "arq": "img/cases/case-lactalis-gondola-ideal/04.webp",
+      "leg": "Resultado de uma partida de demonstração: 901 de 1000 pontos, nível Ouro, e a nota em quatro blocos.",
+      "alt": "Tela de resultado azul com o placar 901 de 1000, selo Ouro e os quatro blocos de pontuação logo abaixo."
+    },
+    {
+      "arq": "img/cases/case-lactalis-gondola-ideal/05.webp",
+      "leg": "O sortimento escolhido ao lado do planograma de referência do formato.",
+      "alt": "Duas gôndolas em miniatura lado a lado com embalagens de laticínios, a montada pelo participante e a de referência, acima do bloco de gaps de positivação."
+    },
+    {
+      "arq": "img/cases/case-lactalis-gondola-ideal/06.webp",
+      "leg": "Share de espaço de cada categoria, do leite UHT aos queijos especiais, contra a base de referência de venda.",
+      "alt": "Gráfico de barras horizontais por categoria de laticínio, com uma barra azul para a gôndola montada e uma escura para a referência de venda."
+    },
+    {
+      "arq": "img/cases/case-lactalis-gondola-ideal/07.webp",
+      "leg": "Painel de dados com participantes de demonstração: obrigatórios mais esquecidos, SKUs mais escolhidos, desempenho por formato e ranking.",
+      "alt": "Painel de dados da Lactalis com blocos de barras azuis e tabela de ranking."
+    }
+  ],
+  "links": [
+    {
+      "t": "Jogar a versão pública",
+      "u": "https://projetos.75lab.com.br/lactalis-gondola-ideal/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quais marcas da Lactalis entram no jogo?",
+      "a": "Quatro: Itambé, Président, Parmalat e Elegê. São 101 SKUs reais, 38 de Itambé, 28 de Président, 19 de Parmalat e 16 de Elegê, em 14 categorias de laticínios."
+    },
+    {
+      "q": "Os dados de giro são da Lactalis?",
+      "a": "Não. Nome e imagem vêm dos sites oficiais das marcas, e os índices de giro e o sortimento por formato são base de referência do jogo. Eles podem ser trocados pelo sell-out real em um arquivo, sem mexer no resto."
+    },
+    {
+      "q": "O jogo funciona em celular e em totem?",
+      "a": "Sim. O arraste funciona em mouse e em toque, e um toque simples também posiciona o produto no primeiro vão livre. Para totem único os registros ficam no aparelho, e para vários celulares vão para a nuvem ou para uma planilha."
+    }
   ]
- ],
- "numeros": [
-  [
-   "101",
-   "SKUs reais no catálogo"
-  ],
-  [
-   "4",
-   "marcas do grupo na mesma gôndola"
-  ],
-  [
-   "14",
-   "categorias de laticínios"
-  ],
-  [
-   "3",
-   "formatos de loja para executar"
-  ]
- ],
- "desafio": [
-  "Na Lactalis a conversa de execução não é de uma marca só. Parmalat, Président, Itambé e Elegê dividem a mesma geladeira, e o espaço é limitado. O jogo tinha que colocar essa disputa na mão do participante.",
-  "São 14 categorias de laticínios, do leite UHT aos queijos especiais, passando por requeijão, manteiga, iogurte e sobremesa. O que não pode faltar muda com a loja. Pack grande e queijo importado, por exemplo, não giram na loja de vizinhança, e no atacarejo a embalagem de consumo individual perde espaço para o pack.",
-  "A experiência também tinha que deixar dado. O cadastro vem antes do jogo e fica gravado na hora, então quem desiste no meio continua na base."
- ],
- "solucao": [
-  "Adaptamos o Monte sua gôndola ideal ao portfólio do grupo. O participante se cadastra, escolhe entre loja de vizinhança, com 24 espaços, supermercado de bairro ou atacarejo, com 32 espaços cada, e abre a geladeira. O catálogo traz 101 SKUs reais: 38 de Itambé, 28 de Président, 19 de Parmalat e 16 de Elegê.",
-  "O catálogo filtra por marca e por categoria, com busca por nome. A montagem é no arraste: o produto vai do catálogo para o espaço escolhido, muda de lugar entre os espaços e sai da gôndola quando é solto fora dela. Um toque simples posiciona no primeiro vão livre, e o cronômetro dá 5 minutos.",
-  "O resultado é uma nota de 0 a 1000 em quatro blocos: positivação do obrigatório, cobertura das necessidades do shopper, espaço proporcional à venda e qualidade do mix. A tela compara a geladeira montada com o planograma de referência do formato e mostra o share de espaço de cada categoria contra a referência de venda. O ranking do evento fecha a partida."
- ],
- "execucao": [
-  "O jogo usa o mesmo motor e o mesmo painel da versão criada para a Seara, com a identidade da Lactalis: os dois azuis amostrados do logo oficial e a fonte Poppins, a do site do grupo. Na tela o móvel deixa de ser freezer e vira geladeira.",
-  "Nome e imagem de cada produto vêm dos sites oficiais das quatro marcas, com EAN quando a marca publica. Cada SKU ganhou um papel na categoria e uma classificação por formato de loja, do obrigatório ao fora do formato.",
-  "A coleta tem três modos: no próprio aparelho, para totem único, em banco na nuvem com painel ao vivo ou em planilha do Google. O painel mostra cadastros, gôndolas montadas, pontuação média, os obrigatórios mais esquecidos, os SKUs mais escolhidos e o desempenho por formato. A base sai em CSV e JSON."
- ],
- "resultados_esperados": [
-  "Colocar o participante para decidir, na prática, quanto espaço cada marca e cada categoria do grupo merece em cada formato de loja.",
-  "Entregar a cada pessoa o próprio diagnóstico: nota de 0 a 1000, gaps de obrigatórios e comparação com o planograma de referência.",
-  "Formar a base de contatos do evento, com cadastro obrigatório gravado antes da partida.",
-  "Mostrar no painel quais obrigatórios o público mais esquece e como cada formato de loja pontua.",
-  "Rodar sobre sell-out real quando os números da Lactalis entrarem no lugar da base de referência, sem refazer o jogo."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {
-   "arq": "img/cases/case-lactalis-gondola-ideal/01.webp",
-   "leg": "Geladeira do supermercado de bairro com 29 de 32 espaços ocupados e o catálogo das quatro marcas ao lado.",
-   "alt": "Tela do jogo da Lactalis com a gôndola virtual cheia de leites, leite condensado, queijos e requeijão, e a lista de produtos com filtros por marca à direita."
-  },
-  {
-   "arq": "img/cases/case-lactalis-gondola-ideal/02.webp",
-   "leg": "Abertura do jogo na identidade da Lactalis Brasil, citando Parmalat, Président, Itambé e Elegê.",
-   "alt": "Tela azul com o logo Lactalis Brasil, o título Monte sua gôndola ideal e o botão Começar agora."
-  },
-  {
-   "arq": "img/cases/case-lactalis-gondola-ideal/03.webp",
-   "leg": "Escolha do formato de loja: vizinhança com 24 espaços, supermercado de bairro e atacarejo com 32.",
-   "alt": "Tela Qual loja você vai executar com três cartões de formato de loja, o do supermercado de bairro selecionado, e o botão Abrir a gôndola."
-  },
-  {
-   "arq": "img/cases/case-lactalis-gondola-ideal/04.webp",
-   "leg": "Resultado de uma partida de demonstração: 901 de 1000 pontos, nível Ouro, e a nota em quatro blocos.",
-   "alt": "Tela de resultado azul com o placar 901 de 1000, selo Ouro e os quatro blocos de pontuação logo abaixo."
-  },
-  {
-   "arq": "img/cases/case-lactalis-gondola-ideal/05.webp",
-   "leg": "O sortimento escolhido ao lado do planograma de referência do formato.",
-   "alt": "Duas gôndolas em miniatura lado a lado com embalagens de laticínios, a montada pelo participante e a de referência, acima do bloco de gaps de positivação."
-  },
-  {
-   "arq": "img/cases/case-lactalis-gondola-ideal/06.webp",
-   "leg": "Share de espaço de cada categoria, do leite UHT aos queijos especiais, contra a base de referência de venda.",
-   "alt": "Gráfico de barras horizontais por categoria de laticínio, com uma barra azul para a gôndola montada e uma escura para a referência de venda."
-  },
-  {
-   "arq": "img/cases/case-lactalis-gondola-ideal/07.webp",
-   "leg": "Painel de dados com participantes de demonstração: obrigatórios mais esquecidos, SKUs mais escolhidos, desempenho por formato e ranking.",
-   "alt": "Painel de dados da Lactalis com blocos de barras azuis e tabela de ranking."
-  }
- ],
- "links": [
-  {
-   "t": "Jogar a versão pública",
-   "u": "https://projetos.75lab.com.br/lactalis-gondola-ideal/"
-  }
- ],
- "faq": [
-  {
-   "q": "Quais marcas da Lactalis entram no jogo?",
-   "a": "Quatro: Itambé, Président, Parmalat e Elegê. São 101 SKUs reais, 38 de Itambé, 28 de Président, 19 de Parmalat e 16 de Elegê, em 14 categorias de laticínios."
-  },
-  {
-   "q": "Os dados de giro são da Lactalis?",
-   "a": "Não. Nome e imagem vêm dos sites oficiais das marcas, e os índices de giro e o sortimento por formato são base de referência do jogo. Eles podem ser trocados pelo sell-out real em um arquivo, sem mexer no resto."
-  },
-  {
-   "q": "O jogo funciona em celular e em totem?",
-   "a": "Sim. O arraste funciona em mouse e em toque, e um toque simples também posiciona o produto no primeiro vão livre. Para totem único os registros ficam no aparelho, e para vários celulares vão para a nuvem ou para uma planilha."
-  }
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Projetos/lactalis-gondola-ideal/README.md",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/lactalis-gondola-ideal/config.js",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/lactalis-gondola-ideal/js/cenarios.js",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/lactalis-gondola-ideal/css/app.css",
-  "~/.claude/projects/-Users-caiquebecker/memory/jogo-lactalis-gondola-ideal.md",
-  "~/.claude/projects/-Users-caiquebecker/memory/jogo-gondola-arrastar.md"
- ],
- "duvidas": [
-  "A memória descreve o jogo como versão Lactalis do jogo criado para a Seara, feita no dia seguinte. Não há registro de briefing, aprovação ou uso pela Lactalis: confirmar antes de publicar e, se for o caso, mudar o status.",
-  "O arquivo de configuração cita Convenção Lactalis 2026, mas não há evidência de que o evento usou o jogo.",
-  "Índices de giro, preço médio e sortimento por formato são premissas de referência, não dado da Lactalis.",
-  "A versão pública mostra venda perdida estimada em reais (premissa do jogo); as imagens do case evitam essas telas.",
-  "As telas foram capturadas da cópia local com participantes fictícios."
- ]
 }

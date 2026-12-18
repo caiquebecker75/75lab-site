@@ -1,214 +1,196 @@
 {
- "slug": "case-mars-whiskas-pedigree-displays",
- "cliente": "Mars Petcare",
- "projeto": "Displays Whiskas e Pedigree com QR de rastreio",
- "categoria": "Material de PDV",
- "segmento": "Pet",
- "ano": "2026",
- "status": "entregue",
- "publicar": true,
- "motivo_publicar": "Kit em campo desde setembro de 2026, com registros reais de promotores na página pública de treinamento, já mostrada como projeto no ar na apresentação institucional da 75 LAB. O case não traz preço, nome de pessoa nem de loja. Falta confirmar a divisão de escopo com o fabricante (ver dúvidas).",
- "cor": "#933E86",
- "titulo": "Whiskas e Pedigree: cada display instalado, registrado por QR",
- "titulo_seo": "Displays Whiskas e Pedigree com QR de rastreio · 75 LAB",
- "descricao": "Kit de ponto extra Whiskas e Pedigree da Mars Petcare: quatro displays, precificadores e página de montagem com QR que registra cada instalação na loja.",
- "resumo": "A Mars Petcare levou Whiskas e Pedigree para o ponto extra, com as duas marcas lado a lado no mesmo display. A 75 LAB entregou o kit com uma página de treinamento de montagem e execução, aberta pelo QR que vai na embalagem. Cada registro grava promotor, loja e localização no painel de rastreamento.",
- "ficha": [
-  [
-   "Cliente",
-   "Mars Petcare"
+  "slug": "case-mars-whiskas-pedigree-displays",
+  "cliente": "Mars Petcare",
+  "projeto": "Displays Whiskas e Pedigree com QR de rastreio",
+  "categoria": "Material de PDV",
+  "segmento": "Pet",
+  "ano": "2026",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#933E86",
+  "titulo": "Whiskas e Pedigree: cada display instalado, registrado por QR",
+  "titulo_seo": "Displays Whiskas e Pedigree com QR de rastreio · 75 LAB",
+  "descricao": "Kit de ponto extra Whiskas e Pedigree da Mars Petcare: quatro displays, precificadores e página de montagem com QR que registra cada instalação na loja.",
+  "resumo": "A Mars Petcare levou Whiskas e Pedigree para o ponto extra, com as duas marcas lado a lado no mesmo display. A 75 LAB entregou o kit com uma página de treinamento de montagem e execução, aberta pelo QR que vai na embalagem. Cada registro grava promotor, loja e localização no painel de rastreamento.",
+  "ficha": [
+    [
+      "Cliente",
+      "Mars Petcare"
+    ],
+    [
+      "Marcas",
+      "Whiskas e Pedigree"
+    ],
+    [
+      "Canal",
+      "Ponto extra: corredor de pet, ponta de gôndola e área de circulação"
+    ],
+    [
+      "Peças",
+      "Display Automático, Display Flash, Display Flex, Display Polionda e precificadores"
+    ],
+    [
+      "Tecnologia",
+      "Página de treinamento, QR de rastreio e realidade aumentada"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Marcas",
-   "Whiskas e Pedigree"
+  "numeros": [
+    [
+      "4",
+      "modelos de display no kit"
+    ],
+    [
+      "15 × 10 cm",
+      "precificador de cada marca"
+    ],
+    [
+      "23",
+      "registros na página até 27/10/2026"
+    ],
+    [
+      "20",
+      "registros de promotores em campo"
+    ]
   ],
-  [
-   "Canal",
-   "Ponto extra: corredor de pet, ponta de gôndola e área de circulação"
+  "desafio": [
+    "O objetivo era criar um ponto extra de Pedigree e Whiskas fora da gôndola, com as duas marcas lado a lado. Amarelo Pedigree de um lado, roxo Whiskas do outro, e o preço sempre visível para o shopper.",
+    "O kit tem quatro modelos de display, e a loja executa o que cabe no ponto. São estruturas de papelão e de polionda, com 3 ou 4 prateleiras e de 1,30 m a 1,62 m de altura, cada uma com seu jeito de montar. Quem monta é o promotor, na loja.",
+    "Faltava também saber onde cada peça foi instalada. O kit precisava de um jeito de registrar promotor, loja e localização na hora da montagem."
   ],
-  [
-   "Peças",
-   "Display Automático, Display Flash, Display Flex, Display Polionda e precificadores"
+  "solucao": [
+    "A página de produto da 75 LAB virou o treinamento do kit. Um QR impresso vai na embalagem, e o promotor escaneia antes de montar. Ele escolhe as peças que vai instalar naquela loja, registra a loja e segue a montagem de cada peça.",
+    "Cada peça tem sua seção: o que vem na caixa, os passos de montagem, as medidas e um checklist de montagem e abastecimento. O Display Flex e o Display Polionda têm vídeo de montagem dividido em capítulos. O Polionda também abre em realidade aumentada, em tamanho real, a partir do arquivo 3D do projeto.",
+    "A regra de execução é a mesma em todo o kit: Pedigree de um lado, Whiskas do outro, seguindo a divisão da testeira. Os precificadores de 15 × 10 cm, um para cada marca, levam produto, peso e preço escritos à mão."
   ],
-  [
-   "Tecnologia",
-   "Página de treinamento, QR de rastreio e realidade aumentada"
+  "execucao": [
+    "A página entrou no ar em setembro de 2026 com Display Automático, Display Flash, Display Flex e precificadores. O Automático é alto e estreito: 162 × 36 × 28 cm com a testeira removível, 3 prateleiras e 9 partes. O Flex mede 146 × 44,5 × 33 cm, fecha compacto para o transporte e monta em 10 minutos.",
+    "O Display Polionda entrou em seguida, com 147 × 33 × 45 cm, quatro prateleiras com régua de preço e lateral impressa. A montagem é por encaixe, sem ferramenta, em 15 minutos. O vídeo de montagem tem 2 minutos e 8 capítulos.",
+    "As etiquetas de QR foram preparadas em cinco formatos, da etiqueta de 10 × 15 cm ao selo de 50 mm. O registro é pedido depois da escolha das peças e antes da montagem, com a localização do celular. Tudo cai no painel de rastreamento da 75 LAB."
   ],
-  [
-   "Ano",
-   "2026"
-  ]
- ],
- "numeros": [
-  [
-   "4",
-   "modelos de display no kit"
+  "resultados_esperados": [
+    "Ponto extra de Pedigree e Whiskas fora da gôndola, com as duas marcas lado a lado e cada uma do seu lado do display.",
+    "Preço visível ao lado do produto, com o precificador da marca certa.",
+    "Montagem certa na loja, com passo a passo, vídeo e checklist no celular do promotor.",
+    "Cada instalação registrada com promotor, loja e localização, para o trade saber onde o material está de pé."
   ],
-  [
-   "15 × 10 cm",
-   "precificador de cada marca"
+  "resultados_medidos": [
+    "23 registros na página do kit até 27/10/2026: 19 por leitura do QR e 20 de promotores em campo. Fonte: levantamento do painel de rastreamento da 75 LAB em 27/10/2026."
   ],
-  [
-   "23",
-   "registros na página até 27/10/2026"
+  "imagens": [
+    {
+      "arq": "img/cases/case-mars-whiskas-pedigree-displays/01.webp",
+      "leg": "Display Polionda abastecido em três vistas: lado Whiskas, detalhe da testeira e lado Pedigree, com o Caramelo.",
+      "alt": "Três imagens 3D do display de chão laranja e roxo de Pedigree e Whiskas, com pacotes de ração e sachês nas prateleiras, sobre fundo escuro."
+    },
+    {
+      "arq": "img/cases/case-mars-whiskas-pedigree-displays/02.webp",
+      "leg": "Testeira das duas marcas e as primeiras prateleiras do Display Polionda, com sachês em cima e ração embaixo.",
+      "alt": "Detalhe do display com a testeira dividida entre Pedigree, em laranja, e Whiskas, em roxo, e a lateral roxa com a frase Seu gato saudável e ronronando a vida toda."
+    },
+    {
+      "arq": "img/cases/case-mars-whiskas-pedigree-displays/03.webp",
+      "leg": "Display Flex vazio: lado Pedigree, vista com a testeira das duas marcas e lado Whiskas.",
+      "alt": "Três vistas de um display de papelão com três prateleiras, metade laranja com a marca Pedigree e metade roxa com a marca Whiskas."
+    },
+    {
+      "arq": "img/cases/case-mars-whiskas-pedigree-displays/04.webp",
+      "leg": "Arte do precificador Pedigree, de 15 × 10 cm, com área em branco para escrever produto, peso e preço.",
+      "alt": "Arte de precificador com o logo Pedigree sobre amarelo, a frase Alimento premium em fundo azul e uma área branca vazia."
+    },
+    {
+      "arq": "img/cases/case-mars-whiskas-pedigree-displays/05.webp",
+      "leg": "Arte do precificador Whiskas, no mesmo formato, para o lado roxo do display.",
+      "alt": "Arte de precificador com o logo Whiskas sobre roxo, a frase Alimento premium e uma área branca vazia."
+    }
   ],
-  [
-   "20",
-   "registros de promotores em campo"
-  ]
- ],
- "desafio": [
-  "O objetivo era criar um ponto extra de Pedigree e Whiskas fora da gôndola, com as duas marcas lado a lado. Amarelo Pedigree de um lado, roxo Whiskas do outro, e o preço sempre visível para o shopper.",
-  "O kit tem quatro modelos de display, e a loja executa o que cabe no ponto. São estruturas de papelão e de polionda, com 3 ou 4 prateleiras e de 1,30 m a 1,62 m de altura, cada uma com seu jeito de montar. Quem monta é o promotor, na loja.",
-  "Faltava também saber onde cada peça foi instalada. O kit precisava de um jeito de registrar promotor, loja e localização na hora da montagem."
- ],
- "solucao": [
-  "A página de produto da 75 LAB virou o treinamento do kit. Um QR impresso vai na embalagem, e o promotor escaneia antes de montar. Ele escolhe as peças que vai instalar naquela loja, registra a loja e segue a montagem de cada peça.",
-  "Cada peça tem sua seção: o que vem na caixa, os passos de montagem, as medidas e um checklist de montagem e abastecimento. O Display Flex e o Display Polionda têm vídeo de montagem dividido em capítulos. O Polionda também abre em realidade aumentada, em tamanho real, a partir do arquivo 3D do projeto.",
-  "A regra de execução é a mesma em todo o kit: Pedigree de um lado, Whiskas do outro, seguindo a divisão da testeira. Os precificadores de 15 × 10 cm, um para cada marca, levam produto, peso e preço escritos à mão."
- ],
- "execucao": [
-  "A página entrou no ar em setembro de 2026 com Display Automático, Display Flash, Display Flex e precificadores. O Automático é alto e estreito: 162 × 36 × 28 cm com a testeira removível, 3 prateleiras e 9 partes. O Flex mede 146 × 44,5 × 33 cm, fecha compacto para o transporte e monta em 10 minutos.",
-  "O Display Polionda entrou em seguida, com 147 × 33 × 45 cm, quatro prateleiras com régua de preço e lateral impressa. A montagem é por encaixe, sem ferramenta, em 15 minutos. O vídeo de montagem tem 2 minutos e 8 capítulos.",
-  "As etiquetas de QR foram preparadas em cinco formatos, da etiqueta de 10 × 15 cm ao selo de 50 mm. O registro é pedido depois da escolha das peças e antes da montagem, com a localização do celular. Tudo cai no painel de rastreamento da 75 LAB."
- ],
- "resultados_esperados": [
-  "Ponto extra de Pedigree e Whiskas fora da gôndola, com as duas marcas lado a lado e cada uma do seu lado do display.",
-  "Preço visível ao lado do produto, com o precificador da marca certa.",
-  "Montagem certa na loja, com passo a passo, vídeo e checklist no celular do promotor.",
-  "Cada instalação registrada com promotor, loja e localização, para o trade saber onde o material está de pé."
- ],
- "resultados_medidos": [
-  "23 registros na página do kit até 27/10/2026: 19 por leitura do QR e 20 de promotores em campo. Fonte: levantamento do painel de rastreamento da 75 LAB em 27/10/2026."
- ],
- "imagens": [
-  {
-   "arq": "img/cases/case-mars-whiskas-pedigree-displays/01.webp",
-   "leg": "Display Polionda abastecido em três vistas: lado Whiskas, detalhe da testeira e lado Pedigree, com o Caramelo.",
-   "alt": "Três imagens 3D do display de chão laranja e roxo de Pedigree e Whiskas, com pacotes de ração e sachês nas prateleiras, sobre fundo escuro."
-  },
-  {
-   "arq": "img/cases/case-mars-whiskas-pedigree-displays/02.webp",
-   "leg": "Testeira das duas marcas e as primeiras prateleiras do Display Polionda, com sachês em cima e ração embaixo.",
-   "alt": "Detalhe do display com a testeira dividida entre Pedigree, em laranja, e Whiskas, em roxo, e a lateral roxa com a frase Seu gato saudável e ronronando a vida toda."
-  },
-  {
-   "arq": "img/cases/case-mars-whiskas-pedigree-displays/03.webp",
-   "leg": "Display Flex vazio: lado Pedigree, vista com a testeira das duas marcas e lado Whiskas.",
-   "alt": "Três vistas de um display de papelão com três prateleiras, metade laranja com a marca Pedigree e metade roxa com a marca Whiskas."
-  },
-  {
-   "arq": "img/cases/case-mars-whiskas-pedigree-displays/04.webp",
-   "leg": "Arte do precificador Pedigree, de 15 × 10 cm, com área em branco para escrever produto, peso e preço.",
-   "alt": "Arte de precificador com o logo Pedigree sobre amarelo, a frase Alimento premium em fundo azul e uma área branca vazia."
-  },
-  {
-   "arq": "img/cases/case-mars-whiskas-pedigree-displays/05.webp",
-   "leg": "Arte do precificador Whiskas, no mesmo formato, para o lado roxo do display.",
-   "alt": "Arte de precificador com o logo Whiskas sobre roxo, a frase Alimento premium e uma área branca vazia."
-  }
- ],
- "modelo3d": {
-  "glb": "https://projetos.75lab.com.br/ar/mars-display-polionda/display.glb",
-  "usdz": "https://projetos.75lab.com.br/ar/mars-display-polionda/display.usdz",
-  "poster": "img/cases/case-mars-whiskas-pedigree-displays/3d.webp",
-  "leg": "Display Polionda Whiskas e Pedigree em 3D, com 147 × 33 × 45 cm.",
-  "variantes": [
-   {
-    "nome": "Polionda",
+  "modelo3d": {
     "glb": "https://projetos.75lab.com.br/ar/mars-display-polionda/display.glb",
     "usdz": "https://projetos.75lab.com.br/ar/mars-display-polionda/display.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/mars-display-polionda/poster.webp"
-   },
-   {
-    "nome": "Flex",
-    "glb": "https://projetos.75lab.com.br/ar/mars-display-flex/display.glb",
-    "usdz": "https://projetos.75lab.com.br/ar/mars-display-flex/display.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/mars-display-flex/poster.webp"
-   }
-  ]
- },
- "links": [
-  {
-   "t": "Ver o Display Polionda em realidade aumentada",
-   "u": "https://projetos.75lab.com.br/ar/mars-display-polionda/"
-  }
- ],
- "faq": [
-  {
-   "q": "Como o promotor aprende a montar cada display?",
-   "a": "Pelo QR que vai na embalagem. Ele abre a página do kit no celular, escolhe as peças daquela loja e segue o passo a passo, com medidas e checklist. No Flex e no Polionda há também vídeo de montagem."
+    "poster": "img/cases/case-mars-whiskas-pedigree-displays/3d.webp",
+    "leg": "Display Polionda Whiskas e Pedigree em 3D, com 147 × 33 × 45 cm.",
+    "variantes": [
+      {
+        "nome": "Polionda",
+        "glb": "https://projetos.75lab.com.br/ar/mars-display-polionda/display.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/mars-display-polionda/display.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/mars-display-polionda/poster.webp"
+      },
+      {
+        "nome": "Flex",
+        "glb": "https://projetos.75lab.com.br/ar/mars-display-flex/display.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/mars-display-flex/display.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/mars-display-flex/poster.webp"
+      }
+    ]
   },
-  {
-   "q": "Como o trade sabe em que loja o material foi instalado?",
-   "a": "Pelo registro feito na própria página. Depois de escolher as peças, o promotor registra a loja e o celular informa a localização. Os dados ficam no painel de rastreamento da 75 LAB."
-  },
-  {
-   "q": "Dá para ver o display no ponto antes de instalar?",
-   "a": "No Display Polionda, sim. Ele abre em realidade aumentada no celular, em tamanho real, com 147 × 33 × 45 cm. As outras peças do kit não têm modelo 3D publicado."
+  "links": [
+    {
+      "t": "Ver o Display Polionda em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/ar/mars-display-polionda/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como o promotor aprende a montar cada display?",
+      "a": "Pelo QR que vai na embalagem. Ele abre a página do kit no celular, escolhe as peças daquela loja e segue o passo a passo, com medidas e checklist. No Flex e no Polionda há também vídeo de montagem."
+    },
+    {
+      "q": "Como o trade sabe em que loja o material foi instalado?",
+      "a": "Pelo registro feito na própria página. Depois de escolher as peças, o promotor registra a loja e o celular informa a localização. Os dados ficam no painel de rastreamento da 75 LAB."
+    },
+    {
+      "q": "Dá para ver o display no ponto antes de instalar?",
+      "a": "No Display Polionda, sim. Ele abre em realidade aumentada no celular, em tamanho real, com 147 × 33 × 45 cm. As outras peças do kit não têm modelo 3D publicado."
+    }
+  ],
+  "videos": [
+    {
+      "src": "video/cases/whiskas-pedigree-corredor-pet.mp4",
+      "leg": "Whiskas e Pedigree no corredor pet: as duas versões do display.",
+      "w": 720,
+      "h": 1280,
+      "vertical": true
+    },
+    {
+      "src": "video/cases/mars-display-flex-na-mao.mp4",
+      "leg": "A versão Flex na mão: a peça montada e os detalhes.",
+      "w": 720,
+      "h": 1280,
+      "vertical": true
+    }
+  ],
+  "celulares": {
+    "titulo": "A página que o QR da peça abre.",
+    "sub": "Cada display saiu com um QR. Estas são as telas que o promotor vê na loja. Toque para ampliar.",
+    "telas": [
+      {
+        "arq": "img/cases/case-rastreamento-de-pdv/cel-capa.webp",
+        "t": "1. A capa da peça",
+        "leg": "O QR abre a página da campanha, com as peças daquela execução e o treinamento de montagem.",
+        "alt": "Tela de celular com a página Displays Whiskas e Pedigree, treinamento de montagem e execução, e a lista de peças da execução."
+      },
+      {
+        "arq": "img/cases/case-rastreamento-de-pdv/cel-registro.webp",
+        "t": "2. O registro da loja",
+        "leg": "Antes da montagem, o promotor informa nome, rede, loja e a foto da fachada. A localização vem do aparelho.",
+        "alt": "Tela de celular com o formulário Onde a peça está sendo instalada, com campos de nome, telefone, tipo de promotor, rede e loja."
+      },
+      {
+        "arq": "img/cases/case-rastreamento-de-pdv/cel-montagem.webp",
+        "t": "3. A ficha da peça",
+        "leg": "Medidas, objetivo no ponto de venda e o passo a passo de cada peça, sem instalar aplicativo.",
+        "alt": "Tela de celular com a ficha Peça 01, display polionda Whiskas e Pedigree, com altura, largura e profundidade."
+      },
+      {
+        "arq": "img/cases/case-rastreamento-de-pdv/cel-video.webp",
+        "t": "4. O vídeo de montagem",
+        "leg": "O manual gravado pelo fabricante, da conferência das peças ao display em pé.",
+        "alt": "Tela de celular com o vídeo de montagem passo a passo de um display de chão."
+      }
+    ]
   }
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Projetos/produtos-75lab/mars-displays-whiskas-pedigree/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/produtos-75lab/mars-displays-whiskas-pedigree/img/",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/produtos-75lab/mars-displays-whiskas-pedigree/qr/",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/mars-display-polionda/",
-  "~/.claude/projects/-Users-caiquebecker/memory/paginas-produto-75lab.md (linhas 37, 40, 45 a 47, 61 e 62)",
-  "~/.claude/projects/-Users-caiquebecker/memory/apresentacao-institucional-75lab.md"
- ],
- "duvidas": [
-  "Escopo da 75 LAB: as fontes comprovam a página de treinamento, o QR, o AR e o rastreio. As estruturas do Automático e do Flash são de fabricante e o 3D do Polionda veio pronto. Confirmar se criação das artes e produção dos displays também foram da 75 LAB antes de afirmar isso na página.",
-  "Os 23 registros (19 por QR, 20 de promotores reais) são do levantamento de 27/10/2026. Em 04/12/2026 a memória cita 19 registros da Mars em setembro: conferir o número atual no painel antes de publicar.",
-  "Quantidade de displays produzidos e de lojas atendidas não consta em nenhuma fonte.",
-  "Largura e profundidade do Display Flash estão pendentes na própria página de produto.",
-  "O link da página de treinamento ficou fora de links: cada abertura conta como leitura no painel de rastreamento do cliente. Só o AR do Polionda está linkado.",
-  "A capa e a imagem 03 são montagens lado a lado de imagens originais do projeto sobre fundo neutro; nada foi redesenhado.",
-  "Não usei as fotos de precificador em loja porque mostram preço, nem as imagens do Display Flash e do Automático, que trazem a marca do fabricante ou arte de outra marca. O AR do Display Flex foi reprovado e não entra."
- ],
- "videos": [
-  {
-   "src": "video/cases/whiskas-pedigree-corredor-pet.mp4",
-   "leg": "Whiskas e Pedigree no corredor pet: as duas versões do display.",
-   "w": 720,
-   "h": 1280,
-   "vertical": true
-  },
-  {
-   "src": "video/cases/mars-display-flex-na-mao.mp4",
-   "leg": "A versão Flex na mão: a peça montada e os detalhes.",
-   "w": 720,
-   "h": 1280,
-   "vertical": true
-  }
- ],
- "celulares": {
-  "titulo": "A página que o QR da peça abre.",
-  "sub": "Cada display saiu com um QR. Estas são as telas que o promotor vê na loja. Toque para ampliar.",
-  "telas": [
-   {
-    "arq": "img/cases/case-rastreamento-de-pdv/cel-capa.webp",
-    "t": "1. A capa da peça",
-    "leg": "O QR abre a página da campanha, com as peças daquela execução e o treinamento de montagem.",
-    "alt": "Tela de celular com a página Displays Whiskas e Pedigree, treinamento de montagem e execução, e a lista de peças da execução."
-   },
-   {
-    "arq": "img/cases/case-rastreamento-de-pdv/cel-registro.webp",
-    "t": "2. O registro da loja",
-    "leg": "Antes da montagem, o promotor informa nome, rede, loja e a foto da fachada. A localização vem do aparelho.",
-    "alt": "Tela de celular com o formulário Onde a peça está sendo instalada, com campos de nome, telefone, tipo de promotor, rede e loja."
-   },
-   {
-    "arq": "img/cases/case-rastreamento-de-pdv/cel-montagem.webp",
-    "t": "3. A ficha da peça",
-    "leg": "Medidas, objetivo no ponto de venda e o passo a passo de cada peça, sem instalar aplicativo.",
-    "alt": "Tela de celular com a ficha Peça 01, display polionda Whiskas e Pedigree, com altura, largura e profundidade."
-   },
-   {
-    "arq": "img/cases/case-rastreamento-de-pdv/cel-video.webp",
-    "t": "4. O vídeo de montagem",
-    "leg": "O manual gravado pelo fabricante, da conferência das peças ao display em pé.",
-    "alt": "Tela de celular com o vídeo de montagem passo a passo de um display de chão."
-   }
-  ]
- }
 }

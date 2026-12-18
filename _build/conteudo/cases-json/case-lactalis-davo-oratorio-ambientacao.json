@@ -1,84 +1,140 @@
 {
- "slug": "case-lactalis-davo-oratorio-ambientacao",
- "cliente": "Lactalis",
- "projeto": "Ambientação de cinco espaços no D'avó Oratório",
- "categoria": "Material de PDV",
- "segmento": "Alimentos",
- "ano": "2026",
- "status": "proposta",
- "publicar": true,
- "motivo_publicar": "Projeto visual ainda em aprovação pelo cliente, sem medição final nem produção. Cita a loja do varejista, que precisa autorizar parte das peças.",
- "cor": "#1E3E94",
- "titulo": "Lactalis no D'avó Oratório: cinco espaços, do antes ao depois",
- "titulo_seo": "Lactalis no D'avó: ambientação de 5 espaços · 75 LAB",
- "descricao": "Projeto visual da 75 LAB para a Lactalis no D'avó Oratório: cinco espaços de Parmalat Fit, Batavo e Président modelados em 3D, do antes ao depois.",
- "resumo": "A Lactalis tem Parmalat Fit, Batavo Pense Zero, Président e Sobremesas Batavo espalhados por cinco pontos de uma mesma loja, o D'avó Oratório. A 75 LAB foi à loja, fez a visita técnica e desenhou a ambientação de cada espaço, primeiro sobre as fotos e depois em 3D nas medidas reais. O objetivo é dar mais marca, mais luz e mais facilidade para o cliente escolher.",
- "ficha": [
-  ["Cliente", "Lactalis"],
-  ["Marcas", "Parmalat Fit, Batavo Pense Zero, Président e Sobremesas Batavo"],
-  ["Canal", "Supermercado, loja D'avó Oratório"],
-  ["Espaços", "Ilha de nutrição, gôndola seca, ponta refrigerada, gôndola de queijos e ponto de sobremesas"],
-  ["Entregas", "Visita técnica, planejamento estratégico, projeto visual, 3D e lista de peças com medidas"],
-  ["Ano", "2026"]
- ],
- "numeros": [
-  ["5", "espaços da loja no projeto"],
-  ["3", "marcas da Lactalis no mesmo plano"],
-  ["4", "espaços com luz de LED"],
-  ["46", "réguas de gôndola só na ilha de nutrição"]
- ],
- "desafio": [
-  "A Lactalis ocupa cinco pontos do D'avó Oratório com marcas diferentes: Parmalat Fit na ilha de nutrição esportiva e na gôndola seca, Batavo Pense Zero na ponta refrigerada, Président na gôndola de queijos e Sobremesas Batavo na geladeira de sobremesas. Cada ponto falava sozinho, ou nem falava. A visita técnica da 75 LAB registrou o problema de cada um.",
-  "O pedido era ambientar os espaços que já existem, sem trocar o mobiliário da loja. Cada marca tem campanha e KV próprios, enviados pelo cliente, e nenhum podia ser descaracterizado. O Président precisava ser a estrela.",
-  "Havia ainda a parte prática. Quatro espaços pedem ponto de energia para a luz, parte das peças depende de autorização da loja e as medidas só fecham com medição no local."
- ],
- "solucao": [
-  "A estratégia resume o projeto em uma linha: menos ruído na gôndola, mais Lactalis no carrinho. O sistema se apoia em cinco pilares, que são encontrar, escolher, valorizar, sustentar e medir. Cada espaço ganhou um kit próprio, na linguagem da campanha da marca.",
-  "Na ilha de nutrição, duas testeiras costa com costa, uma faixa com a barra de peso na ponta e 46 réguas nomeiam o que está em cada prateleira. Na gôndola seca, o módulo Parmalat Fit recebe laterais com neonflex, testeira, moldura para o Flexforce 23 g, produto giratório e adesivo de chão.",
-  "A ponta do Pense Zero ganha testeira com LED de 256 x 40 cm, laterais, rodapé e 7 réguas por ocasião de consumo. O Président recebe um box backlight com moldura dourada de 125 x 44 x 10 cm, laterais com a torre Eiffel, stopper vertical e 12 réguas. A geladeira de sobremesas vira vitrine de confeitaria, com testeira iluminada, lateral e réguas com o nome de cada sobremesa."
- ],
- "execucao": [
-  "A gente começou pela loja. A visita técnica gerou as fotos de cada ponto, e a primeira versão do projeto mostrava o antes e o depois simulado sobre essas fotos, com uma linha de arrastar para comparar.",
-  "Depois da reunião de retorno, o projeto foi revisado e ganhou uma segunda versão. Nela os cinco espaços foram modelados em 3D nas medidas da loja, com a concorrência em cinza para destacar só o que muda. Cada espaço tem perspectiva, vista frontal e detalhe das peças.",
-  "Cada tela lista as peças numeradas, com quantidade e medida, e mostra como aplicar: régua no trilho de preço, testeira no topo, adesivo nas laterais. A apresentação saiu em versões separadas: uma com o planejamento estratégico e outra só com o projeto visual, sem valores, para a cliente levar à diretoria.",
-  "Os próximos passos estão combinados em três etapas: aprovação do visual, medição na loja e orçamento sobre o projeto aprovado. Ajuste feito na etapa visual não gera retrabalho de orçamento."
- ],
- "resultados_esperados": [
-  "Cinco espaços da Lactalis reconhecíveis na mesma loja, cada um na linguagem da sua campanha.",
-  "Categoria mais fácil de ler: réguas por produto, por benefício e por ocasião em cada prateleira.",
-  "Président com destaque de marca na gôndola de queijos, com testeira iluminada.",
-  "Ambientação aplicada sobre o mobiliário que a loja já tem.",
-  "Medição prevista no plano de piloto, sem metas antes de levantar a linha de base."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {"arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/01.webp", "leg": "Ponta refrigerada Batavo Pense Zero em 3D: testeira com LED, laterais, réguas por ocasião e rodapé.", "alt": "Render frontal de geladeira aberta com iogurtes Batavo Pense Zero, testeira azul-turquesa iluminada, laterais e rodapé com a marca"},
-  {"arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/02.webp", "leg": "Gôndola de queijos Président: box backlight com moldura dourada e lateral externa com a torre Eiffel.", "alt": "Render de gôndola refrigerada com queijos Président, caixa de luz vermelha com logo no topo e painel lateral creme com a frase O sabor que é referência no mundo"},
-  {"arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/03.webp", "leg": "Ponta da ilha de nutrição Parmalat Fit, com a barra de peso na altura dos olhos.", "alt": "Render da ponta de uma ilha de supermercado com sacos de whey Parmalat Fit, testeira azul e uma barra de halter presa na prateleira"},
-  {"arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/04.webp", "leg": "Lado longo da ilha: testeiras costa com costa e réguas em todas as prateleiras.", "alt": "Render em perspectiva de ilha de gôndola com bebidas e whey Parmalat Fit, testeira no topo e caixas na base"},
-  {"arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/05.webp", "leg": "Gôndola seca: o módulo Parmalat Fit ambientado entre módulos em cinza.", "alt": "Render de três módulos de gôndola, o central com testeira e laterais azuis Parmalat Fit e adesivo de chão, os vizinhos em cinza"},
-  {"arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/06.webp", "leg": "Ponto de sobremesas Batavo: geladeira de duas portas com testeira, lateral e rodapé.", "alt": "Render de geladeira vertical de duas portas envelopada em azul com imagens de pudim, marca Batavo e sobremesas nas prateleiras"},
-  {"arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/07.webp", "leg": "Detalhe do box backlight do Président sobre o dossel da gôndola.", "alt": "Render em close de caixa de luz vermelha com moldura dourada e logo Président acima das prateleiras de queijo fatiado"},
-  {"arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/08.webp", "leg": "A ponta do Pense Zero em perspectiva, com o LED aceso.", "alt": "Render em perspectiva de geladeira aberta de iogurtes com testeira Pense Zero e iluminação interna, em ambiente cinza"}
- ],
- "links": [],
- "faq": [
-  {"q": "A ambientação exige trocar os móveis da loja?", "a": "Não. As peças são aplicadas sobre o mobiliário que a loja já tem: testeiras no topo, réguas no trilho de preço, adesivos nas laterais e rodapés por cima da base atual."},
-  {"q": "Como aprovar o projeto sem ter as medidas finais da loja?", "a": "Aprovando primeiro o visual. Os espaços foram modelados em 3D nas medidas levantadas na visita técnica, e a medição na loja fecha cada peça antes do orçamento."},
-  {"q": "Dá para ter marcas diferentes no mesmo projeto sem misturar as campanhas?", "a": "Dá. Cada espaço segue o KV da sua marca, enviado pelo cliente, e o que une os cinco é o sistema: testeira, réguas e laterais com a mesma lógica de aplicação."}
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/lactalis-davo-oratorio/README.md",
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/lactalis-davo-oratorio/projeto-visual/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/lactalis-davo-oratorio/projeto-visual-v2/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/lactalis-davo-oratorio/assets/img/pv2/3d/"
- ],
- "duvidas": [
-  "Proposta em aprovação: sem registro de visual aprovado, medição feita ou produção.",
-  "Confirmar se pode citar a rede D'avó e a loja Oratório.",
-  "As fotos de antes e depois da loja ficaram de fora porque mostram cartaz de preço e pessoas ao fundo. Só entraram renders 3D.",
-  "A imagem realista do Président usada no deck tem texto de embalagem ilegível e ficou de fora. A moldura de personagem licenciado da linha Sticks aparece pequena na imagem 02.",
-  "A primeira versão falava em seis espaços e 132 peças. Usei os números da versão 2: cinco espaços, três marcas e quatro com LED.",
-  "Não achei memória de conversa sobre este projeto. Tudo vem do repositório."
- ]
+  "slug": "case-lactalis-davo-oratorio-ambientacao",
+  "cliente": "Lactalis",
+  "projeto": "Ambientação de cinco espaços no D'avó Oratório",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#1E3E94",
+  "titulo": "Lactalis no D'avó Oratório: cinco espaços, do antes ao depois",
+  "titulo_seo": "Lactalis no D'avó: ambientação de 5 espaços · 75 LAB",
+  "descricao": "Projeto visual da 75 LAB para a Lactalis no D'avó Oratório: cinco espaços de Parmalat Fit, Batavo e Président modelados em 3D, do antes ao depois.",
+  "resumo": "A Lactalis tem Parmalat Fit, Batavo Pense Zero, Président e Sobremesas Batavo espalhados por cinco pontos de uma mesma loja, o D'avó Oratório. A 75 LAB foi à loja, fez a visita técnica e desenhou a ambientação de cada espaço, primeiro sobre as fotos e depois em 3D nas medidas reais. O objetivo é dar mais marca, mais luz e mais facilidade para o cliente escolher.",
+  "ficha": [
+    [
+      "Cliente",
+      "Lactalis"
+    ],
+    [
+      "Marcas",
+      "Parmalat Fit, Batavo Pense Zero, Président e Sobremesas Batavo"
+    ],
+    [
+      "Canal",
+      "Supermercado, loja D'avó Oratório"
+    ],
+    [
+      "Espaços",
+      "Ilha de nutrição, gôndola seca, ponta refrigerada, gôndola de queijos e ponto de sobremesas"
+    ],
+    [
+      "Entregas",
+      "Visita técnica, planejamento estratégico, projeto visual, 3D e lista de peças com medidas"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "5",
+      "espaços da loja no projeto"
+    ],
+    [
+      "3",
+      "marcas da Lactalis no mesmo plano"
+    ],
+    [
+      "4",
+      "espaços com luz de LED"
+    ],
+    [
+      "46",
+      "réguas de gôndola só na ilha de nutrição"
+    ]
+  ],
+  "desafio": [
+    "A Lactalis ocupa cinco pontos do D'avó Oratório com marcas diferentes: Parmalat Fit na ilha de nutrição esportiva e na gôndola seca, Batavo Pense Zero na ponta refrigerada, Président na gôndola de queijos e Sobremesas Batavo na geladeira de sobremesas. Cada ponto falava sozinho, ou nem falava. A visita técnica da 75 LAB registrou o problema de cada um.",
+    "O pedido era ambientar os espaços que já existem, sem trocar o mobiliário da loja. Cada marca tem campanha e KV próprios, enviados pelo cliente, e nenhum podia ser descaracterizado. O Président precisava ser a estrela.",
+    "Havia ainda a parte prática. Quatro espaços pedem ponto de energia para a luz, parte das peças depende de autorização da loja e as medidas só fecham com medição no local."
+  ],
+  "solucao": [
+    "A estratégia resume o projeto em uma linha: menos ruído na gôndola, mais Lactalis no carrinho. O sistema se apoia em cinco pilares, que são encontrar, escolher, valorizar, sustentar e medir. Cada espaço ganhou um kit próprio, na linguagem da campanha da marca.",
+    "Na ilha de nutrição, duas testeiras costa com costa, uma faixa com a barra de peso na ponta e 46 réguas nomeiam o que está em cada prateleira. Na gôndola seca, o módulo Parmalat Fit recebe laterais com neonflex, testeira, moldura para o Flexforce 23 g, produto giratório e adesivo de chão.",
+    "A ponta do Pense Zero ganha testeira com LED de 256 x 40 cm, laterais, rodapé e 7 réguas por ocasião de consumo. O Président recebe um box backlight com moldura dourada de 125 x 44 x 10 cm, laterais com a torre Eiffel, stopper vertical e 12 réguas. A geladeira de sobremesas vira vitrine de confeitaria, com testeira iluminada, lateral e réguas com o nome de cada sobremesa."
+  ],
+  "execucao": [
+    "A gente começou pela loja. A visita técnica gerou as fotos de cada ponto, e a primeira versão do projeto mostrava o antes e o depois simulado sobre essas fotos, com uma linha de arrastar para comparar.",
+    "Depois da reunião de retorno, o projeto foi revisado e ganhou uma segunda versão. Nela os cinco espaços foram modelados em 3D nas medidas da loja, com a concorrência em cinza para destacar só o que muda. Cada espaço tem perspectiva, vista frontal e detalhe das peças.",
+    "Cada tela lista as peças numeradas, com quantidade e medida, e mostra como aplicar: régua no trilho de preço, testeira no topo, adesivo nas laterais. A apresentação saiu em versões separadas: uma com o planejamento estratégico e outra só com o projeto visual, sem valores, para a cliente levar à diretoria.",
+    "Os próximos passos estão combinados em três etapas: aprovação do visual, medição na loja e orçamento sobre o projeto aprovado. Ajuste feito na etapa visual não gera retrabalho de orçamento."
+  ],
+  "resultados_esperados": [
+    "Cinco espaços da Lactalis reconhecíveis na mesma loja, cada um na linguagem da sua campanha.",
+    "Categoria mais fácil de ler: réguas por produto, por benefício e por ocasião em cada prateleira.",
+    "Président com destaque de marca na gôndola de queijos, com testeira iluminada.",
+    "Ambientação aplicada sobre o mobiliário que a loja já tem.",
+    "Medição prevista no plano de piloto, sem metas antes de levantar a linha de base."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/01.webp",
+      "leg": "Ponta refrigerada Batavo Pense Zero em 3D: testeira com LED, laterais, réguas por ocasião e rodapé.",
+      "alt": "Render frontal de geladeira aberta com iogurtes Batavo Pense Zero, testeira azul-turquesa iluminada, laterais e rodapé com a marca"
+    },
+    {
+      "arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/02.webp",
+      "leg": "Gôndola de queijos Président: box backlight com moldura dourada e lateral externa com a torre Eiffel.",
+      "alt": "Render de gôndola refrigerada com queijos Président, caixa de luz vermelha com logo no topo e painel lateral creme com a frase O sabor que é referência no mundo"
+    },
+    {
+      "arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/03.webp",
+      "leg": "Ponta da ilha de nutrição Parmalat Fit, com a barra de peso na altura dos olhos.",
+      "alt": "Render da ponta de uma ilha de supermercado com sacos de whey Parmalat Fit, testeira azul e uma barra de halter presa na prateleira"
+    },
+    {
+      "arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/04.webp",
+      "leg": "Lado longo da ilha: testeiras costa com costa e réguas em todas as prateleiras.",
+      "alt": "Render em perspectiva de ilha de gôndola com bebidas e whey Parmalat Fit, testeira no topo e caixas na base"
+    },
+    {
+      "arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/05.webp",
+      "leg": "Gôndola seca: o módulo Parmalat Fit ambientado entre módulos em cinza.",
+      "alt": "Render de três módulos de gôndola, o central com testeira e laterais azuis Parmalat Fit e adesivo de chão, os vizinhos em cinza"
+    },
+    {
+      "arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/06.webp",
+      "leg": "Ponto de sobremesas Batavo: geladeira de duas portas com testeira, lateral e rodapé.",
+      "alt": "Render de geladeira vertical de duas portas envelopada em azul com imagens de pudim, marca Batavo e sobremesas nas prateleiras"
+    },
+    {
+      "arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/07.webp",
+      "leg": "Detalhe do box backlight do Président sobre o dossel da gôndola.",
+      "alt": "Render em close de caixa de luz vermelha com moldura dourada e logo Président acima das prateleiras de queijo fatiado"
+    },
+    {
+      "arq": "img/cases/case-lactalis-davo-oratorio-ambientacao/08.webp",
+      "leg": "A ponta do Pense Zero em perspectiva, com o LED aceso.",
+      "alt": "Render em perspectiva de geladeira aberta de iogurtes com testeira Pense Zero e iluminação interna, em ambiente cinza"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "A ambientação exige trocar os móveis da loja?",
+      "a": "Não. As peças são aplicadas sobre o mobiliário que a loja já tem: testeiras no topo, réguas no trilho de preço, adesivos nas laterais e rodapés por cima da base atual."
+    },
+    {
+      "q": "Como aprovar o projeto sem ter as medidas finais da loja?",
+      "a": "Aprovando primeiro o visual. Os espaços foram modelados em 3D nas medidas levantadas na visita técnica, e a medição na loja fecha cada peça antes do orçamento."
+    },
+    {
+      "q": "Dá para ter marcas diferentes no mesmo projeto sem misturar as campanhas?",
+      "a": "Dá. Cada espaço segue o KV da sua marca, enviado pelo cliente, e o que une os cinco é o sistema: testeira, réguas e laterais com a mesma lógica de aplicação."
+    }
+  ]
 }

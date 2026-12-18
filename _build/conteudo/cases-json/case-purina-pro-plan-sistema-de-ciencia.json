@@ -1,80 +1,126 @@
 {
- "slug": "case-purina-pro-plan-sistema-de-ciencia",
- "cliente": "Nestlé Purina Pro Plan",
- "projeto": "Sistema de Ciência Pro Plan",
- "categoria": "Estratégia de trade",
- "segmento": "Pet",
- "ano": "2026",
- "status": "proposta",
- "publicar": true,
- "motivo_publicar": "Proposta estratégica de setembro de 2026, com conceitos ainda não validados com a marca e sem registro de aprovação do piloto.",
- "cor": "#E4002B",
- "titulo": "Purina Pro Plan: um sistema de decisão no ponto natural do pet shop",
- "titulo_seo": "Purina Pro Plan, Sistema de Ciência no PDV · 75 LAB",
- "descricao": "Proposta da 75 LAB para Purina Pro Plan: sistema modular de gôndola com navegação em 3 níveis, cartucho de SKU e rastreio do display, em piloto de 3 lojas.",
- "resumo": "Pro Plan, a linha super premium da Nestlé Purina, ampliou o portfólio e precisa que o ponto natural do pet shop mostre isso. A 75 LAB fez a visita técnica em duas lojas e propôs o Sistema de Ciência Pro Plan: uma estrutura modular de gôndola que orienta a escolha do tutor. O plano prevê piloto em três lojas, com três configurações.",
- "ficha": [
-  ["Cliente", "Nestlé Purina, marca Pro Plan"],
-  ["Canal", "Pet shop especializado"],
-  ["Peças", "Sistema modular de gôndola em três configurações: Compacta, Completa e Máxima"],
-  ["Entregas", "Visita técnica, estratégia, conceito do sistema e imagens 3D"],
-  ["Ano", "2026"]
- ],
- "numeros": [
-  ["4", "pilares do sistema"],
-  ["3", "níveis de navegação, de longe até a prateleira"],
-  ["3", "lojas no piloto proposto"],
-  ["20", "fotos de visita técnica em duas lojas"]
- ],
- "desafio": [
-  "Pro Plan vive um novo momento, com mais itens no portfólio seco, mais fases, portes e necessidades. Só que o PDV ainda não mostra isso. Na visita técnica da 75 LAB, a leitura foi direta: marca super premium, experiência de commodity.",
-  "Nas lojas visitadas, Pro Plan aparece, mas some no meio da poluição visual. São dezenas de sacos e nenhuma orientação de escolha. E mesmo a loja maior não tem área ociosa para um display de piso.",
-  "Do outro lado está o tutor, que quer a certeza de escolher certo. Ele não procura só uma ração boa. A mensagem que o PDV precisa passar é outra: ajudamos você a encontrar a nutrição certa para o seu pet."
- ],
- "solucao": [
-  "A tese é que não se trata de um display, e sim de um sistema de decisão. Hoje a gôndola mostra produto, embalagem e preço. Com o sistema, o caminho passa a ser necessidade do pet, orientação, produto certo, ciência e compra.",
-  "O sistema tem quatro pilares. O primeiro separa estrutura e camada visual: a estrutura fica presa à gôndola existente e a comunicação troca, com testeiras, réguas e campanhas. O segundo é a navegação em 3 níveis: a marca de longe, fase da vida e necessidade a média distância, porte, benefício e variante na prateleira.",
-  "O terceiro pilar é o cartucho de SKU, um módulo físico com foto, linha, fase, porte e benefício, que anda junto com o produto quando ele muda de lugar. O quarto é a rastreabilidade do display: QR único por ativo, histórico por loja e um índice de saúde com nota para cada peça.",
-  "Tudo cresce na vertical, não no chão. A proposta é zero avanço no corredor."
- ],
- "execucao": [
-  "O trabalho começou com a visita técnica a duas lojas da rede Dog's Day em São Paulo, com registro fotográfico de cada uma. A partir dela, a gente montou a proposta estratégica e as imagens 3D do território no corredor, da ponta de gôndola e da troca de testeira.",
-  "O piloto foi desenhado para três lojas, cada uma com uma configuração. A Compacta é um módulo vertical em retrofit da gôndola, com avanço quase zero no corredor. A Completa é o sistema inteiro na gôndola, e a Máxima é uma torre 360° giratória com ambientação ampliada.",
-  "A medição compara antes e depois, contra lojas de controle. Os indicadores são SKU no lugar certo, ruptura por SKU, distância de reconhecimento, tempo para o tutor encontrar o produto e vendas por loja. O plano segue em quatro fases: diagnóstico técnico, arquitetura e design, protótipo e piloto com auditoria quinzenal."
- ],
- "resultados_esperados": [
-  "Território Pro Plan reconhecível de longe no ponto natural, sem ocupar chão de corredor.",
-  "Tutor encontrando o produto certo por fase de vida, porte e necessidade, em menos tempo.",
-  "Execução mais difícil de errar: a comunicação anda presa ao SKU.",
-  "Mudança de régua: de quantos displays foram instalados para quantos continuam funcionando.",
-  "Piloto em três lojas medido contra lojas de controle antes de escalar."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {"arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/01.webp", "leg": "Imagem 3D do território Pro Plan no corredor do pet shop: sistema completo na gôndola.", "alt": "Imagem 3D de gôndola preta com iluminação dourada, logo Purina Pro Plan na testeira, sacos de ração organizados por fase de vida e paletes na base"},
-  {"arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/02.webp", "leg": "Vista frontal do sistema: navegação por filhotes, adultos, 7+ anos e necessidades específicas.", "alt": "Imagem 3D frontal de gôndola Pro Plan com colunas por fase de vida, réguas de necessidade à esquerda e foto de um cão à direita"},
-  {"arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/03.webp", "leg": "Gaveta de serviço na testeira, para guardar cartuchos e etiquetas.", "alt": "Imagem 3D em close de gaveta preta aberta no topo da gôndola Pro Plan, com etiquetas e peças organizadas em divisórias"},
-  {"arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/04.webp", "leg": "Ponta de gôndola com a marca em destaque e a régua de fase de vida ao lado.", "alt": "Imagem 3D da ponta de gôndola preta com logo Purina Pro Plan iluminado, sacos de ração e painel lateral com texto Nutrição avançada para a saúde que se vê"},
-  {"arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/05.webp", "leg": "Configuração Máxima: torre 360° giratória.", "alt": "Imagem 3D de torre circular preta com iluminação dourada, coroa com fotos de cães e prateleiras com sacos e latas Pro Plan"},
-  {"arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/06.webp", "leg": "Configuração Compacta: módulo vertical em retrofit da gôndola.", "alt": "Imagem 3D de módulo vertical preto Pro Plan com quatro prateleiras iluminadas, foto de cão na lateral e sacos de ração"}
- ],
- "links": [],
- "faq": [
-  {"q": "O que muda entre um display e um sistema de decisão?", "a": "Muda a ordem da conversa com o tutor. O display mostra produto e preço, o sistema começa pela necessidade do pet e leva até o produto certo, com navegação em 3 níveis de distância."},
-  {"q": "O sistema ocupa espaço de corredor na loja?", "a": "Não. Ele se integra à gôndola existente e cresce na vertical, com avanço quase zero no corredor na configuração Compacta."},
-  {"q": "Como garantir que o display continua certo depois da instalação?", "a": "Com rastreabilidade por ativo. A proposta prevê QR único em cada peça, histórico por loja, manutenção preventiva e um índice de saúde com nota para cada display."}
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Projetos/nestle-purina-pro-plan/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/nestle-purina-pro-plan/README.md",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/nestle-purina-pro-plan/assets/",
-  "~/.claude/projects/-Users-caiquebecker/memory/deck-purina-pro-plan.md"
- ],
- "duvidas": [
-  "É proposta: a memória diz que os conceitos são de trabalho da 75 LAB, ainda não validados com a marca.",
-  "As imagens são conceituais, não saíram de modelo 3D de produção, e o lockup Pro Plan do deck é tipográfico. Conferir antes de qualquer uso público.",
-  "Confirmar se pode citar a rede Dog's Day e os bairros das lojas do piloto.",
-  "Os números de portfólio e de pesquisa com tutores do deck são de terceiros (Nestlé Purina e CBNA Pet) e ficaram de fora.",
-  "As fotos da visita técnica mostram concorrentes e etiquetas de preço e não foram usadas."
- ]
+  "slug": "case-purina-pro-plan-sistema-de-ciencia",
+  "cliente": "Nestlé Purina Pro Plan",
+  "projeto": "Sistema de Ciência Pro Plan",
+  "categoria": "Estratégia de trade",
+  "segmento": "Pet",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#E4002B",
+  "titulo": "Purina Pro Plan: um sistema de decisão no ponto natural do pet shop",
+  "titulo_seo": "Purina Pro Plan, Sistema de Ciência no PDV · 75 LAB",
+  "descricao": "Proposta da 75 LAB para Purina Pro Plan: sistema modular de gôndola com navegação em 3 níveis, cartucho de SKU e rastreio do display, em piloto de 3 lojas.",
+  "resumo": "Pro Plan, a linha super premium da Nestlé Purina, ampliou o portfólio e precisa que o ponto natural do pet shop mostre isso. A 75 LAB fez a visita técnica em duas lojas e propôs o Sistema de Ciência Pro Plan: uma estrutura modular de gôndola que orienta a escolha do tutor. O plano prevê piloto em três lojas, com três configurações.",
+  "ficha": [
+    [
+      "Cliente",
+      "Nestlé Purina, marca Pro Plan"
+    ],
+    [
+      "Canal",
+      "Pet shop especializado"
+    ],
+    [
+      "Peças",
+      "Sistema modular de gôndola em três configurações: Compacta, Completa e Máxima"
+    ],
+    [
+      "Entregas",
+      "Visita técnica, estratégia, conceito do sistema e imagens 3D"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "4",
+      "pilares do sistema"
+    ],
+    [
+      "3",
+      "níveis de navegação, de longe até a prateleira"
+    ],
+    [
+      "3",
+      "lojas no piloto proposto"
+    ],
+    [
+      "20",
+      "fotos de visita técnica em duas lojas"
+    ]
+  ],
+  "desafio": [
+    "Pro Plan vive um novo momento, com mais itens no portfólio seco, mais fases, portes e necessidades. Só que o PDV ainda não mostra isso. Na visita técnica da 75 LAB, a leitura foi direta: marca super premium, experiência de commodity.",
+    "Nas lojas visitadas, Pro Plan aparece, mas some no meio da poluição visual. São dezenas de sacos e nenhuma orientação de escolha. E mesmo a loja maior não tem área ociosa para um display de piso.",
+    "Do outro lado está o tutor, que quer a certeza de escolher certo. Ele não procura só uma ração boa. A mensagem que o PDV precisa passar é outra: ajudamos você a encontrar a nutrição certa para o seu pet."
+  ],
+  "solucao": [
+    "A tese é que não se trata de um display, e sim de um sistema de decisão. Hoje a gôndola mostra produto, embalagem e preço. Com o sistema, o caminho passa a ser necessidade do pet, orientação, produto certo, ciência e compra.",
+    "O sistema tem quatro pilares. O primeiro separa estrutura e camada visual: a estrutura fica presa à gôndola existente e a comunicação troca, com testeiras, réguas e campanhas. O segundo é a navegação em 3 níveis: a marca de longe, fase da vida e necessidade a média distância, porte, benefício e variante na prateleira.",
+    "O terceiro pilar é o cartucho de SKU, um módulo físico com foto, linha, fase, porte e benefício, que anda junto com o produto quando ele muda de lugar. O quarto é a rastreabilidade do display: QR único por ativo, histórico por loja e um índice de saúde com nota para cada peça.",
+    "Tudo cresce na vertical, não no chão. A proposta é zero avanço no corredor."
+  ],
+  "execucao": [
+    "O trabalho começou com a visita técnica a duas lojas da rede Dog's Day em São Paulo, com registro fotográfico de cada uma. A partir dela, a gente montou a proposta estratégica e as imagens 3D do território no corredor, da ponta de gôndola e da troca de testeira.",
+    "O piloto foi desenhado para três lojas, cada uma com uma configuração. A Compacta é um módulo vertical em retrofit da gôndola, com avanço quase zero no corredor. A Completa é o sistema inteiro na gôndola, e a Máxima é uma torre 360° giratória com ambientação ampliada.",
+    "A medição compara antes e depois, contra lojas de controle. Os indicadores são SKU no lugar certo, ruptura por SKU, distância de reconhecimento, tempo para o tutor encontrar o produto e vendas por loja. O plano segue em quatro fases: diagnóstico técnico, arquitetura e design, protótipo e piloto com auditoria quinzenal."
+  ],
+  "resultados_esperados": [
+    "Território Pro Plan reconhecível de longe no ponto natural, sem ocupar chão de corredor.",
+    "Tutor encontrando o produto certo por fase de vida, porte e necessidade, em menos tempo.",
+    "Execução mais difícil de errar: a comunicação anda presa ao SKU.",
+    "Mudança de régua: de quantos displays foram instalados para quantos continuam funcionando.",
+    "Piloto em três lojas medido contra lojas de controle antes de escalar."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/01.webp",
+      "leg": "Imagem 3D do território Pro Plan no corredor do pet shop: sistema completo na gôndola.",
+      "alt": "Imagem 3D de gôndola preta com iluminação dourada, logo Purina Pro Plan na testeira, sacos de ração organizados por fase de vida e paletes na base"
+    },
+    {
+      "arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/02.webp",
+      "leg": "Vista frontal do sistema: navegação por filhotes, adultos, 7+ anos e necessidades específicas.",
+      "alt": "Imagem 3D frontal de gôndola Pro Plan com colunas por fase de vida, réguas de necessidade à esquerda e foto de um cão à direita"
+    },
+    {
+      "arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/03.webp",
+      "leg": "Gaveta de serviço na testeira, para guardar cartuchos e etiquetas.",
+      "alt": "Imagem 3D em close de gaveta preta aberta no topo da gôndola Pro Plan, com etiquetas e peças organizadas em divisórias"
+    },
+    {
+      "arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/04.webp",
+      "leg": "Ponta de gôndola com a marca em destaque e a régua de fase de vida ao lado.",
+      "alt": "Imagem 3D da ponta de gôndola preta com logo Purina Pro Plan iluminado, sacos de ração e painel lateral com texto Nutrição avançada para a saúde que se vê"
+    },
+    {
+      "arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/05.webp",
+      "leg": "Configuração Máxima: torre 360° giratória.",
+      "alt": "Imagem 3D de torre circular preta com iluminação dourada, coroa com fotos de cães e prateleiras com sacos e latas Pro Plan"
+    },
+    {
+      "arq": "img/cases/case-purina-pro-plan-sistema-de-ciencia/06.webp",
+      "leg": "Configuração Compacta: módulo vertical em retrofit da gôndola.",
+      "alt": "Imagem 3D de módulo vertical preto Pro Plan com quatro prateleiras iluminadas, foto de cão na lateral e sacos de ração"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que muda entre um display e um sistema de decisão?",
+      "a": "Muda a ordem da conversa com o tutor. O display mostra produto e preço, o sistema começa pela necessidade do pet e leva até o produto certo, com navegação em 3 níveis de distância."
+    },
+    {
+      "q": "O sistema ocupa espaço de corredor na loja?",
+      "a": "Não. Ele se integra à gôndola existente e cresce na vertical, com avanço quase zero no corredor na configuração Compacta."
+    },
+    {
+      "q": "Como garantir que o display continua certo depois da instalação?",
+      "a": "Com rastreabilidade por ativo. A proposta prevê QR único em cada peça, histórico por loja, manutenção preventiva e um índice de saúde com nota para cada display."
+    }
+  ]
 }

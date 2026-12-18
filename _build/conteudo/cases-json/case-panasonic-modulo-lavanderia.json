@@ -1,181 +1,167 @@
 {
- "slug": "case-panasonic-modulo-lavanderia",
- "cliente": "Panasonic",
- "projeto": "Módulo de lavanderia em AR",
- "categoria": "Digital e tecnologia",
- "segmento": "Eletro",
- "ano": "2026",
- "status": "em-producao",
- "publicar": true,
- "motivo_publicar": "A página do projeto diz 'Projeto P09426 R06 para aprovação' e o vídeo de montagem aguarda a primeira instalação: não há evidência de módulo produzido ou instalado. O arquivo 3D veio do cliente, então a autoria do desenho do móvel precisa ser confirmada antes de ir ao ar.",
- "cor": "#2860B0",
- "titulo": "Panasonic: o módulo de lavanderia conferido em AR antes de montar",
- "titulo_seo": "Panasonic: módulo de lavanderia em AR e QR · 75 LAB",
- "descricao": "A 75 LAB levou o módulo de lavanderia da Panasonic para a realidade aumentada em tamanho real e criou a página de montagem com QR, medidas e checklist.",
- "resumo": "A Panasonic tem um módulo de PDV para duas lavadoras de carga superior, com palco, parede iluminada, tela de LED e bate carrinho. A 75 LAB pegou o arquivo 3D do projeto e transformou em duas ferramentas: o módulo em realidade aumentada, em tamanho real, e uma página de montagem aberta por QR code. Serve para aprovar o projeto, conferir o vão da loja e montar sem erro.",
- "ficha": [
-  [
-   "Cliente",
-   "Panasonic"
+  "slug": "case-panasonic-modulo-lavanderia",
+  "cliente": "Panasonic",
+  "projeto": "Módulo de lavanderia em AR",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Eletro",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#2860B0",
+  "titulo": "Panasonic: o módulo de lavanderia conferido em AR antes de montar",
+  "titulo_seo": "Panasonic: módulo de lavanderia em AR e QR · 75 LAB",
+  "descricao": "A 75 LAB levou o módulo de lavanderia da Panasonic para a realidade aumentada em tamanho real e criou a página de montagem com QR, medidas e checklist.",
+  "resumo": "A Panasonic tem um módulo de PDV para duas lavadoras de carga superior, com palco, parede iluminada, tela de LED e bate carrinho. A 75 LAB pegou o arquivo 3D do projeto e transformou em duas ferramentas: o módulo em realidade aumentada, em tamanho real, e uma página de montagem aberta por QR code. Serve para aprovar o projeto, conferir o vão da loja e montar sem erro.",
+  "ficha": [
+    [
+      "Cliente",
+      "Panasonic"
+    ],
+    [
+      "Canal",
+      "Varejo de eletro, corredor de linha branca"
+    ],
+    [
+      "Peça",
+      "Módulo de 178 x 99 x 145 cm para lavadoras de 15 kg e 19 kg"
+    ],
+    [
+      "Entregas",
+      "Realidade aumentada em duas versões, página de montagem com QR, renders e desenho de medidas"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Canal",
-   "Varejo de eletro, corredor de linha branca"
+  "numeros": [
+    [
+      "1,78 m",
+      "de largura total do módulo"
+    ],
+    [
+      "40 min",
+      "de montagem, com duas pessoas"
+    ],
+    [
+      "9",
+      "acabamentos estudados para a parede"
+    ],
+    [
+      "2",
+      "versões em realidade aumentada"
+    ]
   ],
-  [
-   "Peça",
-   "Módulo de 178 x 99 x 145 cm para lavadoras de 15 kg e 19 kg"
+  "desafio": [
+    "No corredor de linha branca, a lavadora fica em fileira, encostada nas outras. O módulo de lavanderia da Panasonic foi pensado para tirar o produto dessa fila: um palco com marca, na altura dos olhos, com espaço para o vendedor demonstrar e para o cliente abrir a tampa.",
+    "Só que um módulo de 1,78 m de largura não se aprova por imagem solta. Quem decide precisa ver as variações. E quem recebe na loja precisa saber, antes de levar o material, se ele cabe num vão de 1,80 m de frente por 1 m de profundidade e se tem tomada por perto."
   ],
-  [
-   "Entregas",
-   "Realidade aumentada em duas versões, página de montagem com QR, renders e desenho de medidas"
+  "solucao": [
+    "A partir do arquivo 3D do projeto, a gente montou o módulo em realidade aumentada, em tamanho real. É só apontar a câmera do celular para o ponto da loja e conferir o vão. São duas versões na mesma página: com as lavadoras de 15 kg e 19 kg, e com prateleiras, para quando não há lavadora no palco.",
+    "A segunda entrega é a página de montagem, aberta por QR code. Ela traz o objetivo do módulo, a lista de peças, os sete passos de montagem, as medidas de cada parte e o checklist de antes, durante e depois. O tempo previsto é de 40 minutos, com duas pessoas.",
+    "Para a aprovação, a mesma página mostra o módulo por todos os lados: frente, lateral, vista de cima e detalhes da tela, do palco e do elemento vazado com o selo Japan Quality. Entram ainda os nove acabamentos estudados para a parede de fundo e a versão com as duas lavadoras pretas."
   ],
-  [
-   "Ano",
-   "2026"
-  ]
- ],
- "numeros": [
-  [
-   "1,78 m",
-   "de largura total do módulo"
+  "execucao": [
+    "Os renders saíram da própria cena do projeto, com câmeras posicionadas por script. O desenho de medidas foi montado sobre vistas ortográficas, com frente e lateral cotadas em centímetros. Palco de 160 x 90 cm, parede de fundo de 160 x 140 cm e tela de LED de 68 x 55 cm.",
+    "O modelo de AR recebeu a luz do render assada na textura. Sem isso, o painel branco aparecia cinza no celular. Quando a revisão R06 trocou o logotipo impresso da parede por uma tela de LED, a página, as vistas e o modelo foram refeitos.",
+    "O QR da página foi preparado em cinco formatos de impressão: etiqueta, cartão de 60 x 90, tira de 70 x 30, selo de 50 e mini de 35. A página também pede uma tomada de 110 V ou 220 V a até 2 m, para o LED e a tela."
   ],
-  [
-   "40 min",
-   "de montagem, com duas pessoas"
+  "resultados_esperados": [
+    "Conferir o vão da loja em realidade aumentada antes de levar o material",
+    "Montagem em 40 minutos, com duas pessoas, seguindo sete passos",
+    "Aprovação do projeto com todas as variações à vista: nove acabamentos, lavadoras brancas ou pretas, com ou sem prateleiras",
+    "Checklist fechado com a foto do módulo montado enviada ao responsável"
   ],
-  [
-   "9",
-   "acabamentos estudados para a parede"
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-panasonic-modulo-lavanderia/01.webp",
+      "leg": "O módulo completo, de três quartos e de frente, com as lavadoras de 15 kg e 19 kg no palco",
+      "alt": "Dois renders do módulo de lavanderia Panasonic com uma lavadora preta e uma branca sobre palco amadeirado, parede branca e bate carrinho azul"
+    },
+    {
+      "arq": "img/cases/case-panasonic-modulo-lavanderia/02.webp",
+      "leg": "Lado direito do módulo, com as prateleiras de acessórios",
+      "alt": "Render do módulo de lavanderia visto pela direita, com a lavadora branca em primeiro plano e prateleiras laterais"
+    },
+    {
+      "arq": "img/cases/case-panasonic-modulo-lavanderia/03.webp",
+      "leg": "Tela de LED de comunicação no topo da parede de fundo",
+      "alt": "Detalhe do topo do módulo com a tela mostrando o logo Panasonic sobre um céu ao entardecer, acima do painel da lavadora"
+    },
+    {
+      "arq": "img/cases/case-panasonic-modulo-lavanderia/04.webp",
+      "leg": "Elemento vazado lateral em acrílico leitoso e o bate carrinho azul",
+      "alt": "Detalhe da lateral do módulo com painel de acrílico translúcido curvo e tubo azul contornando o palco"
+    },
+    {
+      "arq": "img/cases/case-panasonic-modulo-lavanderia/05.webp",
+      "leg": "Vista de cima: o bate carrinho contorna o palco e protege o produto",
+      "alt": "Render do módulo visto do alto, com as duas lavadoras de tampa fechada e o tubo azul em volta do palco"
+    },
+    {
+      "arq": "img/cases/case-panasonic-modulo-lavanderia/06.webp",
+      "leg": "Versão com as duas lavadoras pretas, sem mudar a estrutura",
+      "alt": "Render do módulo de lavanderia com duas lavadoras pretas lado a lado"
+    },
+    {
+      "arq": "img/cases/case-panasonic-modulo-lavanderia/07.webp",
+      "leg": "Estudo de acabamento: parede de fundo em azul",
+      "alt": "Render do módulo com a parede de fundo azul no lugar da branca"
+    },
+    {
+      "arq": "img/cases/case-panasonic-modulo-lavanderia/08.webp",
+      "leg": "Desenho de medidas: 178 cm de largura, 99 cm de profundidade e 145 cm de altura",
+      "alt": "Desenho técnico com vista frontal e lateral do módulo e as cotas em centímetros"
+    }
   ],
-  [
-   "2",
-   "versões em realidade aumentada"
-  ]
- ],
- "desafio": [
-  "No corredor de linha branca, a lavadora fica em fileira, encostada nas outras. O módulo de lavanderia da Panasonic foi pensado para tirar o produto dessa fila: um palco com marca, na altura dos olhos, com espaço para o vendedor demonstrar e para o cliente abrir a tampa.",
-  "Só que um módulo de 1,78 m de largura não se aprova por imagem solta. Quem decide precisa ver as variações. E quem recebe na loja precisa saber, antes de levar o material, se ele cabe num vão de 1,80 m de frente por 1 m de profundidade e se tem tomada por perto."
- ],
- "solucao": [
-  "A partir do arquivo 3D do projeto, a gente montou o módulo em realidade aumentada, em tamanho real. É só apontar a câmera do celular para o ponto da loja e conferir o vão. São duas versões na mesma página: com as lavadoras de 15 kg e 19 kg, e com prateleiras, para quando não há lavadora no palco.",
-  "A segunda entrega é a página de montagem, aberta por QR code. Ela traz o objetivo do módulo, a lista de peças, os sete passos de montagem, as medidas de cada parte e o checklist de antes, durante e depois. O tempo previsto é de 40 minutos, com duas pessoas.",
-  "Para a aprovação, a mesma página mostra o módulo por todos os lados: frente, lateral, vista de cima e detalhes da tela, do palco e do elemento vazado com o selo Japan Quality. Entram ainda os nove acabamentos estudados para a parede de fundo e a versão com as duas lavadoras pretas."
- ],
- "execucao": [
-  "Os renders saíram da própria cena do projeto, com câmeras posicionadas por script. O desenho de medidas foi montado sobre vistas ortográficas, com frente e lateral cotadas em centímetros. Palco de 160 x 90 cm, parede de fundo de 160 x 140 cm e tela de LED de 68 x 55 cm.",
-  "O modelo de AR recebeu a luz do render assada na textura. Sem isso, o painel branco aparecia cinza no celular. Quando a revisão R06 trocou o logotipo impresso da parede por uma tela de LED, a página, as vistas e o modelo foram refeitos.",
-  "O QR da página foi preparado em cinco formatos de impressão: etiqueta, cartão de 60 x 90, tira de 70 x 30, selo de 50 e mini de 35. A página também pede uma tomada de 110 V ou 220 V a até 2 m, para o LED e a tela."
- ],
- "resultados_esperados": [
-  "Conferir o vão da loja em realidade aumentada antes de levar o material",
-  "Montagem em 40 minutos, com duas pessoas, seguindo sete passos",
-  "Aprovação do projeto com todas as variações à vista: nove acabamentos, lavadoras brancas ou pretas, com ou sem prateleiras",
-  "Checklist fechado com a foto do módulo montado enviada ao responsável"
- ],
- "resultados_medidos": [],
- "imagens": [
-  {
-   "arq": "img/cases/case-panasonic-modulo-lavanderia/01.webp",
-   "leg": "O módulo completo, de três quartos e de frente, com as lavadoras de 15 kg e 19 kg no palco",
-   "alt": "Dois renders do módulo de lavanderia Panasonic com uma lavadora preta e uma branca sobre palco amadeirado, parede branca e bate carrinho azul"
-  },
-  {
-   "arq": "img/cases/case-panasonic-modulo-lavanderia/02.webp",
-   "leg": "Lado direito do módulo, com as prateleiras de acessórios",
-   "alt": "Render do módulo de lavanderia visto pela direita, com a lavadora branca em primeiro plano e prateleiras laterais"
-  },
-  {
-   "arq": "img/cases/case-panasonic-modulo-lavanderia/03.webp",
-   "leg": "Tela de LED de comunicação no topo da parede de fundo",
-   "alt": "Detalhe do topo do módulo com a tela mostrando o logo Panasonic sobre um céu ao entardecer, acima do painel da lavadora"
-  },
-  {
-   "arq": "img/cases/case-panasonic-modulo-lavanderia/04.webp",
-   "leg": "Elemento vazado lateral em acrílico leitoso e o bate carrinho azul",
-   "alt": "Detalhe da lateral do módulo com painel de acrílico translúcido curvo e tubo azul contornando o palco"
-  },
-  {
-   "arq": "img/cases/case-panasonic-modulo-lavanderia/05.webp",
-   "leg": "Vista de cima: o bate carrinho contorna o palco e protege o produto",
-   "alt": "Render do módulo visto do alto, com as duas lavadoras de tampa fechada e o tubo azul em volta do palco"
-  },
-  {
-   "arq": "img/cases/case-panasonic-modulo-lavanderia/06.webp",
-   "leg": "Versão com as duas lavadoras pretas, sem mudar a estrutura",
-   "alt": "Render do módulo de lavanderia com duas lavadoras pretas lado a lado"
-  },
-  {
-   "arq": "img/cases/case-panasonic-modulo-lavanderia/07.webp",
-   "leg": "Estudo de acabamento: parede de fundo em azul",
-   "alt": "Render do módulo com a parede de fundo azul no lugar da branca"
-  },
-  {
-   "arq": "img/cases/case-panasonic-modulo-lavanderia/08.webp",
-   "leg": "Desenho de medidas: 178 cm de largura, 99 cm de profundidade e 145 cm de altura",
-   "alt": "Desenho técnico com vista frontal e lateral do módulo e as cotas em centímetros"
-  }
- ],
- "modelo3d": {
-  "glb": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/display.glb",
-  "usdz": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/display.usdz",
-  "poster": "img/cases/case-panasonic-modulo-lavanderia/3d.webp",
-  "leg": "Módulo de lavanderia com as lavadoras de 15 kg e 19 kg, em tamanho real: 1,78 m de largura, 99 cm de profundidade e 1,45 m de altura",
-  "variantes": [
-   {
-    "nome": "Módulo com lavadoras",
+  "modelo3d": {
     "glb": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/display.glb",
     "usdz": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/display.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/poster.webp"
-   },
-   {
-    "nome": "Módulo com prateleiras",
-    "glb": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/prateleiras.glb",
-    "usdz": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/prateleiras.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/prateleiras-poster.webp"
-   }
+    "poster": "img/cases/case-panasonic-modulo-lavanderia/3d.webp",
+    "leg": "Módulo de lavanderia com as lavadoras de 15 kg e 19 kg, em tamanho real: 1,78 m de largura, 99 cm de profundidade e 1,45 m de altura",
+    "variantes": [
+      {
+        "nome": "Módulo com lavadoras",
+        "glb": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/display.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/display.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/poster.webp"
+      },
+      {
+        "nome": "Módulo com prateleiras",
+        "glb": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/prateleiras.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/prateleiras.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/prateleiras-poster.webp"
+      }
+    ]
+  },
+  "links": [
+    {
+      "t": "Ver o módulo em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "O módulo de lavanderia cabe em qualquer loja?",
+      "a": "Não em qualquer uma. Ele precisa de 1,80 m de frente, 1 m de profundidade e 1,45 m de altura livre. A realidade aumentada serve para conferir o ponto antes de levar o material."
+    },
+    {
+      "q": "O módulo precisa de tomada?",
+      "a": "Sim. O LED do perímetro, o LED do piso e a tela usam uma tomada comum, de 110 V ou 220 V, a até 2 m do módulo."
+    },
+    {
+      "q": "Dá para ver o módulo sem as lavadoras?",
+      "a": "Dá. A página de realidade aumentada tem duas versões: com as lavadoras de 15 kg e 19 kg e com prateleiras, sem nenhuma lavadora no palco."
+    }
+  ],
+  "videos": [
+    {
+      "src": "video/cases/panasonic-um-modulo.mp4",
+      "leg": "Um módulo, vários jeitos: com lavadoras ou com prateleiras.",
+      "w": 720,
+      "h": 1280,
+      "vertical": true
+    }
   ]
- },
- "links": [
-  {
-   "t": "Ver o módulo em realidade aumentada",
-   "u": "https://projetos.75lab.com.br/ar/panasonic-modulo-lavanderia/"
-  }
- ],
- "faq": [
-  {
-   "q": "O módulo de lavanderia cabe em qualquer loja?",
-   "a": "Não em qualquer uma. Ele precisa de 1,80 m de frente, 1 m de profundidade e 1,45 m de altura livre. A realidade aumentada serve para conferir o ponto antes de levar o material."
-  },
-  {
-   "q": "O módulo precisa de tomada?",
-   "a": "Sim. O LED do perímetro, o LED do piso e a tela usam uma tomada comum, de 110 V ou 220 V, a até 2 m do módulo."
-  },
-  {
-   "q": "Dá para ver o módulo sem as lavadoras?",
-   "a": "Dá. A página de realidade aumentada tem duas versões: com as lavadoras de 15 kg e 19 kg e com prateleiras, sem nenhuma lavadora no palco."
-  }
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Projetos/produtos-75lab/panasonic-modulo-lavanderia/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/panasonic-modulo-lavanderia/index.html",
-  "Memória do projeto: panasonic-modulo-lavanderia.md",
-  "Memória do projeto: paginas-produto-75lab.md"
- ],
- "duvidas": [
-  "Quem desenhou o módulo (projeto P09426)? A memória diz que o .blend veio do cliente e que a 75 LAB fez a página, os renders e o AR. O texto não atribui o desenho do móvel à 75 LAB.",
-  "Não há evidência de produção nem de instalação em loja. Se o módulo já foi para a rua, o status vira entregue.",
-  "A cor #2860B0 foi medida no render do acabamento azul. Conferir o azul oficial da Panasonic.",
-  "A página de montagem (projetos.75lab.com.br/produtos/panasonic-modulo-lavanderia/) ficou fora dos links porque traz o texto 'para aprovação' e senha de registro. O link de AR é público.",
-  "A capa 01 é uma montagem de dois renders da página (hero e frontal) lado a lado em fundo branco, porque não há render em paisagem."
- ],
- "videos": [
-  {
-   "src": "video/cases/panasonic-um-modulo.mp4",
-   "leg": "Um módulo, vários jeitos: com lavadoras ou com prateleiras.",
-   "w": 720,
-   "h": 1280,
-   "vertical": true
-  }
- ]
 }

@@ -1,0 +1,116 @@
+{
+  "slug": "case-alltak-terca-do-instalador",
+  "cliente": "Alltak",
+  "projeto": "Terça do Instalador: postura na obra",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Casa e construção",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#0080FF",
+  "titulo": "Alltak: 5 atitudes de obra viram carrossel para o envelopador",
+  "titulo_seo": "Alltak: Terça do Instalador, postura na obra · 75 LAB",
+  "descricao": "A 75 LAB criou para a Alltak o post da Terça do Instalador sobre postura na obra: key visual, carrossel de seis lâminas e capa para os grupos de WhatsApp.",
+  "resumo": "A Alltak fabrica filmes adesivos e mantém a Terça do Instalador, uma linha de conteúdo para quem aplica o produto: o envelopador. Para essa linha, a 75 LAB criou um post sobre postura na obra, da chegada à entrega. São um key visual, um carrossel de seis lâminas e uma capa vertical para os grupos de WhatsApp.",
+  "ficha": [
+    [
+      "Cliente",
+      "Alltak"
+    ],
+    [
+      "Público",
+      "Envelopadores e instaladores"
+    ],
+    [
+      "Canal",
+      "Feed de rede social e grupos de WhatsApp"
+    ],
+    [
+      "Peças",
+      "Key visual, carrossel de 6 lâminas e capa para WhatsApp"
+    ],
+    [
+      "Formatos",
+      "1080 × 1440 px no carrossel e 1080 × 1920 px na capa"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "5",
+      "atitudes, da chegada à entrega"
+    ],
+    [
+      "6",
+      "lâminas no carrossel"
+    ],
+    [
+      "2",
+      "formatos: feed e grupos de WhatsApp"
+    ]
+  ],
+  "desafio": [
+    "A Terça do Instalador é a linha de conteúdo da Alltak para os envelopadores. O tema da vez era delicado: postura durante o trabalho na casa do cliente. Horário, apresentação, cuidado com o espaço, limpeza e entrega.",
+    "A orientação era celebrar o instalador de alto padrão, sem confrontar ninguém. Falar de conduta sem soar como cobrança era o ponto de atenção.",
+    "O post também precisava circular fora do feed. Nos grupos de WhatsApp dos envelopadores, a arte disputa atenção no meio da conversa."
+  ],
+  "solucao": [
+    "O conceito cabe na frase da capa: o acabamento chama atenção, a sua postura conquista o cliente. A técnica entrega o projeto. A conduta garante indicação.",
+    "O herói do key visual é o próprio instalador, aplicando o filme em uma porta, com a sala decorada ao fundo como resultado do trabalho. Ele veste camiseta e boné com o logo da Alltak e leva a bolsa de ferramentas na cintura, um visual mais simples, como a marca pediu na revisão.",
+    "O carrossel traz uma atitude por lâmina: respeito ao relógio do cliente, presença que transmite confiança, cuidado com o espaço, com propés, manta protetora e ferramenta longe dos móveis, e foco, discrição e limpeza. A quinta atitude fecha o post: a entrega técnica guiada, com os cuidados de conservação e o termo de garantia.",
+    "Para os grupos, uma capa vertical com o número 5 grande, em ouro, e a promessa completa: 5 atitudes que fazem o seu trabalho valer cada centavo. Ela funciona como convite para abrir o carrossel."
+  ],
+  "execucao": [
+    "O carrossel saiu em seis lâminas de 1080 × 1440 px e a capa de WhatsApp em 1080 × 1920 px, com margens de 120 px em cima e embaixo, em PNG otimizado. A primeira lâmina é a capa de exaltação, as lâminas 2 a 5 trazem uma atitude cada e a sexta fecha com a quinta atitude e o convite para salvar o post.",
+    "A identidade segue o padrão da Alltak: azul institucional, azul royal e amarelo ouro de realce, com Montserrat nos títulos e no texto. Os logos são os arquivos oficiais da marca, com a versão Decor em ouro.",
+    "O material foi apresentado à Alltak em uma apresentação HTML de 8 telas, em que cada lâmina abre em tamanho grande para aprovação. A versão apresentada em 30 de outubro de 2026 já trazia o ajuste pedido no visual do instalador, inclusive no texto da lâmina de presença, que passou a falar em camiseta e boné Alltak limpos e calçado fechado."
+  ],
+  "resultados_esperados": [
+    "O envelopador reconhecido como profissional de alto padrão, sem tom de cobrança.",
+    "Um post para salvar e usar no alinhamento da equipe antes da próxima instalação, como pede a última lâmina.",
+    "Alcance além do feed, com a capa feita para os grupos de WhatsApp dos envelopadores.",
+    "A marca Alltak presente na obra, na camiseta e no boné do instalador.",
+    "Postura tratada como motivo de indicação: a conduta garante indicações, como diz o fechamento do carrossel."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-alltak-terca-do-instalador/01.webp",
+      "leg": "O key visual: o instalador de camiseta e boné Alltak aplica o filme na porta, com a sala decorada ao fundo.",
+      "alt": "Homem de boné e camiseta azul-marinho com o logo Alltak passa uma espátula amarela em um filme amadeirado aplicado em uma porta, em uma sala com sofá azul"
+    },
+    {
+      "arq": "img/cases/case-alltak-terca-do-instalador/02.webp",
+      "leg": "Lâminas 1 a 3 do carrossel: a capa, o respeito ao horário e a presença que transmite confiança.",
+      "alt": "Três lâminas verticais em azul: a capa com o instalador e a frase O acabamento chama atenção, a sua postura conquista o cliente, a lâmina Respeito ao relógio do cliente e a lâmina A presença que transmite confiança"
+    },
+    {
+      "arq": "img/cases/case-alltak-terca-do-instalador/03.webp",
+      "leg": "Lâminas 4 a 6: cuidado com o espaço, limpeza e a entrega técnica guiada, que fecha o post.",
+      "alt": "Três lâminas verticais: Cuidar do espaço como se fosse seu, A tranquilidade da reforma sem obra e 5. Entrega técnica guiada, com o convite Salve este post"
+    },
+    {
+      "arq": "img/cases/case-alltak-terca-do-instalador/04.webp",
+      "leg": "A mesma cena em dois formatos: a capa vertical para os grupos de WhatsApp e a capa do carrossel no feed.",
+      "alt": "Duas artes azuis lado a lado com a foto do instalador: uma com o número 5 em ouro e o texto 5 atitudes que fazem o seu trabalho valer cada centavo, outra com a frase O acabamento chama atenção"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Como falar de postura com o instalador sem parecer bronca?",
+      "a": "Celebrando quem já faz certo. O post abre exaltando o profissional, com a frase 'a sua postura conquista o cliente', e apresenta cada atitude como algo que valoriza o trabalho dele e gera indicação."
+    },
+    {
+      "q": "Por que fazer uma capa só para o WhatsApp?",
+      "a": "Porque o post também é divulgado nos grupos de WhatsApp dos envelopadores. A capa vertical de 1080 × 1920 px tem o número 5 em destaque e pouca leitura, para parar o dedo no meio da conversa e levar a pessoa ao carrossel no feed."
+    },
+    {
+      "q": "Quais são as cinco atitudes do post?",
+      "a": "Respeitar o horário combinado, apresentar-se com camiseta e boné limpos e calçado fechado, proteger o espaço do cliente, trabalhar com discrição e limpeza e fazer a entrega técnica guiada, com orientação de conservação e termo de garantia."
+    }
+  ]
+}

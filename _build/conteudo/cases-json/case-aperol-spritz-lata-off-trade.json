@@ -1,83 +1,141 @@
 {
- "slug": "case-aperol-spritz-lata-off-trade",
- "cliente": "Aperol",
- "projeto": "Aperol Spritz lata no off trade",
- "categoria": "Estratégia de trade",
- "segmento": "Bebidas",
- "ano": "2026",
- "status": "proposta",
- "publicar": true,
- "motivo_publicar": "Apresentação de proposta, sem registro de aprovação ou de peça produzida. Não foi possível confirmar se o produto já foi lançado no Brasil.",
- "cor": "#FF5A00",
- "titulo": "Aperol Spritz em lata: a palavra PRONTO vira o código de compra",
- "titulo_seo": "Aperol Spritz lata: KV e MPDV no off trade · 75 LAB",
- "descricao": "Proposta da 75 LAB para o Aperol Spritz em lata no off trade: KV com a palavra PRONTO, jornada do shopper, oito peças de MPDV, ativações e KPIs.",
- "resumo": "Aperol é a marca do Spritz laranja. Para a versão em lata, a 75 LAB desenhou a estratégia de off trade \"O Spritz Começa Aqui\": um key visual que faz da palavra PRONTO o ativo da campanha, a jornada do shopper por canal e um sistema de oito peças de MPDV. O objetivo é levar o drink pronto para o carrinho e para o encontro com os amigos.",
- "ficha": [
-  ["Cliente", "Aperol"],
-  ["Produto", "Aperol Spritz em lata"],
-  ["Canais", "Super e hiper, conveniência, e-commerce e distribuidores"],
-  ["Peças", "Ponta de gôndola, display de chão, ilha, testeira, régua, wobbler, stopper e clip strip"],
-  ["Entregas", "Estratégia de trade, adaptação de KV, MPDV, ativações e modelo de KPIs"],
-  ["Ano", "2026"]
- ],
- "numeros": [
-  ["8", "peças de MPDV desenvolvidas"],
-  ["4", "canais com papel próprio"],
-  ["6", "ativações propostas"],
-  ["10 semanas", "de cronograma, do kickoff ao piloto"]
- ],
- "desafio": [
-  "O Spritz é um drink de preparo: taça, gelo, laranja. A lata chega com outra promessa, a de abrir e beber, e precisa explicar isso na gôndola em poucos segundos.",
-  "No off trade a pergunta do shopper muda a cada etapa. Na atração: \"o que é esse laranja?\". No desejo: \"pra qual momento?\". Na conversão: \"vale a pena?\". O material tem de responder as três.",
-  "E cada canal compra por um motivo. O supermercado pede ritual e compra casada, a conveniência pede lata gelada para agora, o e-commerce pede combo e foto clara, o distribuidor pede facilidade de vender."
- ],
- "solucao": [
-  "O insight central é \"menos preparo, mais encontro\": o Aperol Spritz pronto para abrir e aproveitar com os amigos, onde a ocasião estiver. A plataforma se chama \"O Spritz Começa Aqui\".",
-  "O key visual transforma a palavra PRONTO no ativo da campanha, com \"para beber\" dentro da letra O. O laranja Aperol é o protagonista, para ser visto de longe na gôndola. Ondas de fundo e composição assimétrica passam leveza e deslocamento. A assinatura é um convite direto: \"Pega, abre & aproveita\".",
-  "A mesma plataforma ganha pesos diferentes por missão de compra. Super e hiper trabalham o ritual completo e o fim de tarde. Conveniência trabalha gelar e compartilhar. E-commerce trabalha combo e cesta sugerida. Distribuidores recebem argumento de giro por ocasião.",
-  "O sistema de MPDV tem oito peças. A ponta de gôndola faz o impacto na entrada de bebidas, com bloco de produto e latas geladas. O display de chão gera experimentação no corredor. A ilha dá volume para a ocasião coletiva. Testeira, régua, wobbler, stopper e clip strip interrompem a navegação na prateleira."
- ],
- "execucao": [
-  "A metodologia tem cinco fases: imersão e diagnóstico, estratégia de trade, conceitos e desdobramentos, finalização e produção, piloto e otimização. A régua de compliance entra já na estratégia, por ser bebida alcoólica.",
-  "As peças foram desenvolvidas em 3D com o KV aplicado: ponta de gôndola com uma pequena geladeira no topo e a lata gigante ao lado das prateleiras, display de chão, ilha com prateleiras em degraus e os materiais de prateleira mostrados na gôndola.",
-  "Seis ativações completam o plano: demo prática com promotor adulto e controle de idade, combo primeiro Spritz, QR \"Spritz em 1 minuto\", fim de semana laranja de quinta a domingo, kit para varejista e CRM de recompra.",
-  "O cronograma macro tem 10 semanas em quatro frentes. Kickoff, plataforma, rotas de MPDV e aprovação nas quatro primeiras. Da quinta à décima, piloto com artes finais, execução e leitura semanal de sell-out."
- ],
- "resultados_esperados": [
-  "Shopper entendendo em segundos que o Spritz da lata já vem pronto.",
-  "Laranja Aperol como destino visual na entrada da seção de bebidas.",
-  "Experimentação no corredor e compra casada para a ocasião coletiva.",
-  "Leitura de execução, visibilidade, engajamento e uplift contra o baseline nas lojas piloto.",
-  "Ajuste de mensagem e material antes de escalar para as demais lojas."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {"arq": "img/cases/case-aperol-spritz-lata-off-trade/01.webp", "leg": "Key visual: \"O drink clássico agora PRONTO para beber. Pega, abre & aproveita!\"", "alt": "Arte laranja e azul com lata de Aperol Spritz, a palavra PRONTO em branco e fotos de amigos brindando"},
-  {"arq": "img/cases/case-aperol-spritz-lata-off-trade/02.webp", "leg": "Ponta de gôndola com bloco de latas, lata gigante e uma pequena geladeira no topo.", "alt": "Ponta de gôndola laranja com prateleiras de latas de Aperol Spritz e uma lata grande em destaque"},
-  {"arq": "img/cases/case-aperol-spritz-lata-off-trade/03.webp", "leg": "Display de chão para experimentação no corredor.", "alt": "Display de chão laranja e azul com quatro prateleiras de latas de Aperol Spritz"},
-  {"arq": "img/cases/case-aperol-spritz-lata-off-trade/04.webp", "leg": "Ilha com prateleiras em degraus e lata gigante, para alto giro.", "alt": "Ilha promocional laranja com latas de Aperol Spritz em prateleiras e testeira com a palavra PRONTO"},
-  {"arq": "img/cases/case-aperol-spritz-lata-off-trade/05.webp", "leg": "Testeira sobre a geladeira de bebidas.", "alt": "Testeira laranja com lata de Aperol Spritz e a frase O drink clássico agora pronto sobre um refrigerador de portas de vidro"},
-  {"arq": "img/cases/case-aperol-spritz-lata-off-trade/06.webp", "leg": "Stoppers com a lata e a frase, aplicados na gôndola.", "alt": "Dois stoppers verticais laranja com latas de Aperol Spritz e a aplicação na prateleira"},
-  {"arq": "img/cases/case-aperol-spritz-lata-off-trade/07.webp", "leg": "Wobbler redondo com a mensagem direta.", "alt": "Wobbler circular laranja com lata de Aperol Spritz e o texto Pronto, pega, abre e aproveita, ao lado da aplicação na gôndola"},
-  {"arq": "img/cases/case-aperol-spritz-lata-off-trade/08.webp", "leg": "Clip strip com as latas em cascata.", "alt": "Clip strip laranja com círculo no topo e latas de Aperol Spritz empilhadas na vertical"}
- ],
- "links": [],
- "faq": [
-  {"q": "Por que a campanha gira em torno da palavra PRONTO?", "a": "Porque é o benefício da lata em uma palavra: o Spritz já vem preparado. Ela vira o ativo visual da campanha e resolve a dúvida do shopper na frente da gôndola."},
-  {"q": "As mesmas peças servem para supermercado e conveniência?", "a": "A plataforma é a mesma, com pesos diferentes. No super e no hiper entram ponta, ilha e compra casada. Na conveniência o foco é a lata gelada para consumo imediato."},
-  {"q": "Como o projeto seria medido?", "a": "Em camadas: execução em loja, visibilidade, engajamento com QR e conteúdo, e aprendizado de uplift contra o baseline. A leitura de sell-out é semanal durante o piloto."}
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/75lab-aperol-spritz/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/75lab-aperol-spritz/assets/aperol/"
- ],
- "duvidas": [
-  "Não há README nem memória do projeto. Não dá para saber se foi pitch a pedido, concorrência ou proposta proativa, nem se houve aprovação. O repositório é de julho de 2026.",
-  "Não confirmei se o Aperol Spritz em lata já foi lançado no Brasil. Por isso publicar ficou false.",
-  "O KV da capa tem fotos de pessoas. Conferir a licença das imagens antes de publicar.",
-  "O deck diz '5 camadas de KPI', mas só consegui ler quatro no código. O texto do case não cita o número.",
-  "Marca de bebida alcoólica: a página precisa das mensagens de consumo responsável se for ao ar.",
-  "O deck público existe (projetos.75lab.com.br/75lab-aperol-spritz/), mas não entrou em links por ser proposta comercial."
- ]
+  "slug": "case-aperol-spritz-lata-off-trade",
+  "cliente": "Aperol",
+  "projeto": "Aperol Spritz lata no off trade",
+  "categoria": "Estratégia de trade",
+  "segmento": "Bebidas",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#FF5A00",
+  "titulo": "Aperol Spritz em lata: a palavra PRONTO vira o código de compra",
+  "titulo_seo": "Aperol Spritz lata: KV e MPDV no off trade · 75 LAB",
+  "descricao": "Proposta da 75 LAB para o Aperol Spritz em lata no off trade: KV com a palavra PRONTO, jornada do shopper, oito peças de MPDV, ativações e KPIs.",
+  "resumo": "Aperol é a marca do Spritz laranja. Para a versão em lata, a 75 LAB desenhou a estratégia de off trade \"O Spritz Começa Aqui\": um key visual que faz da palavra PRONTO o ativo da campanha, a jornada do shopper por canal e um sistema de oito peças de MPDV. O objetivo é levar o drink pronto para o carrinho e para o encontro com os amigos.",
+  "ficha": [
+    [
+      "Cliente",
+      "Aperol"
+    ],
+    [
+      "Produto",
+      "Aperol Spritz em lata"
+    ],
+    [
+      "Canais",
+      "Super e hiper, conveniência, e-commerce e distribuidores"
+    ],
+    [
+      "Peças",
+      "Ponta de gôndola, display de chão, ilha, testeira, régua, wobbler, stopper e clip strip"
+    ],
+    [
+      "Entregas",
+      "Estratégia de trade, adaptação de KV, MPDV, ativações e modelo de KPIs"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "8",
+      "peças de MPDV desenvolvidas"
+    ],
+    [
+      "4",
+      "canais com papel próprio"
+    ],
+    [
+      "6",
+      "ativações propostas"
+    ],
+    [
+      "10 semanas",
+      "de cronograma, do kickoff ao piloto"
+    ]
+  ],
+  "desafio": [
+    "O Spritz é um drink de preparo: taça, gelo, laranja. A lata chega com outra promessa, a de abrir e beber, e precisa explicar isso na gôndola em poucos segundos.",
+    "No off trade a pergunta do shopper muda a cada etapa. Na atração: \"o que é esse laranja?\". No desejo: \"pra qual momento?\". Na conversão: \"vale a pena?\". O material tem de responder as três.",
+    "E cada canal compra por um motivo. O supermercado pede ritual e compra casada, a conveniência pede lata gelada para agora, o e-commerce pede combo e foto clara, o distribuidor pede facilidade de vender."
+  ],
+  "solucao": [
+    "O insight central é \"menos preparo, mais encontro\": o Aperol Spritz pronto para abrir e aproveitar com os amigos, onde a ocasião estiver. A plataforma se chama \"O Spritz Começa Aqui\".",
+    "O key visual transforma a palavra PRONTO no ativo da campanha, com \"para beber\" dentro da letra O. O laranja Aperol é o protagonista, para ser visto de longe na gôndola. Ondas de fundo e composição assimétrica passam leveza e deslocamento. A assinatura é um convite direto: \"Pega, abre & aproveita\".",
+    "A mesma plataforma ganha pesos diferentes por missão de compra. Super e hiper trabalham o ritual completo e o fim de tarde. Conveniência trabalha gelar e compartilhar. E-commerce trabalha combo e cesta sugerida. Distribuidores recebem argumento de giro por ocasião.",
+    "O sistema de MPDV tem oito peças. A ponta de gôndola faz o impacto na entrada de bebidas, com bloco de produto e latas geladas. O display de chão gera experimentação no corredor. A ilha dá volume para a ocasião coletiva. Testeira, régua, wobbler, stopper e clip strip interrompem a navegação na prateleira."
+  ],
+  "execucao": [
+    "A metodologia tem cinco fases: imersão e diagnóstico, estratégia de trade, conceitos e desdobramentos, finalização e produção, piloto e otimização. A régua de compliance entra já na estratégia, por ser bebida alcoólica.",
+    "As peças foram desenvolvidas em 3D com o KV aplicado: ponta de gôndola com uma pequena geladeira no topo e a lata gigante ao lado das prateleiras, display de chão, ilha com prateleiras em degraus e os materiais de prateleira mostrados na gôndola.",
+    "Seis ativações completam o plano: demo prática com promotor adulto e controle de idade, combo primeiro Spritz, QR \"Spritz em 1 minuto\", fim de semana laranja de quinta a domingo, kit para varejista e CRM de recompra.",
+    "O cronograma macro tem 10 semanas em quatro frentes. Kickoff, plataforma, rotas de MPDV e aprovação nas quatro primeiras. Da quinta à décima, piloto com artes finais, execução e leitura semanal de sell-out."
+  ],
+  "resultados_esperados": [
+    "Shopper entendendo em segundos que o Spritz da lata já vem pronto.",
+    "Laranja Aperol como destino visual na entrada da seção de bebidas.",
+    "Experimentação no corredor e compra casada para a ocasião coletiva.",
+    "Leitura de execução, visibilidade, engajamento e uplift contra o baseline nas lojas piloto.",
+    "Ajuste de mensagem e material antes de escalar para as demais lojas."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-aperol-spritz-lata-off-trade/01.webp",
+      "leg": "Key visual: \"O drink clássico agora PRONTO para beber. Pega, abre & aproveita!\"",
+      "alt": "Arte laranja e azul com lata de Aperol Spritz, a palavra PRONTO em branco e fotos de amigos brindando"
+    },
+    {
+      "arq": "img/cases/case-aperol-spritz-lata-off-trade/02.webp",
+      "leg": "Ponta de gôndola com bloco de latas, lata gigante e uma pequena geladeira no topo.",
+      "alt": "Ponta de gôndola laranja com prateleiras de latas de Aperol Spritz e uma lata grande em destaque"
+    },
+    {
+      "arq": "img/cases/case-aperol-spritz-lata-off-trade/03.webp",
+      "leg": "Display de chão para experimentação no corredor.",
+      "alt": "Display de chão laranja e azul com quatro prateleiras de latas de Aperol Spritz"
+    },
+    {
+      "arq": "img/cases/case-aperol-spritz-lata-off-trade/04.webp",
+      "leg": "Ilha com prateleiras em degraus e lata gigante, para alto giro.",
+      "alt": "Ilha promocional laranja com latas de Aperol Spritz em prateleiras e testeira com a palavra PRONTO"
+    },
+    {
+      "arq": "img/cases/case-aperol-spritz-lata-off-trade/05.webp",
+      "leg": "Testeira sobre a geladeira de bebidas.",
+      "alt": "Testeira laranja com lata de Aperol Spritz e a frase O drink clássico agora pronto sobre um refrigerador de portas de vidro"
+    },
+    {
+      "arq": "img/cases/case-aperol-spritz-lata-off-trade/06.webp",
+      "leg": "Stoppers com a lata e a frase, aplicados na gôndola.",
+      "alt": "Dois stoppers verticais laranja com latas de Aperol Spritz e a aplicação na prateleira"
+    },
+    {
+      "arq": "img/cases/case-aperol-spritz-lata-off-trade/07.webp",
+      "leg": "Wobbler redondo com a mensagem direta.",
+      "alt": "Wobbler circular laranja com lata de Aperol Spritz e o texto Pronto, pega, abre e aproveita, ao lado da aplicação na gôndola"
+    },
+    {
+      "arq": "img/cases/case-aperol-spritz-lata-off-trade/08.webp",
+      "leg": "Clip strip com as latas em cascata.",
+      "alt": "Clip strip laranja com círculo no topo e latas de Aperol Spritz empilhadas na vertical"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Por que a campanha gira em torno da palavra PRONTO?",
+      "a": "Porque é o benefício da lata em uma palavra: o Spritz já vem preparado. Ela vira o ativo visual da campanha e resolve a dúvida do shopper na frente da gôndola."
+    },
+    {
+      "q": "As mesmas peças servem para supermercado e conveniência?",
+      "a": "A plataforma é a mesma, com pesos diferentes. No super e no hiper entram ponta, ilha e compra casada. Na conveniência o foco é a lata gelada para consumo imediato."
+    },
+    {
+      "q": "Como o projeto seria medido?",
+      "a": "Em camadas: execução em loja, visibilidade, engajamento com QR e conteúdo, e aprendizado de uplift contra o baseline. A leitura de sell-out é semanal durante o piloto."
+    }
+  ]
 }

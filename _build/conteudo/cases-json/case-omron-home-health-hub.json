@@ -1,127 +1,115 @@
 {
- "slug": "case-omron-home-health-hub",
- "cliente": "Omron Healthcare",
- "projeto": "Home Health Hub",
- "categoria": "Estratégia de trade",
- "segmento": "Farma e saúde",
- "ano": "2026",
- "status": "proposta",
- "publicar": true,
- "motivo_publicar": "Planejamento de trade apresentado para um projeto piloto na Cencosud, ainda à espera da aprovação do Gate 0. As imagens são de direção visual, não de móvel produzido, e o material cita o varejista parceiro.",
- "cor": "#005EB8",
- "titulo": "Omron: uma ilha 360° de autocuidado para o piloto na Cencosud",
- "titulo_seo": "Omron Home Health Hub: trade para a Cencosud · 75 LAB",
- "descricao": "Planejamento de trade da 75 LAB para a Omron na Cencosud: estratégia de categoria, ilha 360° com quatro territórios, nove frentes de trade e gates de execução.",
- "resumo": "A Omron Healthcare vende monitores de pressão, inaladores, termômetros, balanças e aparelhos de alívio da dor. Para um projeto piloto na Cencosud, a 75 LAB desenhou o Home Health Hub: uma estratégia de categoria que termina numa ilha 360° de autocuidado, com tela, comparação guiada e estoque. A meta do piloto é crescer a categoria no supermercado, não só ocupar espaço.",
- "ficha": [
-  [
-   "Cliente",
-   "Omron Healthcare Brasil"
+  "slug": "case-omron-home-health-hub",
+  "cliente": "Omron Healthcare",
+  "projeto": "Home Health Hub",
+  "categoria": "Estratégia de trade",
+  "segmento": "Farma e saúde",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#005EB8",
+  "titulo": "Omron: uma ilha 360° de autocuidado para o piloto na Cencosud",
+  "titulo_seo": "Omron Home Health Hub: trade para a Cencosud · 75 LAB",
+  "descricao": "Planejamento de trade da 75 LAB para a Omron na Cencosud: estratégia de categoria, ilha 360° com quatro territórios, nove frentes de trade e gates de execução.",
+  "resumo": "A Omron Healthcare vende monitores de pressão, inaladores, termômetros, balanças e aparelhos de alívio da dor. Para um projeto piloto na Cencosud, a 75 LAB desenhou o Home Health Hub: uma estratégia de categoria que termina numa ilha 360° de autocuidado, com tela, comparação guiada e estoque. A meta do piloto é crescer a categoria no supermercado, não só ocupar espaço.",
+  "ficha": [
+    [
+      "Cliente",
+      "Omron Healthcare Brasil"
+    ],
+    [
+      "Canal",
+      "Supermercado, projeto piloto na Cencosud"
+    ],
+    [
+      "Peça",
+      "Ilha 360° com quatro territórios, tela central e estoque fechado"
+    ],
+    [
+      "Entregas",
+      "Estratégia de categoria, conceito de mobiliário, sistema de trade e cronograma por gates"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Canal",
-   "Supermercado, projeto piloto na Cencosud"
+  "numeros": [
+    [
+      "4",
+      "territórios de categoria na ilha"
+    ],
+    [
+      "9",
+      "frentes no sistema de trade"
+    ],
+    [
+      "5",
+      "missões de compra mapeadas"
+    ],
+    [
+      "11",
+      "capítulos de planejamento"
+    ]
   ],
-  [
-   "Peça",
-   "Ilha 360° com quatro territórios, tela central e estoque fechado"
+  "desafio": [
+    "No supermercado, preço ganha peso na decisão. Só que equipamento de saúde tem risco percebido: o shopper quer ter certeza antes de pagar mais. A Omron precisa defender o desembolso com precisão, facilidade, garantia, disponibilidade e custo por uso.",
+    "A execução que a marca já tinha no canal convivia com as outras marcas, com pouca autonomia de território. O legado do Mix Perfeito trouxe disciplina de planograma e boa organização de mix, mas pouca ajuda na hora de decidir.",
+    "E o piloto tinha uma régua clara: crescer a categoria, não ocupar espaço. Isso pede papel definido para cada linha, degrau de preço e uma forma de medir o que acontece na frente do móvel."
   ],
-  [
-   "Entregas",
-   "Estratégia de categoria, conceito de mobiliário, sistema de trade e cronograma por gates"
+  "solucao": [
+    "A tese é transformar a Omron em destino de autocuidado dentro da loja. Cada categoria ganhou um papel: pressão de braço é destino e autoridade, respiratório traz tráfego sazonal, termômetro recruta, balança faz trade-up e alívio da dor expande a rotina. O preço sobe em três degraus: entrada, principal e premium.",
+    "No ponto de venda, isso vira o Home Health Hub: uma ilha 360° com quatro territórios, Monitor, Breathe, Measure e Relieve. Cada face tem testeira por categoria e produto real à mostra. No centro ficam a tela e a captura de dados, e embaixo, o estoque fechado.",
+    "A comparação segue uma regra: uma pergunta por módulo. Feature só aparece quando explica um benefício e um perfil de uso. O móvel é a interface, e o crescimento vem de nove frentes, de sortimento e preço a pessoas, retail media e dados, amarradas num JBP entre Omron e Cencosud."
   ],
-  [
-   "Ano",
-   "2026"
+  "execucao": [
+    "O planejamento foi entregue como apresentação web de 11 capítulos, com abas internas nos temas mais densos. A identidade segue o design system da Omron, em azul e branco. As imagens do móvel são de direção visual e não constituem projeto executivo aprovado.",
+    "O estudo de capacidade mostrou alta densidade de frentes e boa leitura de categoria à distância. Mostrou também o ajuste obrigatório: reduzir massa, altura e quantidade de produto para caber no envelope do piloto, de 1,20 x 1,20 x 1,30 m. A espinha técnica concentra tela, energia e estoque no centro e libera as faces para a decisão e a reposição.",
+    "A execução avança por gates, para não comprometer produção antes da hora: alinhamento, imersão, conceito, executivo, produção com protótipo aprovado em fábrica e piloto de 8 a 10 semanas. O rollout só se decide com a leitura do piloto. Para abrir o Gate 0 faltam seis definições, entre elas a loja do piloto, o catálogo técnico e 52 semanas de dados de sell-out."
+  ],
+  "resultados_esperados": [
+    "Saliência: a Omron reconhecida como destino de autocuidado dentro da loja",
+    "Conversão: menos dúvida e menos ruptura no momento da decisão",
+    "Valor: provar por que vale pagar mais, com precisão, garantia e custo por uso",
+    "Escala: replicar o que funcionar com custo, montagem e manutenção viáveis",
+    "Um sinal mensurável em cada ponto de contato, do QR ao sell-out"
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-omron-home-health-hub/01.webp",
+      "leg": "Direção visual da espinha técnica: tela, energia e estoque no centro da ilha",
+      "alt": "Imagem conceitual de ilha azul e branca da Omron em loja, com coluna central com tela e prateleiras de monitores de pressão dos dois lados"
+    },
+    {
+      "arq": "img/cases/case-omron-home-health-hub/02.webp",
+      "leg": "Conceito 360°: quatro territórios de categoria em volta de uma tela central",
+      "alt": "Imagem conceitual de ilha arredondada da Omron com tela no centro, testeiras por categoria e produtos em caixas azuis e brancas"
+    },
+    {
+      "arq": "img/cases/case-omron-home-health-hub/03.webp",
+      "leg": "Estudo de capacidade: muitas frentes por face e marca visível de vários lados",
+      "alt": "Imagem conceitual de ilha alta da Omron com prateleiras cheias de produtos em duas faces e tela lateral"
+    },
+    {
+      "arq": "img/cases/case-omron-home-health-hub/04.webp",
+      "leg": "Referência de linguagem: azul e branco como sistema, com produto real em evidência",
+      "alt": "Imagem conceitual de ilha compacta da Omron com tela, balança em destaque e iluminação na base"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que é o Home Health Hub da Omron?",
+      "a": "É uma ilha 360° de autocuidado para o supermercado, com quatro territórios de categoria: Monitor, Breathe, Measure e Relieve. Ela junta produto real, comparação guiada, conteúdo em tela, estoque e captura de dados."
+    },
+    {
+      "q": "Qual é o espaço previsto para o piloto?",
+      "a": "O envelope acordado é de 1,20 x 1,20 x 1,30 m. O estudo de capacidade mostrou que o conceito precisa perder massa, altura e quantidade de produto para caber nessa medida."
+    },
+    {
+      "q": "Quando a produção do móvel começa?",
+      "a": "Só depois dos gates. O plano prevê alinhamento, imersão, conceito e executivo antes da produção, que depende de protótipo aprovado em fábrica. O rollout só é decidido com a leitura do piloto."
+    }
   ]
- ],
- "numeros": [
-  [
-   "4",
-   "territórios de categoria na ilha"
-  ],
-  [
-   "9",
-   "frentes no sistema de trade"
-  ],
-  [
-   "5",
-   "missões de compra mapeadas"
-  ],
-  [
-   "11",
-   "capítulos de planejamento"
-  ]
- ],
- "desafio": [
-  "No supermercado, preço ganha peso na decisão. Só que equipamento de saúde tem risco percebido: o shopper quer ter certeza antes de pagar mais. A Omron precisa defender o desembolso com precisão, facilidade, garantia, disponibilidade e custo por uso.",
-  "A execução que a marca já tinha no canal convivia com as outras marcas, com pouca autonomia de território. O legado do Mix Perfeito trouxe disciplina de planograma e boa organização de mix, mas pouca ajuda na hora de decidir.",
-  "E o piloto tinha uma régua clara: crescer a categoria, não ocupar espaço. Isso pede papel definido para cada linha, degrau de preço e uma forma de medir o que acontece na frente do móvel."
- ],
- "solucao": [
-  "A tese é transformar a Omron em destino de autocuidado dentro da loja. Cada categoria ganhou um papel: pressão de braço é destino e autoridade, respiratório traz tráfego sazonal, termômetro recruta, balança faz trade-up e alívio da dor expande a rotina. O preço sobe em três degraus: entrada, principal e premium.",
-  "No ponto de venda, isso vira o Home Health Hub: uma ilha 360° com quatro territórios, Monitor, Breathe, Measure e Relieve. Cada face tem testeira por categoria e produto real à mostra. No centro ficam a tela e a captura de dados, e embaixo, o estoque fechado.",
-  "A comparação segue uma regra: uma pergunta por módulo. Feature só aparece quando explica um benefício e um perfil de uso. O móvel é a interface, e o crescimento vem de nove frentes, de sortimento e preço a pessoas, retail media e dados, amarradas num JBP entre Omron e Cencosud."
- ],
- "execucao": [
-  "O planejamento foi entregue como apresentação web de 11 capítulos, com abas internas nos temas mais densos. A identidade segue o design system da Omron, em azul e branco. As imagens do móvel são de direção visual e não constituem projeto executivo aprovado.",
-  "O estudo de capacidade mostrou alta densidade de frentes e boa leitura de categoria à distância. Mostrou também o ajuste obrigatório: reduzir massa, altura e quantidade de produto para caber no envelope do piloto, de 1,20 x 1,20 x 1,30 m. A espinha técnica concentra tela, energia e estoque no centro e libera as faces para a decisão e a reposição.",
-  "A execução avança por gates, para não comprometer produção antes da hora: alinhamento, imersão, conceito, executivo, produção com protótipo aprovado em fábrica e piloto de 8 a 10 semanas. O rollout só se decide com a leitura do piloto. Para abrir o Gate 0 faltam seis definições, entre elas a loja do piloto, o catálogo técnico e 52 semanas de dados de sell-out."
- ],
- "resultados_esperados": [
-  "Saliência: a Omron reconhecida como destino de autocuidado dentro da loja",
-  "Conversão: menos dúvida e menos ruptura no momento da decisão",
-  "Valor: provar por que vale pagar mais, com precisão, garantia e custo por uso",
-  "Escala: replicar o que funcionar com custo, montagem e manutenção viáveis",
-  "Um sinal mensurável em cada ponto de contato, do QR ao sell-out"
- ],
- "resultados_medidos": [],
- "imagens": [
-  {
-   "arq": "img/cases/case-omron-home-health-hub/01.webp",
-   "leg": "Direção visual da espinha técnica: tela, energia e estoque no centro da ilha",
-   "alt": "Imagem conceitual de ilha azul e branca da Omron em loja, com coluna central com tela e prateleiras de monitores de pressão dos dois lados"
-  },
-  {
-   "arq": "img/cases/case-omron-home-health-hub/02.webp",
-   "leg": "Conceito 360°: quatro territórios de categoria em volta de uma tela central",
-   "alt": "Imagem conceitual de ilha arredondada da Omron com tela no centro, testeiras por categoria e produtos em caixas azuis e brancas"
-  },
-  {
-   "arq": "img/cases/case-omron-home-health-hub/03.webp",
-   "leg": "Estudo de capacidade: muitas frentes por face e marca visível de vários lados",
-   "alt": "Imagem conceitual de ilha alta da Omron com prateleiras cheias de produtos em duas faces e tela lateral"
-  },
-  {
-   "arq": "img/cases/case-omron-home-health-hub/04.webp",
-   "leg": "Referência de linguagem: azul e branco como sistema, com produto real em evidência",
-   "alt": "Imagem conceitual de ilha compacta da Omron com tela, balança em destaque e iluminação na base"
-  }
- ],
- "links": [],
- "faq": [
-  {
-   "q": "O que é o Home Health Hub da Omron?",
-   "a": "É uma ilha 360° de autocuidado para o supermercado, com quatro territórios de categoria: Monitor, Breathe, Measure e Relieve. Ela junta produto real, comparação guiada, conteúdo em tela, estoque e captura de dados."
-  },
-  {
-   "q": "Qual é o espaço previsto para o piloto?",
-   "a": "O envelope acordado é de 1,20 x 1,20 x 1,30 m. O estudo de capacidade mostrou que o conceito precisa perder massa, altura e quantidade de produto para caber nessa medida."
-  },
-  {
-   "q": "Quando a produção do móvel começa?",
-   "a": "Só depois dos gates. O plano prevê alinhamento, imersão, conceito e executivo antes da produção, que depende de protótipo aprovado em fábrica. O rollout só é decidido com a leitura do piloto."
-  }
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Projetos/omron-cencosud-hub/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/omron-cencosud-hub/README.md",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/omron-cencosud-hub/assets (renders e fotos de legado)"
- ],
- "duvidas": [
-  "Não há memória sobre este projeto: não dá para saber se a Omron aprovou o Gate 0 nem se o piloto saiu.",
-  "As quatro imagens são de direção visual, feitas para a apresentação. Não são renders de projeto executivo nem fotos de loja.",
-  "O deck está público em projetos.75lab.com.br/omron-cencosud-hub/, mas ficou fora dos links por ser planejamento em aprovação.",
-  "As fotos de legado (execução atual e Mix Perfeito) não entraram na galeria por serem de material anterior da marca, de autoria não confirmada."
- ]
 }

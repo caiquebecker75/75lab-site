@@ -1,188 +1,174 @@
 {
- "slug": "case-president-display-fatiados",
- "cliente": "Président (Lactalis)",
- "projeto": "Display organizador de queijos fatiados",
- "categoria": "Material de PDV",
- "segmento": "Alimentos",
- "ano": "2026",
- "status": "em-producao",
- "publicar": true,
- "motivo_publicar": "Executivo R01 entregue, mas ainda sem protótipo, sem prova de cor e com as fotos de alimento das laterais pendentes de aprovação da marca. Sem evidência de produção.",
- "cor": "#E22726",
- "titulo": "Président: display de PP que organiza os fatiados na geladeira",
- "titulo_seo": "Président, display organizador de fatiados · 75 LAB",
- "descricao": "Bandeja de PP 0,6 mm para queijos fatiados Président: 28 unidades de 150 g em pé, montagem 100% por encaixe, executivo, arte final, 3D e AR pela 75 LAB.",
- "resumo": "A Président, marca da Lactalis, precisava organizar os queijos fatiados em pé na prateleira da geladeira de autosserviço. A 75 LAB desenhou uma bandeja de uma pista em PP vermelho, montada só por encaixe, e entregou o projeto executivo, a arte final, o 3D e a realidade aumentada. A peça foi pensada para dar frente de marca ao fatiado e aguentar frio e condensação.",
- "ficha": [
-  [
-   "Cliente",
-   "Président, Lactalis do Brasil"
+  "slug": "case-president-display-fatiados",
+  "cliente": "Président (Lactalis)",
+  "projeto": "Display organizador de queijos fatiados",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#E22726",
+  "titulo": "Président: display de PP que organiza os fatiados na geladeira",
+  "titulo_seo": "Président, display organizador de fatiados · 75 LAB",
+  "descricao": "Bandeja de PP 0,6 mm para queijos fatiados Président: 28 unidades de 150 g em pé, montagem 100% por encaixe, executivo, arte final, 3D e AR pela 75 LAB.",
+  "resumo": "A Président, marca da Lactalis, precisava organizar os queijos fatiados em pé na prateleira da geladeira de autosserviço. A 75 LAB desenhou uma bandeja de uma pista em PP vermelho, montada só por encaixe, e entregou o projeto executivo, a arte final, o 3D e a realidade aumentada. A peça foi pensada para dar frente de marca ao fatiado e aguentar frio e condensação.",
+  "ficha": [
+    [
+      "Cliente",
+      "Président, Lactalis do Brasil"
+    ],
+    [
+      "Canal",
+      "Geladeira de autosserviço"
+    ],
+    [
+      "Peça",
+      "Bandeja organizadora de uma pista"
+    ],
+    [
+      "Material",
+      "PP copolímero 0,6 mm, impressão UV e verniz"
+    ],
+    [
+      "Capacidade",
+      "28 unidades de 150 g ou 14 unidades de 300 g"
+    ],
+    [
+      "Entregas",
+      "Projeto executivo, facas 1:1, arte final, 3D, AR e página de montagem"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Canal",
-   "Geladeira de autosserviço"
+  "numeros": [
+    [
+      "28",
+      "embalagens de 150 g em pé por display"
+    ],
+    [
+      "0,6 mm",
+      "de PP copolímero, peça única de faca"
+    ],
+    [
+      "9",
+      "displays por chapa de 2440 x 1220 mm"
+    ],
+    [
+      "0",
+      "cola, fita ou ferramenta na montagem"
+    ]
   ],
-  [
-   "Peça",
-   "Bandeja organizadora de uma pista"
+  "desafio": [
+    "O fatiado Président vem em embalagem alta e fina: a de 150 g tem 18,8 x 13,2 x 1,4 cm e a de 300 g tem 19 x 13,5 x 3 cm. O pedido era um organizador que mantivesse esses pacotes em pé na prateleira da geladeira, com o logo na frente. Tudo em PP 0,6 mm, no vermelho da marca.",
+    "As condições apertavam o projeto. A peça vai inteira para o frio, com condensação, então adesivo e fita estavam fora. A profundidade não podia passar de 53 cm e o material precisava ficar firme com a bandeja cheia.",
+    "Tinha ainda a conta da gráfica. O display precisava sair plano, montar sem ferramenta na loja e aproveitar o máximo de cada chapa."
   ],
-  [
-   "Material",
-   "PP copolímero 0,6 mm, impressão UV e verniz"
+  "solucao": [
+    "A resposta é uma bandeja de uma pista, peça única de faca, com 146,2 x 438,6 x 110 mm depois de montada. Ela leva 28 unidades de 150 g ou 14 unidades de 300 g, sempre em pé. A frente baixa de 60 mm mostra a embalagem e carrega o logo Président.",
+    "A montagem é 100% macho e fêmea. Frente e trás têm parede dupla, travada por 4 linguetas em 4 fendas, e as 4 abas de canto das laterais ficam presas entre as camadas. Não entra cola, fita nem ferramenta.",
+    "O material é PP copolímero, porque o homopolímero fica quebradiço no frio. A face externa recebe impressão UV com verniz e o verso vai em vermelho chapado, com tinta flexível própria para PP."
   ],
-  [
-   "Capacidade",
-   "28 unidades de 150 g ou 14 unidades de 300 g"
+  "execucao": [
+    "Um modelo paramétrico único gera a faca, a arte, o 3D e a realidade aumentada. Assim a medida que o cliente aprova no render é a mesma que chega à gráfica. O vermelho foi amostrado do logo oficial e referenciado ao Pantone 485 C, para aprovar contra o guia da marca.",
+    "O estudo de chapa mudou o desenho. Com laterais simples em rampa, cabem 6 displays na chapa de 2000 x 1000 mm e 9 na de 2440 x 1220 mm. O mesmo estudo mostrou que pistas mais curtas guardam menos produto por chapa, e por isso a capacidade ficou em 28 unidades.",
+    "O projeto executivo R01 tem capa e 7 folhas em A2: vistas, cortes, planificado, detalhes da faca, aproveitamento, arte na faca e montagem. Seguem junto as facas em escala 1:1, o encaixe nas duas chapas e a arte final com corte e vinco em cores especiais.",
+    "O display está em realidade aumentada em três versões: com 150 g, com 300 g e vazio. Antes da série, o roteiro pede 3 protótipos montados sem ferramenta, prova de cor do vermelho e 48 horas na geladeira a 4 °C para conferir vinco e tinta."
   ],
-  [
-   "Entregas",
-   "Projeto executivo, facas 1:1, arte final, 3D, AR e página de montagem"
+  "resultados_esperados": [
+    "Fatiados em pé e alinhados na prateleira, com o logo Président na frente de cada pista.",
+    "Montagem na loja sem cola, fita ou ferramenta, a partir de uma peça que sai plana da gráfica.",
+    "Peça que aguenta geladeira de 0 a 8 °C com condensação, sem trincar no vinco e sem soltar tinta.",
+    "Aproveitamento de 59% a 60% da chapa, com 6 ou 9 displays por chapa conforme o formato.",
+    "Aprovação mais rápida do encaixe na prateleira com a peça em tamanho real no celular."
   ],
-  [
-   "Ano",
-   "2026"
-  ]
- ],
- "numeros": [
-  [
-   "28",
-   "embalagens de 150 g em pé por display"
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-president-display-fatiados/01.webp",
+      "leg": "Quatro displays lado a lado na prateleira da geladeira, com mussarela e prato fatiados em pé.",
+      "alt": "Render de prateleira de geladeira com quatro bandejas vermelhas Président cheias de embalagens de queijo mussarela e prato fatiados"
+    },
+    {
+      "arq": "img/cases/case-president-display-fatiados/02.webp",
+      "leg": "Display abastecido com 28 embalagens de mussarela fatiada de 150 g.",
+      "alt": "Render de bandeja vermelha comprida com fileira de embalagens verdes de queijo mussarela Président em pé"
+    },
+    {
+      "arq": "img/cases/case-president-display-fatiados/03.webp",
+      "leg": "A mesma bandeja com 14 embalagens de 300 g.",
+      "alt": "Render da bandeja vermelha Président com embalagens maiores de mussarela fatiada, de faixa amarela, em pé"
+    },
+    {
+      "arq": "img/cases/case-president-display-fatiados/04.webp",
+      "leg": "Detalhe do canto: frente com o logo e lateral em rampa com a arte aplicada.",
+      "alt": "Close do canto frontal do display vermelho com o logo oval Président e a lateral impressa"
+    },
+    {
+      "arq": "img/cases/case-president-display-fatiados/05.webp",
+      "leg": "Display vazio: pista única, frente baixa e fundo mais alto.",
+      "alt": "Render da bandeja vermelha vazia vista de cima, com logo Président na frente e interior vermelho"
+    },
+    {
+      "arq": "img/cases/case-president-display-fatiados/06.webp",
+      "leg": "Passo de montagem: a peça única de faca começando a ser dobrada.",
+      "alt": "Render da chapa vermelha planificada com parte das abas dobradas para cima"
+    }
   ],
-  [
-   "0,6 mm",
-   "de PP copolímero, peça única de faca"
-  ],
-  [
-   "9",
-   "displays por chapa de 2440 x 1220 mm"
-  ],
-  [
-   "0",
-   "cola, fita ou ferramenta na montagem"
-  ]
- ],
- "desafio": [
-  "O fatiado Président vem em embalagem alta e fina: a de 150 g tem 18,8 x 13,2 x 1,4 cm e a de 300 g tem 19 x 13,5 x 3 cm. O pedido era um organizador que mantivesse esses pacotes em pé na prateleira da geladeira, com o logo na frente. Tudo em PP 0,6 mm, no vermelho da marca.",
-  "As condições apertavam o projeto. A peça vai inteira para o frio, com condensação, então adesivo e fita estavam fora. A profundidade não podia passar de 53 cm e o material precisava ficar firme com a bandeja cheia.",
-  "Tinha ainda a conta da gráfica. O display precisava sair plano, montar sem ferramenta na loja e aproveitar o máximo de cada chapa."
- ],
- "solucao": [
-  "A resposta é uma bandeja de uma pista, peça única de faca, com 146,2 x 438,6 x 110 mm depois de montada. Ela leva 28 unidades de 150 g ou 14 unidades de 300 g, sempre em pé. A frente baixa de 60 mm mostra a embalagem e carrega o logo Président.",
-  "A montagem é 100% macho e fêmea. Frente e trás têm parede dupla, travada por 4 linguetas em 4 fendas, e as 4 abas de canto das laterais ficam presas entre as camadas. Não entra cola, fita nem ferramenta.",
-  "O material é PP copolímero, porque o homopolímero fica quebradiço no frio. A face externa recebe impressão UV com verniz e o verso vai em vermelho chapado, com tinta flexível própria para PP."
- ],
- "execucao": [
-  "Um modelo paramétrico único gera a faca, a arte, o 3D e a realidade aumentada. Assim a medida que o cliente aprova no render é a mesma que chega à gráfica. O vermelho foi amostrado do logo oficial e referenciado ao Pantone 485 C, para aprovar contra o guia da marca.",
-  "O estudo de chapa mudou o desenho. Com laterais simples em rampa, cabem 6 displays na chapa de 2000 x 1000 mm e 9 na de 2440 x 1220 mm. O mesmo estudo mostrou que pistas mais curtas guardam menos produto por chapa, e por isso a capacidade ficou em 28 unidades.",
-  "O projeto executivo R01 tem capa e 7 folhas em A2: vistas, cortes, planificado, detalhes da faca, aproveitamento, arte na faca e montagem. Seguem junto as facas em escala 1:1, o encaixe nas duas chapas e a arte final com corte e vinco em cores especiais.",
-  "O display está em realidade aumentada em três versões: com 150 g, com 300 g e vazio. Antes da série, o roteiro pede 3 protótipos montados sem ferramenta, prova de cor do vermelho e 48 horas na geladeira a 4 °C para conferir vinco e tinta."
- ],
- "resultados_esperados": [
-  "Fatiados em pé e alinhados na prateleira, com o logo Président na frente de cada pista.",
-  "Montagem na loja sem cola, fita ou ferramenta, a partir de uma peça que sai plana da gráfica.",
-  "Peça que aguenta geladeira de 0 a 8 °C com condensação, sem trincar no vinco e sem soltar tinta.",
-  "Aproveitamento de 59% a 60% da chapa, com 6 ou 9 displays por chapa conforme o formato.",
-  "Aprovação mais rápida do encaixe na prateleira com a peça em tamanho real no celular."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {
-   "arq": "img/cases/case-president-display-fatiados/01.webp",
-   "leg": "Quatro displays lado a lado na prateleira da geladeira, com mussarela e prato fatiados em pé.",
-   "alt": "Render de prateleira de geladeira com quatro bandejas vermelhas Président cheias de embalagens de queijo mussarela e prato fatiados"
-  },
-  {
-   "arq": "img/cases/case-president-display-fatiados/02.webp",
-   "leg": "Display abastecido com 28 embalagens de mussarela fatiada de 150 g.",
-   "alt": "Render de bandeja vermelha comprida com fileira de embalagens verdes de queijo mussarela Président em pé"
-  },
-  {
-   "arq": "img/cases/case-president-display-fatiados/03.webp",
-   "leg": "A mesma bandeja com 14 embalagens de 300 g.",
-   "alt": "Render da bandeja vermelha Président com embalagens maiores de mussarela fatiada, de faixa amarela, em pé"
-  },
-  {
-   "arq": "img/cases/case-president-display-fatiados/04.webp",
-   "leg": "Detalhe do canto: frente com o logo e lateral em rampa com a arte aplicada.",
-   "alt": "Close do canto frontal do display vermelho com o logo oval Président e a lateral impressa"
-  },
-  {
-   "arq": "img/cases/case-president-display-fatiados/05.webp",
-   "leg": "Display vazio: pista única, frente baixa e fundo mais alto.",
-   "alt": "Render da bandeja vermelha vazia vista de cima, com logo Président na frente e interior vermelho"
-  },
-  {
-   "arq": "img/cases/case-president-display-fatiados/06.webp",
-   "leg": "Passo de montagem: a peça única de faca começando a ser dobrada.",
-   "alt": "Render da chapa vermelha planificada com parte das abas dobradas para cima"
-  }
- ],
- "modelo3d": {
-  "glb": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/150g.glb",
-  "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/150g.usdz",
-  "poster": "img/cases/case-president-display-fatiados/3d.webp",
-  "leg": "Display Président com 28 embalagens de 150 g. Gire na tela ou abra no celular em tamanho real.",
-  "variantes": [
-   {
-    "nome": "28 un. de 150 g",
+  "modelo3d": {
     "glb": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/150g.glb",
     "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/150g.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/150g-poster.webp"
-   },
-   {
-    "nome": "14 un. de 300 g",
-    "glb": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/300g.glb",
-    "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/300g.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/300g-poster.webp"
-   },
-   {
-    "nome": "Vazio",
-    "glb": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/vazio.glb",
-    "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/vazio.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/vazio-poster.webp"
-   }
+    "poster": "img/cases/case-president-display-fatiados/3d.webp",
+    "leg": "Display Président com 28 embalagens de 150 g. Gire na tela ou abra no celular em tamanho real.",
+    "variantes": [
+      {
+        "nome": "28 un. de 150 g",
+        "glb": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/150g.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/150g.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/150g-poster.webp"
+      },
+      {
+        "nome": "14 un. de 300 g",
+        "glb": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/300g.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/300g.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/300g-poster.webp"
+      },
+      {
+        "nome": "Vazio",
+        "glb": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/vazio.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/vazio.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/vazio-poster.webp"
+      }
+    ]
+  },
+  "links": [
+    {
+      "t": "Ver em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quantas embalagens de fatiado cabem no display Président?",
+      "a": "Cabem 28 unidades de 150 g ou 14 unidades de 300 g, em pé. A bandeja montada mede 146,2 x 438,6 x 110 mm e respeita o limite de 53 cm de profundidade da prateleira."
+    },
+    {
+      "q": "O display de PP aguenta ficar dentro da geladeira?",
+      "a": "Aguenta, e foi especificado para isso. O PP copolímero 0,6 mm trabalha de -10 a 50 °C, a tinta UV é flexível e a montagem não usa adesivo, que solta com a condensação."
+    },
+    {
+      "q": "Como o display é montado na loja?",
+      "a": "Só por encaixe, sem cola, fita ou ferramenta. A peça sai plana da gráfica, dobra nos vincos e trava com 4 linguetas em 4 fendas, mais as abas de canto presas entre as paredes duplas."
+    }
+  ],
+  "videos": [
+    {
+      "src": "video/cases/lactalis-balcao-ao-chao.mp4",
+      "leg": "Lactalis do balcão ao chão: Parmalat Fit e a vitrine de fatiados Président.",
+      "w": 720,
+      "h": 1280,
+      "vertical": true
+    }
   ]
- },
- "links": [
-  {
-   "t": "Ver em realidade aumentada",
-   "u": "https://projetos.75lab.com.br/ar/lactalis-president-display-fatiados/"
-  }
- ],
- "faq": [
-  {
-   "q": "Quantas embalagens de fatiado cabem no display Président?",
-   "a": "Cabem 28 unidades de 150 g ou 14 unidades de 300 g, em pé. A bandeja montada mede 146,2 x 438,6 x 110 mm e respeita o limite de 53 cm de profundidade da prateleira."
-  },
-  {
-   "q": "O display de PP aguenta ficar dentro da geladeira?",
-   "a": "Aguenta, e foi especificado para isso. O PP copolímero 0,6 mm trabalha de -10 a 50 °C, a tinta UV é flexível e a montagem não usa adesivo, que solta com a condensação."
-  },
-  {
-   "q": "Como o display é montado na loja?",
-   "a": "Só por encaixe, sem cola, fita ou ferramenta. A peça sai plana da gráfica, dobra nos vincos e trava com 4 linguetas em 4 fendas, mais as abas de canto presas entre as paredes duplas."
-  }
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Projetos/president-display-fatiados/projeto-executivo/LEIA-ME.txt",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/president-display-fatiados/renders/",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/lactalis-president-display-fatiados/",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/produtos-75lab/lactalis-president-display-fatiados/",
-  "~/.claude/projects/-Users-caiquebecker/memory/display-president-fatiados.md"
- ],
- "duvidas": [
-  "Sem evidência de protótipo, aprovação da Lactalis ou produção: o LEIA-ME lista prova de cor e 3 protótipos como passos antes de produzir.",
-  "As fotos de alimento das laterais (misto quente e leques de queijo) aparecem nos renders e dependem de aprovação da marca ou de troca pelas fotos oficiais.",
-  "A página de produto com QR existe, mas a memória registra senha de acesso: ficou fora de links.",
-  "A frente de 60 mm e o fundo de 110 mm vêm da memória do projeto, não do LEIA-ME."
- ],
- "videos": [
-  {
-   "src": "video/cases/lactalis-balcao-ao-chao.mp4",
-   "leg": "Lactalis do balcão ao chão: Parmalat Fit e a vitrine de fatiados Président.",
-   "w": 720,
-   "h": 1280,
-   "vertical": true
-  }
- ]
 }

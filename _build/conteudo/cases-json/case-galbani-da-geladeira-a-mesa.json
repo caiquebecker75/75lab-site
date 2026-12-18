@@ -1,82 +1,137 @@
 {
- "slug": "case-galbani-da-geladeira-a-mesa",
- "cliente": "Galbani (Lactalis)",
- "projeto": "Planejamento de trade 2027, Da geladeira à mesa",
- "categoria": "Estratégia de trade",
- "segmento": "Alimentos",
- "ano": "2026",
- "status": "proposta",
- "publicar": true,
- "motivo_publicar": "Proposta comercial para 2027, com tela de investimento e imagens ilustrativas. Sem registro de aprovação ou de piloto iniciado.",
- "cor": "#11305F",
- "titulo": "Galbani 2027: ser encontrada na geladeira antes de ser escolhida",
- "titulo_seo": "Galbani 2027, trade da geladeira à mesa · 75 LAB",
- "descricao": "Planejamento de trade da 75 LAB para Galbani em 2027: bloco de marca por ocasião na geladeira, peças por cluster de loja e rastreamento da execução.",
- "resumo": "A Galbani, marca italiana do grupo Lactalis, é nova na geladeira do supermercado brasileiro. A 75 LAB montou o planejamento de trade para 2027 com a plataforma Da geladeira à mesa: bloco de marca por ocasião, peças por cluster de loja e rastreamento da execução. A ideia é garantir presença qualificada antes de cobrar giro.",
- "ficha": [
-  ["Cliente", "Galbani, Lactalis"],
-  ["Canal", "Supermercado, área refrigerada"],
-  ["Peças", "Kit de comunicação, displays, geladeiras, ilha refrigerada, ponta de gôndola e balcão de degustação"],
-  ["Entregas", "Estratégia, plataforma, peças por cluster, plano de rastreamento e cronograma"],
-  ["Ano", "2026, para o ciclo 2027"]
- ],
- "numeros": [
-  ["5", "movimentos na estratégia, de entrar a aprender"],
-  ["3", "clusters de loja: cobertura, crescimento e âncora"],
-  ["15", "peças especiais além do kit base"],
-  ["12", "semanas da descoberta à regra de escala"]
- ],
- "desafio": [
-  "Na Itália, Galbani quer dizer confiança. No Brasil, primeiro precisa ser encontrada. O briefing pedia distribuição, mix, espaço e giro, mas o desafio real começa antes: presença.",
-  "Uma marca nova percorre quatro etapas na loja: ser encontrada, entendida, experimentada e recomprada. O gargalo de hoje está na primeira. Não existe giro onde a marca não está.",
-  "O contexto aperta. A geladeira está lotada, o shopper decide em segundos e leva menos itens por cesta. Cada produto precisa justificar o seu lugar."
- ],
- "solucao": [
-  "A plataforma se chama Da geladeira à mesa. Ela transforma o posicionamento da marca, Do seu jeito, à sua mesa, em regra de loja: aparecer onde se escolhe, orientar como usar e continuar presente quando se serve.",
-  "O coração é o bloco de marca na geladeira. Uma régua por ocasião organiza o portfólio em Lanche, Café e Receitas, e o shopper navega pelo uso, não pelo SKU. O preço fica legível na própria régua e um stopper lateral traz receita curta e QR.",
-  "Cada loja recebe as peças que consegue manter. A cobertura leva kit de comunicação de gôndola e display de porta com ventosa. O crescimento leva geladeira de 1 porta e displays de chão P e M, e a loja âncora leva geladeira de 2 portas, ilha refrigerada e ponta de gôndola vestida.",
-  "A estratégia também diz do que abrir mão. Ficam de fora guerra de preço, estrutura pesada sem operação, degustação sem estoque e ponto extra sem dono."
- ],
- "execucao": [
-  "O plano segue cinco movimentos, nesta ordem: entrar, agrupar, ativar, provar e aprender. Não se ativa antes de entrar e não se prova sem agrupar. O aprendizado de uma onda abre a seguinte.",
-  "Além do kit base, a gente desenhou um menu de 15 peças especiais em quatro famílias. Na prateleira, réguas e divisórias. Para parar o olhar, stoppers e wobblers. Na geladeira, moldura de porta e a geladeira trattoria, e no corredor, portal, pórtico e adesivo de piso.",
-  "O rastreamento tem dois ritmos. O primeiro é a fotografia da implantação, com foto de aceite, presença do mix e preço visível por loja. O segundo é o filme da permanência, com visitas, ruptura, avarias e troca de comunicação durante todo o tempo do ativo no PDV.",
-  "O cronograma cabe em 12 semanas: descoberta, estratégia e criação, desenvolvimento, piloto e leitura. O kick-off é um workshop de 90 minutos. Depois da leitura do piloto, a escala acontece em ondas."
- ],
- "resultados_esperados": [
-  "Galbani localizada em segundos na geladeira, em bloco, e não em SKUs dispersos.",
-  "Presença qualificada e mensurável nas lojas de maior potencial antes de pressionar o sell-out.",
-  "Peça certa para cada cluster de loja, sem imobilizar estrutura onde a operação não sustenta.",
-  "Todo ativo com responsável, foto e checklist.",
-  "Decisão de escala com evidência de execução, ruptura e resultado do piloto."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {"arq": "img/cases/case-galbani-da-geladeira-a-mesa/01.webp", "leg": "Imagem ilustrativa do portal do corredor, peça de ambientação para loja âncora.", "alt": "Ilustração de corredor de refrigerados com portal em arco, toldo listrado azul e branco, logo Galbani e a frase Do seu jeito, à sua mesa"},
-  {"arq": "img/cases/case-galbani-da-geladeira-a-mesa/02.webp", "leg": "O bloco por ocasião na geladeira: réguas Lanche, Café e Receitas e stopper lateral.", "alt": "Ilustração de prateleiras refrigeradas com queijos Galbani, réguas azuis com os nomes Lanche, Café e Receitas e um stopper redondo com prato"},
-  {"arq": "img/cases/case-galbani-da-geladeira-a-mesa/03.webp", "leg": "Geladeira trattoria: a geladeira vira vitrine da marca, com toldo e moldura.", "alt": "Ilustração de geladeira de duas portas em supermercado com toldo listrado azul, logo Galbani e produtos alinhados"},
-  {"arq": "img/cases/case-galbani-da-geladeira-a-mesa/04.webp", "leg": "Ilha refrigerada para loja âncora, com testeira e laterais vestidas.", "alt": "Ilustração de ilha refrigerada horizontal com tampas de vidro, testeira Galbani e lateral com foto de prato e a frase Do seu jeito, à sua mesa"},
-  {"arq": "img/cases/case-galbani-da-geladeira-a-mesa/05.webp", "leg": "Kit de comunicação de gôndola, com testeira, régua e peças de destaque.", "alt": "Ilustração de peças de comunicação Galbani sobre fundo branco, com faixa de testeira, régua de prateleira e quatro peças menores com fotos de pratos"},
-  {"arq": "img/cases/case-galbani-da-geladeira-a-mesa/06.webp", "leg": "Displays de chão nos tamanhos P e M, para lojas de crescimento.", "alt": "Ilustração de dois displays de chão azuis e brancos com logo Galbani, três prateleiras cada, marcados P e M"},
-  {"arq": "img/cases/case-galbani-da-geladeira-a-mesa/07.webp", "leg": "Geladeira de 2 portas com adesivagem da marca.", "alt": "Ilustração de geladeira vertical de duas portas de vidro com faixas azuis e vermelhas, logo Galbani e produtos nas prateleiras"},
-  {"arq": "img/cases/case-galbani-da-geladeira-a-mesa/08.webp", "leg": "Balcão de degustação, previsto para todos os clusters.", "alt": "Ilustração de balcão de degustação branco e azul com testeira Galbani e foto de sanduíche na frente"}
- ],
- "links": [],
- "faq": [
-  {"q": "Por que começar por presença e não por giro?", "a": "Porque não existe giro onde a marca não está. Uma marca nova precisa primeiro ser encontrada e entendida na geladeira, para só depois ser experimentada e recomprada."},
-  {"q": "O que é organizar a geladeira por ocasião?", "a": "É agrupar o portfólio pelo uso, e não pelo SKU. A régua separa Lanche, Café e Receitas, e o shopper acha o produto pelo que vai fazer com ele."},
-  {"q": "Toda loja recebe as mesmas peças?", "a": "Não. As lojas são divididas em três clusters, cobertura, crescimento e âncora, e cada uma recebe só as peças que consegue manter abastecidas e no padrão."}
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/galbani-planejamento-2027/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/galbani-planejamento-2027/README.md",
-  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/galbani-planejamento-2027/assets/img/pecas/"
- ],
- "duvidas": [
-  "É proposta comercial: sem registro de aprovação, workshop feito ou piloto iniciado.",
-  "As imagens das peças são ilustrativas, como o próprio deck avisa, e não saíram de modelo 3D de produção. Vale decidir se servem para página pública.",
-  "O deck tem tela de investimento com valores e cita concorrentes: nada disso entrou no case e o link do deck ficou fora.",
-  "Os dados de mercado do deck são de terceiros e ficaram de fora.",
-  "Não achei memória de conversa sobre este projeto. Tudo vem do repositório."
- ]
+  "slug": "case-galbani-da-geladeira-a-mesa",
+  "cliente": "Galbani (Lactalis)",
+  "projeto": "Planejamento de trade 2027, Da geladeira à mesa",
+  "categoria": "Estratégia de trade",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#11305F",
+  "titulo": "Galbani 2027: ser encontrada na geladeira antes de ser escolhida",
+  "titulo_seo": "Galbani 2027, trade da geladeira à mesa · 75 LAB",
+  "descricao": "Planejamento de trade da 75 LAB para Galbani em 2027: bloco de marca por ocasião na geladeira, peças por cluster de loja e rastreamento da execução.",
+  "resumo": "A Galbani, marca italiana do grupo Lactalis, é nova na geladeira do supermercado brasileiro. A 75 LAB montou o planejamento de trade para 2027 com a plataforma Da geladeira à mesa: bloco de marca por ocasião, peças por cluster de loja e rastreamento da execução. A ideia é garantir presença qualificada antes de cobrar giro.",
+  "ficha": [
+    [
+      "Cliente",
+      "Galbani, Lactalis"
+    ],
+    [
+      "Canal",
+      "Supermercado, área refrigerada"
+    ],
+    [
+      "Peças",
+      "Kit de comunicação, displays, geladeiras, ilha refrigerada, ponta de gôndola e balcão de degustação"
+    ],
+    [
+      "Entregas",
+      "Estratégia, plataforma, peças por cluster, plano de rastreamento e cronograma"
+    ],
+    [
+      "Ano",
+      "2026, para o ciclo 2027"
+    ]
+  ],
+  "numeros": [
+    [
+      "5",
+      "movimentos na estratégia, de entrar a aprender"
+    ],
+    [
+      "3",
+      "clusters de loja: cobertura, crescimento e âncora"
+    ],
+    [
+      "15",
+      "peças especiais além do kit base"
+    ],
+    [
+      "12",
+      "semanas da descoberta à regra de escala"
+    ]
+  ],
+  "desafio": [
+    "Na Itália, Galbani quer dizer confiança. No Brasil, primeiro precisa ser encontrada. O briefing pedia distribuição, mix, espaço e giro, mas o desafio real começa antes: presença.",
+    "Uma marca nova percorre quatro etapas na loja: ser encontrada, entendida, experimentada e recomprada. O gargalo de hoje está na primeira. Não existe giro onde a marca não está.",
+    "O contexto aperta. A geladeira está lotada, o shopper decide em segundos e leva menos itens por cesta. Cada produto precisa justificar o seu lugar."
+  ],
+  "solucao": [
+    "A plataforma se chama Da geladeira à mesa. Ela transforma o posicionamento da marca, Do seu jeito, à sua mesa, em regra de loja: aparecer onde se escolhe, orientar como usar e continuar presente quando se serve.",
+    "O coração é o bloco de marca na geladeira. Uma régua por ocasião organiza o portfólio em Lanche, Café e Receitas, e o shopper navega pelo uso, não pelo SKU. O preço fica legível na própria régua e um stopper lateral traz receita curta e QR.",
+    "Cada loja recebe as peças que consegue manter. A cobertura leva kit de comunicação de gôndola e display de porta com ventosa. O crescimento leva geladeira de 1 porta e displays de chão P e M, e a loja âncora leva geladeira de 2 portas, ilha refrigerada e ponta de gôndola vestida.",
+    "A estratégia também diz do que abrir mão. Ficam de fora guerra de preço, estrutura pesada sem operação, degustação sem estoque e ponto extra sem dono."
+  ],
+  "execucao": [
+    "O plano segue cinco movimentos, nesta ordem: entrar, agrupar, ativar, provar e aprender. Não se ativa antes de entrar e não se prova sem agrupar. O aprendizado de uma onda abre a seguinte.",
+    "Além do kit base, a gente desenhou um menu de 15 peças especiais em quatro famílias. Na prateleira, réguas e divisórias. Para parar o olhar, stoppers e wobblers. Na geladeira, moldura de porta e a geladeira trattoria, e no corredor, portal, pórtico e adesivo de piso.",
+    "O rastreamento tem dois ritmos. O primeiro é a fotografia da implantação, com foto de aceite, presença do mix e preço visível por loja. O segundo é o filme da permanência, com visitas, ruptura, avarias e troca de comunicação durante todo o tempo do ativo no PDV.",
+    "O cronograma cabe em 12 semanas: descoberta, estratégia e criação, desenvolvimento, piloto e leitura. O kick-off é um workshop de 90 minutos. Depois da leitura do piloto, a escala acontece em ondas."
+  ],
+  "resultados_esperados": [
+    "Galbani localizada em segundos na geladeira, em bloco, e não em SKUs dispersos.",
+    "Presença qualificada e mensurável nas lojas de maior potencial antes de pressionar o sell-out.",
+    "Peça certa para cada cluster de loja, sem imobilizar estrutura onde a operação não sustenta.",
+    "Todo ativo com responsável, foto e checklist.",
+    "Decisão de escala com evidência de execução, ruptura e resultado do piloto."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-galbani-da-geladeira-a-mesa/01.webp",
+      "leg": "Imagem ilustrativa do portal do corredor, peça de ambientação para loja âncora.",
+      "alt": "Ilustração de corredor de refrigerados com portal em arco, toldo listrado azul e branco, logo Galbani e a frase Do seu jeito, à sua mesa"
+    },
+    {
+      "arq": "img/cases/case-galbani-da-geladeira-a-mesa/02.webp",
+      "leg": "O bloco por ocasião na geladeira: réguas Lanche, Café e Receitas e stopper lateral.",
+      "alt": "Ilustração de prateleiras refrigeradas com queijos Galbani, réguas azuis com os nomes Lanche, Café e Receitas e um stopper redondo com prato"
+    },
+    {
+      "arq": "img/cases/case-galbani-da-geladeira-a-mesa/03.webp",
+      "leg": "Geladeira trattoria: a geladeira vira vitrine da marca, com toldo e moldura.",
+      "alt": "Ilustração de geladeira de duas portas em supermercado com toldo listrado azul, logo Galbani e produtos alinhados"
+    },
+    {
+      "arq": "img/cases/case-galbani-da-geladeira-a-mesa/04.webp",
+      "leg": "Ilha refrigerada para loja âncora, com testeira e laterais vestidas.",
+      "alt": "Ilustração de ilha refrigerada horizontal com tampas de vidro, testeira Galbani e lateral com foto de prato e a frase Do seu jeito, à sua mesa"
+    },
+    {
+      "arq": "img/cases/case-galbani-da-geladeira-a-mesa/05.webp",
+      "leg": "Kit de comunicação de gôndola, com testeira, régua e peças de destaque.",
+      "alt": "Ilustração de peças de comunicação Galbani sobre fundo branco, com faixa de testeira, régua de prateleira e quatro peças menores com fotos de pratos"
+    },
+    {
+      "arq": "img/cases/case-galbani-da-geladeira-a-mesa/06.webp",
+      "leg": "Displays de chão nos tamanhos P e M, para lojas de crescimento.",
+      "alt": "Ilustração de dois displays de chão azuis e brancos com logo Galbani, três prateleiras cada, marcados P e M"
+    },
+    {
+      "arq": "img/cases/case-galbani-da-geladeira-a-mesa/07.webp",
+      "leg": "Geladeira de 2 portas com adesivagem da marca.",
+      "alt": "Ilustração de geladeira vertical de duas portas de vidro com faixas azuis e vermelhas, logo Galbani e produtos nas prateleiras"
+    },
+    {
+      "arq": "img/cases/case-galbani-da-geladeira-a-mesa/08.webp",
+      "leg": "Balcão de degustação, previsto para todos os clusters.",
+      "alt": "Ilustração de balcão de degustação branco e azul com testeira Galbani e foto de sanduíche na frente"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Por que começar por presença e não por giro?",
+      "a": "Porque não existe giro onde a marca não está. Uma marca nova precisa primeiro ser encontrada e entendida na geladeira, para só depois ser experimentada e recomprada."
+    },
+    {
+      "q": "O que é organizar a geladeira por ocasião?",
+      "a": "É agrupar o portfólio pelo uso, e não pelo SKU. A régua separa Lanche, Café e Receitas, e o shopper acha o produto pelo que vai fazer com ele."
+    },
+    {
+      "q": "Toda loja recebe as mesmas peças?",
+      "a": "Não. As lojas são divididas em três clusters, cobertura, crescimento e âncora, e cada uma recebe só as peças que consegue manter abastecidas e no padrão."
+    }
+  ]
 }

@@ -1,133 +1,121 @@
 {
- "slug": "case-coop-aceleracao-trade",
- "cliente": "Coop",
- "projeto": "Pacote de Aceleração de Trade",
- "categoria": "Estratégia de trade",
- "segmento": "Varejo",
- "ano": "2026",
- "status": "proposta",
- "publicar": true,
- "motivo_publicar": "Proposta comercial de agosto de 2026, ampliada em setembro. Não há evidência de contratação nem de execução, e o deck publicado traz valores.",
- "cor": "#F47A20",
- "titulo": "Coop: o calendário da rede vira agenda trimestral para a indústria",
- "titulo_seo": "Coop: Pacote de Aceleração de Trade · 75 LAB",
- "descricao": "Proposta da 75 LAB para a Coop: ciclo trimestral que transforma espaços, canais e calendário da rede em oferta de trade vendável para a indústria.",
- "resumo": "A Coop é uma rede de supermercados. A 75 LAB propôs um Pacote de Aceleração de Trade: uma agenda trimestral que transforma espaços, canais e calendário da rede em experiências vendáveis para a indústria, com a 75 LAB cuidando de planejamento, criação, produção, operação e comprovação.",
- "ficha": [
-  [
-   "Cliente",
-   "Coop"
+  "slug": "case-coop-aceleracao-trade",
+  "cliente": "Coop",
+  "projeto": "Pacote de Aceleração de Trade",
+  "categoria": "Estratégia de trade",
+  "segmento": "Varejo",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#F47A20",
+  "titulo": "Coop: o calendário da rede vira agenda trimestral para a indústria",
+  "titulo_seo": "Coop: Pacote de Aceleração de Trade · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Coop: ciclo trimestral que transforma espaços, canais e calendário da rede em oferta de trade vendável para a indústria.",
+  "resumo": "A Coop é uma rede de supermercados. A 75 LAB propôs um Pacote de Aceleração de Trade: uma agenda trimestral que transforma espaços, canais e calendário da rede em experiências vendáveis para a indústria, com a 75 LAB cuidando de planejamento, criação, produção, operação e comprovação.",
+  "ficha": [
+    [
+      "Cliente",
+      "Coop"
+    ],
+    [
+      "Canal",
+      "Supermercado: da entrada ao checkout"
+    ],
+    [
+      "Formato",
+      "Proposta em apresentação HTML de 13 telas"
+    ],
+    [
+      "Escopo",
+      "Estratégia, conceito, cotas, enxoval de PDV e digital, produção, operação e Media Kit"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Canal",
-   "Supermercado: da entrada ao checkout"
+  "numeros": [
+    [
+      "4",
+      "etapas no ciclo trimestral"
+    ],
+    [
+      "6",
+      "entregas dentro do pacote"
+    ],
+    [
+      "12",
+      "semanas no primeiro ciclo"
+    ],
+    [
+      "3",
+      "frentes de contratação"
+    ]
   ],
-  [
-   "Formato",
-   "Proposta em apresentação HTML de 13 telas"
+  "desafio": [
+    "A proposta para a Coop parte de uma virada comercial, escrita na tela da tese: não vender espaços, entregar acesso ao consumidor. Em vez de negociar espaços isolados com a indústria, a rede passa a vender audiência qualificada dentro da loja.",
+    "Isso pede mais do que peça de PDV. Pede conceito, formatos de participação, contrapartidas, abrangência, indicadores e caminho de execução, tudo junto, para cada campanha chegar ao fornecedor como oferta vendável e não como peça solta.",
+    "E pede ritmo: uma agenda que se repete todo trimestre, guiada por calendário, sazonalidade, categorias e potencial da indústria. A seleção final de cada ação ainda precisa respeitar a realidade operacional, os espaços disponíveis e as restrições de cada unidade."
   ],
-  [
-   "Escopo",
-   "Estratégia, conceito, cotas, enxoval de PDV e digital, produção, operação e Media Kit"
+  "solucao": [
+    "O modelo é um ciclo trimestral em quatro etapas. Começa na priorização (calendário, categorias e oportunidades do trimestre) e passa pelo produto comercial (conceito, cotas, contrapartidas, enxoval e Media Kit). Depois vem a venda à indústria, em que a Coop negocia com fornecedores e marcas participantes. Fecha na execução: a 75 LAB produz, distribui, opera, recolhe as evidências e entrega o relatório.",
+    "Todo trimestre sai uma ação prioritária, até duas complementares e um Media Kit, que é a apresentação comercial que a Coop leva à indústria. O que define a prioridade é a soma de calendário, sazonalidade, categorias e potencial da indústria.",
+    "O pacote reúne seis entregas, da inteligência à execução. São elas: estratégia, conceito (nome, narrativa, identidade preliminar e key visual), arquitetura de cotas, enxoval de PDV e digital (loja, tabloide, CRM e canais digitais), produção e operação (logística, instalação, promotoria e evidências) e o Media Kit.",
+    "A presença da marca participante acompanha a jornada do shopper, da porta ao caixa. São quatro momentos: acesso (estacionamento, entrada e carrinhos), circulação (corredores, ilhas e pontos extras), decisão (gôndola, displays e degustação) e conversão (checkout, CRM e reforço digital)."
   ],
-  [
-   "Ano",
-   "2026"
+  "execucao": [
+    "A proposta foi entregue como apresentação HTML de 13 telas, com gráficos desenhados para a conversa: hub de soluções, ciclo trimestral, matriz de priorização por potencial e complexidade, curva de influência na jornada do shopper e cronograma de 90 dias. As imagens conceituais mostram como a ativação ficaria numa loja nas cores da rede, da frente de caixa à ilha de degustação.",
+    "A contratação foi organizada em três frentes, que podem andar juntas ou separadas. Materiais de PDV por complexidade, em três clusters: P para até três peças leves (stopper, wobbler, faixa de gôndola, testeira, régua, adesivo ou cartaz), M com display e ponta de gôndola, G para ativações, feiras, stands e eventos. Mídia Kit, com o mapeamento das oportunidades em loja e o desenho dos formatos de mídia vendáveis. E atendimento contínuo por 12 meses, com squad dedicado.",
+    "O primeiro ciclo cabe em 12 semanas: imersão e prioridades nas semanas 1 e 2, desenvolvimento das ações nas semanas 3 a 5, cotas, enxoval e cenários nas semanas 6 a 8, e Media Kit com agenda de indústrias nas semanas 9 a 12. A divisão de papéis fica escrita. À Coop cabem calendário, aprovações, venda das cotas e liberação de espaços. À 75 LAB, planejamento, criação, produção, operação e comprovação."
+  ],
+  "resultados_esperados": [
+    "Cada campanha do calendário chega à indústria como produto comercial, com oferta, experiência, negócio e comprovação.",
+    "Uma agenda recorrente: todo trimestre, uma ação prioritária, até duas complementares e um Media Kit.",
+    "Em 12 semanas, o primeiro Media Kit pronto e a agenda com as indústrias aberta.",
+    "A marca participante presente nos quatro momentos da jornada do shopper, do estacionamento ao checkout.",
+    "Execução comprovada: produção, instalação e operação com evidências e relatório."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-coop-aceleracao-trade/01.webp",
+      "leg": "Imagem conceitual da proposta: ativação de categoria com balcão de degustação, ilha redonda e adesivos de chão.",
+      "alt": "Cena conceitual de supermercado com balcão de degustação de suco em azul-marinho e laranja, ilha redonda de garrafas, tela vertical e adesivos de laranja no piso."
+    },
+    {
+      "arq": "img/cases/case-coop-aceleracao-trade/02.webp",
+      "leg": "Imagem conceitual: ilha com balcão de experimentação e ponto extra no corredor central.",
+      "alt": "Cena conceitual de loja com balcão branco de experimentação atendido por promotores, gôndola de bebidas ao lado e ilha redonda de frascos laranja e azuis."
+    },
+    {
+      "arq": "img/cases/case-coop-aceleracao-trade/03.webp",
+      "leg": "Imagem conceitual: a frente de caixa como espaço de conversão.",
+      "alt": "Cena conceitual da frente de caixa de um supermercado com colunas e checkouts em azul-marinho e laranja e arco de balões no teto."
+    },
+    {
+      "arq": "img/cases/case-coop-aceleracao-trade/04.webp",
+      "leg": "Imagem conceitual: seis momentos da jornada do shopper, da entrada ao caixa.",
+      "alt": "Mosaico de seis cenas conceituais de compra: entrada da loja, hortifrúti, gôndola, padaria e atendimento no caixa."
+    },
+    {
+      "arq": "img/cases/case-coop-aceleracao-trade/05.webp",
+      "leg": "Imagem conceitual da etapa de planejamento: plantas de loja, paletas e painel de indicadores na mesa.",
+      "alt": "Mãos apontando para plantas e imagens de loja impressas sobre uma mesa, com amostras de cores e um notebook mostrando gráficos."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que a Coop passaria a vender para a indústria com esse pacote?",
+      "a": "Acesso ao consumidor dentro da loja, e não espaço avulso. Cada campanha vira um produto comercial com conceito, cotas de participação, contrapartidas, abrangência e indicadores, apresentado num Media Kit trimestral."
+    },
+    {
+      "q": "Quem faz o quê no ciclo trimestral?",
+      "a": "A Coop cuida de calendário, aprovações, venda das cotas e liberação de espaços. A 75 LAB cuida de planejamento, criação, produção, operação e comprovação, com evidências e relatório no fim de cada ação."
+    },
+    {
+      "q": "Em quanto tempo o primeiro ciclo fica pronto para vender?",
+      "a": "Em 12 semanas. As duas primeiras são de imersão e prioridades, as três seguintes de desenvolvimento das ações, depois cotas, enxoval e cenários, e as quatro últimas fecham o Media Kit e a agenda com as indústrias."
+    }
   ]
- ],
- "numeros": [
-  [
-   "4",
-   "etapas no ciclo trimestral"
-  ],
-  [
-   "6",
-   "entregas dentro do pacote"
-  ],
-  [
-   "12",
-   "semanas no primeiro ciclo"
-  ],
-  [
-   "3",
-   "frentes de contratação"
-  ]
- ],
- "desafio": [
-  "A proposta para a Coop parte de uma virada comercial, escrita na tela da tese: não vender espaços, entregar acesso ao consumidor. Em vez de negociar espaços isolados com a indústria, a rede passa a vender audiência qualificada dentro da loja.",
-  "Isso pede mais do que peça de PDV. Pede conceito, formatos de participação, contrapartidas, abrangência, indicadores e caminho de execução, tudo junto, para cada campanha chegar ao fornecedor como oferta vendável e não como peça solta.",
-  "E pede ritmo: uma agenda que se repete todo trimestre, guiada por calendário, sazonalidade, categorias e potencial da indústria. A seleção final de cada ação ainda precisa respeitar a realidade operacional, os espaços disponíveis e as restrições de cada unidade."
- ],
- "solucao": [
-  "O modelo é um ciclo trimestral em quatro etapas. Começa na priorização (calendário, categorias e oportunidades do trimestre) e passa pelo produto comercial (conceito, cotas, contrapartidas, enxoval e Media Kit). Depois vem a venda à indústria, em que a Coop negocia com fornecedores e marcas participantes. Fecha na execução: a 75 LAB produz, distribui, opera, recolhe as evidências e entrega o relatório.",
-  "Todo trimestre sai uma ação prioritária, até duas complementares e um Media Kit, que é a apresentação comercial que a Coop leva à indústria. O que define a prioridade é a soma de calendário, sazonalidade, categorias e potencial da indústria.",
-  "O pacote reúne seis entregas, da inteligência à execução. São elas: estratégia, conceito (nome, narrativa, identidade preliminar e key visual), arquitetura de cotas, enxoval de PDV e digital (loja, tabloide, CRM e canais digitais), produção e operação (logística, instalação, promotoria e evidências) e o Media Kit.",
-  "A presença da marca participante acompanha a jornada do shopper, da porta ao caixa. São quatro momentos: acesso (estacionamento, entrada e carrinhos), circulação (corredores, ilhas e pontos extras), decisão (gôndola, displays e degustação) e conversão (checkout, CRM e reforço digital)."
- ],
- "execucao": [
-  "A proposta foi entregue como apresentação HTML de 13 telas, com gráficos desenhados para a conversa: hub de soluções, ciclo trimestral, matriz de priorização por potencial e complexidade, curva de influência na jornada do shopper e cronograma de 90 dias. As imagens conceituais mostram como a ativação ficaria numa loja nas cores da rede, da frente de caixa à ilha de degustação.",
-  "A contratação foi organizada em três frentes, que podem andar juntas ou separadas. Materiais de PDV por complexidade, em três clusters: P para até três peças leves (stopper, wobbler, faixa de gôndola, testeira, régua, adesivo ou cartaz), M com display e ponta de gôndola, G para ativações, feiras, stands e eventos. Mídia Kit, com o mapeamento das oportunidades em loja e o desenho dos formatos de mídia vendáveis. E atendimento contínuo por 12 meses, com squad dedicado.",
-  "O primeiro ciclo cabe em 12 semanas: imersão e prioridades nas semanas 1 e 2, desenvolvimento das ações nas semanas 3 a 5, cotas, enxoval e cenários nas semanas 6 a 8, e Media Kit com agenda de indústrias nas semanas 9 a 12. A divisão de papéis fica escrita. À Coop cabem calendário, aprovações, venda das cotas e liberação de espaços. À 75 LAB, planejamento, criação, produção, operação e comprovação."
- ],
- "resultados_esperados": [
-  "Cada campanha do calendário chega à indústria como produto comercial, com oferta, experiência, negócio e comprovação.",
-  "Uma agenda recorrente: todo trimestre, uma ação prioritária, até duas complementares e um Media Kit.",
-  "Em 12 semanas, o primeiro Media Kit pronto e a agenda com as indústrias aberta.",
-  "A marca participante presente nos quatro momentos da jornada do shopper, do estacionamento ao checkout.",
-  "Execução comprovada: produção, instalação e operação com evidências e relatório."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {
-   "arq": "img/cases/case-coop-aceleracao-trade/01.webp",
-   "leg": "Imagem conceitual da proposta: ativação de categoria com balcão de degustação, ilha redonda e adesivos de chão.",
-   "alt": "Cena conceitual de supermercado com balcão de degustação de suco em azul-marinho e laranja, ilha redonda de garrafas, tela vertical e adesivos de laranja no piso."
-  },
-  {
-   "arq": "img/cases/case-coop-aceleracao-trade/02.webp",
-   "leg": "Imagem conceitual: ilha com balcão de experimentação e ponto extra no corredor central.",
-   "alt": "Cena conceitual de loja com balcão branco de experimentação atendido por promotores, gôndola de bebidas ao lado e ilha redonda de frascos laranja e azuis."
-  },
-  {
-   "arq": "img/cases/case-coop-aceleracao-trade/03.webp",
-   "leg": "Imagem conceitual: a frente de caixa como espaço de conversão.",
-   "alt": "Cena conceitual da frente de caixa de um supermercado com colunas e checkouts em azul-marinho e laranja e arco de balões no teto."
-  },
-  {
-   "arq": "img/cases/case-coop-aceleracao-trade/04.webp",
-   "leg": "Imagem conceitual: seis momentos da jornada do shopper, da entrada ao caixa.",
-   "alt": "Mosaico de seis cenas conceituais de compra: entrada da loja, hortifrúti, gôndola, padaria e atendimento no caixa."
-  },
-  {
-   "arq": "img/cases/case-coop-aceleracao-trade/05.webp",
-   "leg": "Imagem conceitual da etapa de planejamento: plantas de loja, paletas e painel de indicadores na mesa.",
-   "alt": "Mãos apontando para plantas e imagens de loja impressas sobre uma mesa, com amostras de cores e um notebook mostrando gráficos."
-  }
- ],
- "links": [],
- "faq": [
-  {
-   "q": "O que a Coop passaria a vender para a indústria com esse pacote?",
-   "a": "Acesso ao consumidor dentro da loja, e não espaço avulso. Cada campanha vira um produto comercial com conceito, cotas de participação, contrapartidas, abrangência e indicadores, apresentado num Media Kit trimestral."
-  },
-  {
-   "q": "Quem faz o quê no ciclo trimestral?",
-   "a": "A Coop cuida de calendário, aprovações, venda das cotas e liberação de espaços. A 75 LAB cuida de planejamento, criação, produção, operação e comprovação, com evidências e relatório no fim de cada ação."
-  },
-  {
-   "q": "Em quanto tempo o primeiro ciclo fica pronto para vender?",
-   "a": "Em 12 semanas. As duas primeiras são de imersão e prioridades, as três seguintes de desenvolvimento das ações, depois cotas, enxoval e cenários, e as quatro últimas fecham o Media Kit e a agenda com as indústrias."
-  }
- ],
- "fontes_internas": [
-  "Projetos/coop-aceleracao-trade/index.html (deck de 13 telas)",
-  "Projetos/coop-aceleracao-trade/assets/r-*.jpg",
-  "memory/deck-coop-aceleracao-trade.md"
- ],
- "duvidas": [
-  "Não há registro de que a Coop tenha contratado: tratar como proposta.",
-  "As cinco imagens são conceituais (lojas genéricas nas cores da rede), não render de peça projetada nem foto de loja Coop.",
-  "O deck não descreve a Coop: 'rede de supermercados' no resumo vem de conhecimento geral, conferir se querem outra descrição.",
-  "Link público do deck ficou de fora porque as telas 08 a 11 trazem valores."
- ]
 }

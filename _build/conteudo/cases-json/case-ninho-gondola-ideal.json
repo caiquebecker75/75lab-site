@@ -1,154 +1,139 @@
 {
- "slug": "case-ninho-gondola-ideal",
- "cliente": "Ninho",
- "projeto": "Jogo Monte sua gôndola ideal",
- "categoria": "Digital e tecnologia",
- "segmento": "Alimentos",
- "ano": "2026",
- "status": "proposta",
- "publicar": true,
- "motivo_publicar": "Terceira versão do jogo, criada pela 75 LAB para a marca Ninho a partir do site oficial. O jogo está no ar, mas não há registro de pedido, aprovação ou uso pelo cliente. Fica como rascunho até a confirmação.",
- "cor": "#215224",
- "titulo": "Ninho: o jogo que monta o bloco da marca na gôndola",
- "titulo_seo": "Jogo Monte sua gôndola ideal de Ninho · 75 LAB",
- "descricao": "Jogo de convenção criado pela 75 LAB para Ninho: 33 embalagens reais em 7 linhas, três formatos de loja e diagnóstico de execução do bloco da marca na gôndola.",
- "resumo": "A 75 LAB criou para Ninho a terceira versão do jogo Monte sua gôndola ideal, pensada para espaço de convenção. Como é uma marca só, o desafio deixa de ser a categoria inteira e vira o bloco da marca: quais fases, formatos e linhas ficam de pé no espaço que a loja dá. No fim, o participante vê o diagnóstico de execução e a comparação com o planograma de referência.",
- "ficha": [
-  [
-   "Cliente",
-   "Ninho"
+  "slug": "case-ninho-gondola-ideal",
+  "cliente": "Ninho",
+  "projeto": "Jogo Monte sua gôndola ideal",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#215224",
+  "titulo": "Ninho: o jogo que monta o bloco da marca na gôndola",
+  "titulo_seo": "Jogo Monte sua gôndola ideal de Ninho · 75 LAB",
+  "descricao": "Jogo de convenção criado pela 75 LAB para Ninho: 33 embalagens reais em 7 linhas, três formatos de loja e diagnóstico de execução do bloco da marca na gôndola.",
+  "resumo": "A 75 LAB criou para Ninho a terceira versão do jogo Monte sua gôndola ideal, pensada para espaço de convenção. Como é uma marca só, o desafio deixa de ser a categoria inteira e vira o bloco da marca: quais fases, formatos e linhas ficam de pé no espaço que a loja dá. No fim, o participante vê o diagnóstico de execução e a comparação com o planograma de referência.",
+  "ficha": [
+    [
+      "Cliente",
+      "Ninho"
+    ],
+    [
+      "Canal",
+      "Espaço de convenção"
+    ],
+    [
+      "Entrega",
+      "Jogo web, diagnóstico de execução e painel de dados"
+    ],
+    [
+      "Catálogo",
+      "33 embalagens reais em 7 linhas"
+    ],
+    [
+      "Formatos de loja",
+      "Vizinhança, supermercado e atacarejo"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Canal",
-   "Espaço de convenção"
+  "numeros": [
+    [
+      "33",
+      "embalagens reais no catálogo"
+    ],
+    [
+      "7",
+      "linhas da marca no jogo"
+    ],
+    [
+      "15 a 24",
+      "espaços por formato de loja"
+    ],
+    [
+      "1000",
+      "pontos no diagnóstico de execução"
+    ]
   ],
-  [
-   "Entrega",
-   "Jogo web, diagnóstico de execução e painel de dados"
+  "desafio": [
+    "Os dois primeiros jogos da família pediam para montar a categoria inteira. Com uma marca só, a pergunta muda: como fica o bloco da marca no espaço que a loja dá? A decisão passa a ser quais fases, formatos e linhas ficam de pé.",
+    "O espaço é curto de propósito. A loja de vizinhança dá 15 espaços em três prateleiras, e supermercado e atacarejo dão 24. Lata de 1,2 kg e linha premium não giram na vizinhança, e no atacarejo a embalagem de consumo individual perde espaço para o pack.",
+    "Havia ainda um cuidado legal. A promoção de fórmula infantil é restrita pela Lei 11.265 e pela NBCAL, então essa linha tinha que ficar fora do jogo."
   ],
-  [
-   "Catálogo",
-   "33 embalagens reais em 7 linhas"
+  "solucao": [
+    "Criamos a versão de marca única do Monte sua gôndola ideal. O participante se cadastra, escolhe a loja e abre o bloco, com 33 embalagens reais em 7 linhas: leite em pó, compostos Fases, zero lactose, UHT, iogurtes e bebidas, orgânico e especialidades.",
+    "A montagem é no arraste: a embalagem sai do catálogo para o espaço escolhido, troca de lugar entre os espaços e sai do bloco quando é solta fora dele. Um toque simples posiciona no primeiro vão livre, e o cronômetro dá 5 minutos.",
+    "O resultado é uma nota de 0 a 1000 em quatro blocos. A cobertura das necessidades mede as linhas esperadas naquele formato, da fase da criança ao zero lactose. A tela mostra o bloco montado ao lado do planograma de referência e o share de espaço de cada linha contra a referência de venda."
   ],
-  [
-   "Formatos de loja",
-   "Vizinhança, supermercado e atacarejo"
+  "execucao": [
+    "A identidade veio do material oficial: verde e amarelo amostrados do logo e a fonte Gotham Rounded, a do site da marca. Nome e imagem de cada embalagem vêm de ninho.com.br, que publica o portfólio por família e por embalagem.",
+    "A fórmula infantil ficou fora de propósito. O jogo trabalha só com leite em pó, UHT, compostos lácteos Fases, iogurtes, orgânicos e especialidades.",
+    "Motor, coleta e painel são os mesmos das versões anteriores. Os registros ficam no aparelho, em banco na nuvem ou em planilha do Google, e o painel mostra cadastros, blocos montados, pontuação média, os obrigatórios mais esquecidos, as embalagens mais escolhidas e o desempenho por formato."
   ],
-  [
-   "Ano",
-   "2026"
+  "resultados_esperados": [
+    "Fazer o participante decidir o bloco da marca por formato de loja: o que entra, o que sai e quanto espaço cada linha recebe.",
+    "Entregar a cada pessoa o próprio diagnóstico: nota de 0 a 1000, gaps de obrigatórios e comparação com o planograma de referência.",
+    "Formar a base de contatos do evento, com cadastro obrigatório gravado antes da partida.",
+    "Mostrar no painel quais embalagens obrigatórias o público mais esquece e como cada formato de loja pontua.",
+    "Rodar sobre sell-out real quando os números da marca entrarem no lugar da base de referência, sem refazer o jogo."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-ninho-gondola-ideal/01.webp",
+      "leg": "Bloco da marca no supermercado de bairro, com 21 de 24 espaços ocupados, e o catálogo de 33 embalagens ao lado.",
+      "alt": "Tela do jogo de Ninho com prateleiras virtuais cheias de latas, sachês, caixinhas e iogurtes amarelos da marca, e a lista de embalagens à direita."
+    },
+    {
+      "arq": "img/cases/case-ninho-gondola-ideal/02.webp",
+      "leg": "Abertura do jogo na identidade da marca, em verde e amarelo.",
+      "alt": "Tela verde com o logo Ninho, o título Monte sua gôndola ideal em branco e amarelo e o botão Começar agora."
+    },
+    {
+      "arq": "img/cases/case-ninho-gondola-ideal/03.webp",
+      "leg": "Escolha do formato de loja: vizinhança com 15 espaços, supermercado de bairro e atacarejo com 24.",
+      "alt": "Tela Qual loja você vai executar com três cartões de formato de loja, o do supermercado de bairro selecionado, e o botão Abrir o bloco."
+    },
+    {
+      "arq": "img/cases/case-ninho-gondola-ideal/04.webp",
+      "leg": "Resultado de uma partida de demonstração: 895 de 1000 pontos, nível Ouro, e a nota em quatro blocos.",
+      "alt": "Tela de resultado verde com o placar 895 de 1000, selo Ouro e os quatro blocos de pontuação logo abaixo."
+    },
+    {
+      "arq": "img/cases/case-ninho-gondola-ideal/05.webp",
+      "leg": "O bloco que o participante montou ao lado do planograma de referência do formato.",
+      "alt": "Duas gôndolas em miniatura lado a lado com embalagens da marca, a montada pelo participante e a de referência."
+    },
+    {
+      "arq": "img/cases/case-ninho-gondola-ideal/06.webp",
+      "leg": "Share de espaço de cada linha contra a referência de venda e o ranking do evento, com participantes de demonstração.",
+      "alt": "Gráfico de barras horizontais por linha, de compostos Fases a orgânico, e abaixo a tabela de ranking com quatro participantes."
+    },
+    {
+      "arq": "img/cases/case-ninho-gondola-ideal/07.webp",
+      "leg": "Painel de dados com participantes de demonstração: obrigatórios mais esquecidos, embalagens mais escolhidas, desempenho por formato e ranking.",
+      "alt": "Painel de dados com blocos de barras verdes e tabela de ranking."
+    }
+  ],
+  "links": [
+    {
+      "t": "Jogar a versão pública",
+      "u": "https://projetos.75lab.com.br/ninho-gondola-ideal/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Por que a fórmula infantil não entra no jogo?",
+      "a": "Porque a promoção desses produtos é restrita pela Lei 11.265 e pela NBCAL. O jogo usa só as linhas que podem ser anunciadas livremente: leite em pó, UHT, compostos lácteos Fases, iogurtes, orgânicos e especialidades."
+    },
+    {
+      "q": "O que muda em um jogo de marca única?",
+      "a": "O desafio deixa de ser a categoria inteira e vira o bloco da marca. As gôndolas são menores, com 15 espaços na vizinhança e 24 no supermercado e no atacarejo, e o participante decide quais fases, formatos e linhas ficam."
+    },
+    {
+      "q": "Os dados de giro são da marca?",
+      "a": "Não. Nome e imagem das 33 embalagens vêm do site oficial, e os índices de giro e o sortimento por formato são base de referência do jogo. Eles podem ser trocados pelo sell-out real em um arquivo."
+    }
   ]
- ],
- "numeros": [
-  [
-   "33",
-   "embalagens reais no catálogo"
-  ],
-  [
-   "7",
-   "linhas da marca no jogo"
-  ],
-  [
-   "15 a 24",
-   "espaços por formato de loja"
-  ],
-  [
-   "1000",
-   "pontos no diagnóstico de execução"
-  ]
- ],
- "desafio": [
-  "Os dois primeiros jogos da família pediam para montar a categoria inteira. Com uma marca só, a pergunta muda: como fica o bloco da marca no espaço que a loja dá? A decisão passa a ser quais fases, formatos e linhas ficam de pé.",
-  "O espaço é curto de propósito. A loja de vizinhança dá 15 espaços em três prateleiras, e supermercado e atacarejo dão 24. Lata de 1,2 kg e linha premium não giram na vizinhança, e no atacarejo a embalagem de consumo individual perde espaço para o pack.",
-  "Havia ainda um cuidado legal. A promoção de fórmula infantil é restrita pela Lei 11.265 e pela NBCAL, então essa linha tinha que ficar fora do jogo."
- ],
- "solucao": [
-  "Criamos a versão de marca única do Monte sua gôndola ideal. O participante se cadastra, escolhe a loja e abre o bloco, com 33 embalagens reais em 7 linhas: leite em pó, compostos Fases, zero lactose, UHT, iogurtes e bebidas, orgânico e especialidades.",
-  "A montagem é no arraste: a embalagem sai do catálogo para o espaço escolhido, troca de lugar entre os espaços e sai do bloco quando é solta fora dele. Um toque simples posiciona no primeiro vão livre, e o cronômetro dá 5 minutos.",
-  "O resultado é uma nota de 0 a 1000 em quatro blocos. A cobertura das necessidades mede as linhas esperadas naquele formato, da fase da criança ao zero lactose. A tela mostra o bloco montado ao lado do planograma de referência e o share de espaço de cada linha contra a referência de venda."
- ],
- "execucao": [
-  "A identidade veio do material oficial: verde e amarelo amostrados do logo e a fonte Gotham Rounded, a do site da marca. Nome e imagem de cada embalagem vêm de ninho.com.br, que publica o portfólio por família e por embalagem.",
-  "A fórmula infantil ficou fora de propósito. O jogo trabalha só com leite em pó, UHT, compostos lácteos Fases, iogurtes, orgânicos e especialidades.",
-  "Motor, coleta e painel são os mesmos das versões anteriores. Os registros ficam no aparelho, em banco na nuvem ou em planilha do Google, e o painel mostra cadastros, blocos montados, pontuação média, os obrigatórios mais esquecidos, as embalagens mais escolhidas e o desempenho por formato."
- ],
- "resultados_esperados": [
-  "Fazer o participante decidir o bloco da marca por formato de loja: o que entra, o que sai e quanto espaço cada linha recebe.",
-  "Entregar a cada pessoa o próprio diagnóstico: nota de 0 a 1000, gaps de obrigatórios e comparação com o planograma de referência.",
-  "Formar a base de contatos do evento, com cadastro obrigatório gravado antes da partida.",
-  "Mostrar no painel quais embalagens obrigatórias o público mais esquece e como cada formato de loja pontua.",
-  "Rodar sobre sell-out real quando os números da marca entrarem no lugar da base de referência, sem refazer o jogo."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {
-   "arq": "img/cases/case-ninho-gondola-ideal/01.webp",
-   "leg": "Bloco da marca no supermercado de bairro, com 21 de 24 espaços ocupados, e o catálogo de 33 embalagens ao lado.",
-   "alt": "Tela do jogo de Ninho com prateleiras virtuais cheias de latas, sachês, caixinhas e iogurtes amarelos da marca, e a lista de embalagens à direita."
-  },
-  {
-   "arq": "img/cases/case-ninho-gondola-ideal/02.webp",
-   "leg": "Abertura do jogo na identidade da marca, em verde e amarelo.",
-   "alt": "Tela verde com o logo Ninho, o título Monte sua gôndola ideal em branco e amarelo e o botão Começar agora."
-  },
-  {
-   "arq": "img/cases/case-ninho-gondola-ideal/03.webp",
-   "leg": "Escolha do formato de loja: vizinhança com 15 espaços, supermercado de bairro e atacarejo com 24.",
-   "alt": "Tela Qual loja você vai executar com três cartões de formato de loja, o do supermercado de bairro selecionado, e o botão Abrir o bloco."
-  },
-  {
-   "arq": "img/cases/case-ninho-gondola-ideal/04.webp",
-   "leg": "Resultado de uma partida de demonstração: 895 de 1000 pontos, nível Ouro, e a nota em quatro blocos.",
-   "alt": "Tela de resultado verde com o placar 895 de 1000, selo Ouro e os quatro blocos de pontuação logo abaixo."
-  },
-  {
-   "arq": "img/cases/case-ninho-gondola-ideal/05.webp",
-   "leg": "O bloco que o participante montou ao lado do planograma de referência do formato.",
-   "alt": "Duas gôndolas em miniatura lado a lado com embalagens da marca, a montada pelo participante e a de referência."
-  },
-  {
-   "arq": "img/cases/case-ninho-gondola-ideal/06.webp",
-   "leg": "Share de espaço de cada linha contra a referência de venda e o ranking do evento, com participantes de demonstração.",
-   "alt": "Gráfico de barras horizontais por linha, de compostos Fases a orgânico, e abaixo a tabela de ranking com quatro participantes."
-  },
-  {
-   "arq": "img/cases/case-ninho-gondola-ideal/07.webp",
-   "leg": "Painel de dados com participantes de demonstração: obrigatórios mais esquecidos, embalagens mais escolhidas, desempenho por formato e ranking.",
-   "alt": "Painel de dados com blocos de barras verdes e tabela de ranking."
-  }
- ],
- "links": [
-  {
-   "t": "Jogar a versão pública",
-   "u": "https://projetos.75lab.com.br/ninho-gondola-ideal/"
-  }
- ],
- "faq": [
-  {
-   "q": "Por que a fórmula infantil não entra no jogo?",
-   "a": "Porque a promoção desses produtos é restrita pela Lei 11.265 e pela NBCAL. O jogo usa só as linhas que podem ser anunciadas livremente: leite em pó, UHT, compostos lácteos Fases, iogurtes, orgânicos e especialidades."
-  },
-  {
-   "q": "O que muda em um jogo de marca única?",
-   "a": "O desafio deixa de ser a categoria inteira e vira o bloco da marca. As gôndolas são menores, com 15 espaços na vizinhança e 24 no supermercado e no atacarejo, e o participante decide quais fases, formatos e linhas ficam."
-  },
-  {
-   "q": "Os dados de giro são da marca?",
-   "a": "Não. Nome e imagem das 33 embalagens vêm do site oficial, e os índices de giro e o sortimento por formato são base de referência do jogo. Eles podem ser trocados pelo sell-out real em um arquivo."
-  }
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ninho-gondola-ideal/README.md",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ninho-gondola-ideal/config.js",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ninho-gondola-ideal/js/cenarios.js",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ninho-gondola-ideal/css/app.css",
-  "~/.claude/projects/-Users-caiquebecker/memory/jogo-ninho-gondola-ideal.md"
- ],
- "duvidas": [
-  "Não há registro de briefing, aprovação ou uso do jogo pela Nestlé ou pela marca Ninho. A memória só diz que é a terceira peça da família, feita em 18/09/2026: confirmar antes de publicar.",
-  "Confirmar como o cliente deve aparecer na página: Ninho, Nestlé ou DPA.",
-  "O arquivo de configuração cita Convenção NINHO 2026, sem evidência de que o evento usou o jogo.",
-  "Índices de giro e sortimento por formato são premissas de referência. O jogo também guarda preços de gôndola estimados, que não entram no case.",
-  "As telas foram capturadas da cópia local com participantes fictícios."
- ]
 }

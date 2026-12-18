@@ -1,76 +1,115 @@
 {
- "slug": "case-alltak-encontro-pro-experts-rsvp",
- "cliente": "Alltak",
- "projeto": "RSVP do Encontro Pro-Experts 2026",
- "categoria": "Digital e tecnologia",
- "segmento": "Casa e construção",
- "ano": "2026",
- "status": "entregue",
- "publicar": true,
- "motivo_publicar": "Plataforma entregue e no ar desde 30/07/2026, evento já realizado (24 e 25/08/2026) e Alltak está na lista de clientes liberados. A página não mostra dado de inscrito nem número de presença.",
- "cor": "#0080FF",
- "titulo": "Alltak: a confirmação de presença do Encontro Pro-Experts",
- "titulo_seo": "Case Alltak: RSVP do Encontro Pro-Experts · 75 LAB",
- "descricao": "Plataforma de RSVP da 75 LAB para o Encontro Pro-Experts Automotivo 2026, Alltak e SENAI: inscrição, e-mail de confirmação e lista em Excel em um dia.",
- "resumo": "A Alltak reúne seus envelopadores certificados no programa Pro Expert. Para o Encontro Pro-Experts Automotivo 2026, feito com o SENAI em São Paulo, a 75 LAB montou a plataforma de confirmação de presença: página de convite, formulário, e-mail automático de confirmação e painel da organização com a lista para baixar. Tudo configurado e no ar no mesmo dia.",
- "ficha": [
-  ["Cliente", "Alltak, programa Pro Expert, com o SENAI"],
-  ["Evento", "Encontro Pro-Experts Automotivo 2026"],
-  ["Data e local", "24 e 25 de agosto de 2026, SENAI Vila Leopoldina, São Paulo"],
-  ["Entrega", "Página de convite, formulário, e-mail de confirmação e painel com exportação em Excel"],
-  ["No ar", "30/07/2026"],
-  ["Ano", "2026"]
- ],
- "numeros": [
-  ["1 dia", "da criação à plataforma no ar"],
-  ["9", "campos no formulário de inscrição"],
-  ["1", "inscrição por e-mail, sem duplicidade"]
- ],
- "desafio": [
-  "O encontro tinha data marcada, 24 e 25 de agosto, e um convite pronto. Faltava o caminho entre o convite e a lista de presença. A organização precisava saber quem vinha, de qual cidade e com que experiência, sem planilha passando de mão em mão.",
-  "O público é o envelopador automotivo, que resolve tudo pelo celular. O formulário tinha de abrir rápido, pedir só o necessário e devolver uma confirmação na hora. E a mesma pessoa não podia aparecer duas vezes na lista.",
-  "Do lado da organização, o pedido era simples: entrar, ver quem confirmou e baixar tudo em Excel. Sem instalar sistema e sem depender de alguém técnico no dia a dia."
- ],
- "solucao": [
-  "Uma página única com a cara do convite do evento: preto, o azul da Alltak, faixas em diagonal e a chamada 'Garanta seu lugar entre os primeiros'. Data, local e endereço ficam acima do botão de confirmar presença.",
-  "O formulário pede nove informações: nome, e-mail, WhatsApp, empresa ou oficina, cargo, cidade, estado, tempo de envelopamento e se a pessoa já é certificada Pro Expert. As duas últimas dão à Alltak um retrato do público antes do encontro. Cada e-mail só entra uma vez.",
-  "Ao enviar, o participante recebe um e-mail de confirmação com botão para o mapa do local. A organização acessa uma área restrita com login, vê as inscrições chegando em tempo real e baixa a lista completa em Excel."
- ],
- "execucao": [
-  "A plataforma foi criada e publicada em 30/07/2026, 25 dias antes do evento. É um site leve, sem etapa de compilação, com publicação automática a cada alteração.",
-  "As inscrições são gravadas num banco de dados em nuvem hospedado em São Paulo. As regras de segurança deixam o público só criar a própria inscrição: ler, alterar e apagar é restrito a quem tem login da organização. Nenhuma chave secreta fica no código da página.",
-  "Toda a configuração mora num arquivo só: campos do formulário, textos, data e local. Trocar um campo ou reaproveitar a plataforma em outro encontro não pede refazer o site, e o Excel exporta as colunas novas sozinho."
- ],
- "resultados_esperados": [
-  "Lista de presença única e sem duplicidade, pronta para credenciamento.",
-  "Participante com confirmação no e-mail e o endereço a um toque, o que reduz dúvida de última hora.",
-  "Organização acompanhando as confirmações em tempo real e exportando para Excel quando quiser.",
-  "Retrato do público antes do evento: cidade, estado, tempo de experiência e certificação Pro Expert.",
-  "Estrutura reaproveitável para os próximos encontros, trocando só textos e campos."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {"arq": "img/cases/case-alltak-encontro-pro-experts-rsvp/01.webp", "leg": "A página de convite, com data, local e o botão de confirmar presença.", "alt": "Tela da página de RSVP do Encontro Pro-Experts Automotivo 2026 com o título Garanta seu lugar entre os primeiros em branco e azul sobre fundo preto"},
-  {"arq": "img/cases/case-alltak-encontro-pro-experts-rsvp/02.webp", "leg": "O formulário de inscrição, com os nove campos.", "alt": "Tela do formulário Confirme sua presença com campos de nome, e-mail, WhatsApp, empresa, cidade, estado e experiência"},
-  {"arq": "img/cases/case-alltak-encontro-pro-experts-rsvp/03.webp", "leg": "A mesma página em tela estreita, como o envelopador vê no celular.", "alt": "Tela vertical da página de RSVP do Encontro Pro-Experts com convite, data, local e início do formulário"},
-  {"arq": "img/cases/case-alltak-encontro-pro-experts-rsvp/04.webp", "leg": "A área restrita da organização, de onde sai a lista em Excel.", "alt": "Tela de login da área restrita da plataforma de RSVP, com campos de e-mail e senha e botão Entrar"}
- ],
- "links": [],
- "faq": [
-  {"q": "Quanto tempo leva para pôr um RSVP de evento no ar?", "a": "Neste projeto, um dia. A plataforma do Encontro Pro-Experts foi criada, configurada e publicada em 30/07/2026, com página, formulário, e-mail de confirmação e painel funcionando."},
-  {"q": "Como evitar inscrição duplicada na lista de presença?", "a": "Usando o e-mail como identidade da inscrição. Cada e-mail só entra uma vez no banco: se a pessoa tentar de novo, a plataforma bloqueia. A lista que a organização baixa já sai limpa."},
-  {"q": "A organização precisa de sistema ou de alguém técnico para ver os inscritos?", "a": "Não. Ela entra numa área restrita com e-mail e senha, vê as inscrições em tempo real e baixa tudo em Excel com um botão."}
- ],
- "fontes_internas": [
-  "memory/rsvp-pro-experts-2026.md (criada e no ar em 30/07/2026)",
-  "Projetos/rsvp-pro-experts-2026/README.md, config.js, index.html, admin.html e firestore.rules",
-  "Capturas de tela da plataforma em produção feitas em 18/12/2026"
- ],
- "duvidas": [
-  "Não há número de inscritos nem de presentes nas fontes. Nenhum resultado medido.",
-  "O endereço de produção é um domínio provisório de hospedagem, por isso não entrou em links.",
-  "O e-mail de confirmação saiu com o logo da 75 LAB e de uma conta de e-mail da agência, segundo a memória. Não detalhei isso no texto.",
-  "Segmento: envelopamento automotivo não existe na lista. Usei 'Casa e construção' para manter igual aos outros cases da Alltak.",
-  "'25 dias antes do evento' é conta minha entre 30/07 e 24/08/2026."
- ]
+  "slug": "case-alltak-encontro-pro-experts-rsvp",
+  "cliente": "Alltak",
+  "projeto": "RSVP do Encontro Pro-Experts 2026",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Casa e construção",
+  "ano": "2026",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#0080FF",
+  "titulo": "Alltak: a confirmação de presença do Encontro Pro-Experts",
+  "titulo_seo": "Case Alltak: RSVP do Encontro Pro-Experts · 75 LAB",
+  "descricao": "Plataforma de RSVP da 75 LAB para o Encontro Pro-Experts Automotivo 2026, Alltak e SENAI: inscrição, e-mail de confirmação e lista em Excel em um dia.",
+  "resumo": "A Alltak reúne seus envelopadores certificados no programa Pro Expert. Para o Encontro Pro-Experts Automotivo 2026, feito com o SENAI em São Paulo, a 75 LAB montou a plataforma de confirmação de presença: página de convite, formulário, e-mail automático de confirmação e painel da organização com a lista para baixar. Tudo configurado e no ar no mesmo dia.",
+  "ficha": [
+    [
+      "Cliente",
+      "Alltak, programa Pro Expert, com o SENAI"
+    ],
+    [
+      "Evento",
+      "Encontro Pro-Experts Automotivo 2026"
+    ],
+    [
+      "Data e local",
+      "24 e 25 de agosto de 2026, SENAI Vila Leopoldina, São Paulo"
+    ],
+    [
+      "Entrega",
+      "Página de convite, formulário, e-mail de confirmação e painel com exportação em Excel"
+    ],
+    [
+      "No ar",
+      "30/07/2026"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "1 dia",
+      "da criação à plataforma no ar"
+    ],
+    [
+      "9",
+      "campos no formulário de inscrição"
+    ],
+    [
+      "1",
+      "inscrição por e-mail, sem duplicidade"
+    ]
+  ],
+  "desafio": [
+    "O encontro tinha data marcada, 24 e 25 de agosto, e um convite pronto. Faltava o caminho entre o convite e a lista de presença. A organização precisava saber quem vinha, de qual cidade e com que experiência, sem planilha passando de mão em mão.",
+    "O público é o envelopador automotivo, que resolve tudo pelo celular. O formulário tinha de abrir rápido, pedir só o necessário e devolver uma confirmação na hora. E a mesma pessoa não podia aparecer duas vezes na lista.",
+    "Do lado da organização, o pedido era simples: entrar, ver quem confirmou e baixar tudo em Excel. Sem instalar sistema e sem depender de alguém técnico no dia a dia."
+  ],
+  "solucao": [
+    "Uma página única com a cara do convite do evento: preto, o azul da Alltak, faixas em diagonal e a chamada 'Garanta seu lugar entre os primeiros'. Data, local e endereço ficam acima do botão de confirmar presença.",
+    "O formulário pede nove informações: nome, e-mail, WhatsApp, empresa ou oficina, cargo, cidade, estado, tempo de envelopamento e se a pessoa já é certificada Pro Expert. As duas últimas dão à Alltak um retrato do público antes do encontro. Cada e-mail só entra uma vez.",
+    "Ao enviar, o participante recebe um e-mail de confirmação com botão para o mapa do local. A organização acessa uma área restrita com login, vê as inscrições chegando em tempo real e baixa a lista completa em Excel."
+  ],
+  "execucao": [
+    "A plataforma foi criada e publicada em 30/07/2026, 25 dias antes do evento. É um site leve, sem etapa de compilação, com publicação automática a cada alteração.",
+    "As inscrições são gravadas num banco de dados em nuvem hospedado em São Paulo. As regras de segurança deixam o público só criar a própria inscrição: ler, alterar e apagar é restrito a quem tem login da organização. Nenhuma chave secreta fica no código da página.",
+    "Toda a configuração mora num arquivo só: campos do formulário, textos, data e local. Trocar um campo ou reaproveitar a plataforma em outro encontro não pede refazer o site, e o Excel exporta as colunas novas sozinho."
+  ],
+  "resultados_esperados": [
+    "Lista de presença única e sem duplicidade, pronta para credenciamento.",
+    "Participante com confirmação no e-mail e o endereço a um toque, o que reduz dúvida de última hora.",
+    "Organização acompanhando as confirmações em tempo real e exportando para Excel quando quiser.",
+    "Retrato do público antes do evento: cidade, estado, tempo de experiência e certificação Pro Expert.",
+    "Estrutura reaproveitável para os próximos encontros, trocando só textos e campos."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-alltak-encontro-pro-experts-rsvp/01.webp",
+      "leg": "A página de convite, com data, local e o botão de confirmar presença.",
+      "alt": "Tela da página de RSVP do Encontro Pro-Experts Automotivo 2026 com o título Garanta seu lugar entre os primeiros em branco e azul sobre fundo preto"
+    },
+    {
+      "arq": "img/cases/case-alltak-encontro-pro-experts-rsvp/02.webp",
+      "leg": "O formulário de inscrição, com os nove campos.",
+      "alt": "Tela do formulário Confirme sua presença com campos de nome, e-mail, WhatsApp, empresa, cidade, estado e experiência"
+    },
+    {
+      "arq": "img/cases/case-alltak-encontro-pro-experts-rsvp/03.webp",
+      "leg": "A mesma página em tela estreita, como o envelopador vê no celular.",
+      "alt": "Tela vertical da página de RSVP do Encontro Pro-Experts com convite, data, local e início do formulário"
+    },
+    {
+      "arq": "img/cases/case-alltak-encontro-pro-experts-rsvp/04.webp",
+      "leg": "A área restrita da organização, de onde sai a lista em Excel.",
+      "alt": "Tela de login da área restrita da plataforma de RSVP, com campos de e-mail e senha e botão Entrar"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Quanto tempo leva para pôr um RSVP de evento no ar?",
+      "a": "Neste projeto, um dia. A plataforma do Encontro Pro-Experts foi criada, configurada e publicada em 30/07/2026, com página, formulário, e-mail de confirmação e painel funcionando."
+    },
+    {
+      "q": "Como evitar inscrição duplicada na lista de presença?",
+      "a": "Usando o e-mail como identidade da inscrição. Cada e-mail só entra uma vez no banco: se a pessoa tentar de novo, a plataforma bloqueia. A lista que a organização baixa já sai limpa."
+    },
+    {
+      "q": "A organização precisa de sistema ou de alguém técnico para ver os inscritos?",
+      "a": "Não. Ela entra numa área restrita com e-mail e senha, vê as inscrições em tempo real e baixa tudo em Excel com um botão."
+    }
+  ]
 }

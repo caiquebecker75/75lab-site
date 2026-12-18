@@ -1,158 +1,140 @@
 {
- "slug": "case-seara-gondola-ideal",
- "cliente": "Seara",
- "projeto": "Jogo Monte sua gôndola ideal",
- "categoria": "Digital e tecnologia",
- "segmento": "Alimentos",
- "ano": "2026",
- "status": "entregue",
- "publicar": true,
- "motivo_publicar": "Jogo público e no ar em projetos.75lab.com.br, já mostrado como projeto no ar na apresentação institucional da 75 LAB. O case não traz preço nem dado interno da Seara: catálogo vem do site oficial e os índices são base de referência. Falta confirmar o uso na convenção (ver dúvidas).",
- "cor": "#E30613",
- "titulo": "Seara: o jogo que mostra o gap de execução na gôndola",
- "titulo_seo": "Jogo Monte sua gôndola ideal da Seara · 75 LAB",
- "descricao": "Jogo de convenção da Seara criado pela 75 LAB: 82 SKUs reais, três formatos de loja, diagnóstico de positivação de 0 a 1000 e painel de dados do evento.",
- "resumo": "A Seara tinha um tema de trade para o espaço de convenção: execução e positivação de sortimento. A 75 LAB criou o jogo Monte sua gôndola ideal, em que o participante se cadastra, recebe uma loja, monta o freezer com 82 SKUs reais e sai com o diagnóstico do próprio gap de execução. Cada partida vira registro em um painel de dados do evento.",
- "ficha": [
-  [
-   "Cliente",
-   "Seara"
+  "slug": "case-seara-gondola-ideal",
+  "cliente": "Seara",
+  "projeto": "Jogo Monte sua gôndola ideal",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#E30613",
+  "titulo": "Seara: o jogo que mostra o gap de execução na gôndola",
+  "titulo_seo": "Jogo Monte sua gôndola ideal da Seara · 75 LAB",
+  "descricao": "Jogo de convenção da Seara criado pela 75 LAB: 82 SKUs reais, três formatos de loja, diagnóstico de positivação de 0 a 1000 e painel de dados do evento.",
+  "resumo": "A Seara tinha um tema de trade para o espaço de convenção: execução e positivação de sortimento. A 75 LAB criou o jogo Monte sua gôndola ideal, em que o participante se cadastra, recebe uma loja, monta o freezer com 82 SKUs reais e sai com o diagnóstico do próprio gap de execução. Cada partida vira registro em um painel de dados do evento.",
+  "ficha": [
+    [
+      "Cliente",
+      "Seara"
+    ],
+    [
+      "Canal",
+      "Espaço de convenção"
+    ],
+    [
+      "Entrega",
+      "Jogo web, diagnóstico de execução e painel de dados"
+    ],
+    [
+      "Formatos de loja",
+      "Vizinhança, supermercado de bairro e atacarejo"
+    ],
+    [
+      "Catálogo",
+      "82 SKUs reais em 13 categorias"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Canal",
-   "Espaço de convenção"
+  "numeros": [
+    [
+      "82",
+      "SKUs reais no catálogo do jogo"
+    ],
+    [
+      "3",
+      "formatos de loja para executar"
+    ],
+    [
+      "1000",
+      "pontos no diagnóstico de execução"
+    ],
+    [
+      "5 min",
+      "de cronômetro por partida"
+    ]
   ],
-  [
-   "Entrega",
-   "Jogo web, diagnóstico de execução e painel de dados"
+  "desafio": [
+    "O briefing da Seara para o espaço de convenção tinha um tema: execução e positivação de sortimento. A gente transformou o tema em decisão prática. O que não pode faltar no freezer e quanto espaço cada item merece?",
+    "A resposta certa muda com a loja. Loja de vizinhança, supermercado de bairro e atacarejo têm shopper, espaço de gôndola e sortimento certo diferentes, e o jogo tinha que cobrar isso. Pack de atacado, por exemplo, não gira na vizinhança.",
+    "O estande também tinha que gerar dado. Por isso o cadastro vem antes do jogo e o registro é gravado já nesse momento. Quem desiste no meio continua na base."
   ],
-  [
-   "Formatos de loja",
-   "Vizinhança, supermercado de bairro e atacarejo"
+  "solucao": [
+    "Criamos o Monte sua gôndola ideal, um jogo web em quatro passos: cadastro, escolha da loja, montagem da gôndola e diagnóstico. O participante escolhe entre loja de vizinhança, com 24 espaços, supermercado de bairro ou atacarejo, com 32 espaços cada. Cada formato traz o perfil do shopper e o que ele espera encontrar no freezer.",
+    "O catálogo tem 82 SKUs reais da Seara em 13 categorias, com nome, EAN e imagem do portfólio oficial publicado no site da marca. A montagem é no arraste: o produto sai do catálogo para o espaço escolhido, troca de lugar e sai da gôndola do mesmo jeito. Dar mais de um espaço ao mesmo item aumenta o bloco de venda dele, e um cronômetro de 5 minutos mantém o ritmo.",
+    "No fim sai uma nota de 0 a 1000 em quatro blocos: positivação do obrigatório, cobertura das necessidades do shopper, espaço proporcional à venda e qualidade do mix. A tela mostra a gôndola montada ao lado do planograma de referência, os obrigatórios que faltaram, os excessos de espaço e o share de espaço contra o share de venda por categoria. O ranking do evento fecha a experiência."
   ],
-  [
-   "Catálogo",
-   "82 SKUs reais em 13 categorias"
+  "execucao": [
+    "O jogo foi construído na identidade oficial da marca: vermelho e amarelo amostrados do logo e a fonte Lufga, a mesma do site da Seara. Os 82 SKUs foram curados a partir de 366 produtos publicados em seara.com.br. Cada um ganhou um papel na categoria e uma classificação por formato de loja, do obrigatório ao fora do formato.",
+    "O arraste funciona em mouse e em toque, porque o jogo roda em totem e em celular. Um toque simples também posiciona o produto no primeiro vão livre.",
+    "A coleta tem três modos, escolhidos em um arquivo de configuração: no próprio aparelho, para totem único, em banco na nuvem com painel ao vivo ou em planilha do Google. Em qualquer modo o registro também fica salvo no aparelho, então queda de rede não derruba a base.",
+    "O painel, protegido por senha, mostra cadastros, gôndolas montadas, pontuação média, tempo médio de jogo, os obrigatórios mais esquecidos, os SKUs mais escolhidos e o desempenho por formato de loja. A base completa sai em CSV e JSON."
   ],
-  [
-   "Ano",
-   "2026"
+  "resultados_esperados": [
+    "Colocar quem passa pelo estande para decidir sortimento e espaço na prática, por formato de loja.",
+    "Entregar a cada participante o próprio diagnóstico: nota de 0 a 1000, gaps de obrigatórios e comparação com o planograma de referência.",
+    "Formar a base de contatos do evento: o cadastro é obrigatório e fica gravado mesmo quando a pessoa não termina o jogo.",
+    "Mostrar no painel quais itens obrigatórios o público mais esquece e como cada formato de loja pontua.",
+    "Rodar sobre sell-out real quando os números da Seara entrarem no lugar da base de referência, sem refazer o jogo."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-seara-gondola-ideal/01.webp",
+      "leg": "Freezer do supermercado de bairro com 29 de 32 espaços ocupados, ao lado do catálogo de 82 SKUs.",
+      "alt": "Tela do jogo da Seara com a gôndola virtual de quatro prateleiras cheia de embalagens de frango, empanados, linguiças e pizzas, e a lista de produtos com EAN à direita."
+    },
+    {
+      "arq": "img/cases/case-seara-gondola-ideal/02.webp",
+      "leg": "Abertura do jogo, com os quatro passos: cadastro, escolha da loja, montagem da gôndola e gaps.",
+      "alt": "Tela vermelha com o logo da Seara, o título Monte sua gôndola ideal em branco e amarelo e o botão Começar agora."
+    },
+    {
+      "arq": "img/cases/case-seara-gondola-ideal/03.webp",
+      "leg": "Escolha do formato de loja: vizinhança, supermercado de bairro ou atacarejo, cada um com shopper e espaço próprios.",
+      "alt": "Tela Qual loja você vai executar com três cartões de formato de loja, o do supermercado de bairro selecionado, e o botão Abrir a gôndola."
+    },
+    {
+      "arq": "img/cases/case-seara-gondola-ideal/04.webp",
+      "leg": "Resultado de uma partida de demonstração: 929 de 1000 pontos, nível Ouro, e a nota aberta em quatro blocos.",
+      "alt": "Tela de resultado com o placar 929 de 1000, selo Ouro e os quatro blocos de pontuação: positivação do obrigatório, cobertura das necessidades, espaço proporcional à venda e qualidade do mix."
+    },
+    {
+      "arq": "img/cases/case-seara-gondola-ideal/05.webp",
+      "leg": "O sortimento que o participante escolheu ao lado do planograma de referência do formato.",
+      "alt": "Duas gôndolas em miniatura lado a lado, a montada pelo participante e a de referência, acima do bloco de gaps de positivação."
+    },
+    {
+      "arq": "img/cases/case-seara-gondola-ideal/06.webp",
+      "leg": "Share de espaço de cada categoria comparado com a base de referência de venda do formato.",
+      "alt": "Gráfico de barras horizontais por categoria, de empanados a peixes, com uma barra vermelha para a gôndola montada e uma preta para a referência de venda."
+    },
+    {
+      "arq": "img/cases/case-seara-gondola-ideal/07.webp",
+      "leg": "Painel de dados com participantes de demonstração: obrigatórios mais esquecidos, SKUs mais escolhidos, desempenho por formato e ranking.",
+      "alt": "Painel de dados da Seara com quatro blocos de barras e tabela: itens obrigatórios mais esquecidos, SKUs mais escolhidos, desempenho por formato de loja e ranking."
+    }
+  ],
+  "links": [
+    {
+      "t": "Jogar a versão pública",
+      "u": "https://projetos.75lab.com.br/seara-gondola-ideal/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "O jogo usa o sell-out real da Seara?",
+      "a": "Não nesta versão. Nome, EAN e imagem dos 82 SKUs vêm do portfólio publicado em seara.com.br, e os índices de giro e o sortimento por formato são base de referência do jogo. Para rodar com dado real basta trocar esses atributos em um arquivo, sem mexer no resto."
+    },
+    {
+      "q": "Como os cadastros são coletados em um evento com vários aparelhos?",
+      "a": "De três jeitos, escolhidos em um arquivo de configuração. No totem único o registro fica no próprio aparelho, e com vários celulares ele vai para um banco na nuvem com painel ao vivo ou para uma planilha do Google. Em qualquer modo o registro também fica salvo no aparelho, então queda de rede não perde dado."
+    },
+    {
+      "q": "Como a nota do participante é calculada?",
+      "a": "São 1000 pontos em quatro blocos. Positivação do obrigatório vale 400, espaço proporcional à venda vale 250, qualidade do mix vale 200 e cobertura das necessidades do shopper vale 150."
+    }
   ]
- ],
- "numeros": [
-  [
-   "82",
-   "SKUs reais no catálogo do jogo"
-  ],
-  [
-   "3",
-   "formatos de loja para executar"
-  ],
-  [
-   "1000",
-   "pontos no diagnóstico de execução"
-  ],
-  [
-   "5 min",
-   "de cronômetro por partida"
-  ]
- ],
- "desafio": [
-  "O briefing da Seara para o espaço de convenção tinha um tema: execução e positivação de sortimento. A gente transformou o tema em decisão prática. O que não pode faltar no freezer e quanto espaço cada item merece?",
-  "A resposta certa muda com a loja. Loja de vizinhança, supermercado de bairro e atacarejo têm shopper, espaço de gôndola e sortimento certo diferentes, e o jogo tinha que cobrar isso. Pack de atacado, por exemplo, não gira na vizinhança.",
-  "O estande também tinha que gerar dado. Por isso o cadastro vem antes do jogo e o registro é gravado já nesse momento. Quem desiste no meio continua na base."
- ],
- "solucao": [
-  "Criamos o Monte sua gôndola ideal, um jogo web em quatro passos: cadastro, escolha da loja, montagem da gôndola e diagnóstico. O participante escolhe entre loja de vizinhança, com 24 espaços, supermercado de bairro ou atacarejo, com 32 espaços cada. Cada formato traz o perfil do shopper e o que ele espera encontrar no freezer.",
-  "O catálogo tem 82 SKUs reais da Seara em 13 categorias, com nome, EAN e imagem do portfólio oficial publicado no site da marca. A montagem é no arraste: o produto sai do catálogo para o espaço escolhido, troca de lugar e sai da gôndola do mesmo jeito. Dar mais de um espaço ao mesmo item aumenta o bloco de venda dele, e um cronômetro de 5 minutos mantém o ritmo.",
-  "No fim sai uma nota de 0 a 1000 em quatro blocos: positivação do obrigatório, cobertura das necessidades do shopper, espaço proporcional à venda e qualidade do mix. A tela mostra a gôndola montada ao lado do planograma de referência, os obrigatórios que faltaram, os excessos de espaço e o share de espaço contra o share de venda por categoria. O ranking do evento fecha a experiência."
- ],
- "execucao": [
-  "O jogo foi construído na identidade oficial da marca: vermelho e amarelo amostrados do logo e a fonte Lufga, a mesma do site da Seara. Os 82 SKUs foram curados a partir de 366 produtos publicados em seara.com.br. Cada um ganhou um papel na categoria e uma classificação por formato de loja, do obrigatório ao fora do formato.",
-  "O arraste funciona em mouse e em toque, porque o jogo roda em totem e em celular. Um toque simples também posiciona o produto no primeiro vão livre.",
-  "A coleta tem três modos, escolhidos em um arquivo de configuração: no próprio aparelho, para totem único, em banco na nuvem com painel ao vivo ou em planilha do Google. Em qualquer modo o registro também fica salvo no aparelho, então queda de rede não derruba a base.",
-  "O painel, protegido por senha, mostra cadastros, gôndolas montadas, pontuação média, tempo médio de jogo, os obrigatórios mais esquecidos, os SKUs mais escolhidos e o desempenho por formato de loja. A base completa sai em CSV e JSON."
- ],
- "resultados_esperados": [
-  "Colocar quem passa pelo estande para decidir sortimento e espaço na prática, por formato de loja.",
-  "Entregar a cada participante o próprio diagnóstico: nota de 0 a 1000, gaps de obrigatórios e comparação com o planograma de referência.",
-  "Formar a base de contatos do evento: o cadastro é obrigatório e fica gravado mesmo quando a pessoa não termina o jogo.",
-  "Mostrar no painel quais itens obrigatórios o público mais esquece e como cada formato de loja pontua.",
-  "Rodar sobre sell-out real quando os números da Seara entrarem no lugar da base de referência, sem refazer o jogo."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {
-   "arq": "img/cases/case-seara-gondola-ideal/01.webp",
-   "leg": "Freezer do supermercado de bairro com 29 de 32 espaços ocupados, ao lado do catálogo de 82 SKUs.",
-   "alt": "Tela do jogo da Seara com a gôndola virtual de quatro prateleiras cheia de embalagens de frango, empanados, linguiças e pizzas, e a lista de produtos com EAN à direita."
-  },
-  {
-   "arq": "img/cases/case-seara-gondola-ideal/02.webp",
-   "leg": "Abertura do jogo, com os quatro passos: cadastro, escolha da loja, montagem da gôndola e gaps.",
-   "alt": "Tela vermelha com o logo da Seara, o título Monte sua gôndola ideal em branco e amarelo e o botão Começar agora."
-  },
-  {
-   "arq": "img/cases/case-seara-gondola-ideal/03.webp",
-   "leg": "Escolha do formato de loja: vizinhança, supermercado de bairro ou atacarejo, cada um com shopper e espaço próprios.",
-   "alt": "Tela Qual loja você vai executar com três cartões de formato de loja, o do supermercado de bairro selecionado, e o botão Abrir a gôndola."
-  },
-  {
-   "arq": "img/cases/case-seara-gondola-ideal/04.webp",
-   "leg": "Resultado de uma partida de demonstração: 929 de 1000 pontos, nível Ouro, e a nota aberta em quatro blocos.",
-   "alt": "Tela de resultado com o placar 929 de 1000, selo Ouro e os quatro blocos de pontuação: positivação do obrigatório, cobertura das necessidades, espaço proporcional à venda e qualidade do mix."
-  },
-  {
-   "arq": "img/cases/case-seara-gondola-ideal/05.webp",
-   "leg": "O sortimento que o participante escolheu ao lado do planograma de referência do formato.",
-   "alt": "Duas gôndolas em miniatura lado a lado, a montada pelo participante e a de referência, acima do bloco de gaps de positivação."
-  },
-  {
-   "arq": "img/cases/case-seara-gondola-ideal/06.webp",
-   "leg": "Share de espaço de cada categoria comparado com a base de referência de venda do formato.",
-   "alt": "Gráfico de barras horizontais por categoria, de empanados a peixes, com uma barra vermelha para a gôndola montada e uma preta para a referência de venda."
-  },
-  {
-   "arq": "img/cases/case-seara-gondola-ideal/07.webp",
-   "leg": "Painel de dados com participantes de demonstração: obrigatórios mais esquecidos, SKUs mais escolhidos, desempenho por formato e ranking.",
-   "alt": "Painel de dados da Seara com quatro blocos de barras e tabela: itens obrigatórios mais esquecidos, SKUs mais escolhidos, desempenho por formato de loja e ranking."
-  }
- ],
- "links": [
-  {
-   "t": "Jogar a versão pública",
-   "u": "https://projetos.75lab.com.br/seara-gondola-ideal/"
-  }
- ],
- "faq": [
-  {
-   "q": "O jogo usa o sell-out real da Seara?",
-   "a": "Não nesta versão. Nome, EAN e imagem dos 82 SKUs vêm do portfólio publicado em seara.com.br, e os índices de giro e o sortimento por formato são base de referência do jogo. Para rodar com dado real basta trocar esses atributos em um arquivo, sem mexer no resto."
-  },
-  {
-   "q": "Como os cadastros são coletados em um evento com vários aparelhos?",
-   "a": "De três jeitos, escolhidos em um arquivo de configuração. No totem único o registro fica no próprio aparelho, e com vários celulares ele vai para um banco na nuvem com painel ao vivo ou para uma planilha do Google. Em qualquer modo o registro também fica salvo no aparelho, então queda de rede não perde dado."
-  },
-  {
-   "q": "Como a nota do participante é calculada?",
-   "a": "São 1000 pontos em quatro blocos. Positivação do obrigatório vale 400, espaço proporcional à venda vale 250, qualidade do mix vale 200 e cobertura das necessidades do shopper vale 150."
-  }
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Projetos/seara-gondola-ideal/README.md",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/seara-gondola-ideal/config.js",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/seara-gondola-ideal/js/cenarios.js",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/seara-gondola-ideal/js/motor.js",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/seara-gondola-ideal/index.html",
-  "~/.claude/projects/-Users-caiquebecker/memory/jogo-seara-gondola-ideal.md",
-  "~/.claude/projects/-Users-caiquebecker/memory/jogo-gondola-arrastar.md",
-  "~/.claude/projects/-Users-caiquebecker/memory/apresentacao-institucional-75lab.md"
- ],
- "duvidas": [
-  "Não há registro de que o jogo rodou de fato na Convenção Seara 2026 nem de quantas pessoas jogaram: por isso resultados_medidos está vazio.",
-  "Confirmar com a Seara o uso da marca como case público.",
-  "Índices de giro, preço médio e sortimento por formato são premissas de referência do jogo, não dado da Seara.",
-  "A versão pública do jogo mostra venda perdida estimada em reais (premissa do jogo). As imagens do case evitam essas telas; avaliar se o link público deve continuar na página.",
-  "As telas foram capturadas da cópia local com participantes fictícios (Visitante Teste, Rede Exemplo)."
- ]
 }

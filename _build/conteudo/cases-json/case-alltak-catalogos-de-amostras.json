@@ -1,0 +1,119 @@
+{
+  "slug": "case-alltak-catalogos-de-amostras",
+  "cliente": "Alltak",
+  "projeto": "Catálogos de amostras Decor, Wraps e Signs",
+  "categoria": "Material de PDV",
+  "segmento": "Casa e construção",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#0080FF",
+  "titulo": "Alltak: 33 mil catálogos com a lâmina real do adesivo em cada cor",
+  "titulo_seo": "Alltak: catálogos de amostras Decor, Wraps, Signs · 75 LAB",
+  "descricao": "A 75 LAB produz os catálogos de amostras da Alltak: cada cor é uma lâmina do próprio adesivo. Mais de 33 mil entregues e a bobina planejada por catálogo.",
+  "resumo": "A Alltak fabrica filmes adesivos nas linhas Decor, Wraps e Signs. A 75 LAB cuida da produção dos catálogos de amostras da marca, em que cada cor é uma lâmina do próprio adesivo, impressa com a ficha do produto. Até novembro de 2026 foram entregues 33.204 catálogos, e a conta de quantos catálogos saem de cada bobina passou a guiar o pedido de material.",
+  "ficha": [
+    [
+      "Cliente",
+      "Alltak"
+    ],
+    [
+      "Peças",
+      "Catálogos de amostras Decor, Wraps e Signs, mais o Book"
+    ],
+    [
+      "Formato das lâminas",
+      "Decor 15,5 × 9,5 cm, Wraps 12,5 × 7,5 cm, Signs 11,2 × 5,7 cm"
+    ],
+    [
+      "Material",
+      "Adesivo da própria Alltak, enviado em bobinas"
+    ],
+    [
+      "Acabamento",
+      "Lâminas intercaladas, refile, parafuso, shrink e caixa"
+    ],
+    [
+      "Ano",
+      "2026, com produção seguindo em 2027"
+    ]
+  ],
+  "numeros": [
+    [
+      "33.204",
+      "catálogos entregues até novembro de 2026"
+    ],
+    [
+      "104",
+      "cores no catálogo Decor, uma lâmina de cada"
+    ],
+    [
+      "1.326",
+      "catálogos Decor por bobina de 25 m"
+    ],
+    [
+      "3",
+      "formatos de lâmina, um por linha"
+    ]
+  ],
+  "desafio": [
+    "Catálogo é vitrine: é ele que coloca o produto na mão de quem vende. No catálogo da Alltak, a cor não é uma foto impressa. É uma lâmina do próprio adesivo.",
+    "Só o Decor tem 104 cores, uma lâmina de cada, e cada lâmina sai de uma bobina que a própria Alltak envia. São três linhas, três formatos e um Book, somando 95.000 catálogos no lote.",
+    "Isso faz da produção um problema de material tanto quanto de gráfica. A linha só roda com a bobina do lote na mão. Na primeira leva do Decor vieram 10 bobinas por cor e a produção parou em 13.264 catálogos: faltaram duas por cor para chegar aos 15 mil. Faltava uma conta confiável de quanto adesivo cada catálogo consome."
+  ],
+  "solucao": [
+    "A gente organizou a produção em lote, com a gráfica parceira. O processo é uma linha contínua: a folha é montada pensando no acabamento, as lâminas são impressas e intercaladas em bases de quatro, o bloco é refilado e o catálogo recebe parafuso, shrink e caixa na mesma casa.",
+    "Cada lâmina carrega a ficha do produto. No Decor, ela traz impressos o nome e o código da cor, espessura, medida do rolo e os atributos em ícones, como antifungo, termomoldável e não propaga a chama. Wraps e Signs têm formato e capa próprios, e o Decor roda em uma máquina enquanto Signs e Wraps dividem outra.",
+    "A conta que faltava saiu das notas de remessa de bobina. No Decor, 250 m por cor fecharam 13.264 catálogos: 1.326 por bobina de 25 m, ou 53 por metro. O teórico, sem perda, seria 1.932. O aproveitamento real é de 69%, e o resto fica no acerto de máquina e no refile.",
+    "Com esse número, o pedido de bobina passou a ser feito por catálogo. Para 15 mil catálogos Decor são 12 bobinas de 25 m por cor, 1.248 no total das 104 cores. Os 300 m por cor rendem cerca de 15.900, e a folga de uns 900 catálogos cobre uma perda fora da média sem travar a linha."
+  ],
+  "execucao": [
+    "Até novembro de 2026, o controle de entregas da 75 LAB somava 33.204 catálogos: 13.264 do Decor, 15.000 do Signs e 4.940 do Book, que ficou praticamente concluído. O Wraps aguardava a chegada das bobinas para rodar o lote.",
+    "A gráfica parceira montou estrutura para a conta. São um time dedicado de 3 a 4 pessoas, uma impressora de cama plana para os materiais da Alltak e um galpão perto da gráfica para receber o volume de bobinas.",
+    "Em novembro, a 75 LAB levou à Alltak um cenário para 2027 em apresentação HTML, com as respostas da gráfica às dúvidas da marca: quais máquinas fazem cada catálogo, como é o processo, se há espaço para as bobinas e quanto rende cada uma. As lâminas aparecem em escala na tela, para comparar o consumo de adesivo de cada formato.",
+    "Uma das ideias da marca foi aprovada: usar rolos com falha de produção, que não iriam para a venda, para fazer catálogo. A regra combinada é simples: todos na mesma largura e com os metros quadrados na etiqueta de cada rolo."
+  ],
+  "resultados_esperados": [
+    "Catálogo chegando com regularidade a quem vende, nas três linhas da marca.",
+    "Pedido de bobina calculado por catálogo, com base no rendimento medido de 1.326 por bobina de 25 m no Decor.",
+    "Linha de produção sem parada por falta de cor: 12 bobinas por cor para cada 15 mil catálogos Decor.",
+    "Rendimento de Wraps e Signs fechado na mesma conta quando o lote de cada um rodar inteiro.",
+    "Abastecimento mensal por modelo, o ritmo que a Alltak pediu para 2027."
+  ],
+  "resultados_medidos": [
+    "33.204 catálogos entregues de um lote de 95.000, com o Book incluído (controle de entregas da 75 LAB, apresentado à Alltak em novembro de 2026).",
+    "13.264 catálogos Decor produzidos com 250 m de adesivo por cor, em 104 cores (notas de remessa de bobina, abril a junho de 2026)."
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-alltak-catalogos-de-amostras/01.webp",
+      "leg": "Imagem conceitual usada na apresentação: o catálogo de amostras no balcão, ao lado dos rolos.",
+      "alt": "Balcão de loja com rolos de adesivo coloridos em pé, um leque de amostras em primeiro plano, folhetos e um atendente desfocado ao fundo"
+    },
+    {
+      "arq": "img/cases/case-alltak-catalogos-de-amostras/02.webp",
+      "leg": "As lâminas em escala: Decor com 15,5 × 9,5 cm, Wraps com 12,5 × 7,5 cm e a capa do Signs com 11,2 × 5,7 cm.",
+      "alt": "Três artes de lâmina lado a lado: a do Alltak Decor com ícones de atributos e o nome da cor Wood Freijó Astúrias, a do Alltak Wraps na cor Ultra Coconut White e a capa laranja do Color Guide Alltak Signs"
+    },
+    {
+      "arq": "img/cases/case-alltak-catalogos-de-amostras/03.webp",
+      "leg": "Imagem conceitual: a amostra na mão de quem especifica, enquanto o instalador aplica o filme.",
+      "alt": "Um casal examina uma amostra de filme com padrão de mármore escuro sobre uma mesa cheia de amostras, enquanto um instalador aplica o mesmo filme em um balcão"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Por que o catálogo usa o adesivo de verdade e não uma foto impressa da cor?",
+      "a": "Porque o catálogo é a vitrine do produto na mão de quem vende. No catálogo da Alltak, cada cor é uma lâmina do próprio material, com nome, código, espessura e atributos impressos. É por isso que a produção depende das bobinas que a marca envia."
+    },
+    {
+      "q": "Quantos catálogos saem de uma bobina de adesivo?",
+      "a": "No Decor, 1.326 catálogos por bobina de 25 m, cerca de 53 por metro. O número saiu das notas de remessa: 250 m por cor fecharam 13.264 catálogos, um aproveitamento de 69% sobre o teórico de 1.932."
+    },
+    {
+      "q": "Dá para produzir aos poucos, conforme a bobina chega?",
+      "a": "Não rende. A gráfica imprime o lote inteiro de um modelo e só depois faz o manuseio, em linha contínua, com menos perda e menos ajuste de máquina. Rolo que chega aos poucos trava a linha, então o lote precisa da bobina completa antes de começar."
+    }
+  ]
+}

@@ -1,81 +1,126 @@
 {
- "slug": "case-allmana-area-de-cases",
- "cliente": "Allmana",
- "projeto": "Nova área de Cases do site",
- "categoria": "Digital e tecnologia",
- "segmento": "Serviços",
- "ano": "2026",
- "status": "entregue",
- "publicar": true,
- "motivo_publicar": "Allmana não está na lista de clientes liberados para citação, e as telas mostram marcas e pessoas dos clientes dela. O trabalho está no ar: publicar só com o ok do Caique e da Allmana.",
- "cor": "#FFB000",
- "titulo": "Allmana: de uma parede de vídeos a uma vitrine de cases com filtro",
- "titulo_seo": "Case Allmana: nova área de cases do site · 75 LAB",
- "descricao": "A 75 LAB redesenhou a área de Cases do site da Allmana: grade editorial com capa, cliente, categoria, crédito e vídeo em tela cheia, com 12 cases reais no ar.",
- "resumo": "A Allmana é uma agência de eventos corporativos, e o site dela é feito pela 75 LAB. A página de Cases era uma grade de vídeos sem título, sem cliente e sem categoria. A 75 LAB prototipou novas formas de mostrar o portfólio, a cliente escolheu a grade editorial com foto e a página foi ao ar em outubro de 2026 com 12 cases reais, filtro por tipo de evento e vídeo em tela cheia.",
- "ficha": [
-  ["Cliente", "Allmana, eventos corporativos"],
-  ["Entrega", "Protótipo, design, conteúdo e implantação da área de Cases"],
-  ["Conteúdo", "12 cases em 5 categorias, com vídeo e crédito de produção"],
-  ["Plataforma", "Site em Wix Studio, com a grade incorporada"],
-  ["No ar", "26/10/2026, em allmana.com.br/cases"],
-  ["Ano", "2026"]
- ],
- "numeros": [
-  ["12", "cases reais publicados"],
-  ["5", "categorias de filtro por tipo de evento"],
-  ["3", "direções de layout no protótipo"],
-  ["1", "arquivo de dados para incluir ou editar um case"]
- ],
- "desafio": [
-  "A página de Cases era uma grade de três colunas de vídeos, só com o crédito do videomaker. Quem chegava não sabia de qual cliente era o evento, que tipo de evento era nem o que a Allmana tinha feito ali.",
-  "Para uma agência de eventos, portfólio é argumento de venda. O visitante que procura uma convenção quer ver convenções. O que procura viagem de incentivo quer ver incentivo. Sem categoria e sem filtro, cada um tinha de assistir a tudo.",
-  "O pedido tinha uma trava: só valia o que pudesse ser feito dentro do site que já existia, em Wix Studio. E a cliente precisava conseguir crescer o portfólio depois, sem redesenhar a página a cada case novo."
- ],
- "solucao": [
-  "A 75 LAB apresentou um protótipo navegável com três direções de layout. A Allmana aprovou a grade editorial com foto: cards com capa e botão de play, etiqueta dourada de categoria, nome do cliente, nome do case e crédito de produção.",
-  "No topo, filtros por tipo de evento: Mini Meeting, Corporativo, Convenção, Estandes e Incentivo. Um clique e a grade mostra só o que interessa àquele visitante.",
-  "O vídeo abre em tela cheia direto do card, no computador e no celular. O visual segue a identidade do site: fundo preto, ouro da marca e título em caixa-alta."
- ],
- "execucao": [
-  "A grade foi construída em código e incorporada à página de Cases do site. Ela lê os cases de um único arquivo de dados. Incluir, tirar ou corrigir um case é editar esse arquivo, sem mexer no layout nem republicar o site.",
-  "O conteúdo saiu do acervo de vídeos e fotos dos eventos da própria Allmana. Cada vídeo foi comprimido para carregar rápido e a capa de cada card é um quadro escolhido do vídeo.",
-  "Antes de publicar, a cliente recebeu uma página de prévia com a lista final, as categorias novas e os créditos de produção de cada case. O site no ar ficou intocado até a aprovação formal.",
-  "A publicação foi em 26/10/2026. A altura da grade foi ajustada para computador e celular, e a página foi conferida ao vivo nos dois."
- ],
- "resultados_esperados": [
-  "Visitante que encontra, em um clique, cases do tipo de evento que ele quer contratar.",
-  "Cada case com cliente, nome e categoria à vista, o que dá contexto antes do play.",
-  "Portfólio que cresce sem retrabalho: case novo entra pelo arquivo de dados.",
-  "Créditos de produção corretos em todos os vídeos, como a cliente pediu."
- ],
- "resultados_medidos": [
-  "12 cases reais publicados em 5 categorias em 26/10/2026, depois da aprovação formal da cliente. Fonte: registro do projeto e a própria página no ar."
- ],
- "imagens": [
-  {"arq": "img/cases/case-allmana-area-de-cases/01.webp", "leg": "A grade aprovada: filtros no topo, capa com play, categoria, cliente e nome do case.", "alt": "Tela da área de Cases da Allmana com filtros por tipo de evento e seis cards com foto, etiqueta dourada de categoria e título"},
-  {"arq": "img/cases/case-allmana-area-de-cases/02.webp", "leg": "A segunda metade da grade, com os cases de incentivo, estande e convenção.", "alt": "Tela da grade de cases da Allmana com seis cards de eventos, entre eles balões coloridos ao entardecer e um salão com telão"},
-  {"arq": "img/cases/case-allmana-area-de-cases/03.webp", "leg": "No celular, a grade vira uma coluna e os filtros continuam no topo.", "alt": "Tela vertical da área de Cases da Allmana no celular, com filtros e três cards empilhados"},
-  {"arq": "img/cases/case-allmana-area-de-cases/04.webp", "leg": "A página de prévia que a cliente aprovou antes da publicação.", "alt": "Tela de prévia com o logo Allmana, o título Cases, o selo Prévia não publicado, filtros e cards de cases"}
- ],
- "links": [
-  {"t": "Ver a área de Cases no site da Allmana", "u": "https://www.allmana.com.br/cases"}
- ],
- "faq": [
-  {"q": "O que uma página de cases precisa ter para ajudar a vender?", "a": "Contexto antes do play. Cada case precisa mostrar de quem é, o que é e a que tipo de trabalho pertence. Na Allmana, a grade ganhou capa, cliente, nome do case, categoria e filtro por tipo de evento."},
-  {"q": "Dá para fazer isso num site em Wix Studio?", "a": "Dá. A grade foi construída em código e incorporada à página do site, com o mesmo visual. Os cases ficam num arquivo de dados separado, então o portfólio cresce sem mexer no layout."},
-  {"q": "Como aprovar conteúdo novo sem mexer no site que está no ar?", "a": "Com uma página de prévia separada. A Allmana recebeu um link com a lista final de cases, categorias e créditos, revisou e aprovou. Só depois o conteúdo aprovado substituiu o que estava publicado."}
- ],
- "fontes_internas": [
-  "memory/allmana-cases-prototipo.md (aprovação de 15/10/2026, prévia de 20/10, publicação de 26/10/2026)",
-  "memory/site-allmana-wix.md (site da Allmana feito pela 75 LAB em Wix Studio)",
-  "Projetos/allmana-cases-concept (README, embed/index.html, embed/data.json com 12 cases) e repos allmana-cases-previa-v2 e allmana-cases-revisao",
-  "Capturas de tela de 18/12/2026 da grade publicada, da página allmana.com.br/cases e da página de prévia"
- ],
- "duvidas": [
-  "Allmana não está na lista de clientes liberados. As telas mostram marcas de clientes da Allmana, rostos de participantes dos eventos e perfis de videomakers nos créditos: precisa de autorização para publicar.",
-  "A página de prévia (imagem 04) traz o selo 'não publicado'. Avaliar se entra na versão final.",
-  "Não há dado de acesso, tempo de página ou contato gerado depois da publicação.",
-  "Segmento: agência de eventos não existe na lista. Usei 'Serviços'."
- ]
+  "slug": "case-allmana-area-de-cases",
+  "cliente": "Allmana",
+  "projeto": "Nova área de Cases do site",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Serviços",
+  "ano": "2026",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#FFB000",
+  "titulo": "Allmana: de uma parede de vídeos a uma vitrine de cases com filtro",
+  "titulo_seo": "Case Allmana: nova área de cases do site · 75 LAB",
+  "descricao": "A 75 LAB redesenhou a área de Cases do site da Allmana: grade editorial com capa, cliente, categoria, crédito e vídeo em tela cheia, com 12 cases reais no ar.",
+  "resumo": "A Allmana é uma agência de eventos corporativos, e o site dela é feito pela 75 LAB. A página de Cases era uma grade de vídeos sem título, sem cliente e sem categoria. A 75 LAB prototipou novas formas de mostrar o portfólio, a cliente escolheu a grade editorial com foto e a página foi ao ar em outubro de 2026 com 12 cases reais, filtro por tipo de evento e vídeo em tela cheia.",
+  "ficha": [
+    [
+      "Cliente",
+      "Allmana, eventos corporativos"
+    ],
+    [
+      "Entrega",
+      "Protótipo, design, conteúdo e implantação da área de Cases"
+    ],
+    [
+      "Conteúdo",
+      "12 cases em 5 categorias, com vídeo e crédito de produção"
+    ],
+    [
+      "Plataforma",
+      "Site em Wix Studio, com a grade incorporada"
+    ],
+    [
+      "No ar",
+      "26/10/2026, em allmana.com.br/cases"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "12",
+      "cases reais publicados"
+    ],
+    [
+      "5",
+      "categorias de filtro por tipo de evento"
+    ],
+    [
+      "3",
+      "direções de layout no protótipo"
+    ],
+    [
+      "1",
+      "arquivo de dados para incluir ou editar um case"
+    ]
+  ],
+  "desafio": [
+    "A página de Cases era uma grade de três colunas de vídeos, só com o crédito do videomaker. Quem chegava não sabia de qual cliente era o evento, que tipo de evento era nem o que a Allmana tinha feito ali.",
+    "Para uma agência de eventos, portfólio é argumento de venda. O visitante que procura uma convenção quer ver convenções. O que procura viagem de incentivo quer ver incentivo. Sem categoria e sem filtro, cada um tinha de assistir a tudo.",
+    "O pedido tinha uma trava: só valia o que pudesse ser feito dentro do site que já existia, em Wix Studio. E a cliente precisava conseguir crescer o portfólio depois, sem redesenhar a página a cada case novo."
+  ],
+  "solucao": [
+    "A 75 LAB apresentou um protótipo navegável com três direções de layout. A Allmana aprovou a grade editorial com foto: cards com capa e botão de play, etiqueta dourada de categoria, nome do cliente, nome do case e crédito de produção.",
+    "No topo, filtros por tipo de evento: Mini Meeting, Corporativo, Convenção, Estandes e Incentivo. Um clique e a grade mostra só o que interessa àquele visitante.",
+    "O vídeo abre em tela cheia direto do card, no computador e no celular. O visual segue a identidade do site: fundo preto, ouro da marca e título em caixa-alta."
+  ],
+  "execucao": [
+    "A grade foi construída em código e incorporada à página de Cases do site. Ela lê os cases de um único arquivo de dados. Incluir, tirar ou corrigir um case é editar esse arquivo, sem mexer no layout nem republicar o site.",
+    "O conteúdo saiu do acervo de vídeos e fotos dos eventos da própria Allmana. Cada vídeo foi comprimido para carregar rápido e a capa de cada card é um quadro escolhido do vídeo.",
+    "Antes de publicar, a cliente recebeu uma página de prévia com a lista final, as categorias novas e os créditos de produção de cada case. O site no ar ficou intocado até a aprovação formal.",
+    "A publicação foi em 26/10/2026. A altura da grade foi ajustada para computador e celular, e a página foi conferida ao vivo nos dois."
+  ],
+  "resultados_esperados": [
+    "Visitante que encontra, em um clique, cases do tipo de evento que ele quer contratar.",
+    "Cada case com cliente, nome e categoria à vista, o que dá contexto antes do play.",
+    "Portfólio que cresce sem retrabalho: case novo entra pelo arquivo de dados.",
+    "Créditos de produção corretos em todos os vídeos, como a cliente pediu."
+  ],
+  "resultados_medidos": [
+    "12 cases reais publicados em 5 categorias em 26/10/2026, depois da aprovação formal da cliente. Fonte: registro do projeto e a própria página no ar."
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-allmana-area-de-cases/01.webp",
+      "leg": "A grade aprovada: filtros no topo, capa com play, categoria, cliente e nome do case.",
+      "alt": "Tela da área de Cases da Allmana com filtros por tipo de evento e seis cards com foto, etiqueta dourada de categoria e título"
+    },
+    {
+      "arq": "img/cases/case-allmana-area-de-cases/02.webp",
+      "leg": "A segunda metade da grade, com os cases de incentivo, estande e convenção.",
+      "alt": "Tela da grade de cases da Allmana com seis cards de eventos, entre eles balões coloridos ao entardecer e um salão com telão"
+    },
+    {
+      "arq": "img/cases/case-allmana-area-de-cases/03.webp",
+      "leg": "No celular, a grade vira uma coluna e os filtros continuam no topo.",
+      "alt": "Tela vertical da área de Cases da Allmana no celular, com filtros e três cards empilhados"
+    },
+    {
+      "arq": "img/cases/case-allmana-area-de-cases/04.webp",
+      "leg": "A página de prévia que a cliente aprovou antes da publicação.",
+      "alt": "Tela de prévia com o logo Allmana, o título Cases, o selo Prévia não publicado, filtros e cards de cases"
+    }
+  ],
+  "links": [
+    {
+      "t": "Ver a área de Cases no site da Allmana",
+      "u": "https://www.allmana.com.br/cases"
+    }
+  ],
+  "faq": [
+    {
+      "q": "O que uma página de cases precisa ter para ajudar a vender?",
+      "a": "Contexto antes do play. Cada case precisa mostrar de quem é, o que é e a que tipo de trabalho pertence. Na Allmana, a grade ganhou capa, cliente, nome do case, categoria e filtro por tipo de evento."
+    },
+    {
+      "q": "Dá para fazer isso num site em Wix Studio?",
+      "a": "Dá. A grade foi construída em código e incorporada à página do site, com o mesmo visual. Os cases ficam num arquivo de dados separado, então o portfólio cresce sem mexer no layout."
+    },
+    {
+      "q": "Como aprovar conteúdo novo sem mexer no site que está no ar?",
+      "a": "Com uma página de prévia separada. A Allmana recebeu um link com a lista final de cases, categorias e créditos, revisou e aprovou. Só depois o conteúdo aprovado substituiu o que estava publicado."
+    }
+  ]
 }

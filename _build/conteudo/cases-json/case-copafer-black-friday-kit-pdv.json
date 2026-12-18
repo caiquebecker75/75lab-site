@@ -1,0 +1,130 @@
+{
+  "slug": "case-copafer-black-friday-kit-pdv",
+  "cliente": "Copafer",
+  "projeto": "Kit de PDV da Black Friday",
+  "categoria": "Promoção e campanha",
+  "segmento": "Casa e construção",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#D0040C",
+  "titulo": "Copafer: a Black Friday da avenida ao caixa em um kit de 24 peças",
+  "titulo_seo": "Copafer: kit de PDV da Black Friday · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Black Friday da Copafer em Santo André e Mauá: um kit de 24 peças de PDV por loja, em quatro áreas e três níveis de prioridade.",
+  "resumo": "A Copafer é uma rede de lojas de material de construção. Para a Black Friday de 2026, a 75 LAB propôs um kit único de materiais de PDV para as lojas de Santo André e Mauá: 24 peças por loja, da lona de fachada ao divisor de esteira, organizadas em quatro áreas e três níveis de prioridade. A ideia era comunicar a campanha de forma institucional em toda a loja, usando as estruturas que ela já tem.",
+  "ficha": [
+    [
+      "Cliente",
+      "Copafer"
+    ],
+    [
+      "Lojas",
+      "Santo André e Mauá"
+    ],
+    [
+      "Campanha",
+      "Black Friday 2026, \"Tire seus planos do papel.\""
+    ],
+    [
+      "Peças",
+      "24 por loja, o mesmo kit nas duas"
+    ],
+    [
+      "Áreas",
+      "Lado de fora, entrada e teto, gôndolas e pallets, checkout e telas"
+    ],
+    [
+      "Formato",
+      "Apresentação em HTML de 6 telas, com filtro por área e por prioridade"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "24",
+      "peças de PDV por loja"
+    ],
+    [
+      "14",
+      "peças essenciais, que cobrem a loja inteira"
+    ],
+    [
+      "4",
+      "áreas da loja, da avenida ao caixa"
+    ],
+    [
+      "2",
+      "lojas com o mesmo kit"
+    ]
+  ],
+  "desafio": [
+    "Duas lojas gigantes e um só kit. A Copafer precisava comunicar a Black Friday nas lojas de Santo André e Mauá de forma institucional, da avenida ao caixa, sem depender de uma peça diferente para cada canto.",
+    "São lojas com fachada para a avenida, gradil, colunas, departamentos, pallets no chão e rota de empilhadeira. A campanha precisa aparecer de fora, guiar o cliente pela entrada e pelos departamentos e ainda chegar à gôndola e à fila do caixa.",
+    "E o preço muda todo dia numa Black Friday. Peça fixa com preço impresso envelhece na primeira troca de oferta. O kit precisava separar o que é campanha do que é oferta."
+  ],
+  "solucao": [
+    "A gente desdobrou o KV da campanha, com o vermelho da Copafer, o amarelo, a etiqueta preta de Black Friday e o mascote de capacete, em 24 peças por loja. O kit é o mesmo nas duas lojas e segue a ordem em que o cliente anda: lado de fora, entrada e teto, gôndolas e pallets, checkout e telas.",
+    "Cada peça ganhou um nível de prioridade. São 14 essenciais, que sozinhas já cobrem a loja inteira, 6 recomendadas e 4 opcionais. Assim a Copafer decide até onde vai sem desmontar a lógica do kit.",
+    "Nenhuma peça fixa leva preço. O preço entra nos modelos editáveis de cartaz, de A6 a A3, com campos de produto, preço, condição e validade, que saem da impressora da própria loja. A campanha fica, a oferta troca.",
+    "Tudo foi pensado em impressão digital e nas estruturas que a loja já tem. A lona de fachada vai na estrutura existente, o roll-up usa as bases retráteis da loja e o divisor de esteira pode ser só um adesivo sobre o divisor atual."
+  ],
+  "execucao": [
+    "Do lado de fora entram a lona de fachada em front-light 440 g, com referência de 10 × 3 m, e o adesivo de portas em vinil perfurado, que mantém a visão de dentro para fora. Completam a área os wind banners de 3 m, a lona de gradil e o banner de coluna em lona blackout dupla face.",
+    "Na entrada e no teto, um pórtico em treliça Q30 com lona, com referência de 4 × 3 m, e banners aéreos que nomeiam o departamento. Depois vêm móbiles em PS 2 mm com recorte especial, totens de chão de três faces em papelão micro-ondulado, placas de carrinho e adesivo de piso direcional em vinil antiderrapante, fora da rota de empilhadeira.",
+    "Na gôndola e no pallet, faixa de gôndola encaixada na canaleta de preço, stopper, wobbler e splash adesivo em rolo, além dos modelos de cartaz. No checkout, botton e camiseta para a equipe, vídeo em loops de 15 e 30 segundos para as TVs, display de balcão com QR code do grupo de WhatsApp da loja, spot de 30 segundos para a rádio interna, adesivo de piso na fila e divisor de esteira.",
+    "A proposta foi entregue como apresentação em HTML de 6 telas, com cada peça em um card: imagem, área, prioridade, substrato, medida de referência e quantidade. Das 24 peças, 18 já saíram com quantidade por loja, de 100 splashes a 1 adesivo de portas. As outras 6 seguem regra: três dependem da medição técnica das lojas e três são arquivos digitais que servem às duas."
+  ],
+  "resultados_esperados": [
+    "A Black Friday visível nas quatro áreas da loja, da fachada na avenida até a esteira do caixa.",
+    "O mesmo kit nas duas lojas, com as 14 peças essenciais garantindo a cobertura mínima.",
+    "Troca de oferta sem reimprimir a campanha: o preço fica só nos cartazes que a loja imprime.",
+    "Produção em impressão digital, aproveitando fachada, bases de roll-up e divisores que a loja já tem.",
+    "Compra por prioridade: essencial, recomendada e opcional, com quantidade definida por loja em 18 das 24 peças."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-copafer-black-friday-kit-pdv/01.webp",
+      "leg": "O KV da campanha: etiqueta preta de Black Friday, o mascote de capacete e a assinatura \"Tire seus planos do papel.\"",
+      "alt": "Arte vermelha da Black Friday Copafer 2026 com etiqueta preta, mascote de bigode com capacete amarelo e a frase Tire seus planos do papel"
+    },
+    {
+      "arq": "img/cases/case-copafer-black-friday-kit-pdv/02.webp",
+      "leg": "Lado de fora: lona de fachada, lona de gradil, adesivo de portas em vinil perfurado, wind banner e banner de coluna.",
+      "alt": "Cinco mockups de peças externas da Black Friday Copafer: duas lonas horizontais, porta de vidro adesivada, wind banner e banner vertical de coluna"
+    },
+    {
+      "arq": "img/cases/case-copafer-black-friday-kit-pdv/03.webp",
+      "leg": "Entrada e teto: pórtico, banner aéreo de departamento, móbile, totem de chão, placa de carrinho, roll-up e adesivo de piso direcional.",
+      "alt": "Sete mockups de peças da entrada da loja: pórtico vermelho, banner aéreo com a faixa Black Friday em Ferramentas, móbile redondo, totem de três faces, placa de carrinho, roll-up e adesivo de piso com seta"
+    },
+    {
+      "arq": "img/cases/case-copafer-black-friday-kit-pdv/04.webp",
+      "leg": "Gôndolas e pallets: modelo editável de cartaz, faixas de gôndola, stopper, wobbler e splash adesivo.",
+      "alt": "Mockups de cartaz com campos em branco para produto, preço, condição e validade, três faixas de gôndola, stopper, wobbler redondo e três splashes adesivos recortados"
+    },
+    {
+      "arq": "img/cases/case-copafer-black-friday-kit-pdv/05.webp",
+      "leg": "Checkout e telas: botton da equipe, vídeo para as TVs, display de balcão com QR, adesivo de piso da fila, divisor de esteira e camiseta.",
+      "alt": "Mockups de botton com a frase Posso ajudar, duas telas com o vídeo da campanha, display de balcão com espaço para QR code, adesivo de piso Aguarde aqui, divisor de esteira triangular e camiseta preta"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Por que as peças fixas da Black Friday não levam preço?",
+      "a": "Porque o preço muda durante a campanha e a peça fixa não pode envelhecer junto. No kit, lona, pórtico, móbile e faixa de gôndola carregam só a campanha. O preço entra nos modelos editáveis de cartaz, de A6 a A3, que a loja imprime na hora."
+    },
+    {
+      "q": "Dá para fazer a campanha só com parte das 24 peças?",
+      "a": "Dá. O kit tem três níveis: 14 peças essenciais, que já cobrem as quatro áreas da loja, 6 recomendadas e 4 opcionais. A rede escolhe até onde vai sem perder a cobertura da avenida ao caixa."
+    },
+    {
+      "q": "O que ainda dependia de visita às lojas?",
+      "a": "Três peças ligadas à estrutura de cada loja: a lona de fachada, uma por fachada visível da avenida, o pórtico, um por entrada de clientes, e os wind banners, de 8 a 12. As medidas finais dessas peças seriam fechadas na medição técnica de Santo André e Mauá."
+    }
+  ]
+}

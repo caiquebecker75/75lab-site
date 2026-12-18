@@ -1,162 +1,148 @@
 {
- "slug": "case-cafe-com-deus-pai-display-balcao",
- "cliente": "Café com Deus Pai",
- "projeto": "Display de balcão institucional",
- "categoria": "Material de PDV",
- "segmento": "Varejo",
- "ano": "2026",
- "status": "em-producao",
- "publicar": true,
- "motivo_publicar": "Arquivo de gráfica ainda depende de logo vetorial, cores e capas oficiais da editora. Sem registro de aprovação nem de peça produzida.",
- "cor": "#4F8C74",
- "titulo": "Café com Deus Pai: display de balcão institucional para livrarias",
- "titulo_seo": "Café com Deus Pai: display de balcão · 75 LAB",
- "descricao": "A 75 LAB redesenhou o display de balcão do Café com Deus Pai: mesma faca de papelão, arte 100% institucional, 3D, faca técnica e vídeo de montagem.",
- "resumo": "Café com Deus Pai é a série de devocionais da Editora Vélos. A 75 LAB pegou a faca do display de balcão que já existia, feito com uma marca parceira, e criou uma arte nova, só da marca, para livrarias e distribuidores. Junto foram o estudo de marca, a faca técnica, o 3D abastecido com os livros e o vídeo de montagem.",
- "ficha": [
-  [
-   "Cliente",
-   "Café com Deus Pai, Editora Vélos"
+  "slug": "case-cafe-com-deus-pai-display-balcao",
+  "cliente": "Café com Deus Pai",
+  "projeto": "Display de balcão institucional",
+  "categoria": "Material de PDV",
+  "segmento": "Varejo",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#4F8C74",
+  "titulo": "Café com Deus Pai: display de balcão institucional para livrarias",
+  "titulo_seo": "Café com Deus Pai: display de balcão · 75 LAB",
+  "descricao": "A 75 LAB redesenhou o display de balcão do Café com Deus Pai: mesma faca de papelão, arte 100% institucional, 3D, faca técnica e vídeo de montagem.",
+  "resumo": "Café com Deus Pai é a série de devocionais da Editora Vélos. A 75 LAB pegou a faca do display de balcão que já existia, feito com uma marca parceira, e criou uma arte nova, só da marca, para livrarias e distribuidores. Junto foram o estudo de marca, a faca técnica, o 3D abastecido com os livros e o vídeo de montagem.",
+  "ficha": [
+    [
+      "Cliente",
+      "Café com Deus Pai, Editora Vélos"
+    ],
+    [
+      "Canal",
+      "Livrarias e distribuidores"
+    ],
+    [
+      "Peça",
+      "Display de balcão em papelão microondulado, peça única"
+    ],
+    [
+      "Medidas",
+      "210 × 200 × 205 mm montado, 850 × 431 mm planificado"
+    ],
+    [
+      "Entregas",
+      "Estudo de marca, arte, faca 1:1, 3D, caderno técnico e vídeo de montagem"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Canal",
-   "Livrarias e distribuidores"
+  "numeros": [
+    [
+      "10",
+      "livros abastecidos em quatro alturas"
+    ],
+    [
+      "1",
+      "peça só, na mesma faca do display atual"
+    ],
+    [
+      "850 × 431 mm",
+      "de faca planificada"
+    ],
+    [
+      "5",
+      "títulos da linha 2027 no balcão"
+    ]
   ],
-  [
-   "Peça",
-   "Display de balcão em papelão microondulado, peça única"
+  "desafio": [
+    "O display de balcão que a marca usava dividia espaço com um produto parceiro: a bandeja da frente levava alfajor. A editora queria a mesma peça, só que 100% institucional, vendendo apenas a linha de livros.",
+    "A condição era manter a faca. Mesma estrutura, mesmo papelão, sem ferramenta nova na gráfica. Tudo o que podia mudar era a arte e o jeito de abastecer.",
+    "E a linha de 2027 tem tamanhos bem diferentes: o Vol. 7 em brochura de 15,5 × 22,7 cm, o Kids e o Teens de 16 × 23,3 cm e os Livros de Oração de 8,9 × 12,3 cm. Todos precisam aparecer no balcão da livraria."
   ],
-  [
-   "Medidas",
-   "210 × 200 × 205 mm montado, 850 × 431 mm planificado"
+  "solucao": [
+    "Arte nova na mesma faca. A frente leva o logo em duas linhas e a frase \"Sim, Deus deseja tomar café com você.\". As laterais trazem o logo com \"Porções diárias de restauração · 2027\" e o verso vem no verde-sálvia da capa, com o logo dourado.",
+    "A arte herda a capa do Vol. 7: verde-sálvia, dourado, marrom e ramos de café sobre fundo creme. Antes de desenhar, a gente fez um estudo de marca com as fichas dos cinco produtos, a paleta e a lista do que fica de fora, como qualquer marca parceira e os subtítulos de edições antigas.",
+    "O abastecimento usa quatro alturas. O Vol. 7 vai no degrau do fundo, o Teens atrás da parede interna, dois Kids na frente dela e seis Livros de Oração, três verdes e três marrons, na bandeja da frente."
   ],
-  [
-   "Entregas",
-   "Estudo de marca, arte, faca 1:1, 3D, caderno técnico e vídeo de montagem"
+  "execucao": [
+    "A peça é uma só, em papelão microondulado onda E de 1,5 mm, com laminação fosca, impressão 4x0 no lado externo e interno branco. A faca foi redesenhada em 1:1, com corte e vinco separados, e saiu em DXF, AI, SVG e PDF técnico.",
+    "O display foi modelado em 3D a partir da própria faca e abastecido com os livros na medida real. Os renders mostram a peça de frente, de lado, de cima, vazia e pelo verso.",
+    "O vídeo de montagem mostra a faca saindo planificada com a arte, virando, dobrando nos vincos e recebendo os livros, com trilha original. Na página do projeto, a montagem também pode ser arrastada quadro a quadro, em oito passos.",
+    "O 3D mostrou um ponto de atenção: Kids e Teens têm a mesma altura, 23,3 cm, e o Teens fica quase todo atrás do Kids. A recomendação para a próxima tiragem ficou registrada: baixar a parede interna e calçar o Teens 3 cm, ou alternar Teens e Vol. 7 por campanha."
   ],
-  [
-   "Ano",
-   "2026"
+  "resultados_esperados": [
+    "Balcão de livraria com a marca sozinha, sem dividir a peça com produto parceiro.",
+    "Os cinco títulos da linha 2027 visíveis no mesmo display.",
+    "Nenhum custo de faca nova: a gráfica usa a ferramenta que já existe.",
+    "Montagem sem dúvida no ponto de venda, com vídeo e passo a passo.",
+    "Arquivo fechado para gráfica assim que a editora enviar logo vetorial, cores finais e capas em alta."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/01.webp",
+      "leg": "A frente do display com a frase da marca e os Livros de Oração verde e marrom na bandeja.",
+      "alt": "Detalhe de display de papelão creme com ramos de café, logo Café com Deus Pai e livros pequenos verde e marrom com chaveiro dourado"
+    },
+    {
+      "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/02.webp",
+      "leg": "Display abastecido em quatro alturas: Vol. 7 no fundo, Teens, Kids e os Livros de Oração na frente.",
+      "alt": "Display de balcão de papelão visto em três quartos com livros do Café com Deus Pai em degraus"
+    },
+    {
+      "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/03.webp",
+      "leg": "Vista de frente: o Kids cobre quase todo o Teens, ponto de atenção apontado no projeto.",
+      "alt": "Display de balcão visto de frente com o livro Kids colorido, o Vol. 7 verde ao fundo e os Livros de Oração na frente"
+    },
+    {
+      "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/04.webp",
+      "leg": "Lateral com o logo e a assinatura da linha 2027.",
+      "alt": "Lateral do display de papelão com o logo Café com Deus Pai e ramos de café ilustrados"
+    },
+    {
+      "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/05.webp",
+      "leg": "Verso em verde-sálvia com o logo dourado, para o lado de quem atende no balcão.",
+      "alt": "Parte de trás do display em verde com logo dourado do Café com Deus Pai"
+    },
+    {
+      "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/06.webp",
+      "leg": "Montado e vazio: dá para ver o degrau do fundo e a parede interna.",
+      "alt": "Display de papelão creme vazio sobre fundo cinza, com degrau interno e ramos de café na frente"
+    },
+    {
+      "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/07.webp",
+      "leg": "A arte aplicada na faca planificada de 850 × 431 mm.",
+      "alt": "Faca planificada do display com a arte verde e creme e as linhas de corte e vinco"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Deu para mudar o display sem pagar faca nova?",
+      "a": "Deu. A estrutura é a mesma do display anterior, então a gráfica usa a faca que já tem. Mudou só a arte, que passou a ser 100% institucional."
+    },
+    {
+      "q": "Quantos livros cabem no display de balcão?",
+      "a": "Dez livros no abastecimento do projeto: um Vol. 7, um Teens, dois Kids e seis Livros de Oração, três de cada cor. A peça montada mede 210 × 200 × 205 mm."
+    },
+    {
+      "q": "Como a livraria sabe montar a peça?",
+      "a": "Pelo vídeo de montagem e pelo passo a passo em oito etapas. A faca chega planificada, dobra nos vincos e a parede interna trava na lateral."
+    }
+  ],
+  "modelo3d": {
+    "glb": "/img/3d/cafe-com-deus-pai-display.glb",
+    "usdz": "/img/3d/cafe-com-deus-pai-display.usdz",
+    "leg": "Display de balcão do Café com Deus Pai em 3D. No celular, toque em ver na loja e a peça aparece em tamanho real no seu balcão."
+  },
+  "videos": [
+    {
+      "src": "video/cases/cafe-com-deus-pai-montagem.mp4",
+      "leg": "A montagem do display de balcão, da faca aberta à peça abastecida.",
+      "w": 1280,
+      "h": 720
+    }
   ]
- ],
- "numeros": [
-  [
-   "10",
-   "livros abastecidos em quatro alturas"
-  ],
-  [
-   "1",
-   "peça só, na mesma faca do display atual"
-  ],
-  [
-   "850 × 431 mm",
-   "de faca planificada"
-  ],
-  [
-   "5",
-   "títulos da linha 2027 no balcão"
-  ]
- ],
- "desafio": [
-  "O display de balcão que a marca usava dividia espaço com um produto parceiro: a bandeja da frente levava alfajor. A editora queria a mesma peça, só que 100% institucional, vendendo apenas a linha de livros.",
-  "A condição era manter a faca. Mesma estrutura, mesmo papelão, sem ferramenta nova na gráfica. Tudo o que podia mudar era a arte e o jeito de abastecer.",
-  "E a linha de 2027 tem tamanhos bem diferentes: o Vol. 7 em brochura de 15,5 × 22,7 cm, o Kids e o Teens de 16 × 23,3 cm e os Livros de Oração de 8,9 × 12,3 cm. Todos precisam aparecer no balcão da livraria."
- ],
- "solucao": [
-  "Arte nova na mesma faca. A frente leva o logo em duas linhas e a frase \"Sim, Deus deseja tomar café com você.\". As laterais trazem o logo com \"Porções diárias de restauração · 2027\" e o verso vem no verde-sálvia da capa, com o logo dourado.",
-  "A arte herda a capa do Vol. 7: verde-sálvia, dourado, marrom e ramos de café sobre fundo creme. Antes de desenhar, a gente fez um estudo de marca com as fichas dos cinco produtos, a paleta e a lista do que fica de fora, como qualquer marca parceira e os subtítulos de edições antigas.",
-  "O abastecimento usa quatro alturas. O Vol. 7 vai no degrau do fundo, o Teens atrás da parede interna, dois Kids na frente dela e seis Livros de Oração, três verdes e três marrons, na bandeja da frente."
- ],
- "execucao": [
-  "A peça é uma só, em papelão microondulado onda E de 1,5 mm, com laminação fosca, impressão 4x0 no lado externo e interno branco. A faca foi redesenhada em 1:1, com corte e vinco separados, e saiu em DXF, AI, SVG e PDF técnico.",
-  "O display foi modelado em 3D a partir da própria faca e abastecido com os livros na medida real. Os renders mostram a peça de frente, de lado, de cima, vazia e pelo verso.",
-  "O vídeo de montagem mostra a faca saindo planificada com a arte, virando, dobrando nos vincos e recebendo os livros, com trilha original. Na página do projeto, a montagem também pode ser arrastada quadro a quadro, em oito passos.",
-  "O 3D mostrou um ponto de atenção: Kids e Teens têm a mesma altura, 23,3 cm, e o Teens fica quase todo atrás do Kids. A recomendação para a próxima tiragem ficou registrada: baixar a parede interna e calçar o Teens 3 cm, ou alternar Teens e Vol. 7 por campanha."
- ],
- "resultados_esperados": [
-  "Balcão de livraria com a marca sozinha, sem dividir a peça com produto parceiro.",
-  "Os cinco títulos da linha 2027 visíveis no mesmo display.",
-  "Nenhum custo de faca nova: a gráfica usa a ferramenta que já existe.",
-  "Montagem sem dúvida no ponto de venda, com vídeo e passo a passo.",
-  "Arquivo fechado para gráfica assim que a editora enviar logo vetorial, cores finais e capas em alta."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {
-   "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/01.webp",
-   "leg": "A frente do display com a frase da marca e os Livros de Oração verde e marrom na bandeja.",
-   "alt": "Detalhe de display de papelão creme com ramos de café, logo Café com Deus Pai e livros pequenos verde e marrom com chaveiro dourado"
-  },
-  {
-   "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/02.webp",
-   "leg": "Display abastecido em quatro alturas: Vol. 7 no fundo, Teens, Kids e os Livros de Oração na frente.",
-   "alt": "Display de balcão de papelão visto em três quartos com livros do Café com Deus Pai em degraus"
-  },
-  {
-   "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/03.webp",
-   "leg": "Vista de frente: o Kids cobre quase todo o Teens, ponto de atenção apontado no projeto.",
-   "alt": "Display de balcão visto de frente com o livro Kids colorido, o Vol. 7 verde ao fundo e os Livros de Oração na frente"
-  },
-  {
-   "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/04.webp",
-   "leg": "Lateral com o logo e a assinatura da linha 2027.",
-   "alt": "Lateral do display de papelão com o logo Café com Deus Pai e ramos de café ilustrados"
-  },
-  {
-   "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/05.webp",
-   "leg": "Verso em verde-sálvia com o logo dourado, para o lado de quem atende no balcão.",
-   "alt": "Parte de trás do display em verde com logo dourado do Café com Deus Pai"
-  },
-  {
-   "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/06.webp",
-   "leg": "Montado e vazio: dá para ver o degrau do fundo e a parede interna.",
-   "alt": "Display de papelão creme vazio sobre fundo cinza, com degrau interno e ramos de café na frente"
-  },
-  {
-   "arq": "img/cases/case-cafe-com-deus-pai-display-balcao/07.webp",
-   "leg": "A arte aplicada na faca planificada de 850 × 431 mm.",
-   "alt": "Faca planificada do display com a arte verde e creme e as linhas de corte e vinco"
-  }
- ],
- "links": [],
- "faq": [
-  {
-   "q": "Deu para mudar o display sem pagar faca nova?",
-   "a": "Deu. A estrutura é a mesma do display anterior, então a gráfica usa a faca que já tem. Mudou só a arte, que passou a ser 100% institucional."
-  },
-  {
-   "q": "Quantos livros cabem no display de balcão?",
-   "a": "Dez livros no abastecimento do projeto: um Vol. 7, um Teens, dois Kids e seis Livros de Oração, três de cada cor. A peça montada mede 210 × 200 × 205 mm."
-  },
-  {
-   "q": "Como a livraria sabe montar a peça?",
-   "a": "Pelo vídeo de montagem e pelo passo a passo em oito etapas. A faca chega planificada, dobra nos vincos e a parede interna trava na lateral."
-  }
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/cafe-com-deus-pai-display/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/cafe-com-deus-pai-display/estudo/estudo-de-marca.md",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/cafe-com-deus-pai-display/render/stills/",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/cafe-com-deus-pai-display/entrega/"
- ],
- "duvidas": [
-  "Não há memória nem registro de aprovação da editora ou de peça impressa. Status ficou em-producao porque a página diz que falta material oficial para fechar o arquivo de gráfica.",
-  "O AR foi retirado da página do projeto (commit 'tira o AR até refazer o bake'), então o case ficou sem modelo3d.",
-  "A página https://projetos.75lab.com.br/ar/cafe-com-deus-pai-display/ está no ar, mas oferece os arquivos de produção para baixar. Não entrou em links. Confirmar se pode.",
-  "Segmento 'Varejo' escolhido por falta de categoria de livros na lista.",
-  "A capa 01 é um recorte em paisagem do render 07_detalhe_oracao."
- ],
- "modelo3d": {
-  "glb": "/img/3d/cafe-com-deus-pai-display.glb",
-  "usdz": "/img/3d/cafe-com-deus-pai-display.usdz",
-  "leg": "Display de balcão do Café com Deus Pai em 3D. No celular, toque em ver na loja e a peça aparece em tamanho real no seu balcão."
- },
- "videos": [
-  {
-   "src": "video/cases/cafe-com-deus-pai-montagem.mp4",
-   "leg": "A montagem do display de balcão, da faca aberta à peça abastecida.",
-   "w": 1280,
-   "h": 720
-  }
- ]
 }

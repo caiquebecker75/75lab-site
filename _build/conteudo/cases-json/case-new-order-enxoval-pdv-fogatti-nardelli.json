@@ -1,84 +1,145 @@
 {
- "slug": "case-new-order-enxoval-pdv-fogatti-nardelli",
- "cliente": "Grupo New Order",
- "projeto": "Enxoval de PDV Fogatti e Nardelli",
- "categoria": "Material de PDV",
- "segmento": "Eletro",
- "ano": "2026",
- "status": "proposta",
- "publicar": true,
- "motivo_publicar": "Proposta comercial ainda sem evidência de aprovação ou produção, e o Grupo New Order não está na lista de clientes liberados para citação.",
- "cor": "#E0873B",
- "titulo": "New Order: um enxoval de PDV, duas marcas, três níveis de loja",
- "titulo_seo": "Case New Order: enxoval de PDV de eletros · 75 LAB",
- "descricao": "Proposta da 75 LAB para o Grupo New Order: enxoval de PDV de Fogatti e Nardelli, com oito peças por marca, três níveis de loja e produção para 250 lojas.",
- "resumo": "O Grupo New Order tem duas marcas de eletros de embutir, Fogatti e Nardelli, disputando a mesma gôndola de cooktop, forno e coifa. A 75 LAB propôs um enxoval de ponto de venda único na lógica e diferente na cara: oito peças por marca, distribuídas em três níveis de loja. A proposta vai da leitura do shopper ao plano de produção e implantação em ondas.",
- "ficha": [
-  ["Cliente", "Grupo New Order, marcas Fogatti e Nardelli"],
-  ["Categoria", "Linha de embutir: cooktop, forno e coifa"],
-  ["Escopo", "Estratégia, design e produção do enxoval de ponto de venda"],
-  ["Alcance previsto", "250 lojas em três níveis: Essential, Experience e Signature"],
-  ["Peças", "Oito por marca, do adesivo à ilha de demonstração"],
-  ["Ano", "2026"]
- ],
- "numeros": [
-  ["250", "lojas no plano de cobertura"],
-  ["3", "níveis de loja: Essential, Experience e Signature"],
-  ["8", "peças de PDV por marca"],
-  ["5", "etapas da jornada de compra, uma função por peça"]
- ],
- "desafio": [
-  "Na linha de embutir, o shopper não compra um produto. Ele monta um sistema: cooktop, forno e coifa precisam caber no nicho, combinar entre si e funcionar juntos. É uma compra pesquisada, comparada e adiada até o valor ficar claro.",
-  "O material da proposta parte desse comportamento. Segundo a NielsenIQ Consumer Life 2025, 70% dos consumidores declaram comprar com mais cautela. No ponto de venda, preço sem prova gera espera. Benefício demonstrado dá a justificativa.",
-  "O grupo tem duas marcas com papéis diferentes e uma base grande de lojas, com potenciais desiguais. Tratar todas as lojas igual dilui o investimento. Fazer um projeto por marca dobra a engenharia."
- ],
- "solucao": [
-  "A função vem antes do formato. A jornada de compra foi dividida em cinco etapas, atrair, identificar, comparar, interagir e converter, e cada peça do enxoval responde por uma delas. Nenhuma peça entra só para preencher espaço.",
-  "São oito peças por marca. Adesivo Missão de Compra, Régua Magnética e Zona Quente Adesiva formam o nível Essential, de presença e benefício. Blade Vertical e Banner Aéreo entram no Experience, para a marca ser achada antes da categoria. Card com QR Code, Torre de Comparação e a ilha Inspira Ambientes fecham o Signature, de mobiliário e demonstração.",
-  "A cobertura cresce em profundidade conforme o potencial da loja. O plano prevê 200 lojas no nível Essential, cerca de 40 no Experience e cerca de 10 no Signature.",
-  "A engenharia é a mesma, a experiência não. Fogatti fala de tecnologia e design, com a assinatura 'Tecnologia que inspira ambientes'. Nardelli fala de tradição e confiança, em vermelho, com o conceito Equilíbrio. O shopper vê duas marcas, e a fábrica produz um sistema só."
- ],
- "execucao": [
-  "A proposta foi entregue como apresentação navegável, em três blocos: estratégia, design e produção. Cada uma das 16 peças aparece em render, com o nível a que pertence e o papel na jornada.",
-  "A produção começa no conceito. Cinco decisões protegem qualidade e escala: materiais nacionais, componentes repetíveis, encaixes de montagem rápida, transporte em volumes compactos com kits identificados e manutenção com peças substituíveis.",
-  "A cadeia foi desenhada como um fluxo único, da engenharia à loja: detalhamento e protótipo, suprimentos, fabricação, kitização com conferência por loja e logística com rastreio e evidência. A implantação é em ondas, com protótipo e piloto antes da escala."
- ],
- "resultados_esperados": [
-  "Fogatti e Nardelli vistas, compreendidas e escolhidas na loja, cada uma com seu território.",
-  "Shopper com a comparação entre modelos organizada na frente do produto, o que encurta a decisão.",
-  "Investimento concentrado onde a loja tem mais potencial, sem deixar a base sem presença de marca.",
-  "Montagem e reposição mais simples, com componentes repetíveis e kits conferidos por loja.",
-  "Ajustes feitos no piloto, antes de escalar para as 250 lojas."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {"arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/01.webp", "leg": "Inspira Ambientes na versão Fogatti: a ilha de demonstração do nível Signature.", "alt": "Render de ilha de cozinha com cooktops e fornos de embutir, testeira suspensa Fogatti e painéis laterais da marca"},
-  {"arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/02.webp", "leg": "A mesma ilha na versão Nardelli, com o conceito Equilíbrio em vermelho.", "alt": "Render de ilha de cozinha com testeira suspensa vermelha Nardelli e painéis Equilíbrio nas laterais"},
-  {"arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/03.webp", "leg": "Torre de Comparação Fogatti: cooktops em gavetas, um sobre o outro, com o forno embaixo.", "alt": "Render de móvel expositor com cooktops em bandejas deslizantes, forno de embutir e testeira Fogatti, com detalhe ampliado"},
-  {"arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/04.webp", "leg": "A Torre de Comparação na versão Nardelli.", "alt": "Render de móvel expositor com cooktops em bandejas, forno de embutir e testeira vermelha Nardelli Equilíbrio"},
-  {"arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/05.webp", "leg": "Adesivo Missão de Compra: o shopper se reconhece pela tarefa, não pelo produto.", "alt": "Três adesivos pretos Fogatti com os dizeres Quero Renovar Minha Cozinha, Quero Cozinhar e Quero Assar"},
-  {"arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/06.webp", "leg": "Zona Quente Adesiva Nardelli: tecnologia traduzida em benefício na zona de decisão.", "alt": "Quatro adesivos vermelhos Nardelli com os dizeres Design Premium, Limpeza Fácil, Economia de Energia e Aquecimento Uniforme"},
-  {"arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/07.webp", "leg": "Banner Aéreo Fogatti, para a marca ser encontrada antes da categoria.", "alt": "Render de banner suspenso no teto da loja com a campanha Tecnologia que inspira ambientes, da Fogatti"},
-  {"arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/08.webp", "leg": "Card com QR Code de balcão, na versão Nardelli.", "alt": "Render de display de acrílico vermelho de balcão com QR Code e a marca Nardelli"}
- ],
- "links": [
-  {"t": "Ver a apresentação do enxoval", "u": "https://projetos.75lab.com.br/new-order-pdv-enxoval/"}
- ],
- "faq": [
-  {"q": "O que é um enxoval de PDV?", "a": "É o conjunto de peças que uma marca leva para a loja, pensado como sistema. Nesta proposta são oito peças por marca, do adesivo de gôndola à ilha de demonstração, cada uma com uma função na jornada de compra."},
-  {"q": "Como atender 250 lojas sem diluir o investimento?", "a": "Separando as lojas por potencial. O plano tem três níveis: Essential para toda a base, Experience nas lojas prioritárias e Signature nos pontos estratégicos. Quanto maior o potencial, mais profundo o kit."},
-  {"q": "Dá para usar o mesmo projeto de PDV em duas marcas do mesmo grupo?", "a": "Dá, quando a engenharia é comum e a linguagem é própria. Fogatti e Nardelli usam as mesmas oito peças e a mesma estrutura, com cor, campanha e argumento diferentes. Isso reduz variedade de componentes e mantém cada marca no seu território."}
- ],
- "fontes_internas": [
-  "Downloads/75lab-site-cases/new-order-pdv-enxoval/index.html, README.md e pasta img (repo new-order-pdv-enxoval)",
-  "memory/new-order-pdv-enxoval.md",
-  "Dados de mercado citados no próprio deck: NielsenIQ Consumer Life 2025"
- ],
- "duvidas": [
-  "Não há evidência de aprovação, protótipo ou produção. Tratei como proposta.",
-  "As imagens das campanhas usam os key visuals do cliente, com modelos. Conferir direito de uso antes de publicar.",
-  "O dado de 70% (NielsenIQ Consumer Life 2025) está no deck, mas não conferi na fonte original.",
-  "O link da apresentação é de uma proposta. Se o case for publicado, avaliar tirar.",
-  "O deck também mostra os stands das duas marcas, que são do projeto YES Móvel Show 2027 e ficaram no outro case."
- ]
+  "slug": "case-new-order-enxoval-pdv-fogatti-nardelli",
+  "cliente": "Grupo New Order",
+  "projeto": "Enxoval de PDV Fogatti e Nardelli",
+  "categoria": "Material de PDV",
+  "segmento": "Eletro",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#E0873B",
+  "titulo": "New Order: um enxoval de PDV, duas marcas, três níveis de loja",
+  "titulo_seo": "Case New Order: enxoval de PDV de eletros · 75 LAB",
+  "descricao": "Proposta da 75 LAB para o Grupo New Order: enxoval de PDV de Fogatti e Nardelli, com oito peças por marca, três níveis de loja e produção para 250 lojas.",
+  "resumo": "O Grupo New Order tem duas marcas de eletros de embutir, Fogatti e Nardelli, disputando a mesma gôndola de cooktop, forno e coifa. A 75 LAB propôs um enxoval de ponto de venda único na lógica e diferente na cara: oito peças por marca, distribuídas em três níveis de loja. A proposta vai da leitura do shopper ao plano de produção e implantação em ondas.",
+  "ficha": [
+    [
+      "Cliente",
+      "Grupo New Order, marcas Fogatti e Nardelli"
+    ],
+    [
+      "Categoria",
+      "Linha de embutir: cooktop, forno e coifa"
+    ],
+    [
+      "Escopo",
+      "Estratégia, design e produção do enxoval de ponto de venda"
+    ],
+    [
+      "Alcance previsto",
+      "250 lojas em três níveis: Essential, Experience e Signature"
+    ],
+    [
+      "Peças",
+      "Oito por marca, do adesivo à ilha de demonstração"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "250",
+      "lojas no plano de cobertura"
+    ],
+    [
+      "3",
+      "níveis de loja: Essential, Experience e Signature"
+    ],
+    [
+      "8",
+      "peças de PDV por marca"
+    ],
+    [
+      "5",
+      "etapas da jornada de compra, uma função por peça"
+    ]
+  ],
+  "desafio": [
+    "Na linha de embutir, o shopper não compra um produto. Ele monta um sistema: cooktop, forno e coifa precisam caber no nicho, combinar entre si e funcionar juntos. É uma compra pesquisada, comparada e adiada até o valor ficar claro.",
+    "O material da proposta parte desse comportamento. Segundo a NielsenIQ Consumer Life 2025, 70% dos consumidores declaram comprar com mais cautela. No ponto de venda, preço sem prova gera espera. Benefício demonstrado dá a justificativa.",
+    "O grupo tem duas marcas com papéis diferentes e uma base grande de lojas, com potenciais desiguais. Tratar todas as lojas igual dilui o investimento. Fazer um projeto por marca dobra a engenharia."
+  ],
+  "solucao": [
+    "A função vem antes do formato. A jornada de compra foi dividida em cinco etapas, atrair, identificar, comparar, interagir e converter, e cada peça do enxoval responde por uma delas. Nenhuma peça entra só para preencher espaço.",
+    "São oito peças por marca. Adesivo Missão de Compra, Régua Magnética e Zona Quente Adesiva formam o nível Essential, de presença e benefício. Blade Vertical e Banner Aéreo entram no Experience, para a marca ser achada antes da categoria. Card com QR Code, Torre de Comparação e a ilha Inspira Ambientes fecham o Signature, de mobiliário e demonstração.",
+    "A cobertura cresce em profundidade conforme o potencial da loja. O plano prevê 200 lojas no nível Essential, cerca de 40 no Experience e cerca de 10 no Signature.",
+    "A engenharia é a mesma, a experiência não. Fogatti fala de tecnologia e design, com a assinatura 'Tecnologia que inspira ambientes'. Nardelli fala de tradição e confiança, em vermelho, com o conceito Equilíbrio. O shopper vê duas marcas, e a fábrica produz um sistema só."
+  ],
+  "execucao": [
+    "A proposta foi entregue como apresentação navegável, em três blocos: estratégia, design e produção. Cada uma das 16 peças aparece em render, com o nível a que pertence e o papel na jornada.",
+    "A produção começa no conceito. Cinco decisões protegem qualidade e escala: materiais nacionais, componentes repetíveis, encaixes de montagem rápida, transporte em volumes compactos com kits identificados e manutenção com peças substituíveis.",
+    "A cadeia foi desenhada como um fluxo único, da engenharia à loja: detalhamento e protótipo, suprimentos, fabricação, kitização com conferência por loja e logística com rastreio e evidência. A implantação é em ondas, com protótipo e piloto antes da escala."
+  ],
+  "resultados_esperados": [
+    "Fogatti e Nardelli vistas, compreendidas e escolhidas na loja, cada uma com seu território.",
+    "Shopper com a comparação entre modelos organizada na frente do produto, o que encurta a decisão.",
+    "Investimento concentrado onde a loja tem mais potencial, sem deixar a base sem presença de marca.",
+    "Montagem e reposição mais simples, com componentes repetíveis e kits conferidos por loja.",
+    "Ajustes feitos no piloto, antes de escalar para as 250 lojas."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/01.webp",
+      "leg": "Inspira Ambientes na versão Fogatti: a ilha de demonstração do nível Signature.",
+      "alt": "Render de ilha de cozinha com cooktops e fornos de embutir, testeira suspensa Fogatti e painéis laterais da marca"
+    },
+    {
+      "arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/02.webp",
+      "leg": "A mesma ilha na versão Nardelli, com o conceito Equilíbrio em vermelho.",
+      "alt": "Render de ilha de cozinha com testeira suspensa vermelha Nardelli e painéis Equilíbrio nas laterais"
+    },
+    {
+      "arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/03.webp",
+      "leg": "Torre de Comparação Fogatti: cooktops em gavetas, um sobre o outro, com o forno embaixo.",
+      "alt": "Render de móvel expositor com cooktops em bandejas deslizantes, forno de embutir e testeira Fogatti, com detalhe ampliado"
+    },
+    {
+      "arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/04.webp",
+      "leg": "A Torre de Comparação na versão Nardelli.",
+      "alt": "Render de móvel expositor com cooktops em bandejas, forno de embutir e testeira vermelha Nardelli Equilíbrio"
+    },
+    {
+      "arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/05.webp",
+      "leg": "Adesivo Missão de Compra: o shopper se reconhece pela tarefa, não pelo produto.",
+      "alt": "Três adesivos pretos Fogatti com os dizeres Quero Renovar Minha Cozinha, Quero Cozinhar e Quero Assar"
+    },
+    {
+      "arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/06.webp",
+      "leg": "Zona Quente Adesiva Nardelli: tecnologia traduzida em benefício na zona de decisão.",
+      "alt": "Quatro adesivos vermelhos Nardelli com os dizeres Design Premium, Limpeza Fácil, Economia de Energia e Aquecimento Uniforme"
+    },
+    {
+      "arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/07.webp",
+      "leg": "Banner Aéreo Fogatti, para a marca ser encontrada antes da categoria.",
+      "alt": "Render de banner suspenso no teto da loja com a campanha Tecnologia que inspira ambientes, da Fogatti"
+    },
+    {
+      "arq": "img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/08.webp",
+      "leg": "Card com QR Code de balcão, na versão Nardelli.",
+      "alt": "Render de display de acrílico vermelho de balcão com QR Code e a marca Nardelli"
+    }
+  ],
+  "links": [
+    {
+      "t": "Ver a apresentação do enxoval",
+      "u": "https://projetos.75lab.com.br/new-order-pdv-enxoval/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "O que é um enxoval de PDV?",
+      "a": "É o conjunto de peças que uma marca leva para a loja, pensado como sistema. Nesta proposta são oito peças por marca, do adesivo de gôndola à ilha de demonstração, cada uma com uma função na jornada de compra."
+    },
+    {
+      "q": "Como atender 250 lojas sem diluir o investimento?",
+      "a": "Separando as lojas por potencial. O plano tem três níveis: Essential para toda a base, Experience nas lojas prioritárias e Signature nos pontos estratégicos. Quanto maior o potencial, mais profundo o kit."
+    },
+    {
+      "q": "Dá para usar o mesmo projeto de PDV em duas marcas do mesmo grupo?",
+      "a": "Dá, quando a engenharia é comum e a linguagem é própria. Fogatti e Nardelli usam as mesmas oito peças e a mesma estrutura, com cor, campanha e argumento diferentes. Isso reduz variedade de componentes e mantém cada marca no seu território."
+    }
+  ]
 }

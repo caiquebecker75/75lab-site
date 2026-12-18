@@ -1,90 +1,153 @@
 {
- "slug": "case-movplan-stand-b01",
- "cliente": "Movplan",
- "projeto": "Stand B01 reconstruído em 3D, com tour 360° e AR",
- "categoria": "Estande",
- "segmento": "Serviços",
- "ano": "2026",
- "status": "entregue",
- "publicar": true,
- "motivo_publicar": "Movplan não está na lista de clientes liberados para citação e o desenho original do stand veio de terceiros: a 75 LAB reconstruiu em 3D e ajustou. Confirmar com o Caique a relação comercial e a autoria antes de publicar.",
- "cor": "#2B55FF",
- "titulo": "Movplan: um stand de 15 × 9,9 m refeito em 3D para poder mudar",
- "titulo_seo": "Case Movplan: stand em 3D, tour 360° e AR · 75 LAB",
- "descricao": "A 75 LAB reconstruiu em 3D o stand B01 da Movplan, de 15 × 9,9 m, aplicou os ajustes da revisão e entregou tour 360°, 18 vistas em 2K e realidade aumentada.",
- "resumo": "O stand da Movplan Soluções Educacionais existia só como um conjunto de imagens prontas. Qualquer ajuste significava refazer a imagem. A 75 LAB reconstruiu o stand inteiro em 3D, a partir dessas vistas, aplicou os ajustes da revisão e devolveu um pacote que dá para girar, atravessar e ver em tamanho real no celular. Agora mudar o projeto é mexer no modelo, não redesenhar a imagem.",
- "ficha": [
-  ["Cliente", "Movplan Soluções Educacionais"],
-  ["Stand", "B01, planta de 15 × 9,9 m"],
-  ["Entregas", "Modelo 3D completo, tour 360°, 18 vistas em 2K, 7 panoramas 360° em 4K e realidade aumentada"],
-  ["Base", "27 vistas do projeto original"],
-  ["Revisão", "26/11/2026, publicada em 27/11/2026"],
-  ["Ano", "2026"]
- ],
- "numeros": [
-  ["15 × 9,9 m", "de planta, modelados por inteiro"],
-  ["18", "vistas finais em 2K"],
-  ["7", "panoramas 360° em 4K, ligados num tour"],
-  ["6", "ajustes de revisão aplicados no modelo"]
- ],
- "desafio": [
-  "O projeto do stand chegou como 27 imagens finalizadas. Bonitas, mas fechadas: não dava para recuar um balcão, trocar a cor de um tapete ou testar outra arte sem refazer cada vista.",
-  "A revisão pedia exatamente isso. Bar mais limpo, tapetes na cor das artes, jardineiras de verdade, uma parede só com a arte preta, totens com frente e verso diferentes e uma rampa de acessibilidade.",
-  "A régua era alta: o modelo tinha de ficar igual ao original a ponto de não se ver a diferença. E tudo precisava estar modelado de fato, sem remendo em imagem, para o próximo ajuste ser rápido."
- ],
- "solucao": [
-  "Reconstruir o stand peça por peça em 3D. As medidas saíram da elevação com escala e da vista aérea, cruzadas até cada parede, totem e testeira cair no lugar. A testeira diagonal com o logo, o teto de ondas azuis com filetes de LED e a parede do fundo com profundidade e depósito foram refeitos como no original.",
-  "Com o modelo pronto, os seis ajustes entraram direto nele. O balcão do bar recuou e ficou sem utensílios. Cada tapete passou a acompanhar a cor da arte do totem à frente. As jardineiras ganharam plantas reais. A rampa de acessibilidade entrou no piso, com perfil de LED na borda.",
-  "O mobiliário também foi modelado, não colado. A cadeira universitária azul do auditório, com prancheta e porta-livros aramado, foi feita a partir da referência: são dez, em duas fileiras de cinco."
- ],
- "execucao": [
-  "A cada etapa, o modelo foi comparado com a vista original na mesma câmera, lado a lado, até as duas baterem. Luz, sombras e materiais saem do render, sem fotomontagem.",
-  "A entrega foi uma página só. Tour 360° para andar entre os pontos do stand clicando no chão, 18 vistas em 2K, 7 panoramas 360° em 4K e um arquivo com todas as imagens para baixar.",
-  "O stand também foi para a realidade aumentada. A luz do render foi gravada nas texturas, então no celular ele aparece com a mesma iluminação das imagens. Dá para girar na tela, colocar em tamanho real no chão ou andar por dentro no modo imersivo, sem instalar aplicativo."
- ],
- "resultados_esperados": [
-  "Ajustes de projeto resolvidos no modelo, sem refazer vista por vista.",
-  "Aprovação mais segura: quem decide anda pelo stand no tour e vê a escala real em realidade aumentada.",
-  "Um único arquivo como fonte de todas as imagens, o que evita vista desatualizada circulando.",
-  "Imagens prontas para apresentação e divulgação, em 2K, 4K e 360°."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {"arq": "img/cases/case-movplan-stand-b01/01.webp", "leg": "A frente do stand: testeira branca com o logo, teto de ondas azuis e os totens de arte.", "alt": "Render frontal do stand Movplan com testeira branca, teto azul com filetes de LED, totens azul e rosa e parede verde com o símbolo M"},
-  {"arq": "img/cases/case-movplan-stand-b01/02.webp", "leg": "Vista aérea da esquina: a testeira corta o stand na diagonal.", "alt": "Render aéreo do stand Movplan mostrando a planta de 15 por 9,9 metros, o totem rosa em primeiro plano e a parede verde ao centro"},
-  {"arq": "img/cases/case-movplan-stand-b01/03.webp", "leg": "A parede verde com o símbolo iluminado, ponto de foto do stand.", "alt": "Render da parede de folhagem com o símbolo M da Movplan em luz branca, entre os totens azul e rosa"},
-  {"arq": "img/cases/case-movplan-stand-b01/04.webp", "leg": "O verso do totem direito, na arte preta de matemática, com jardineira à frente.", "alt": "Render de totem preto com o título A matemática ganhou outra dimensão, tela ao centro e jardineira verde na base"},
-  {"arq": "img/cases/case-movplan-stand-b01/05.webp", "leg": "O auditório: dez cadeiras universitárias de frente para a tela, com bistrôs ao lado.", "alt": "Render do interior do stand Movplan com cadeiras de prancheta em duas fileiras, tela larga na parede, canteiro de plantas e mesas altas brancas"},
-  {"arq": "img/cases/case-movplan-stand-b01/06.webp", "leg": "O totem verde de história, com o tapete na mesma cor da arte.", "alt": "Render de totem verde com o título Aqui a história ganha muito mais vida, tela, jardineira e tapete verde no piso"},
-  {"arq": "img/cases/case-movplan-stand-b01/07.webp", "leg": "A face rosa de física e, ao fundo, a parede das marcas.", "alt": "Render de totem rosa com o título Que tal ver a física acontecer, tela e jardineira, com a parede branca do fundo do stand"},
-  {"arq": "img/cases/case-movplan-stand-b01/08.webp", "leg": "O balcão do bar, recuado e limpo depois da revisão.", "alt": "Render do balcão branco com base de madeira clara e painel com o logo Movplan Soluções Educacionais, sob o teto azul"}
- ],
- "modelo3d": {
-  "glb": "https://projetos.75lab.com.br/movplan-stand-b01/ar/stand.glb",
-  "usdz": "https://projetos.75lab.com.br/movplan-stand-b01/ar/stand.usdz",
-  "poster": "img/cases/case-movplan-stand-b01/3d.webp",
-  "leg": "O stand de 15 × 9,9 m em 3D, com a luz do render gravada nas texturas."
- },
- "links": [
-  {"t": "Fazer o tour 360° pelo stand", "u": "https://projetos.75lab.com.br/movplan-stand-b01/"},
-  {"t": "Ver o stand em realidade aumentada", "u": "https://projetos.75lab.com.br/movplan-stand-b01/ar/"}
- ],
- "faq": [
-  {"q": "Dá para ajustar um stand que só existe em imagens prontas?", "a": "Dá, reconstruindo o stand em 3D a partir das próprias imagens. No B01 da Movplan, as medidas saíram da elevação com escala e da vista aérea. Com o modelo pronto, os seis ajustes da revisão foram feitos nele e todas as vistas saíram de novo."},
-  {"q": "Qual a diferença entre render com ajuste em imagem e stand modelado de verdade?", "a": "No modelo, a mudança vale para todas as vistas de uma vez. Luz, sombra e reflexo são recalculados, e o mesmo arquivo gera imagem, panorama 360° e realidade aumentada. Ajuste em imagem resolve uma vista e precisa ser repetido nas outras."},
-  {"q": "O que entra num pacote de visualização de stand?", "a": "Neste projeto entraram o tour 360° navegável, 18 vistas em 2K, 7 panoramas 360° em 4K e o stand em realidade aumentada, com modo imersivo para andar por dentro. Tudo numa página só, com as imagens para baixar."}
- ],
- "fontes_internas": [
-  "Projetos/movplan-stand-b01/site_github/index.html e README.md (página publicada em 27/11/2026)",
-  "Projetos/movplan-stand-b01/medidas/referencias3d.md (medidas por elevação com escala e vista aérea)",
-  "Projetos/movplan-stand-b01/ref (27 vistas originais), depara (comparações) e renders/final",
-  "Conversa de 26/11/2026 sobre a reconstrução do stand"
- ],
- "duvidas": [
-  "Não está claro quem assina o projeto original do stand nem qual é a relação comercial da 75 LAB com a Movplan. O texto atribui à 75 LAB só a reconstrução 3D, os ajustes e a visualização.",
-  "Não há informação de feira, data, montadora ou se o stand foi construído.",
-  "O GLB tem cerca de 45 MB e o USDZ 50 MB: pesado para embutir numa página. Avaliar usar só o link do AR.",
-  "Segmento: tecnologia educacional não existe na lista. Usei 'Serviços'.",
-  "As marcas que aparecem nas paredes (kinebi, Chargemate, Quadriline) não foram citadas no texto."
- ]
+  "slug": "case-movplan-stand-b01",
+  "cliente": "Movplan",
+  "projeto": "Stand B01 reconstruído em 3D, com tour 360° e AR",
+  "categoria": "Estande",
+  "segmento": "Serviços",
+  "ano": "2026",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#2B55FF",
+  "titulo": "Movplan: um stand de 15 × 9,9 m refeito em 3D para poder mudar",
+  "titulo_seo": "Case Movplan: stand em 3D, tour 360° e AR · 75 LAB",
+  "descricao": "A 75 LAB reconstruiu em 3D o stand B01 da Movplan, de 15 × 9,9 m, aplicou os ajustes da revisão e entregou tour 360°, 18 vistas em 2K e realidade aumentada.",
+  "resumo": "O stand da Movplan Soluções Educacionais existia só como um conjunto de imagens prontas. Qualquer ajuste significava refazer a imagem. A 75 LAB reconstruiu o stand inteiro em 3D, a partir dessas vistas, aplicou os ajustes da revisão e devolveu um pacote que dá para girar, atravessar e ver em tamanho real no celular. Agora mudar o projeto é mexer no modelo, não redesenhar a imagem.",
+  "ficha": [
+    [
+      "Cliente",
+      "Movplan Soluções Educacionais"
+    ],
+    [
+      "Stand",
+      "B01, planta de 15 × 9,9 m"
+    ],
+    [
+      "Entregas",
+      "Modelo 3D completo, tour 360°, 18 vistas em 2K, 7 panoramas 360° em 4K e realidade aumentada"
+    ],
+    [
+      "Base",
+      "27 vistas do projeto original"
+    ],
+    [
+      "Revisão",
+      "26/11/2026, publicada em 27/11/2026"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "15 × 9,9 m",
+      "de planta, modelados por inteiro"
+    ],
+    [
+      "18",
+      "vistas finais em 2K"
+    ],
+    [
+      "7",
+      "panoramas 360° em 4K, ligados num tour"
+    ],
+    [
+      "6",
+      "ajustes de revisão aplicados no modelo"
+    ]
+  ],
+  "desafio": [
+    "O projeto do stand chegou como 27 imagens finalizadas. Bonitas, mas fechadas: não dava para recuar um balcão, trocar a cor de um tapete ou testar outra arte sem refazer cada vista.",
+    "A revisão pedia exatamente isso. Bar mais limpo, tapetes na cor das artes, jardineiras de verdade, uma parede só com a arte preta, totens com frente e verso diferentes e uma rampa de acessibilidade.",
+    "A régua era alta: o modelo tinha de ficar igual ao original a ponto de não se ver a diferença. E tudo precisava estar modelado de fato, sem remendo em imagem, para o próximo ajuste ser rápido."
+  ],
+  "solucao": [
+    "Reconstruir o stand peça por peça em 3D. As medidas saíram da elevação com escala e da vista aérea, cruzadas até cada parede, totem e testeira cair no lugar. A testeira diagonal com o logo, o teto de ondas azuis com filetes de LED e a parede do fundo com profundidade e depósito foram refeitos como no original.",
+    "Com o modelo pronto, os seis ajustes entraram direto nele. O balcão do bar recuou e ficou sem utensílios. Cada tapete passou a acompanhar a cor da arte do totem à frente. As jardineiras ganharam plantas reais. A rampa de acessibilidade entrou no piso, com perfil de LED na borda.",
+    "O mobiliário também foi modelado, não colado. A cadeira universitária azul do auditório, com prancheta e porta-livros aramado, foi feita a partir da referência: são dez, em duas fileiras de cinco."
+  ],
+  "execucao": [
+    "A cada etapa, o modelo foi comparado com a vista original na mesma câmera, lado a lado, até as duas baterem. Luz, sombras e materiais saem do render, sem fotomontagem.",
+    "A entrega foi uma página só. Tour 360° para andar entre os pontos do stand clicando no chão, 18 vistas em 2K, 7 panoramas 360° em 4K e um arquivo com todas as imagens para baixar.",
+    "O stand também foi para a realidade aumentada. A luz do render foi gravada nas texturas, então no celular ele aparece com a mesma iluminação das imagens. Dá para girar na tela, colocar em tamanho real no chão ou andar por dentro no modo imersivo, sem instalar aplicativo."
+  ],
+  "resultados_esperados": [
+    "Ajustes de projeto resolvidos no modelo, sem refazer vista por vista.",
+    "Aprovação mais segura: quem decide anda pelo stand no tour e vê a escala real em realidade aumentada.",
+    "Um único arquivo como fonte de todas as imagens, o que evita vista desatualizada circulando.",
+    "Imagens prontas para apresentação e divulgação, em 2K, 4K e 360°."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-movplan-stand-b01/01.webp",
+      "leg": "A frente do stand: testeira branca com o logo, teto de ondas azuis e os totens de arte.",
+      "alt": "Render frontal do stand Movplan com testeira branca, teto azul com filetes de LED, totens azul e rosa e parede verde com o símbolo M"
+    },
+    {
+      "arq": "img/cases/case-movplan-stand-b01/02.webp",
+      "leg": "Vista aérea da esquina: a testeira corta o stand na diagonal.",
+      "alt": "Render aéreo do stand Movplan mostrando a planta de 15 por 9,9 metros, o totem rosa em primeiro plano e a parede verde ao centro"
+    },
+    {
+      "arq": "img/cases/case-movplan-stand-b01/03.webp",
+      "leg": "A parede verde com o símbolo iluminado, ponto de foto do stand.",
+      "alt": "Render da parede de folhagem com o símbolo M da Movplan em luz branca, entre os totens azul e rosa"
+    },
+    {
+      "arq": "img/cases/case-movplan-stand-b01/04.webp",
+      "leg": "O verso do totem direito, na arte preta de matemática, com jardineira à frente.",
+      "alt": "Render de totem preto com o título A matemática ganhou outra dimensão, tela ao centro e jardineira verde na base"
+    },
+    {
+      "arq": "img/cases/case-movplan-stand-b01/05.webp",
+      "leg": "O auditório: dez cadeiras universitárias de frente para a tela, com bistrôs ao lado.",
+      "alt": "Render do interior do stand Movplan com cadeiras de prancheta em duas fileiras, tela larga na parede, canteiro de plantas e mesas altas brancas"
+    },
+    {
+      "arq": "img/cases/case-movplan-stand-b01/06.webp",
+      "leg": "O totem verde de história, com o tapete na mesma cor da arte.",
+      "alt": "Render de totem verde com o título Aqui a história ganha muito mais vida, tela, jardineira e tapete verde no piso"
+    },
+    {
+      "arq": "img/cases/case-movplan-stand-b01/07.webp",
+      "leg": "A face rosa de física e, ao fundo, a parede das marcas.",
+      "alt": "Render de totem rosa com o título Que tal ver a física acontecer, tela e jardineira, com a parede branca do fundo do stand"
+    },
+    {
+      "arq": "img/cases/case-movplan-stand-b01/08.webp",
+      "leg": "O balcão do bar, recuado e limpo depois da revisão.",
+      "alt": "Render do balcão branco com base de madeira clara e painel com o logo Movplan Soluções Educacionais, sob o teto azul"
+    }
+  ],
+  "modelo3d": {
+    "glb": "https://projetos.75lab.com.br/movplan-stand-b01/ar/stand.glb",
+    "usdz": "https://projetos.75lab.com.br/movplan-stand-b01/ar/stand.usdz",
+    "poster": "img/cases/case-movplan-stand-b01/3d.webp",
+    "leg": "O stand de 15 × 9,9 m em 3D, com a luz do render gravada nas texturas."
+  },
+  "links": [
+    {
+      "t": "Fazer o tour 360° pelo stand",
+      "u": "https://projetos.75lab.com.br/movplan-stand-b01/"
+    },
+    {
+      "t": "Ver o stand em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/movplan-stand-b01/ar/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Dá para ajustar um stand que só existe em imagens prontas?",
+      "a": "Dá, reconstruindo o stand em 3D a partir das próprias imagens. No B01 da Movplan, as medidas saíram da elevação com escala e da vista aérea. Com o modelo pronto, os seis ajustes da revisão foram feitos nele e todas as vistas saíram de novo."
+    },
+    {
+      "q": "Qual a diferença entre render com ajuste em imagem e stand modelado de verdade?",
+      "a": "No modelo, a mudança vale para todas as vistas de uma vez. Luz, sombra e reflexo são recalculados, e o mesmo arquivo gera imagem, panorama 360° e realidade aumentada. Ajuste em imagem resolve uma vista e precisa ser repetido nas outras."
+    },
+    {
+      "q": "O que entra num pacote de visualização de stand?",
+      "a": "Neste projeto entraram o tour 360° navegável, 18 vistas em 2K, 7 panoramas 360° em 4K e o stand em realidade aumentada, com modo imersivo para andar por dentro. Tudo numa página só, com as imagens para baixar."
+    }
+  ]
 }

@@ -1,0 +1,167 @@
+{
+  "slug": "case-boticario-natal-pdv-em-ar",
+  "cliente": "O Boticário",
+  "projeto": "Natal 2026: peças de PDV em realidade aumentada",
+  "categoria": "Material de PDV",
+  "segmento": "Beleza e moda",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#1C5135",
+  "titulo": "O Boticário: vitrine e torre de Natal vistas em tamanho real",
+  "titulo_seo": "O Boticário: PDV de Natal em AR · 75 LAB",
+  "descricao": "Proposta da 75 LAB para o Natal 2026 de O Boticário: pantográfico de vitrine e torre de presentes modelados em 3D e vistos em realidade aumentada.",
+  "resumo": "O Boticário é rede de lojas de perfumaria e cosméticos. Para o Natal 2026, a 75 LAB desenhou duas peças de ponto de venda, um pantográfico de vitrine e uma torre de presentes, e publicou as duas em 3D e realidade aumentada. A ideia é ver cada peça em tamanho real, pelo celular, antes de produzir.",
+  "ficha": [
+    [
+      "Cliente",
+      "O Boticário"
+    ],
+    [
+      "Campanha",
+      "Natal 2026"
+    ],
+    [
+      "Peças",
+      "Pantográfico de vitrine e torre de presentes"
+    ],
+    [
+      "Medidas",
+      "Pantográfico de 120 × 90 × 3 cm aberto. Torre de 80 × 170 × 40 cm"
+    ],
+    [
+      "Materiais",
+      "PVC expandido impresso e papelão microondulado onda E com verniz"
+    ],
+    [
+      "Entrega",
+      "Página com 3D, realidade aumentada, foto na loja e vídeo de giro de cada peça"
+    ]
+  ],
+  "numeros": [
+    [
+      "2",
+      "peças de PDV no projeto"
+    ],
+    [
+      "120 × 90 cm",
+      "pantográfico aberto"
+    ],
+    [
+      "30 × 90 cm",
+      "pantográfico dobrado"
+    ],
+    [
+      "170 cm",
+      "altura da torre de presentes"
+    ]
+  ],
+  "desafio": [
+    "O projeto de Natal 2026 para as lojas O Boticário parte de um caminho, escrito na abertura da página: da calçada até a mesa onde se embala o presente. São dois pontos de contato com o shopper, a vitrine e o lado da mesa central.",
+    "Cada ponto pede uma peça diferente. Na vitrine, um painel pendurado ao fundo, que chega dobrado e abre no lugar. Ao lado da mesa, um expositor de chão que fica em pé sozinho e ajuda quem compra presente a responder rápido: para quem?",
+    "E peça de campanha precisa entrar na loja sem obra. A base da torre traz o compromisso impresso: instala sem furo, monta por encaixe, prova com foto. O título da página resume o resto do pedido: ver o Natal das lojas em tamanho real."
+  ],
+  "solucao": [
+    "A primeira peça é o pantográfico de vitrine. É um painel articulado em tesoura, de PVC expandido impresso, com 3 cm de profundidade. Aberto, mede 120 × 90 cm e, dobrado, 30 × 90 cm. Fica pendurado ao fundo da vitrine, em verde com faixa dourada na base e a frase \"Uma vitrine que abre como um presente\".",
+    "A segunda é a torre de presentes: um expositor de chão autoportante de 80 × 170 × 40 cm, em papelão microondulado onda E, impresso e com verniz. Tem testeira alta e prateleiras, e fica ao lado da mesa central. A testeira e as réguas das prateleiras repetem a mesma pergunta e a mesma resposta: \"Para quem? Resposta num olhar\".",
+    "As duas peças moram numa página só. Cada uma tem modelo 3D para girar, botão de realidade aumentada, foto na loja e vídeo de giro, mais a ficha com medidas, material e quantidade. No celular, o botão \"Ver no meu espaço\" põe a peça no chão da sala em tamanho real. No computador, um QR leva para o celular."
+  ],
+  "execucao": [
+    "Modelamos as duas peças em 3D nas medidas da ficha, com a arte aplicada em cada face e os produtos nas prateleiras da torre. Cada modelo saiu em dois formatos, um para abrir no navegador e outro para a realidade aumentada do iPhone.",
+    "Depois vieram as imagens. Cada peça ganhou um render em alta num corredor de loja e um vídeo de giro em MP4, os dois com botão de baixar na página, para entrar em apresentação. O cenário é uma loja genérica, usado para dar escala.",
+    "A página foi publicada em outubro de 2026. No modelo 3D, arrastar gira a peça e dois dedos aproximam. A troca entre pantográfico e torre é um toque, e a ficha muda junto."
+  ],
+  "resultados_esperados": [
+    "As duas peças vistas em tamanho real, no celular, antes de qualquer produção.",
+    "Um pantográfico que viaja dobrado em 30 × 90 cm e abre para 120 × 90 cm no fundo da vitrine.",
+    "Uma torre que monta por encaixe e instala sem furo, como diz a própria base da peça.",
+    "Instalação comprovada com foto.",
+    "A mesma comunicação de Natal da calçada até a mesa de embrulho."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-boticario-natal-pdv-em-ar/01.webp",
+      "leg": "As duas peças do projeto em render: a torre de presentes e o pantográfico de vitrine, num cenário de loja genérico.",
+      "alt": "Montagem de dois renders: à esquerda, expositor de chão verde e dourado com caixas de produto nas prateleiras; à direita, painéis verdes com o logo O Boticário e a frase Uma vitrine que abre como um presente."
+    },
+    {
+      "arq": "img/cases/case-boticario-natal-pdv-em-ar/02.webp",
+      "leg": "Torre de presentes, 80 × 170 × 40 cm, em papelão microondulado: testeira com a pergunta e réguas repetindo a frase em cada prateleira.",
+      "alt": "Expositor de chão verde com interior cor de papelão, testeira com a frase Para quem? Resposta num olhar, caixas de produto em três níveis e o logo O Boticário na base."
+    },
+    {
+      "arq": "img/cases/case-boticario-natal-pdv-em-ar/03.webp",
+      "leg": "Pantográfico de vitrine em PVC expandido: painéis verdes com faixa dourada na base. No render, a peça aparece apoiada no piso.",
+      "alt": "Dois painéis verdes sobrepostos, em pé sobre piso claro, com o logo O Boticário e a frase Uma vitrine que abre como um presente em letras pretas."
+    },
+    {
+      "arq": "img/cases/case-boticario-natal-pdv-em-ar/04.webp",
+      "leg": "A torre de perto: a base traz impresso instala sem furo, monta por encaixe, prova com foto.",
+      "alt": "Vista aproximada do expositor verde com réguas amarelas escritas Para quem? Resposta num olhar e caixas de produto brancas, vinho e rosa nas prateleiras."
+    },
+    {
+      "arq": "img/cases/case-boticario-natal-pdv-em-ar/05.webp",
+      "leg": "O modelo 3D do pantográfico, como aparece no visualizador da página antes de abrir a realidade aumentada.",
+      "alt": "Modelo 3D de dois painéis verdes sobre fundo branco, com o logo O Boticário e a frase Uma vitrine que abre como um presente."
+    }
+  ],
+  "modelo3d": {
+    "glb": "https://projetos.75lab.com.br/boticario-natal-ar/assets/20-torre-modelo.glb",
+    "usdz": "https://projetos.75lab.com.br/boticario-natal-ar/assets/21-torre-modelo.usdz",
+    "poster": "img/cases/case-boticario-natal-pdv-em-ar/3d.webp",
+    "leg": "Torre de presentes, 80 × 170 × 40 cm. Gire o modelo ou abra no celular para ver em tamanho real.",
+    "variantes": [
+      {
+        "nome": "Torre de presentes",
+        "glb": "https://projetos.75lab.com.br/boticario-natal-ar/assets/20-torre-modelo.glb",
+        "usdz": "https://projetos.75lab.com.br/boticario-natal-ar/assets/21-torre-modelo.usdz",
+        "poster": "img/cases/case-boticario-natal-pdv-em-ar/3d-torre.webp"
+      },
+      {
+        "nome": "Pantográfico de vitrine",
+        "glb": "https://projetos.75lab.com.br/boticario-natal-ar/assets/13-pantografico-modelo.glb",
+        "usdz": "https://projetos.75lab.com.br/boticario-natal-ar/assets/14-pantografico-modelo.usdz",
+        "poster": "img/cases/case-boticario-natal-pdv-em-ar/3d-pantografico.webp"
+      }
+    ]
+  },
+  "links": [
+    {
+      "t": "Ver as duas peças em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/boticario-natal-ar/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quais peças fazem parte do projeto de Natal para O Boticário?",
+      "a": "São duas. Um pantográfico de vitrine em PVC expandido, de 120 × 90 cm aberto, e uma torre de presentes em papelão microondulado, de 80 × 170 × 40 cm, para ficar ao lado da mesa central da loja."
+    },
+    {
+      "q": "Como o pantográfico chega e fica na vitrine?",
+      "a": "Ele chega dobrado e abre no lugar. É um painel articulado em tesoura que mede 30 × 90 cm fechado e 120 × 90 cm aberto, pendurado ao fundo da vitrine."
+    },
+    {
+      "q": "Para que serve ver a peça em realidade aumentada antes de produzir?",
+      "a": "Para conferir tamanho e presença no espaço real. Pelo celular, a torre de 170 cm aparece no chão em escala, e dá para andar em volta dela. No computador, um QR da página abre a mesma peça no celular."
+    }
+  ],
+  "videos": [
+    {
+      "src": "video/cases/boticario-natal-torre.mp4",
+      "leg": "Giro da torre de presentes, com a pergunta \"Para quem?\" na testeira.",
+      "laco": true,
+      "w": 1080,
+      "h": 1350,
+      "vertical": true
+    },
+    {
+      "src": "video/cases/boticario-natal-pantografico.mp4",
+      "leg": "Giro do pantográfico de vitrine aberto.",
+      "laco": true,
+      "w": 1080,
+      "h": 1350,
+      "vertical": true
+    }
+  ]
+}

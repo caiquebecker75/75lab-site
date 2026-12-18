@@ -1,0 +1,141 @@
+{
+  "slug": "case-pronta-brandbook-interativo",
+  "cliente": "PRONTA",
+  "projeto": "Brandbook interativo",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Beleza e moda",
+  "ano": "2026",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#7B3B77",
+  "titulo": "PRONTA: o guia de marca virou um site que o time usa e baixa",
+  "titulo_seo": "PRONTA: brandbook interativo da marca · 75 LAB",
+  "descricao": "A 75 LAB montou o brandbook interativo da PRONTA, marca de acessórios de cabelo: 11 capítulos, da estratégia ao planograma, com downloads num clique.",
+  "resumo": "A PRONTA é uma marca de acessórios de cabelo: prendedores, elásticos e kits. A 75 LAB transformou o guia da marca num brandbook interativo, publicado no endereço da própria PRONTA, com 11 capítulos que vão da estratégia ao planograma da gôndola. Quem cria, vende ou produz para a marca consulta a regra e baixa o arquivo no mesmo lugar.",
+  "ficha": [
+    [
+      "Cliente",
+      "PRONTA"
+    ],
+    [
+      "Categoria",
+      "Acessórios de cabelo: prendedores, elásticos e kits"
+    ],
+    [
+      "Formato",
+      "Brandbook em página única, com menu por capítulo e versão em PDF"
+    ],
+    [
+      "Conteúdo",
+      "11 capítulos: contexto, estratégia, linguagem, identidade, sistema visual, fotografia, produto e PDV, aplicações, exemplos e governança"
+    ],
+    [
+      "Downloads",
+      "Logo em 4 versões e vetor, 30 ícones, paleta, grafismos e kit completo"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "11",
+      "capítulos no guia"
+    ],
+    [
+      "30",
+      "ícones de benefício em SVG"
+    ],
+    [
+      "53",
+      "referências de fotografia comentadas"
+    ],
+    [
+      "20",
+      "peças aplicadas na galeria"
+    ]
+  ],
+  "desafio": [
+    "Acessório de cabelo é compra de segundos. O guia da PRONTA descreve a cena: a shopper passa, olha, imagina o uso e escolhe. E descreve o problema da categoria, vista como barata e sem marca, com o produto solto na gôndola e esquecido no fundo da bolsa.",
+    "A marca vivia uma virada, escrita no próprio documento: a PRONTA não está sendo reinventada, está sendo estruturada. De portfólio para plataforma, de produto para narrativa, de presença de varejo para presença de marca. O guia lista três desafios: virar lembrança de marca e não só de categoria, elevar a percepção sem elitizar e ter códigos próprios, com nome, cor, embalagem, frase e foto trabalhando juntos.",
+    "Tudo isso precisava chegar em muita gente: time, lojistas, revendedoras, criadoras de conteúdo e fornecedores de impressão. O capítulo de governança diz por quê. A marca só continua reconhecível se for repetida com cuidado quando muitas pessoas começam a criar por ela."
+  ],
+  "solucao": [
+    "Um brandbook que abre no navegador, numa página só. São 11 capítulos na ordem em que a marca se constrói: contexto, estratégia, linguagem, identidade visual, sistema visual, fotografia, produto e PDV, aplicações, exemplos e governança. Entre eles entram blocos de apoio, como a história da marca, as quatro personas, o arquétipo e a jornada de compra.",
+    "Cada regra vem com o arquivo ao lado. A paleta mostra as seis cores com HEX, RGB e CMYK. Os 30 ícones de benefício, como firmeza, conforto e não machuca, baixam um a um ou em pacote. O logotipo sai em quatro versões e em vetor, e as páginas de uso mostram o que pode e o que não pode: não distorcer, não girar, não trocar a cor.",
+    "O capítulo de PDV leva a marca até a gôndola. O planograma organiza o bloco em três níveis: olhos para desejo e margem (kits, coleções e coloridos), mãos para o que gira (prendedores, elásticos e metais) e base para entrada e volume (básicos, minis e infantil). A hierarquia da peça de ponto de venda tem quatro passos, do título que chama ao empurrão final: chamada, benefício, linha de produto e ação.",
+    "A galeria reúne 20 peças aplicadas, filtradas por sistema visual, papelaria, PDV e brindes. No PDV aparecem display de balcão, de gôndola, de piso, expositor giratório, torre e ilha, todos no roxo da marca com o logo dourado. A fotografia ganhou uma biblioteca de 53 referências, cada uma com olhar, técnica e essência anotados."
+  ],
+  "execucao": [
+    "O brandbook foi construído como um arquivo único de página, com estilo e comportamento embutidos, e as imagens e os downloads numa pasta ao lado. Isso deixa a publicação simples. O menu fixo leva direto a cada capítulo e o índice abre a lista completa.",
+    "A leitura foi pensada para rolar: a página encaixa em cada tema, os números contam até o valor e os blocos entram conforme a pessoa desce. As galerias abrem a imagem em tela cheia e cada peça tem o próprio botão de baixar. Passando o mouse nas versões do logo, a pré-visualização troca na hora. O botão Baixar PDF gera a versão impressa pelo próprio navegador.",
+    "A central de downloads junta tudo: logos, ícones, paleta, grafismos e um kit completo da marca num arquivo só. O guia foi publicado em agosto de 2026 em marca.prontabrasil.com.br, um subdomínio do site oficial da PRONTA.",
+    "O primeiro uso veio em seguida. O site da marca foi refeito a partir do brandbook, com o kit baixado dali: logos, estrela, moldura, pattern, ícones e fotos. O documento se declara vivo e está na versão 0.3, com espaço para as próximas atualizações."
+  ],
+  "resultados_esperados": [
+    "Um endereço só para consultar a regra e baixar o arquivo certo, do logo ao ícone de benefício.",
+    "Peças criadas por pessoas diferentes com a mesma cara: o guia fecha com um checklist de uso e quatro filtros de aprovação (estratégia, linguagem, visual e uso real).",
+    "A PRONTA ocupando a gôndola como bloco de marca, com o roxo criando presença e a organização por linha ajudando a escolher rápido.",
+    "Lembrança de marca e não só de categoria: a shopper sabendo qual marca procurar quando precisa de um prendedor.",
+    "Um documento que acompanha a marca: versão 0.3 no ar, com as próximas previstas para registrar data, responsável e motivo de cada mudança."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-pronta-brandbook-interativo/01.webp",
+      "leg": "Ilha de PDV da galeria de peças: o logo dourado na moldura, o roxo da marca e as gancheiras para as cartelas.",
+      "alt": "Render de expositor roxo com o logo PRONTA em dourado dentro de uma moldura fina, a frase Acessórios que completam você e fileiras de ganchos pretos."
+    },
+    {
+      "arq": "img/cases/case-pronta-brandbook-interativo/02.webp",
+      "leg": "Abertura do brandbook: menu por capítulo, botão de PDF, índice e a assinatura da marca.",
+      "alt": "Tela inicial do brandbook com o logo PRONTA em roxo no centro, a frase estar PRONTA para a vida real em dourado e o menu com os capítulos no topo."
+    },
+    {
+      "arq": "img/cases/case-pronta-brandbook-interativo/03.webp",
+      "leg": "A paleta oficial: seis cores, cada uma com o papel na marca e os códigos HEX, RGB e CMYK.",
+      "alt": "Tela do brandbook com seis cartões de cor: roxo, amarelo, lilás, dourado, rosa e creme, cada um com os códigos de cor escritos embaixo."
+    },
+    {
+      "arq": "img/cases/case-pronta-brandbook-interativo/04.webp",
+      "leg": "O planograma da gôndola em três níveis: olhos para desejo e margem, mãos para o giro, base para entrada e volume.",
+      "alt": "Tela do brandbook com um esquema de gôndola em três faixas, com blocos para kits, coleções, coloridos, prendedores, elásticos, metais, básicos, minis e infantil, e a lista de princípios de exposição ao lado."
+    },
+    {
+      "arq": "img/cases/case-pronta-brandbook-interativo/05.webp",
+      "leg": "A galeria de peças, com filtro por sistema visual, papelaria, PDV e brindes. Cada peça abre em tela cheia e tem botão de baixar.",
+      "alt": "Tela do brandbook com o título A marca ganhou corpo e uma grade de imagens: caneca, tag, caixa, mousepad, garrafa e displays roxos com o logo PRONTA."
+    },
+    {
+      "arq": "img/cases/case-pronta-brandbook-interativo/06.webp",
+      "leg": "Display de gôndola: três fileiras de gancheiras, logo no fundo e na lateral e o pattern na base.",
+      "alt": "Render de display roxo de laterais arredondadas com três fileiras de ganchos pretos, o logo PRONTA em dourado e uma faixa de grafismos lilás na base."
+    },
+    {
+      "arq": "img/cases/case-pronta-brandbook-interativo/07.webp",
+      "leg": "Embalagem com a estrela do logotipo em dourado na tampa e o pattern da marca por dentro.",
+      "alt": "Caixa roxa aberta com o logo PRONTA e uma estrela dourada na parte interna da tampa e um papel estampado em tons de lilás cobrindo o conteúdo."
+    },
+    {
+      "arq": "img/cases/case-pronta-brandbook-interativo/08.webp",
+      "leg": "Expositor giratório: corpo de chapa perfurada, ganchos nas quatro faces e o logo na testeira.",
+      "alt": "Render de expositor giratório roxo de chapa perfurada sobre base redonda, com ganchos pretos e o logo PRONTA em dourado nas faces da testeira."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que o brandbook da PRONTA tem além de logo e cor?",
+      "a": "Tem a marca inteira, em 11 capítulos. Além de identidade e sistema visual, o guia traz contexto, estratégia, tom de voz, direção de fotografia, arquitetura de linhas, planograma, aplicações em redes e e-commerce, exemplos de texto e governança."
+    },
+    {
+      "q": "Como um guia de marca ajuda na gôndola?",
+      "a": "Ele diz como o bloco da marca se organiza. O planograma do guia põe kits, coleções e coloridos no nível dos olhos, prendedores, elásticos e metais no nível das mãos e básicos, minis e infantil na base. A peça de PDV segue quatro passos: chamada, benefício, linha de produto e ação."
+    },
+    {
+      "q": "Quem produz material para a PRONTA consegue pegar os arquivos no próprio guia?",
+      "a": "Consegue. A central de downloads entrega o logo em quatro versões e em vetor, os 30 ícones em SVG, a paleta com os códigos, os grafismos e um kit completo. Nas galerias, cada peça e cada foto de referência têm o próprio botão de baixar."
+    }
+  ]
+}

@@ -1,196 +1,180 @@
 {
- "slug": "case-scala-flow-display-gravitacional",
- "cliente": "Queijos Scala",
- "projeto": "Scala Flow, display gravitacional",
- "categoria": "Material de PDV",
- "segmento": "Alimentos",
- "ano": "2026",
- "status": "em-producao",
- "publicar": true,
- "motivo_publicar": "Deck é proposta de piloto e a engenharia está na revisão R03, sem evidência de protótipo aprovado, produção ou instalação em loja. Liberar só com o ok da Scala.",
- "cor": "#BE1E28",
- "titulo": "Scala Flow: o display gravitacional do requeijão 1,5 kg da Scala",
- "titulo_seo": "Scala Flow, display gravitacional de requeijão · 75 LAB",
- "descricao": "Como a 75 LAB desenhou o Scala Flow: display gravitacional em polionda para a bisnaga de requeijão 1,5 kg da Queijos Scala, com executivo, 3D e AR.",
- "resumo": "A Queijos Scala vende o Requeijão Cremoso 1,5 kg em bisnaga flexível, que vira pilha na prateleira da geladeira. A 75 LAB propôs o Scala Flow, um display gravitacional em dois modelos, e levou a ideia até o projeto executivo, o 3D e a realidade aumentada. O objetivo é manter a frente cheia e a marca à vista sem depender de arrumação manual.",
- "ficha": [
-  [
-   "Cliente",
-   "Queijos Scala"
+  "slug": "case-scala-flow-display-gravitacional",
+  "cliente": "Queijos Scala",
+  "projeto": "Scala Flow, display gravitacional",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#BE1E28",
+  "titulo": "Scala Flow: o display gravitacional do requeijão 1,5 kg da Scala",
+  "titulo_seo": "Scala Flow, display gravitacional de requeijão · 75 LAB",
+  "descricao": "Como a 75 LAB desenhou o Scala Flow: display gravitacional em polionda para a bisnaga de requeijão 1,5 kg da Queijos Scala, com executivo, 3D e AR.",
+  "resumo": "A Queijos Scala vende o Requeijão Cremoso 1,5 kg em bisnaga flexível, que vira pilha na prateleira da geladeira. A 75 LAB propôs o Scala Flow, um display gravitacional em dois modelos, e levou a ideia até o projeto executivo, o 3D e a realidade aumentada. O objetivo é manter a frente cheia e a marca à vista sem depender de arrumação manual.",
+  "ficha": [
+    [
+      "Cliente",
+      "Queijos Scala"
+    ],
+    [
+      "Produto",
+      "Requeijão Cremoso 1,5 kg, linha profissional"
+    ],
+    [
+      "Canal",
+      "Geladeira de autosserviço"
+    ],
+    [
+      "Peças",
+      "Modelo 1 vertical e Modelo 2 horizontal, em 4 composições"
+    ],
+    [
+      "Material",
+      "Polionda 4 mm com janela de PETG 1 mm, 100% encaixe"
+    ],
+    [
+      "Entregas",
+      "Estratégia, projeto executivo, arte final, 3D, AR e página de montagem com QR"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
   ],
-  [
-   "Produto",
-   "Requeijão Cremoso 1,5 kg, linha profissional"
+  "numeros": [
+    [
+      "2",
+      "modelos de display, vertical e horizontal"
+    ],
+    [
+      "5 e 9",
+      "bisnagas por módulo, no Modelo 1 e no Modelo 2"
+    ],
+    [
+      "4 mm",
+      "de polionda, montagem só por encaixe"
+    ],
+    [
+      "13",
+      "folhas no executivo do Modelo 1, mais as facas 1:1"
+    ]
   ],
-  [
-   "Canal",
-   "Geladeira de autosserviço"
+  "desafio": [
+    "O Requeijão Cremoso 1,5 kg da Scala é uma bisnaga flexível, vendida em caixa com 12 unidades e mantida de 1 a 10 °C. É produto de quem faz pizza, molho, salgado e torta. Só que a embalagem é mole e a prateleira é plana.",
+    "Na loja, isso vira pilha. A bisnaga empilhada perde a forma, a frente fica irregular e mistura com o vizinho, e alguém precisa arrumar a geladeira o dia todo. O problema não é o produto: é o encontro da bisnaga com um móvel que não foi feito para ela.",
+    "A conta chega para a cadeia inteira. O shopper não acha o item na orientação certa, a loja gasta mão de obra, o varejista fica com estoque que não vende e a marca some atrás da pilha."
   ],
-  [
-   "Peças",
-   "Modelo 1 vertical e Modelo 2 horizontal, em 4 composições"
+  "solucao": [
+    "A virada foi parar de pedir que a bisnaga se comporte como embalagem rígida. O móvel é que se adapta a ela. Nasceu o Scala Flow, um display gravitacional: tirou uma, a próxima desce e a frente continua cheia.",
+    "São dois modelos para tipos diferentes de geladeira. O Modelo 1 é vertical, leva 5 bisnagas e pode trabalhar sozinho ou em 3 módulos lado a lado. O Modelo 2 é horizontal, leva 9 bisnagas e funciona em 1 ou 2 módulos.",
+    "Cada módulo faz seis trabalhos ao mesmo tempo: vitrine de marca, produto herói na orientação certa, canal de estoque com endereço fixo, guia gravitacional, zona de retirada e modularidade. A gente tratou a peça como infraestrutura de categoria, com planograma, instalação e treino previstos junto."
   ],
-  [
-   "Material",
-   "Polionda 4 mm com janela de PETG 1 mm, 100% encaixe"
+  "execucao": [
+    "A engenharia saiu de uma fonte única: o mesmo modelo gera faca, arte, 3D e AR, então o que aparece no render é o que vai para a gráfica. O material escolhido foi polionda 4 mm com janela de PETG 1 mm no Modelo 1, porque acrílico trinca no frio. A montagem é 100% por encaixe, com espigas e fendas, sem fita e sem cola.",
+    "O Modelo 1 ficou com 168 x 559 x 306 mm e o Modelo 2 com 508 x 516 x 306 mm. No aproveitamento de chapa, o Modelo 1 rende 3 kits por chapa de 2400 x 1200 mm e o Modelo 2 rende 10 kits em 8 chapas de 2000 x 1000 mm. Uma presilha une os módulos e o fundo fica 10 mm acima da prateleira.",
+    "O Modelo 1 passou por duas revisões. Na R02, a montagem da faca em sólidos 3D apontou 9 interferências da primeira versão, todas corrigidas, e a peça fechou com 36 espigas e interferência zero. Na R03 entrou uma meia lua de 110 x 42 mm na boca, que abriu o vão de pega de 56 para 98 mm.",
+    "O pacote fecha com executivo de 13 folhas, facas 1:1, arte final 1:1 e renders de montagem passo a passo. As 4 composições estão em realidade aumentada, em tamanho real, direto no celular e sem aplicativo. A página de montagem com QR mostra o passo a passo ao promotor e registra a instalação de cada peça por loja."
   ],
-  [
-   "Entregas",
-   "Estratégia, projeto executivo, arte final, 3D, AR e página de montagem com QR"
+  "resultados_esperados": [
+    "Frente de geladeira sempre cheia: a gravidade traz a próxima bisnaga sem ninguém puxar para a frente.",
+    "Menos arrumação manual na loja e fim da bisnaga deformada no fundo da pilha.",
+    "Marca, gramatura e linha profissional legíveis na frente do módulo, a distância.",
+    "Plano de validação previsto no deck: rota técnica com 15 lojas medidas, mais de 200 retiradas testadas no frio e piloto em campo em 12 semanas.",
+    "Piloto medido com lojas teste e lojas controle antes de escalar, com KPI definido."
   ],
-  [
-   "Ano",
-   "2026"
-  ]
- ],
- "numeros": [
-  [
-   "2",
-   "modelos de display, vertical e horizontal"
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-scala-flow-display-gravitacional/01.webp",
+      "leg": "Modelo 1 em composição de 3 módulos lado a lado, com as bisnagas de 1,5 kg visíveis pela janela.",
+      "alt": "Render de três módulos verticais vermelhos e creme do display Scala Flow, lado a lado, com bisnagas de requeijão empilhadas atrás de janelas transparentes"
+    },
+    {
+      "arq": "img/cases/case-scala-flow-display-gravitacional/02.webp",
+      "leg": "Modelo 1, um módulo: frente com a meia lua da revisão R03 na zona de retirada.",
+      "alt": "Render de um módulo vertical do display Scala Flow com logotipo Queijos Scala, texto Requeijão Cremoso 1,5 kg e recorte em meia lua na boca de saída"
+    },
+    {
+      "arq": "img/cases/case-scala-flow-display-gravitacional/03.webp",
+      "leg": "Vista em corte do Modelo 1: cinco bisnagas deitadas sobre a rampa.",
+      "alt": "Render em corte lateral do display mostrando cinco bisnagas vermelhas e creme empilhadas em canal inclinado"
+    },
+    {
+      "arq": "img/cases/case-scala-flow-display-gravitacional/04.webp",
+      "leg": "Vista explodida do Modelo 1: laterais, frente, rampa, fundo e janela de PETG.",
+      "alt": "Render com as peças planas do display separadas no espaço, incluindo duas laterais com janela, a frente e a rampa"
+    },
+    {
+      "arq": "img/cases/case-scala-flow-display-gravitacional/05.webp",
+      "leg": "Modelo 2, horizontal, para geladeiras com mais largura de prateleira.",
+      "alt": "Render de módulo horizontal vermelho com bisnagas de requeijão em degraus e uma bisnaga na bandeja de retirada"
+    },
+    {
+      "arq": "img/cases/case-scala-flow-display-gravitacional/06.webp",
+      "leg": "Modelo 2 em composição de 2 módulos unidos.",
+      "alt": "Render de dois módulos horizontais do Scala Flow encostados, cada um com bisnagas e a frente Requeijão Cremoso"
+    },
+    {
+      "arq": "img/cases/case-scala-flow-display-gravitacional/07.webp",
+      "leg": "Passo de montagem: lateral com janela encaixada na rampa.",
+      "alt": "Render de uma lateral do display em pé, com janela transparente, encaixada na base inclinada durante a montagem"
+    }
   ],
-  [
-   "5 e 9",
-   "bisnagas por módulo, no Modelo 1 e no Modelo 2"
-  ],
-  [
-   "4 mm",
-   "de polionda, montagem só por encaixe"
-  ],
-  [
-   "13",
-   "folhas no executivo do Modelo 1, mais as facas 1:1"
-  ]
- ],
- "desafio": [
-  "O Requeijão Cremoso 1,5 kg da Scala é uma bisnaga flexível, vendida em caixa com 12 unidades e mantida de 1 a 10 °C. É produto de quem faz pizza, molho, salgado e torta. Só que a embalagem é mole e a prateleira é plana.",
-  "Na loja, isso vira pilha. A bisnaga empilhada perde a forma, a frente fica irregular e mistura com o vizinho, e alguém precisa arrumar a geladeira o dia todo. O problema não é o produto: é o encontro da bisnaga com um móvel que não foi feito para ela.",
-  "A conta chega para a cadeia inteira. O shopper não acha o item na orientação certa, a loja gasta mão de obra, o varejista fica com estoque que não vende e a marca some atrás da pilha."
- ],
- "solucao": [
-  "A virada foi parar de pedir que a bisnaga se comporte como embalagem rígida. O móvel é que se adapta a ela. Nasceu o Scala Flow, um display gravitacional: tirou uma, a próxima desce e a frente continua cheia.",
-  "São dois modelos para tipos diferentes de geladeira. O Modelo 1 é vertical, leva 5 bisnagas e pode trabalhar sozinho ou em 3 módulos lado a lado. O Modelo 2 é horizontal, leva 9 bisnagas e funciona em 1 ou 2 módulos.",
-  "Cada módulo faz seis trabalhos ao mesmo tempo: vitrine de marca, produto herói na orientação certa, canal de estoque com endereço fixo, guia gravitacional, zona de retirada e modularidade. A gente tratou a peça como infraestrutura de categoria, com planograma, instalação e treino previstos junto."
- ],
- "execucao": [
-  "A engenharia saiu de uma fonte única: o mesmo modelo gera faca, arte, 3D e AR, então o que aparece no render é o que vai para a gráfica. O material escolhido foi polionda 4 mm com janela de PETG 1 mm no Modelo 1, porque acrílico trinca no frio. A montagem é 100% por encaixe, com espigas e fendas, sem fita e sem cola.",
-  "O Modelo 1 ficou com 168 x 559 x 306 mm e o Modelo 2 com 508 x 516 x 306 mm. No aproveitamento de chapa, o Modelo 1 rende 3 kits por chapa de 2400 x 1200 mm e o Modelo 2 rende 10 kits em 8 chapas de 2000 x 1000 mm. Uma presilha une os módulos e o fundo fica 10 mm acima da prateleira.",
-  "O Modelo 1 passou por duas revisões. Na R02, a montagem da faca em sólidos 3D apontou 9 interferências da primeira versão, todas corrigidas, e a peça fechou com 36 espigas e interferência zero. Na R03 entrou uma meia lua de 110 x 42 mm na boca, que abriu o vão de pega de 56 para 98 mm.",
-  "O pacote fecha com executivo de 13 folhas, facas 1:1, arte final 1:1 e renders de montagem passo a passo. As 4 composições estão em realidade aumentada, em tamanho real, direto no celular e sem aplicativo. A página de montagem com QR mostra o passo a passo ao promotor e registra a instalação de cada peça por loja."
- ],
- "resultados_esperados": [
-  "Frente de geladeira sempre cheia: a gravidade traz a próxima bisnaga sem ninguém puxar para a frente.",
-  "Menos arrumação manual na loja e fim da bisnaga deformada no fundo da pilha.",
-  "Marca, gramatura e linha profissional legíveis na frente do módulo, a distância.",
-  "Plano de validação previsto no deck: rota técnica com 15 lojas medidas, mais de 200 retiradas testadas no frio e piloto em campo em 12 semanas.",
-  "Piloto medido com lojas teste e lojas controle antes de escalar, com KPI definido."
- ],
- "resultados_medidos": [],
- "imagens": [
-  {
-   "arq": "img/cases/case-scala-flow-display-gravitacional/01.webp",
-   "leg": "Modelo 1 em composição de 3 módulos lado a lado, com as bisnagas de 1,5 kg visíveis pela janela.",
-   "alt": "Render de três módulos verticais vermelhos e creme do display Scala Flow, lado a lado, com bisnagas de requeijão empilhadas atrás de janelas transparentes"
-  },
-  {
-   "arq": "img/cases/case-scala-flow-display-gravitacional/02.webp",
-   "leg": "Modelo 1, um módulo: frente com a meia lua da revisão R03 na zona de retirada.",
-   "alt": "Render de um módulo vertical do display Scala Flow com logotipo Queijos Scala, texto Requeijão Cremoso 1,5 kg e recorte em meia lua na boca de saída"
-  },
-  {
-   "arq": "img/cases/case-scala-flow-display-gravitacional/03.webp",
-   "leg": "Vista em corte do Modelo 1: cinco bisnagas deitadas sobre a rampa.",
-   "alt": "Render em corte lateral do display mostrando cinco bisnagas vermelhas e creme empilhadas em canal inclinado"
-  },
-  {
-   "arq": "img/cases/case-scala-flow-display-gravitacional/04.webp",
-   "leg": "Vista explodida do Modelo 1: laterais, frente, rampa, fundo e janela de PETG.",
-   "alt": "Render com as peças planas do display separadas no espaço, incluindo duas laterais com janela, a frente e a rampa"
-  },
-  {
-   "arq": "img/cases/case-scala-flow-display-gravitacional/05.webp",
-   "leg": "Modelo 2, horizontal, para geladeiras com mais largura de prateleira.",
-   "alt": "Render de módulo horizontal vermelho com bisnagas de requeijão em degraus e uma bisnaga na bandeja de retirada"
-  },
-  {
-   "arq": "img/cases/case-scala-flow-display-gravitacional/06.webp",
-   "leg": "Modelo 2 em composição de 2 módulos unidos.",
-   "alt": "Render de dois módulos horizontais do Scala Flow encostados, cada um com bisnagas e a frente Requeijão Cremoso"
-  },
-  {
-   "arq": "img/cases/case-scala-flow-display-gravitacional/07.webp",
-   "leg": "Passo de montagem: lateral com janela encaixada na rampa.",
-   "alt": "Render de uma lateral do display em pé, com janela transparente, encaixada na base inclinada durante a montagem"
-  }
- ],
- "modelo3d": {
-  "glb": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-1peca.glb",
-  "usdz": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-1peca.usdz",
-  "poster": "img/cases/case-scala-flow-display-gravitacional/3d.webp",
-  "leg": "Scala Flow, Modelo 1 com 1 módulo. Gire na tela ou abra no celular em tamanho real.",
-  "variantes": [
-   {
-    "nome": "Modelo 1",
+  "modelo3d": {
     "glb": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-1peca.glb",
     "usdz": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-1peca.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-1peca-poster.webp"
-   },
-   {
-    "nome": "Modelo 1 com 3 peças",
-    "glb": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-3pecas.glb",
-    "usdz": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-3pecas.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-3pecas-poster.webp"
-   },
-   {
-    "nome": "Modelo 2",
-    "glb": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-1peca.glb",
-    "usdz": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-1peca.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-1peca-poster.webp"
-   },
-   {
-    "nome": "Modelo 2 com 2 peças",
-    "glb": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-2pecas.glb",
-    "usdz": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-2pecas.usdz",
-    "poster": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-2pecas-poster.webp"
-   }
+    "poster": "img/cases/case-scala-flow-display-gravitacional/3d.webp",
+    "leg": "Scala Flow, Modelo 1 com 1 módulo. Gire na tela ou abra no celular em tamanho real.",
+    "variantes": [
+      {
+        "nome": "Modelo 1",
+        "glb": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-1peca.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-1peca.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-1peca-poster.webp"
+      },
+      {
+        "nome": "Modelo 1 com 3 peças",
+        "glb": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-3pecas.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-3pecas.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m1-3pecas-poster.webp"
+      },
+      {
+        "nome": "Modelo 2",
+        "glb": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-1peca.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-1peca.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-1peca-poster.webp"
+      },
+      {
+        "nome": "Modelo 2 com 2 peças",
+        "glb": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-2pecas.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-2pecas.usdz",
+        "poster": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/m2-2pecas-poster.webp"
+      }
+    ]
+  },
+  "links": [
+    {
+      "t": "Ver em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/"
+    },
+    {
+      "t": "Ver a página de montagem da peça",
+      "u": "https://projetos.75lab.com.br/produtos/scala-queijos-scala-flow/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Por que o Scala Flow é de polionda e não de acrílico?",
+      "a": "Porque acrílico trinca no frio da geladeira. A polionda 4 mm aguenta a temperatura, sai plana da gráfica e monta só por encaixe, sem fita e sem cola."
+    },
+    {
+      "q": "Quantas bisnagas de 1,5 kg cabem em cada módulo?",
+      "a": "Cabem 5 bisnagas no Modelo 1, vertical, e 9 no Modelo 2, horizontal. Os módulos se unem lado a lado para ocupar a prateleira conforme o tipo de geladeira."
+    },
+    {
+      "q": "Dá para ver o display na geladeira da loja antes de produzir?",
+      "a": "Dá. As 4 composições estão em realidade aumentada em tamanho real: o time aponta o celular para a prateleira e confere o encaixe, sem instalar aplicativo."
+    }
   ]
- },
- "links": [
-  {
-   "t": "Ver em realidade aumentada",
-   "u": "https://projetos.75lab.com.br/ar/scala-queijos-scala-flow/"
-  },
-  {
-   "t": "Ver a página de montagem da peça",
-   "u": "https://projetos.75lab.com.br/produtos/scala-queijos-scala-flow/"
-  }
- ],
- "faq": [
-  {
-   "q": "Por que o Scala Flow é de polionda e não de acrílico?",
-   "a": "Porque acrílico trinca no frio da geladeira. A polionda 4 mm aguenta a temperatura, sai plana da gráfica e monta só por encaixe, sem fita e sem cola."
-  },
-  {
-   "q": "Quantas bisnagas de 1,5 kg cabem em cada módulo?",
-   "a": "Cabem 5 bisnagas no Modelo 1, vertical, e 9 no Modelo 2, horizontal. Os módulos se unem lado a lado para ocupar a prateleira conforme o tipo de geladeira."
-  },
-  {
-   "q": "Dá para ver o display na geladeira da loja antes de produzir?",
-   "a": "Dá. As 4 composições estão em realidade aumentada em tamanho real: o time aponta o celular para a prateleira e confere o encaixe, sem instalar aplicativo."
-  }
- ],
- "fontes_internas": [
-  "/Volumes/hd caique becker/Mac Caique/Projetos/scala-flow-75lab/index.html",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/scala-flow-75lab/README.md",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/scala-flow-engenharia/renders/",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/scala-queijos-scala-flow/",
-  "/Volumes/hd caique becker/Mac Caique/Projetos/produtos-75lab/scala-queijos-scala-flow/",
-  "~/.claude/projects/-Users-caiquebecker/memory/deck-scala-flow.md",
-  "~/.claude/projects/-Users-caiquebecker/memory/scala-flow-engenharia.md"
- ],
- "duvidas": [
-  "Não há registro de protótipo físico aprovado, produção ou instalação: por isso em-producao e publicar false.",
-  "O deck fala em proposta de piloto. Não achei confirmação de que a Scala aprovou a rota técnica e o piloto.",
-  "O Modelo 2 segue na revisão R01 e a memória registra pendência de ajuste nas abas da rampa.",
-  "O link do deck comercial ficou fora de links por ser proposta. O AR e a página de montagem já são públicos."
- ]
 }

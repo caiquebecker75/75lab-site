@@ -1,0 +1,189 @@
+{
+  "slug": "case-agricola-famosa-melao-pdv",
+  "cliente": "Agrícola Famosa",
+  "projeto": "Enxoval de PDV do Melão Famosa",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#0B328E",
+  "titulo": "Agrícola Famosa: 12 peças para dar marca ao melão no hortifrúti",
+  "titulo_seo": "Melão Famosa: enxoval de PDV com 12 peças · 75 LAB",
+  "descricao": "Enxoval de PDV do Melão Famosa: displays de polionda, carenagem de pallet, portal de 2,57 m, selo de bandeja e realidade aumentada. Projeto da 75 LAB.",
+  "resumo": "A Agrícola Famosa é produtora de melão e queria levar a Garantia de Doçura na Origem para dentro da loja. A 75 LAB desenhou um enxoval de 12 peças, do display de chão ao selo de bandeja, para tirar a fruta do caixote sem marca e criar um ponto de melão com nome, cor e explicação. Cada peça ganhou treinamento de montagem por QR code e cinco delas podem ser vistas em realidade aumentada.",
+  "ficha": [
+    [
+      "Cliente",
+      "Agrícola Famosa"
+    ],
+    [
+      "Marca",
+      "Melão Famosa"
+    ],
+    [
+      "Onde",
+      "Hortifrúti de supermercado e estande de feira do setor"
+    ],
+    [
+      "Peças",
+      "12: displays, carenagens, portal, testeira, infláveis, selo, envelopamento de veículo e expositor de feira"
+    ],
+    [
+      "Materiais",
+      "Polionda, papel triplex, vinil adesivo, metalon e MDF"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "12",
+      "peças no enxoval"
+    ],
+    [
+      "2,57 m",
+      "de altura no portal de entrada"
+    ],
+    [
+      "5",
+      "peças em realidade aumentada"
+    ],
+    [
+      "4",
+      "prateleiras nos displays de polionda"
+    ]
+  ],
+  "desafio": [
+    "O melão costuma chegar à loja em caixote sem marca e ficar na bancada de hortifrúti como mais uma fruta. A Agrícola Famosa queria levar a Garantia de Doçura na Origem para dentro do ponto de venda e dar ao Melão Famosa nome, cor e explicação.",
+    "O enxoval tinha três tarefas. Criar volume de exposição fora da bancada, na área de circulação. Fazer o shopper reconhecer a marca de longe e também na mão. E explicar como escolher o melão e quais são os tipos, para reduzir a dúvida na hora da compra.",
+    "Tudo isso com a mesma comunicação em frentes bem diferentes. O corredor da loja, a entrada da seção, a bandeja de melão cortado, o carro de apoio e o estande de feira precisavam falar a mesma língua."
+  ],
+  "solucao": [
+    "A gente desenhou 12 peças com uma assinatura só: Garantia de Doçura na Origem. Todas usam o azul e o verde da marca, o melão na rede como imagem principal e os selos de origem, cultivo e doçura nas laterais.",
+    "Para o ponto extra, três caminhos. O Display Polionda, em versão P e M, tem quatro prateleiras e 1,30 m de altura, com 41,2 cm ou 80,6 cm de largura. O Display Maromba é uma carenagem que veste a pilha de caixas que já chega à loja, com uma ou duas pilhas lado a lado. E a carenagem de pallet transforma o pallet inteiro em ilha de marca.",
+    "Para ser visto de longe, o portal marca a entrada do hortifrúti com 2,57 m de altura, duas colunas, arco, piso adesivado e expositor lateral de fruta. Onde não cabe portal, entra a Testeira Arco, apoiada no topo da ilha, da bancada ou da gôndola. Dois infláveis fecham o conjunto: um melão de 1,75 m e a estrela da marca, de 2 m.",
+    "Para chegar à mão do shopper, o selo de 7,5 × 5 cm vai na bandeja de melão cortado. Fora da gôndola, o enxoval inclui o envelopamento do Fiorino de apoio e um expositor vertical para o estande da IFPA 2026, com testeiras que trocam conforme o tipo de melão e a régua de como escolher."
+  ],
+  "execucao": [
+    "Os displays são de polionda corrugada com impressão 4x4 cores e recorte especial com abas de encaixe. O corpo dobra nos vincos de fábrica e as prateleiras entram de baixo para cima. A montagem prevista leva de 10 a 15 minutos.",
+    "As carenagens não sustentam peso: quem sustenta são as caixas de melão, e a peça veste a pilha por fora. Por isso o projeto não prevê cesto nem pallet novo. O portal é a peça mais trabalhosa, com 40 minutos de montagem e duas pessoas para encaixar o arco nas colunas.",
+    "O selo de bandeja é de papel triplex 200 g com dupla-face. O expositor de feira tem estrutura em metalon 30 × 30, nichos em MDF amadeirado, testeiras em PS de 5 mm e rodízios com freio.",
+    "O enxoval saiu com uma página de treinamento aberta por QR code, peça por peça: o que vem na caixa, passo a passo de montagem, medidas e arte planificada. Maromba P e M, carenagem de pallet, portal e Testeira Arco também têm modelo 3D em realidade aumentada, para a loja conferir no celular, em tamanho real, se a peça cabe antes de montar."
+  ],
+  "resultados_esperados": [
+    "Ponto extra de melão fora da bancada de hortifrúti, com volume de exposição na área de circulação.",
+    "Shopper reconhecendo o Melão Famosa de longe, pelo portal, pela testeira e pelos infláveis, e na mão, pelo selo de bandeja.",
+    "Menos dúvida na hora da compra, com comunicação que explica como escolher o melão e os tipos disponíveis.",
+    "Montagem padronizada entre lojas, com o treinamento no celular de quem instala e registro de cada instalação."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-agricola-famosa-melao-pdv/01.webp",
+      "leg": "Portal de entrada da seção: 2,57 m de altura, piso adesivado e expositor lateral de fruta.",
+      "alt": "Render do portal em arco azul e verde do Melão Famosa, com a frase Garantia de Doçura na Origem, um melão gigante na coluna direita e uma figura humana ao lado para dar escala."
+    },
+    {
+      "arq": "img/cases/case-agricola-famosa-melao-pdv/02.webp",
+      "leg": "Carenagem de pallet: o pallet de caixas vira ilha de marca.",
+      "alt": "Render de um pallet de madeira com caixas azuis de melão empilhadas, vestido por carenagem azul com testeira Melão Famosa."
+    },
+    {
+      "arq": "img/cases/case-agricola-famosa-melao-pdv/03.webp",
+      "leg": "Display Polionda M, com quatro prateleiras duplas de melão.",
+      "alt": "Render de display de chão azul com quatro prateleiras cheias de melões amarelos na rede e testeira com a frase Garantia de Doçura na Origem."
+    },
+    {
+      "arq": "img/cases/case-agricola-famosa-melao-pdv/04.webp",
+      "leg": "Display Maromba M: a carenagem veste duas pilhas de caixas.",
+      "alt": "Render de carenagem azul do Melão Famosa envolvendo caixas de papelão com melões, em três níveis, com testeira no topo."
+    },
+    {
+      "arq": "img/cases/case-agricola-famosa-melao-pdv/05.webp",
+      "leg": "Testeira Arco, para o topo da ilha, da bancada ou da gôndola.",
+      "alt": "Render de testeira em formato de arco azul e verde com o logo Melão Famosa e um melão na rede."
+    },
+    {
+      "arq": "img/cases/case-agricola-famosa-melao-pdv/06.webp",
+      "leg": "Estudo do estande para a IFPA 2026, com o expositor de tipos de melão à direita.",
+      "alt": "Render de estande verde e azul do Melão Famosa dentro de um pavilhão, com mesas e cadeiras, painel com foto de plantação e expositor com melões e melancias."
+    },
+    {
+      "arq": "img/cases/case-agricola-famosa-melao-pdv/07.webp",
+      "leg": "Envelopamento do Fiorino de apoio com a mesma comunicação do ponto de venda.",
+      "alt": "Render de um Fiorino branco visto de lado, com a lateral envelopada em azul, logo famosa e o melão sobre uma estrela verde."
+    },
+    {
+      "arq": "img/cases/case-agricola-famosa-melao-pdv/08.webp",
+      "leg": "Selo de 7,5 × 5 cm aplicado na bandeja de melão cortado.",
+      "alt": "Bandeja branca com fatias de melão embaladas em filme e um selo azul oval do Melão Famosa com a frase Garantia de Doçura na Origem."
+    }
+  ],
+  "modelo3d": {
+    "glb": "https://projetos.75lab.com.br/ar/famosa-portal-melao/display.glb",
+    "usdz": "https://projetos.75lab.com.br/ar/famosa-portal-melao/display.usdz",
+    "poster": "img/cases/case-agricola-famosa-melao-pdv/3d.webp",
+    "leg": "Portal de entrada do Melão Famosa em tamanho real: 2,57 m de altura e 2,55 m de vão.",
+    "variantes": [
+      {
+        "nome": "Portal de entrada",
+        "glb": "https://projetos.75lab.com.br/ar/famosa-portal-melao/display.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/famosa-portal-melao/display.usdz",
+        "poster": "img/cases/case-agricola-famosa-melao-pdv/3d-portal-melao.webp"
+      },
+      {
+        "nome": "Display Maromba",
+        "glb": "https://projetos.75lab.com.br/ar/famosa-display-maromba/display.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/famosa-display-maromba/display.usdz",
+        "poster": "img/cases/case-agricola-famosa-melao-pdv/3d-display-maromba.webp"
+      },
+      {
+        "nome": "Carenagem de pallet",
+        "glb": "https://projetos.75lab.com.br/ar/famosa-carenagem-melao/display.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/famosa-carenagem-melao/display.usdz",
+        "poster": "img/cases/case-agricola-famosa-melao-pdv/3d-carenagem-melao.webp"
+      },
+      {
+        "nome": "Testeira Arco",
+        "glb": "https://projetos.75lab.com.br/ar/famosa-arco-melao/display.glb",
+        "usdz": "https://projetos.75lab.com.br/ar/famosa-arco-melao/display.usdz",
+        "poster": "img/cases/case-agricola-famosa-melao-pdv/3d-arco-melao.webp"
+      }
+    ]
+  },
+  "links": [
+    {
+      "t": "Portal em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/ar/famosa-portal-melao/"
+    },
+    {
+      "t": "Display Maromba M e P em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/ar/famosa-display-maromba/"
+    },
+    {
+      "t": "Carenagem de pallet em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/ar/famosa-carenagem-melao/"
+    },
+    {
+      "t": "Testeira Arco em realidade aumentada",
+      "u": "https://projetos.75lab.com.br/ar/famosa-arco-melao/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quais peças fazem parte do enxoval de PDV do Melão Famosa?",
+      "a": "São 12 peças. Display Polionda P e M, Display Maromba P e M, carenagem de pallet, portal de entrada, Testeira Arco, inflável melão, inflável estrela, selo de bandeja, envelopamento do Fiorino e expositor vertical para feira."
+    },
+    {
+      "q": "Como a carenagem expõe melão sem ter estrutura própria?",
+      "a": "Ela veste a pilha de caixas que já chega à loja. Quem sustenta o peso são as caixas, e a carenagem cobre laterais e fundo e leva a testeira da marca. Assim o projeto dispensa cesto e pallet novos."
+    },
+    {
+      "q": "Como o promotor aprende a montar cada peça?",
+      "a": "Pelo QR code que acompanha a peça. Ele abre no celular uma página com o que vem na caixa, o passo a passo, as medidas e a arte planificada. Cinco peças também abrem em realidade aumentada, em tamanho real."
+    }
+  ]
+}

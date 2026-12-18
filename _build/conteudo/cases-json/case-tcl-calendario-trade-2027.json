@@ -1,0 +1,133 @@
+{
+  "slug": "case-tcl-calendario-trade-2027",
+  "cliente": "TCL",
+  "projeto": "Calendário sazonal e estratégia de trade 2027",
+  "categoria": "Estratégia de trade",
+  "segmento": "Eletro",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#E64C3D",
+  "titulo": "TCL: 20 ocasiões de 2027 viram um plano de loja, equipe e digital",
+  "titulo_seo": "TCL: calendário de trade marketing 2027 · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a TCL: calendário sazonal de 2027 com 20 ocasiões, quatro datas de escala, kit modular de PDV, treinamento e piloto com loja controle.",
+  "resumo": "A TCL vende geladeiras, lava e seca, ar-condicionado e TVs no Brasil. A 75 LAB transformou o calendário anual da marca em um plano de trade marketing para 2027: 20 ocasiões classificadas por força, linha branca como foco e um roteiro de execução para loja, equipe e digital. O plano nasce para a marca estar na loja antes de cada data, com produto disponível, demonstração e serviço.",
+  "ficha": [
+    [
+      "Cliente",
+      "TCL"
+    ],
+    [
+      "Categorias",
+      "Refrigeração e lavanderia como foco, climatização e entretenimento como conexões"
+    ],
+    [
+      "Canais",
+      "Redes de eletro e móveis, especialistas em climatização, e-commerce e marketplaces, regionais e B2B"
+    ],
+    [
+      "Entrega",
+      "Apresentação em HTML de 29 telas, com roteiro de fala e versão em PDF"
+    ],
+    [
+      "Base",
+      "Calendário 2026 da marca e pesquisa pública do varejo, com fonte em cada número"
+    ],
+    [
+      "Ano",
+      "Plano de 2027, apresentado em dezembro de 2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "20",
+      "ocasiões no calendário de 2027"
+    ],
+    [
+      "4",
+      "datas de escala: Consumidor, Mães, Black Friday e Natal"
+    ],
+    [
+      "4",
+      "frentes de execução, da loja ao digital"
+    ],
+    [
+      "90",
+      "dias para preparar o piloto do Dia do Consumidor"
+    ]
+  ],
+  "desafio": [
+    "A TCL já tinha um calendário anual com campanhas, vitrines, eventos e lançamentos. Ele dava visibilidade ao ano, mas não decidia: faltava dizer, para cada data e cada varejista, o que fazer, onde, com qual produto e com que antecedência.",
+    "Com 20 ocasiões no ano, não dá para fazer tudo com a mesma força. E as datas não se comparam pela mesma régua. Pelo tamanho do varejo, o Natal lidera. No índice semanal de eletro da NIQ/GfK de 2025, a Black Friday marca 254 e o Natal fica em quarto lugar, atrás da Cyber Monday e do Dia das Mães.",
+    "O canal também muda conforme a data. Na Black Friday de 2026, as vendas online com cartão cresceram 21,4% e as da loja física caíram 5,8%, segundo o ICVA da Cielo. Na intenção de compra medida por CNDL e SPC Brasil, 81% pensam em comprar a Black Friday pela internet e 79% pensam em comprar o Dia das Mães na loja.",
+    "E quase ninguém compra uma geladeira por causa da data. A ocasião antecipa ou organiza uma necessidade que já existe na casa. O plano precisava partir dessa necessidade, não do calendário promocional."
+  ],
+  "solucao": [
+    "A recomendação central cabe numa frase: ganhar a escolha exige estar presente antes da data. A linha branca, geladeira e lava e seca, é o foco. Climatização e TVs entram como conexões quando a ocasião pede. Tudo apoiado em três coisas: produto disponível na loja e no CEP do cliente, demonstração que responde à dúvida da compra e serviço de entrega, instalação e pós-venda.",
+    "As 20 ocasiões foram classificadas em três níveis. Escala para quatro datas, Consumidor, Mães, Black Friday e Natal, com campanha nacional, estoque acordado, exposição, equipe e mídia cooperada. Afinidade para sete, que entram por região, canal ou categoria, como o 11.11, o pré-verão e as liquidações locais. O resto é teste seletivo, só com espaço comercial e produto aderente.",
+    "Cada campanha escolhe uma de quatro missões de compra: trocar um eletro essencial, equipar ou renovar a casa, resolver uma rotina, receber e aproveitar em casa. A missão define o argumento. Quem troca a geladeira que parou quer disponibilidade e entrega. Quem sofre com a roupa que não seca quer ver a máquina funcionando.",
+    "No PDV, a proposta é um kit modular que troca a mensagem e não a estrutura. A base permanente fica o ano inteiro: testeira de categoria, etiqueta por SKU com tensão, capacidade, medidas e QR, e comparativo de modelos. Em cima dela entra a camada sazonal em três tamanhos: essencial, com cartaz A3 e stopper, intermediária, com vitrine e régua comparativa, e destaque, com ilha e demonstração onde a loja comporta."
+  ],
+  "execucao": [
+    "O plano foi entregue como apresentação em HTML de 29 telas, em seis paradas: para onde vamos, por quê, a estratégia, o calendário, como executar e o que teremos. O ano aparece em uma roda clicável, mês a mês, e cada uma das 20 ocasiões tem ficha própria com produto em destaque, MPDV e ativação, o que preparar e o que medir.",
+    "Cada número tem fonte e ano na tela: CNC, NIQ/GfK, Confi/Neotrust, CNDL/SPC Brasil, Cielo e MDIC. A gente também leu o Google Trends de oito produtos, de 2023 a novembro de 2026. Soundbar e monitor começam a subir três semanas antes da Black Friday e geladeira, uma. Por isso o plano pede conteúdo e preço no ar até 30 de outubro e kit na loja até 8 de novembro.",
+    "A execução se organiza em quatro frentes: sortimento e disponibilidade, loja e demonstração, equipe e serviço, digital com parceria e dados. A demonstração segue um roteiro de três passos por categoria: mostrar, conferir, orientar. A equipe entra num ciclo com microtreino de 10 minutos antes da campanha, promotor auditando a loja durante e incentivo ligado à venda validada. Para cada varejista, uma ficha conjunta com mix, contrapartidas, conta da oferta e acompanhamento.",
+    "O plano fecha com um cronograma de 90 dias, de dezembro de 2026 a março de 2027, com uma linha por área: trade, comercial e produto, agência, operações, promotores e redes, dados e finanças. O piloto usa o Dia do Consumidor, em 15 de março, com lojas ativadas ao lado de lojas parecidas sem ativação. O resultado sai em 15 dias, a tempo de ajustar a campanha de Mães."
+  ],
+  "resultados_esperados": [
+    "Uma ficha de execução por campanha e por varejista, com missão de compra, categoria líder, SKU por rede, antecedência, responsável e indicador de venda.",
+    "Verba concentrada onde a ocasião tem mais força em eletro: quatro datas de escala, sete de afinidade e testes pequenos no resto do ano.",
+    "Black Friday preparada desde agosto: mix e posições negociados com cada rede, estoque chegando em outubro e kit implantado até 8 de novembro.",
+    "Metas provisórias para o piloto: 95% de disponibilidade de SKU e 90% das lojas com kit completo e preço correto, a calibrar depois da linha de base.",
+    "Leitura de venda incremental: a mudança nas lojas ativadas comparada com a das lojas de controle, com pelo menos 4 semanas de base.",
+    "Um ritmo que se repete a cada campanha, do briefing 90 dias antes à avaliação 15 dias depois."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-tcl-calendario-trade-2027/01.webp",
+      "leg": "Abertura da apresentação: linha branca como foco, climatização e entretenimento como conexões.",
+      "alt": "Tela escura com o título Calendário sazonal e estratégia de trade marketing 2027, os logos TCL e 75 LAB e uma geladeira cinza em uma cozinha azul"
+    },
+    {
+      "arq": "img/cases/case-tcl-calendario-trade-2027/02.webp",
+      "leg": "O ano inteiro em uma roda: cada ponto é uma ocasião e cada mês abre as ações previstas.",
+      "alt": "Gráfico circular com os doze meses em volta, anel colorido das quatro estações e o mês de janeiro aberto no centro com três ações"
+    },
+    {
+      "arq": "img/cases/case-tcl-calendario-trade-2027/03.webp",
+      "leg": "A classificação das ocasiões: quatro datas de escala no centro, afinidade no anel do meio e testes seletivos na borda.",
+      "alt": "Alvo com Consumidor, Mães, Black Friday e Natal no círculo vermelho central, sete ocasiões no anel azul e seis na borda pontilhada"
+    },
+    {
+      "arq": "img/cases/case-tcl-calendario-trade-2027/04.webp",
+      "leg": "As quatro missões de compra, mapeadas na casa: cozinha, quarto, lavanderia e sala.",
+      "alt": "Desenho de uma casa em corte com geladeira na cozinha, ar-condicionado no quarto, lava e seca na lavanderia e TV na sala, com marcadores numerados de 1 a 4"
+    },
+    {
+      "arq": "img/cases/case-tcl-calendario-trade-2027/05.webp",
+      "leg": "O ritmo por praça: o mapa mostra para onde vão as compras online, com o Sudeste recebendo 55,9% (MDIC, base 2024).",
+      "alt": "Mapa do Brasil dividido em cinco regiões em tons de vermelho, com os percentuais 3,4% no Norte, 16,1% no Nordeste, 8,0% no Centro-Oeste, 55,9% no Sudeste e 16,6% no Sul"
+    },
+    {
+      "arq": "img/cases/case-tcl-calendario-trade-2027/06.webp",
+      "leg": "O kit modular: testeira de categoria, etiqueta por SKU com QR e comparativo ficam o ano inteiro, só a camada sazonal muda.",
+      "alt": "Esquema de exposição com testeira vermelha TCL Refrigeração e Lavanderia, duas geladeiras e uma lava e seca com etiquetas de modelo e QR, e um quadro Compare ao lado"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Por que a preparação da Black Friday começa em agosto?",
+      "a": "Porque quem chega em novembro só com cartaz disputa a última vitrine. No plano, agosto e setembro são para negociar mix, oferta, posições e contrapartidas com cada rede, outubro é para abastecer e o kit entra na loja até 8 de novembro. Em eletro, a semana da Black Friday de 2025 foi um terço das vendas da temporada de cinco semanas, segundo a NIQ/GfK."
+    },
+    {
+      "q": "O material de PDV é refeito a cada data do calendário?",
+      "a": "Não. A base permanente fica o ano inteiro na loja, com testeira de categoria, etiqueta por SKU e comparativo de modelos. A cada ocasião muda só a camada sazonal, em três tamanhos: a loja pequena recebe o essencial e a loja grande, o destaque com ilha e demonstração."
+    },
+    {
+      "q": "Como o plano separa a venda que o trade gerou da venda que já ia acontecer?",
+      "a": "Com lojas de controle. O piloto do Dia do Consumidor ativa um grupo de lojas e compara com lojas parecidas, da mesma rede, praça e tamanho, que não receberam a ação. A leitura usa pelo menos 4 semanas de base e toda a janela da campanha, e a diferença entre os dois grupos é o efeito da ação."
+    }
+  ]
+}

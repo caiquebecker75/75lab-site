@@ -5,6 +5,7 @@
 # Cases ainda sem liberação: ficam só na máquina, fora do repositório.
 # Para publicar um case, marque "publicar": true no JSON e libere aqui o JSON e a pasta de imagens.
 _build/rascunhos/
+_build/notas-cases/
 _build/conteudo/cases-json/case-*.json
 img/cases/case-*/
 !_build/conteudo/cases-json/case-3-maos-display-balcao.json
@@ -89,3 +90,21 @@ img/cases/case-*/
 !img/cases/case-seara-gondola-ideal/
 !_build/conteudo/cases-json/case-snickers-separador-de-compras.json
 !img/cases/case-snickers-separador-de-compras/
+!_build/conteudo/cases-json/case-agricola-famosa-melao-pdv.json
+!img/cases/case-agricola-famosa-melao-pdv/
+!_build/conteudo/cases-json/case-alltak-catalogos-de-amostras.json
+!img/cases/case-alltak-catalogos-de-amostras/
+!_build/conteudo/cases-json/case-alltak-terca-do-instalador.json
+!img/cases/case-alltak-terca-do-instalador/
+!_build/conteudo/cases-json/case-boticario-natal-pdv-em-ar.json
+!img/cases/case-boticario-natal-pdv-em-ar/
+!_build/conteudo/cases-json/case-codice-displays-por-assinatura.json
+!img/cases/case-codice-displays-por-assinatura/
+!_build/conteudo/cases-json/case-copafer-black-friday-kit-pdv.json
+!img/cases/case-copafer-black-friday-kit-pdv/
+!_build/conteudo/cases-json/case-pronta-brandbook-interativo.json
+!img/cases/case-pronta-brandbook-interativo/
+!_build/conteudo/cases-json/case-tcl-calendario-trade-2027.json
+!img/cases/case-tcl-calendario-trade-2027/
+!_build/conteudo/cases-json/case-tirol-biociclos-visibilidade-pdv.json
+!img/cases/case-tirol-biociclos-visibilidade-pdv/
