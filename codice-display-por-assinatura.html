@@ -39,7 +39,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="/img/favicon.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=20261218n">
+<link rel="stylesheet" href="/style.css?v=20261218q">
 </head>
 <body style="--cor:#1DD4C8">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -101,13 +101,15 @@
     </div>
   </div>
 </section>
-<section class="k3d" id="formatos" aria-labelledby="t-form">
+<section class="k3d fmts" id="formatos" aria-labelledby="t-form">
   <div class="wrap k3d-grid">
     <div><span class="claq"><b>02</b><span>Formatos</span></span><h2 id="t-form">Sete formatos, um módulo.</h2>
-      <p>Da torre à ilha de quatro módulos, todos usam a mesma base. Gire o modelo e, no celular, veja a ilha em tamanho real na sua loja.</p>
+      <p>Da torre à ilha de quatro módulos, todos usam a mesma base. Escolha um formato, gire o modelo e, no celular, veja o display em tamanho real na sua loja.</p>
+      <p class="fmt-atual" aria-live="polite">No palco: <b id="fmt-nome">Ilha de 4 módulos</b></p>
       <div class="acoes" style="margin-top:22px"><button class="btn btn--lime" type="button" data-ar="#mv-codice" data-url="https://projetos.75lab.com.br/ar/codice-display-universal/">Ver na minha loja <span class="arr">→</span></button></div></div>
-    <div class="k3d-palco"><model-viewer id="mv-codice" data-mv src="/img/3d/codice-ilha.glb" ios-src="/img/3d/codice-ilha.usdz" poster="/img/3d/codice-ilha.webp" alt="Ilha de displays Códice em 3D" camera-controls auto-rotate rotation-per-second="18deg" shadow-intensity="1" ar ar-modes="webxr scene-viewer quick-look" loading="lazy" touch-action="pan-y"><img slot="poster" src="/img/3d/codice-ilha.webp" alt="Ilha de displays Códice" width="793" height="1100" loading="lazy"></model-viewer></div>
+    <div class="k3d-palco"><model-viewer id="mv-codice" data-mv src="/img/3d/codice/ilha.glb" ios-src="https://projetos.75lab.com.br/ar/codice-display-universal/ilha.usdz" poster="/img/3d/codice/ilha.webp" alt="Ilha de displays Códice em 3D" camera-controls disable-pan auto-rotate rotation-per-second="16deg" camera-orbit="20deg 80deg auto" shadow-intensity="1" ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" loading="lazy" touch-action="pan-y"><img slot="poster" src="/img/3d/codice/ilha.webp" alt="Ilha de displays Códice de quatro módulos" width="664" height="900" loading="lazy"></model-viewer></div>
   </div>
+  <div class="wrap"><ul class="fmt-fila" data-ar-base="https://projetos.75lab.com.br/ar/codice-display-universal/"><li><button type="button" class="fmt" data-fmt="torre" data-nome="Torre" aria-pressed="false"><img src="/img/3d/codice/torre.webp" alt="Display Códice no formato torre" width="390" height="900" loading="lazy"><b>Torre</b><span>1 módulo · 170 × 62 × 65 cm</span><span>Um módulo: uma frente de marca no menor espaço da loja.</span><i>Ponta de gôndola e corredor</i></button></li><li><button type="button" class="fmt" data-fmt="duplo" data-nome="Duplo" aria-pressed="false"><img src="/img/3d/codice/duplo.webp" alt="Display Códice no formato duplo" width="591" height="900" loading="lazy"><b>Duplo</b><span>2 módulos · 170 × 110 × 56 cm</span><span>Dois módulos lado a lado: duas frentes num só ponto.</span><i>Dobrar a exposição da marca</i></button></li><li><button type="button" class="fmt on" data-fmt="ilha" data-nome="Ilha de 4 módulos" aria-pressed="true"><img src="/img/3d/codice/ilha.webp" alt="Display Códice no formato ilha de 4 módulos" width="664" height="900" loading="lazy"><b>Ilha de 4 módulos</b><span>4 módulos · 170 × 111 × 112 cm</span><span>Quatro frentes de marca, para ver de todos os lados do corredor.</span><i>Dominar uma categoria</i></button></li><li><button type="button" class="fmt" data-fmt="ilha-frentes" data-nome="Ilha de 2 frentes" aria-pressed="false"><img src="/img/3d/codice/ilha-frentes.webp" alt="Display Códice no formato ilha de 2 frentes" width="666" height="900" loading="lazy"><b>Ilha de 2 frentes</b><span>4 módulos · 170 × 112 × 112 cm</span><span>A mesma ilha, montada em duas grandes frentes.</span><i>Duas marcas ou duas campanhas</i></button></li><li><button type="button" class="fmt" data-fmt="baixa" data-nome="Ilha baixa" aria-pressed="false"><img src="/img/3d/codice/baixa.webp" alt="Display Códice no formato ilha baixa" width="1116" height="900" loading="lazy"><b>Ilha baixa</b><span>4 módulos · 90 × 112 × 110 cm</span><span>90 cm de altura: aparece bem sem fechar a visão da loja.</span><i>Pontas e áreas de fluxo</i></button></li><li><button type="button" class="fmt" data-fmt="baixa-aereo" data-nome="Ilha baixa com aéreo" aria-pressed="false"><img src="/img/3d/codice/baixa-aereo.webp" alt="Display Códice no formato ilha baixa com aéreo" width="901" height="900" loading="lazy"><b>Ilha baixa com aéreo</b><span>4 módulos · 118 × 112 × 110 cm</span><span>Ilha baixa com uma testeira no alto, vista do outro lado da loja.</span><i>Chamar de longe sem bloquear</i></button></li><li><button type="button" class="fmt" data-fmt="baixa-torre" data-nome="Ilha baixa com torre" aria-pressed="false"><img src="/img/3d/codice/baixa-torre.webp" alt="Display Códice no formato ilha baixa com torre" width="903" height="900" loading="lazy"><b>Ilha baixa com torre</b><span>4 módulos · 118 × 112 × 110 cm</span><span>Ilha baixa com uma torre central mais alta.</span><i>Destaque no meio da ilha</i></button></li></ul></div>
 </section>
 <section class="sec sec--white">
   <div class="wrap">
@@ -178,7 +180,8 @@
   <div class="wrap">
     <div class="rod-topo">
       <p>Ideia boa é a que <em>acontece.</em></p>
-      <img src="/img/marca/75lab-logo-lime.svg" alt="75 LAB" width="122" height="86" loading="lazy">
+      <div class="rod-marca"><img src="/img/marca/75lab-logo-lime.svg" alt="75 LAB" width="122" height="86" loading="lazy">
+        <a class="assina-abccom" href="/midia.html"><span>Empresa afiliada</span><img src="/img/imprensa/abccom-logo.png" alt="ABCCOM, ABC da Comunicação" width="136" height="45" loading="lazy"><small>Mantenedora da ABCCOM desde 2026</small></a></div>
     </div>
     <nav class="creditos" aria-label="Rodapé">
       <div><h2>SOLUÇÕES</h2><a href="/display-de-pdv.html">Display de PDV</a><a href="/ilha-e-ponta-de-gondola.html">Ilha e ponta de gôndola</a><a href="/enxoval-de-pdv.html">Enxoval de PDV</a><a href="/estandes.html">Estandes</a><a href="/realidade-aumentada-pdv.html">Realidade aumentada</a><a href="/rastreamento-material-pdv.html">Rastreamento de PDV</a><a href="/conteudo-rico-ecommerce.html">Conteúdo rico (ClickLab)</a><a href="/solucoes.html">Todas as soluções</a></div>
@@ -195,6 +198,6 @@
   </div>
 </footer>
 <a class="zap-fixo" href="https://wa.me/5511986765634?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%2075%20LAB%20e%20quero%20falar%20sobre%20um%20projeto." target="_blank" rel="noopener" aria-label="Chamar a 75 LAB no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.7-1.2A9 9 0 1012 3zM9 8.5c0 3.6 2.9 6.5 6.5 6.5"/></svg><span>WhatsApp</span></a>
-<script src="/app.js?v=20261218n" defer></script>
+<script src="/app.js?v=20261218q" defer></script>
 </body>
 </html>

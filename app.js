@@ -153,6 +153,59 @@
       }).observe(topo);
     }
   }
+  /* mural: o quadro que sai da tela volta com o próximo trabalho do acervo, sem repetir */
+  var mural = d.querySelector('.abre-mural[data-acervo]');
+  if (mural && !calmo && !economia && 'IntersectionObserver' in w) {
+    var total = +mural.getAttribute('data-acervo'), prox = +mural.getAttribute('data-de');
+    var caixa = d.querySelector('.abre-topo'), emUso = {};
+    var nome = function (n) { return '/img/abre/a/' + ('00' + n).slice(-3) + '.webp'; };
+    var fora = function (el) {
+      var r = el.getBoundingClientRect(), c = caixa.getBoundingClientRect();
+      return r.bottom < c.top - 20 || r.top > c.bottom + 20 || r.right < c.left || r.left > c.right;
+    };
+    [].forEach.call(mural.querySelectorAll('img'), function (i) { emUso[i.getAttribute('src')] = 1; });
+    var troca = function (img) {
+      var trilho = img.closest('.abre-trilho'), qs = trilho.children, k = [].indexOf.call(qs, img.parentNode);
+      var par = qs[k + (+trilho.getAttribute('data-n'))];
+      par = par && par.querySelector('img');
+      if (!par || img._indo || !fora(img.parentNode) || !fora(par.parentNode)) { return; }
+      var url, voltas = 0;
+      do { url = nome(prox); prox = prox % total + 1; voltas++; } while (emUso[url] && voltas <= total);
+      if (emUso[url]) { return; }
+      img._indo = 1;
+      var pre = new Image();
+      pre.onload = function () {
+        img._indo = 0;
+        if (!fora(img.parentNode) || !fora(par.parentNode)) { return; }
+        delete emUso[img.getAttribute('src')];
+        emUso[url] = 1; img.src = url; par.src = url;
+      };
+      pre.onerror = function () { img._indo = 0; };
+      pre.src = url;
+    };
+    var vigia = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { e.target._viu = 1; } else if (e.target._viu) { e.target._viu = 0; troca(e.target); }
+      });
+    }, { root: caixa });
+    [].forEach.call(mural.querySelectorAll('img[data-troca]'), function (i) { vigia.observe(i); });
+  }
+  /* Códice: troca o formato no palco 3D */
+  d.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('button[data-fmt]') : null;
+    if (!b) { return; }
+    var fila = b.closest('.fmt-fila'), mv = d.querySelector('#mv-codice'), k = b.getAttribute('data-fmt');
+    [].forEach.call(fila.querySelectorAll('.fmt'), function (o) { o.classList.toggle('on', o === b); o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+    if (mv) {
+      mv.setAttribute('poster', '/img/3d/codice/' + k + '.webp');
+      mv.setAttribute('src', '/img/3d/codice/' + k + '.glb');
+      mv.setAttribute('ios-src', fila.getAttribute('data-ar-base') + k + '.usdz');
+      mv.setAttribute('alt', 'Display Códice em 3D: ' + b.getAttribute('data-nome'));
+      var p = mv.querySelector('img[slot="poster"]'); if (p) { p.src = '/img/3d/codice/' + k + '.webp'; }
+      var palco = mv.closest('.k3d-palco'); if (palco && palco.getBoundingClientRect().top < 0) { palco.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+    }
+    var n = d.querySelector('#fmt-nome'); if (n) { n.textContent = b.getAttribute('data-nome'); }
+  });
   d.addEventListener('click', function (ev) {
     var a = ev.target.closest ? ev.target.closest('a[data-video]') : null;
     if (!a || a.classList.contains('toca')) { return; }

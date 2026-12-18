@@ -16,7 +16,7 @@
 ]}-->
 <section class="cena abre" aria-labelledby="h-topo">
   <div class="abre-topo">
-    <div class="abre-mural" aria-hidden="true"><div class="abre-col"><div class="abre-trilho"><figure class="abre-q"><video muted loop playsinline preload="none" poster="/img/abre/v1.webp" data-src="/video/abre-1.mp4" width="432" height="538"></video></figure><figure class="abre-q"><img src="/img/abre/ngv-2.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/mars-2.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/ngv-5.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/v1.webp" alt="" width="480" height="600" loading="lazy" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/ngv-2.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/mars-2.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/ngv-5.webp" alt="" width="480" height="600" decoding="async"></figure></div></div><div class="abre-col"><div class="abre-trilho"><figure class="abre-q"><img src="/img/abre/ngv-1.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><video muted loop playsinline preload="none" poster="/img/abre/v3.webp" data-src="/video/abre-3.mp4" width="432" height="538"></video></figure><figure class="abre-q"><img src="/img/abre/mars-1.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><video muted loop playsinline preload="none" poster="/img/abre/v2.webp" data-src="/video/abre-2.mp4" width="432" height="538"></video></figure><figure class="abre-q"><img src="/img/abre/ngv-1.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/v3.webp" alt="" width="480" height="600" loading="lazy" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/mars-1.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/v2.webp" alt="" width="480" height="600" loading="lazy" decoding="async"></figure></div></div><div class="abre-col"><div class="abre-trilho"><figure class="abre-q"><video muted loop playsinline preload="none" poster="/img/abre/v4.webp" data-src="/video/abre-4.mp4" width="432" height="538"></video></figure><figure class="abre-q"><img src="/img/abre/ngv-3.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/mars-6.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/ngv-7.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/v4.webp" alt="" width="480" height="600" loading="lazy" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/ngv-3.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/mars-6.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/ngv-7.webp" alt="" width="480" height="600" decoding="async"></figure></div></div><div class="abre-col"><div class="abre-trilho"><figure class="abre-q"><img src="/img/abre/ngv-4.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/mars-1.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/ngv-6.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/ngv-2.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/ngv-4.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/mars-1.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/ngv-6.webp" alt="" width="480" height="600" decoding="async"></figure><figure class="abre-q"><img src="/img/abre/ngv-2.webp" alt="" width="480" height="600" decoding="async"></figure></div></div></div>
+    {{mural}}
     <div class="wrap cena-grid">
       <div class="cena-txt">
         {{claq:01|Agência de PDV comprovado}}
@@ -26,7 +26,8 @@
           <a class="btn btn--lime btn--lg" href="/contato.html">Pedir orçamento <span class="arr">→</span></a>
           <a class="btn btn--fio btn--lg" href="/cases.html">Ver os cases <span class="arr">→</span></a>
         </div>
-        <p class="abre-leg">Ao lado: estandes Alltak e NGV, displays Whiskas, Pedigree e Kelco, lançamento Eudora. Projetos reais.</p>
+        <a class="assina-abccom" href="/midia.html"><span>Empresa afiliada</span><img src="/img/imprensa/abccom-logo.png" alt="ABCCOM, ABC da Comunicação" width="136" height="45"><small>Mantenedora da ABCCOM desde 2026</small></a>
+        <p class="abre-leg">Ao lado: trabalhos da 75 LAB, do estande ao display de balcão. As imagens vão trocando e não se repetem.</p>
       </div>
     </div>
   </div>
@@ -210,11 +211,25 @@
 <section class="sec sec--ink" aria-labelledby="h-grupo">
   <div class="wrap">
     <div class="sec-cab">
-      <div>{{claq:13|Grupo 75 LAB}}<h2 id="h-grupo">Uma agência e <em>três plataformas.</em></h2></div>
-      <p>O que a gente precisou para operar virou produto. Hoje o grupo resolve o PDV, a gestão, o display por assinatura e o plano com o varejo.</p>
+      <div>{{claq:13|Ecossistema 75 LAB}}<h2 id="h-grupo">Tudo ligado <em>à mesma operação.</em></h2></div>
+      <p>O que a gente precisou para operar o trade dos clientes virou produto. Hoje a agência está no centro de seis frentes que conversam entre si.</p>
     </div>
+    <div class="eco">
+      <ul class="eco-lado">
+        <li><a class="eco-no" href="/ariuno-plataforma-de-gestao.html"><img src="/img/grupo/ariuno-logo-branco.webp" alt="Ariuno" width="115" height="34" loading="lazy"><span>Gestão da operação: kanban, CRM, horas e financeiro.</span></a></li>
+        <li><a class="eco-no" href="/codice-display-por-assinatura.html"><img src="/img/grupo/codice-logo-branco.webp" alt="Códice" width="182" height="34" loading="lazy"><span>Display por assinatura, instalado e mantido na loja.</span></a></li>
+        <li><a class="eco-no" href="/trato-plataforma-de-jbp.html"><b class="eco-marca">TRATO</b><span>JBP: indústria e varejo no mesmo plano de doze meses.</span></a></li>
+      </ul>
+      <div class="eco-centro"><img src="/img/marca/75lab-logo-lime.svg" alt="75 LAB" width="122" height="86" loading="lazy"><p>Estratégia, design e produção de trade marketing</p></div>
+      <ul class="eco-lado eco-lado--dir">
+        <li><a class="eco-no" href="/case-rastreamento-de-pdv.html"><b class="eco-marca eco-marca--qr">{{ico:qr}}QR no PDV</b><span>Rastreamento: cada peça avisa onde e quando foi montada.</span></a></li>
+        <li><div class="eco-no"><b class="eco-marca">Assina <i>75</i></b><span>Contrato e aprovação assinados por link, com trilha de auditoria.</span></div></li>
+        <li><a class="eco-no" href="/conteudo-rico-ecommerce.html"><b class="eco-marca">ClickLab</b><span>Conteúdo rico para a página de produto no e-commerce.</span></a></li>
+      </ul>
+    </div>
+    <div class="sec-cab eco-sub"><div><h3>Por dentro de cada plataforma</h3></div></div>
     <div class="grupo">
-      <a class="gcard g-ariuno" href="/ariuno-plataforma-de-gestao.html"><div class="gcard-t"><img class="logo" src="/img/grupo/ariuno-logo-branco.webp" alt="Ariuno" width="115" height="34" loading="lazy"><span class="tag">Plataforma de gestão de operação</span><h3>Do briefing à nota fiscal num sistema só.</h3><p>Kanban, prazos, horas, aprovação do cliente e financeiro. O mesmo sistema que roda a 75 LAB todos os dias.</p><span class="go">Conhecer a Ariuno →</span></div><figure><img src="/img/grupo/ariuno-kanban.webp" alt="Quadro kanban da plataforma Ariuno, com dados de demonstração" loading="lazy" width="1400" height="875"></figure></a>
+      <a class="gcard g-ariuno" href="/ariuno-plataforma-de-gestao.html"><div class="gcard-t"><img class="logo" src="/img/grupo/ariuno-logo-branco.webp" alt="Ariuno" width="115" height="34" loading="lazy"><span class="tag">Plataforma de gestão de operação</span><h3>Do briefing à nota fiscal num sistema só.</h3><p>Kanban, comercial e CRM, horas, aprovação do cliente e financeiro. O mesmo sistema que roda a 75 LAB todos os dias.</p><span class="go">Conhecer a Ariuno →</span></div><figure><img src="/img/grupo/ariuno-kanban.webp" alt="Quadro kanban da plataforma Ariuno, com dados de demonstração" loading="lazy" width="1600" height="1000"></figure></a>
       <a class="gcard g-codice" href="/codice-display-por-assinatura.html"><div class="gcard-t"><img class="logo" src="/img/grupo/codice-logo-branco.webp" alt="Códice" width="182" height="34" loading="lazy"><span class="tag">Display por assinatura</span><h3>O display da sua marca, por mês.</h3><p>A Códice fabrica, instala, mantém e troca a comunicação do display nas lojas que vocês escolherem.</p><span class="go">Conhecer a Códice →</span></div><figure><img src="/img/grupo/codice-ilha-loja.webp" alt="Ilha de displays Códice instalada em um supermercado" loading="lazy" width="1400" height="787"></figure></a>
       <a class="gcard g-trato" href="/trato-plataforma-de-jbp.html"><div class="gcard-t"><span class="nome">TRATO</span><span class="tag">Plataforma de JBP</span><h3>Indústria e varejo no mesmo plano.</h3><p>Volume, preço, verba, estoque e a margem dos dois lados, no plano de doze meses.</p><span class="go">Conhecer o TRATO →</span></div><figure><img src="/img/grupo/trato-resumo.webp" alt="Tela de resumo do TRATO, com base de demonstração" loading="lazy" width="1400" height="833"></figure></a>
       <a class="gcard g-click" href="/conteudo-rico-ecommerce.html"><div class="gcard-t"><span class="nome">ClickLab</span><span class="tag">Conteúdo rico para e-commerce</span><h3>A página de produto como peça de marca.</h3><p>Descrição de produto em HTML com 3D, realidade aumentada, vídeo e simulação da loja.</p><span class="go">Conhecer o ClickLab →</span></div></a>
@@ -226,18 +241,18 @@
 <section class="sec sec--paper" aria-labelledby="h-voz">
   <div class="wrap">
     <h2 id="h-voz" class="so-leitor">O que dizem da 75 LAB</h2>
-    <div class="aspas">
+    <div class="sec-cab"><div>{{claq:14|Na imprensa e na voz do cliente}}<h2>Quem fala <em>da gente.</em></h2></div><p>Artigos dos dois sócios nos veículos do mercado e o depoimento de quem viveu um cronograma com a 75 LAB.</p></div>
+    <div class="recortes recortes--3"><a class="recorte recorte--img" href="https://propmark.com.br/artigos/criamos-o-que-gostariamos-de-ter-tido-como-clientes/" target="_blank" rel="noopener"><img src="/img/imprensa/propmark.webp" alt="Daniel Coimbra, na imagem de prévia do artigo no Propmark" width="800" height="500" loading="lazy" decoding="async"><b>Propmark</b><q>Criamos o que gostaríamos de ter tido como clientes</q><span>Artigo de Daniel Coimbra, cofundador e CEO</span></a>
+        <a class="recorte recorte--img" href="https://gironews.com/opinioes/a-loja-me-ensinou-o-que-nenhuma-apresentacao-ensinava/" target="_blank" rel="noopener"><img src="/img/imprensa/giro-news.webp" alt="Caique Becker, na imagem de prévia do artigo no Giro News" width="800" height="500" loading="lazy" decoding="async"><b>Giro News</b><q>A loja me ensinou o que nenhuma apresentação ensinava</q><span>Artigo de Caique Becker, cofundador e Head de Trade</span></a>
+        <a class="recorte recorte--img" href="https://www.abcdacomunicacao.com.br/75-lab-se-torna-mantenedora-da-abccom-e-leva-o-trade-marketing-para-a-comunidade/" target="_blank" rel="noopener"><img src="/img/imprensa/abc-da-comunicacao.webp" alt="Imagem de prévia da notícia na ABC da Comunicação: displays produzidos pela 75 LAB" width="800" height="500" loading="lazy" decoding="async"><b>ABC da Comunicação</b><q>75 LAB se torna mantenedora da ABCCOM</q><span>Notícia de 29/09/2026</span></a></div>
+    <div class="aspas aspas--so">
       <figure>
-        {{claq:14|Quem já viveu um cronograma com a gente}}
-        <blockquote style="margin-top:22px">Desde a primeira reunião, me surpreenderam com essa parte de planejamento.</blockquote>
+        
+        <blockquote>Desde a primeira reunião, me surpreenderam com essa parte de planejamento.</blockquote>
         <figcaption><cite>Marcelo Abreu · Alltak<span>Sobre o estande Alltak Decor</span></cite></figcaption>
       </figure>
-      <div class="recortes">
-        <a class="recorte" href="https://propmark.com.br/artigos/criamos-o-que-gostariamos-de-ter-tido-como-clientes/" target="_blank" rel="noopener"><b>Propmark</b><q>Criamos o que gostaríamos de ter tido como clientes</q><span>Artigo de Daniel Coimbra, cofundador e CEO</span></a>
-        <a class="recorte" href="https://gironews.com/opinioes/a-loja-me-ensinou-o-que-nenhuma-apresentacao-ensinava/" target="_blank" rel="noopener"><b>Giro News</b><q>A loja me ensinou o que nenhuma apresentação ensinava</q><span>Artigo de Caique Becker, cofundador e Head de Trade</span></a>
-        <a class="recorte" href="https://www.abcdacomunicacao.com.br/75-lab-se-torna-mantenedora-da-abccom-e-leva-o-trade-marketing-para-a-comunidade/" target="_blank" rel="noopener"><b>ABC da Comunicação</b><q>75 LAB se torna mantenedora da ABCCOM</q><span>Notícia de 29/09/2026</span></a>
-      </div>
     </div>
+    <div class="cta-linha"><a class="btn btn--ink" href="/midia.html">Todas as matérias <span class="arr">→</span></a></div>
   </div>
 </section>
 

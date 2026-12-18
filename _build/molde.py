@@ -1,11 +1,11 @@
 """Molde do site 75 LAB: cabeçalho, rodapé, ícones e blocos repetidos.
 Todas as páginas saem daqui, então menu, rodapé e tags de medição mudam em um lugar só."""
-import datetime, html, urllib.parse
+import datetime, html, json, os, urllib.parse
 
 SITE = 'https://75lab.com.br'
 FONE = '5511986765634'
 ANO = datetime.date.today().year
-VERSAO = datetime.date.today().strftime('%Y%m%d') + 'n'
+VERSAO = datetime.date.today().strftime('%Y%m%d') + 'q'
 
 
 def whats(texto='Olá, vim pelo site da 75 LAB e quero falar sobre um projeto.'):
@@ -173,7 +173,8 @@ def rodape(lang='pt'):
   <div class="wrap">
     <div class="rod-topo">
       <p>Ideia boa é a que <em>acontece.</em></p>
-      <img src="/img/marca/75lab-logo-lime.svg" alt="75 LAB" width="122" height="86" loading="lazy">
+      <div class="rod-marca"><img src="/img/marca/75lab-logo-lime.svg" alt="75 LAB" width="122" height="86" loading="lazy">
+        <a class="assina-abccom" href="/midia.html"><span>Empresa afiliada</span><img src="/img/imprensa/abccom-logo.png" alt="ABCCOM, ABC da Comunicação" width="136" height="45" loading="lazy"><small>Mantenedora da ABCCOM desde 2026</small></a></div>
     </div>
     <nav class="creditos" aria-label="Rodapé">
       {col('SOLUÇÕES', [(t, u) for _, t, _, u in SOLUCOES])}
@@ -213,18 +214,47 @@ CLIENTES = [('3coracoes', '3 Corações', 220, 221), ('alltak', 'Alltak', 220, 1
 
 
 def mural_clientes(n='05', fundo='white'):
-    """Mural com o logo de cada marca atendida. Texto igual ao das Credenciais."""
-    itens = ''.join(f'<li><img src="/img/clientes/{a}.png" alt="{html.escape(nome)}" width="{w}" height="{h}" loading="lazy" decoding="async"></li>'
-                    for a, nome, w, h in CLIENTES)
-    return f"""<section class="sec sec--{fundo} clientes" aria-labelledby="h-clientes">
-  <div class="wrap">
-    <div class="sec-cab">
-      <div>{claq(n, 'Clientes')}<h2 id="h-clientes">Marcas e redes que já aceleraram <em>com a gente.</em></h2></div>
-      <p>Marcas atendidas pela 75 LAB. A referência pode ser pedida a qualquer uma delas.</p>
-    </div>
-    <ul class="logos">{itens}</ul>
-  </div>
+    """Faixa corrida com o logo de cada marca atendida, em duas linhas."""
+    def li(c, extra=''):
+        a, nome, w, h = c
+        return f'<li{extra}><img src="/img/clientes/{a}.png" alt="{html.escape(nome)}" width="{w}" height="{h}" loading="lazy" decoding="async"></li>'
+    meio = (len(CLIENTES) + 1) // 2
+    linhas = ''
+    for k, grupo in enumerate((CLIENTES[:meio], CLIENTES[meio:])):
+        base = ''.join(li(c) for c in grupo)
+        copia = ''.join(li((c[0], '', c[2], c[3]), ' class="rep" aria-hidden="true"') for c in grupo)
+        linhas += f'<ul class="logos-corre{" logos-corre--volta" if k else ""}">{base}{copia}</ul>'
+    return f"""<section class="clientes clientes--{fundo}" aria-labelledby="h-clientes">
+  <div class="wrap clientes-cab">{claq(n, 'Clientes')}<h2 id="h-clientes">Marcas e redes que já aceleraram <em>com a gente.</em></h2></div>
+  <div class="logos-faixa">{linhas}</div>
 </section>"""
+
+
+MURAL_VIDEOS = {(0, 0): 1, (1, 1): 3, (1, 3): 2, (2, 0): 4}   # (coluna, posição): vídeo
+
+
+def mural_abertura(colunas=4, por_coluna=7):
+    """Mural da abertura: cada quadro mostra um trabalho diferente e o script vai trocando
+    os que saem da tela pelos próximos do acervo, sem repetir (ver _build/mural.py)."""
+    arq = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'conteudo', 'mural.json')
+    total = json.load(open(arq))['total']
+    n, cols = 0, ''
+    for c in range(colunas):
+        base, copia = '', ''
+        for k in range(por_coluna):
+            v = MURAL_VIDEOS.get((c, k))
+            if v:
+                base += (f'<figure class="abre-q"><video muted loop playsinline preload="none" poster="/img/abre/v{v}.webp" '
+                         f'data-src="/video/abre-{v}.mp4" width="432" height="538"></video></figure>')
+                copia += f'<figure class="abre-q"><img src="/img/abre/v{v}.webp" alt="" width="480" height="600" decoding="async"></figure>'
+            else:
+                n += 1
+                q = f'<figure class="abre-q"><img src="/img/abre/a/{n:03d}.webp" alt="" width="480" height="600" decoding="async"{{}}></figure>'
+                base += q.format(' data-troca')
+                copia += q.format('')
+        cols += f'<div class="abre-col"><div class="abre-trilho" data-n="{por_coluna}">{base}{copia}</div></div>'
+    return f'<div class="abre-mural" aria-hidden="true" data-acervo="{total}" data-de="{n + 1}">{cols}</div>'
+
 
 
 VIDEOS = [('depoimento-alltak-decor', '1min19', 'Depoimento · estande Alltak Decor', 'Marcelo Abreu, da Alltak, conta como foi o cronograma do estande.'),

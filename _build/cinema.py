@@ -52,6 +52,8 @@ def carregar_cases():
         (pub if c.get('publicar') else ras).append(c)
     ordem = {'entregue': 0, 'em-producao': 1, 'proposta': 2}
     pub.sort(key=lambda c: (ordem.get(c.get('status'), 3), -len(c['imagens']), c['cliente']))
+    for n, c in enumerate(sorted(pub + ras, key=lambda c: c['slug'])):
+        c['_i'] = n
     return pub, ras, erros
 
 
@@ -79,6 +81,31 @@ def _zoom(img, classe=''):
     alt = e(limpa(img.get("alt") or img.get("leg", "")))
     return (f'<a class="kz{(" " + classe) if classe else ""}" href="/{e(img["arq"])}" data-zoom data-leg="{e(limpa(img.get("leg", "")))}">'
             f'<img loading="lazy" src="/{e(img["arq"])}" alt="{alt}"><span class="kz-mais" aria-hidden="true">{M.ico("lupa")}</span></a>')
+
+
+_RAIOS = (5, 4, 4, 5, 4, 4, 5, 4)   # capa, números, atos, galeria, ordem, tinta, letra, efeito
+_ORDENS = (('faixa', 'kbig', 'frase', 'trilha', 'desafio', 'tela1', 'solucao', 'b3d', 'par', 'execucao', 'tela2', 'resultados', 'galeria'),
+           ('frase', 'faixa', 'trilha', 'desafio', 'tela1', 'kbig', 'solucao', 'par', 'b3d', 'execucao', 'resultados', 'tela2', 'galeria'),
+           ('trilha', 'kbig', 'faixa', 'desafio', 'frase', 'solucao', 'tela1', 'b3d', 'execucao', 'par', 'resultados', 'tela2', 'galeria'),
+           ('faixa', 'frase', 'trilha', 'desafio', 'tela1', 'solucao', 'kbig', 'par', 'execucao', 'b3d', 'tela2', 'resultados', 'galeria'))
+
+
+def _composicao(i):
+    """Uma combinação diferente para cada case: 128 mil arranjos, nenhum repetido."""
+    total = 1
+    for r in _RAIOS:
+        total *= r
+    n = (i * 7919 + 13) % total
+    d = []
+    for r in _RAIOS:
+        d.append(n % r + 1); n //= r
+    return d
+
+
+def _frase1(txt):
+    txt = limpa(txt).strip()
+    m = re.match(r'(.+?[.!?])(\s|$)', txt)
+    return m.group(1) if m else txt
 
 
 def _selo_mini(c):
@@ -116,7 +143,8 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
     todas = list(im)
     ficha_html = ''.join(f'<div>{M.ico(_ICO_FICHA.get(k.lower().strip(), "check"))}<dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k, v in ficha)
     nums = ''
-    variante = sum(ord(x) for x in c['slug']) % 3 + 1
+    kc, kn, ka, kg, ko, kt, kl, kf = _composicao(c.get('_i', sum(ord(x) for x in c['slug'])))
+    variante = f'kc{kc} kn{kn} ka{ka} kg{kg} ko{ko} kt{kt} kl{kl} kf{kf}'
     lista_n = [(limpa(n), limpa(l)) for n, l in c.get('numeros', [])[:4]]
     kbig = ''
     if lista_n:
@@ -163,7 +191,43 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
     faixa = f'<div class="kfaixa" aria-hidden="true"><div>{fx}{fx}</div></div>'
     aviso = ('<p class="rascunho">Rascunho interno · fora do site público até a 75 LAB liberar · '
              + e(limpa(c.get('motivo_publicar', ''))) + '</p>') if rascunho else ''
-    miolo = f'''<article class="kase kase--v{variante}" style="{cores(c.get('cor'))}">
+    chips = ''.join(f'<li>{e(limpa(x))}</li>' for x in (c.get('categoria'), c.get('segmento'), c.get('ano'), status) if x)
+    frase = (f'<section class="kfrase" aria-label="O projeto em uma frase"><div class="wrap"><p>{e(_frase1(c["resumo"]))}</p>'
+             f'<ul class="kchips">{chips}</ul></div></section>')
+    passos = (('desafio', 'O desafio', c['desafio']), ('solucao', 'A solução', c['solucao']), ('execucao', 'A execução', c['execucao']),
+              ('resultados', 'O resultado esperado', c['resultados_esperados']))
+    trilha = ('<nav class="ktrilha" aria-label="O case em quatro passos"><div class="wrap"><ol>' + ''.join(
+        f'<li><a href="#{k}"><span class="ktrilha-n">{n:02d}</span>{M.ico(_ICO_ATO[k])}<b>{rot}</b><span>{e(_frase1(lst[0]) if lst else "")}</span></a></li>'
+        for n, (k, rot, lst) in enumerate(passos, 1)) + '</ol></div></nav>')
+    blocos = {'faixa': faixa, 'kbig': kbig, 'frase': frase, 'trilha': trilha, 'b3d': bloco3d, 'par': par, 'galeria': galeria,
+              'tela1': _tela(i1, 'Vista 01') if i1 else '', 'tela2': _tela(i2, 'Vista 02') if i2 else '',
+              'desafio': f'''<section class="kato kato--white" id="desafio" aria-labelledby="t1">
+  <div class="wrap kato-grid">
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">01</div><span class="kato-ico">{M.ico(_ICO_ATO['desafio'])}</span><h2 id="t1">O desafio</h2></div>
+    <div class="kato-txt">{_paras(c['desafio'])}</div>
+  </div>
+</section>''',
+              'solucao': f'''<section class="kato kato--ink" id="solucao" aria-labelledby="t2">
+  <div class="wrap kato-grid">
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">02</div><span class="kato-ico">{M.ico(_ICO_ATO['solucao'])}</span><h2 id="t2">A solução</h2></div>
+    <div class="kato-txt">{_paras(c['solucao'])}</div>
+  </div>
+</section>''',
+              'execucao': f'''<section class="kato kato--white" id="execucao" aria-labelledby="t3">
+  <div class="wrap kato-grid">
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">03</div><span class="kato-ico">{M.ico(_ICO_ATO['execucao'])}</span><h2 id="t3">A execução</h2></div>
+    <div class="kato-txt">{_paras(c['execucao'])}{f'<div class="acoes">{links}</div>' if links else ''}</div>
+  </div>
+</section>''',
+              'resultados': f'''<section class="kato kato--cor" id="resultados" aria-labelledby="t4">
+  <div class="wrap kato-grid">
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">04</div><span class="kato-ico">{M.ico(_ICO_ATO['resultados'])}</span><h2 id="t4">Resultados esperados</h2></div>
+    <div class="kato-txt"><ul class="kres">{''.join(f'<li>{e(limpa(r))}</li>' for r in c['resultados_esperados'])}</ul>{medidos}
+      <p class="kres-nota">Resultados esperados são os objetivos para os quais o projeto foi desenhado. Não são números medidos.</p></div>
+  </div>
+</section>'''}
+    corpo = '\n'.join(blocos[k] for k in _ORDENS[ko - 1] if blocos.get(k))
+    miolo = f'''<article class="kase {variante}" style="{cores(c.get('cor'))}">
 {aviso}
 <div class="kprog" aria-hidden="true"></div>
 <header class="kapa{tam}">
@@ -179,38 +243,7 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
   </div>
 </header>
 <dl class="kficha"><div class="wrap">{ficha_html}</div></dl>
-{faixa}
-{kbig}
-<section class="kato kato--white" id="desafio" aria-labelledby="t1">
-  <div class="wrap kato-grid">
-    <div class="kato-cab"><div class="kato-n" aria-hidden="true">01</div><span class="kato-ico">{M.ico(_ICO_ATO['desafio'])}</span><h2 id="t1">O desafio</h2></div>
-    <div class="kato-txt">{_paras(c['desafio'])}</div>
-  </div>
-</section>
-{_tela(i1, 'Vista 01') if i1 else ''}
-<section class="kato kato--ink" id="solucao" aria-labelledby="t2">
-  <div class="wrap kato-grid">
-    <div class="kato-cab"><div class="kato-n" aria-hidden="true">02</div><span class="kato-ico">{M.ico(_ICO_ATO['solucao'])}</span><h2 id="t2">A solução</h2></div>
-    <div class="kato-txt">{_paras(c['solucao'])}</div>
-  </div>
-</section>
-{bloco3d}
-{par}
-<section class="kato kato--white" id="execucao" aria-labelledby="t3">
-  <div class="wrap kato-grid">
-    <div class="kato-cab"><div class="kato-n" aria-hidden="true">03</div><span class="kato-ico">{M.ico(_ICO_ATO['execucao'])}</span><h2 id="t3">A execução</h2></div>
-    <div class="kato-txt">{_paras(c['execucao'])}{f'<div class="acoes">{links}</div>' if links else ''}</div>
-  </div>
-</section>
-{_tela(i2, 'Vista 02') if i2 else ''}
-<section class="kato kato--cor" id="resultados" aria-labelledby="t4">
-  <div class="wrap kato-grid">
-    <div class="kato-cab"><div class="kato-n" aria-hidden="true">04</div><span class="kato-ico">{M.ico(_ICO_ATO['resultados'])}</span><h2 id="t4">Resultados esperados</h2></div>
-    <div class="kato-txt"><ul class="kres">{''.join(f'<li>{e(limpa(r))}</li>' for r in c['resultados_esperados'])}</ul>{medidos}
-      <p class="kres-nota">Resultados esperados são os objetivos para os quais o projeto foi desenhado. Não são números medidos.</p></div>
-  </div>
-</section>
-{galeria}
+{corpo}
 {M.faq_html(faq, f'Sobre o projeto {e(cli)}', 'O que mais perguntam sobre este case.') if faq else ''}
 {M.chamada('Quer um projeto assim <em>na sua gôndola?</em>', 'Conte o produto, o canal e o prazo. A gente responde com o caminho e o cronograma.')}
 {viz}

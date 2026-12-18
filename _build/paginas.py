@@ -295,6 +295,7 @@ def fichas(corpo, meta):
     corpo = corpo.replace('{{fontes}}', fontes).replace('{{whats}}', M.whats())
     corpo = re.sub(r'\{\{clientes(?::([^|}]*)\|([^}]*))?\}\}', lambda m: M.mural_clientes(m.group(1) or '05', m.group(2) or 'white'), corpo)
     corpo = re.sub(r'\{\{videos(?::([^|}]*)\|([^}]*))?\}\}', lambda m: M.videos(m.group(1) or '07', m.group(2) or 'ink'), corpo)
+    corpo = corpo.replace('{{mural}}', M.mural_abertura())
     corpo = re.sub(r'\{\{ico:([a-z]+)\}\}', lambda m: M.ico(m.group(1)), corpo)
     corpo = re.sub(r'\{\{claq:([^|}]+)\|([^}]+)\}\}', lambda m: M.claq(m.group(1), m.group(2)), corpo)
     corpo = re.sub(r'\{\{chamada:([^|}]+)\|([^}]+)\}\}', lambda m: M.chamada(m.group(1), m.group(2)), corpo)
