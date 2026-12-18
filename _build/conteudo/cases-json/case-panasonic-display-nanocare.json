@@ -1,0 +1,139 @@
+{
+  "slug": "case-panasonic-display-nanocare",
+  "cliente": "Panasonic",
+  "projeto": "Display de balcão do secador Nanocare",
+  "categoria": "Material de PDV",
+  "segmento": "Beleza e moda",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#0041C0",
+  "titulo": "Panasonic Nanocare: um display que deixa pegar o secador na mão",
+  "titulo_seo": "Panasonic Nanocare: display de balcão · 75 LAB",
+  "descricao": "Display de balcão da 75 LAB para o secador Panasonic Nanocare: acrílico iluminado, tela de 7 polegadas, bicos em nichos acesos e antifurto por cabo retrátil.",
+  "resumo": "O secador Nanocare disputa atenção no balcão da perfumaria e da drogaria, entre caixas e frascos. A 75 LAB redesenhou o display de balcão a partir de uma visita à loja. O produto fica suspenso, pode ser retirado para experimentar e volta preso por um cabo de aço retrátil. A peça foi pensada em três versões, da iluminada com tela à totalmente impressa.",
+  "ficha": [
+    [
+      "Cliente",
+      "Panasonic"
+    ],
+    [
+      "Produto",
+      "Secador Nanocare EH-NA6A"
+    ],
+    [
+      "Peça",
+      "Display de balcão com produto vivo e três bicos"
+    ],
+    [
+      "Medida",
+      "Cerca de 40 × 40 × 43 cm"
+    ],
+    [
+      "Versões",
+      "Três, com a mesma estrutura: iluminada com tela, só com tela e só impressa"
+    ],
+    [
+      "Entrega",
+      "Análise da peça atual, 3D, animação de giro e executivo"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "3",
+      "versões sobre a mesma estrutura"
+    ],
+    [
+      "7\"",
+      "de tela na parede do display"
+    ],
+    [
+      "4",
+      "cabos retráteis, um por peça"
+    ],
+    [
+      "17,5°",
+      "de inclinação do secador no suporte"
+    ]
+  ],
+  "desafio": [
+    "O ponto de partida foi o display que já estava em loja. A gente analisou fotos e vídeo da visita e listou o que a rotina de balcão exige de uma peça assim: tela sempre ligada, cabos escondidos, produto no lugar certo e acabamento que aguenta o uso.",
+    "O secador precisava de um berço próprio e de altura para aparecer entre as caixas vizinhas. E a tecnologia que justifica o produto tinha que ser entendida de longe.",
+    "Havia mais uma exigência do varejo. Secador é para pegar, sentir o peso e testar o encaixe do bico. Só que produto solto em balcão some."
+  ],
+  "solucao": [
+    "O secador virou o centro da peça. Ele fica suspenso e inclinado em dois braços de acrílico, na frente de um disco transparente com o nome nanocare gravado. As bolhas gravadas saem do bico, e a explicação da tecnologia aparece no lugar em que ela acontece.",
+    "Os três bicos ganharam nichos próprios no tampo, com nome impresso ao lado e luz no fundo. Nenhum nicho fica sem função. A tela de 7 polegadas entra embutida na parede, com moldura da mesma cor.",
+    "Para liberar o toque, cada item é preso por um cabo de aço fino. O cabo sai de um carretel com mola escondido na base. A pessoa pega o secador, experimenta e, quando solta, o cabo volta sozinho."
+  ],
+  "execucao": [
+    "A estrutura é uma caixa azul em L, com uma chapa clara dobrada por cima. O azul, o bege e a posição do logo seguem o guia da marca. O selo Japan Quality fica na frente inclinada da base.",
+    "As três versões usam a mesma base. Na mais completa, logo, bordas e nichos acendem, e a tela roda o conteúdo. Na intermediária, a tela é a única luz. Na mais simples, um texto impresso ocupa o lugar da tela e a peça não precisa de tomada.",
+    "O 3D conferiu se produto e peça não se cruzam em nenhum ponto. Depois vieram o gabarito de arte do tampo em tamanho real, uma animação de giro de 180 graus e a prancha que explica o antifurto para a loja.",
+    "Toda a parte elétrica ficou prevista dentro da base, com fonte externa e chave atrás. O objetivo é não repetir o problema do cabo solto sobre o balcão."
+  ],
+  "resultados_esperados": [
+    "Produto ao alcance da mão sem risco de sumir do balcão.",
+    "Benefício da tecnologia entendido em uma olhada.",
+    "Display que continua arrumado depois de semanas de uso.",
+    "Escolha da versão por tipo de loja, sem redesenhar a peça.",
+    "Leitura da marca a distância, mesmo em balcão cheio."
+  ],
+  "faq": [
+    {
+      "q": "Como deixar o cliente experimentar um produto caro sem perder a peça?",
+      "a": "Com cabo de aço retrátil. Ele fica preso no alto do cabo do secador e dentro de cada bico, e recolhe sozinho para dentro da base. O cliente testa à vontade e a peça volta para o lugar."
+    },
+    {
+      "q": "O que muda entre as três versões do display?",
+      "a": "Luz e tela. A estrutura, o suporte e os nichos são iguais. A versão completa tem iluminação e tela, a intermediária só a tela, e a mais simples é toda impressa e dispensa tomada."
+    },
+    {
+      "q": "Por que analisar o display antigo antes de desenhar o novo?",
+      "a": "Porque a loja mostra o que o projeto não previu. Nesse caso apareceram cabo solto, nicho vazio e tela apagada. Cada um virou um requisito do desenho novo."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-panasonic-display-nanocare/01.webp",
+      "leg": "Versão completa: logo, bordas e nichos acesos, com tela embutida.",
+      "alt": "Display de balcão azul e branco da Panasonic com secador preto suspenso, disco transparente iluminado, tela e três bicos"
+    },
+    {
+      "arq": "img/cases/case-panasonic-display-nanocare/02.webp",
+      "leg": "Cada bico tem nicho próprio, com luz no fundo.",
+      "alt": "Detalhe de três bicos de secador pretos encaixados em nichos iluminados no tampo branco do display"
+    },
+    {
+      "arq": "img/cases/case-panasonic-display-nanocare/03.webp",
+      "leg": "A tela de 7 polegadas fica embutida na parede da peça.",
+      "alt": "Tela vertical com a palavra nanoe e imagem ampliada de um fio de cabelo, em moldura branca"
+    },
+    {
+      "arq": "img/cases/case-panasonic-display-nanocare/04.webp",
+      "leg": "Sem o secador, aparecem os dois braços transparentes que sustentam o produto.",
+      "alt": "Dois suportes de acrílico em forma de gancho presos a um disco transparente com bordas iluminadas"
+    },
+    {
+      "arq": "img/cases/case-panasonic-display-nanocare/05.webp",
+      "leg": "Prancha do antifurto: cabo de aço retrátil no secador e nos três bicos.",
+      "alt": "Prancha com seis imagens numeradas mostrando o cabo de aço, o carretel com mola na base e os pés de borracha"
+    },
+    {
+      "arq": "img/cases/case-panasonic-display-nanocare/06.webp",
+      "leg": "Versão intermediária: a tela é a única luz da peça.",
+      "alt": "Display de balcão azul e bege da Panasonic com tela acesa, sem iluminação nas bordas"
+    },
+    {
+      "arq": "img/cases/case-panasonic-display-nanocare/07.webp",
+      "leg": "Versão impressa: o texto entra no lugar da tela e a peça dispensa tomada.",
+      "alt": "Display de balcão da Panasonic com o texto Hidrata e protege enquanto seca no lugar da tela"
+    }
+  ],
+  "resultados_medidos": [],
+  "links": []
+}

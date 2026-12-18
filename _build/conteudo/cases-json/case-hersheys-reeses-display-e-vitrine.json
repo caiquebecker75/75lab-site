@@ -1,0 +1,134 @@
+{
+  "slug": "case-hersheys-reeses-display-e-vitrine",
+  "cliente": "Hershey's",
+  "projeto": "Reese's: display gigante e vitrines de shopping",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#F05A23",
+  "titulo": "Reese's: o chocolate virou a forma do display e da vitrine",
+  "titulo_seo": "Reese's no Brasil: display e vitrine de PDV · 75 LAB",
+  "descricao": "Para Reese's, marca da Hershey's, a 75 LAB desenhou um display iluminado com o contorno do Peanut Butter Cup e vitrines de shopping em camadas de papelão.",
+  "resumo": "Reese's chega a muita loja brasileira como novidade: o shopper reconhece o laranja, mas nem sempre sabe o que tem dentro. A 75 LAB usou o contorno serrilhado do Peanut Butter Cup como estrutura do display e das vitrines. A peça chama de longe, explica o recheio na lateral e dá lugar fixo para os itens principais da marca.",
+  "ficha": [
+    [
+      "Cliente",
+      "Hershey's, marca Reese's"
+    ],
+    [
+      "Canal",
+      "Lojas de departamento e vitrines de shopping"
+    ],
+    [
+      "Peças",
+      "Display iluminado, adesivo de piso, vitrine em camadas e vitrine em adesivo recortado"
+    ],
+    [
+      "Medidas do display",
+      "118 × 155 × 65 cm (L × A × P)"
+    ],
+    [
+      "Escopo",
+      "Conceito, projeto 3D, comunicação e arquivos finais de vitrine"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "360°",
+      "de comunicação com dois displays encostados"
+    ],
+    [
+      "4",
+      "vitrines de shopping com medida própria"
+    ],
+    [
+      "1,55 m",
+      "de altura no display"
+    ]
+  ],
+  "desafio": [
+    "Pasta de amendoim com chocolate ao leite é uma combinação conhecida lá fora e ainda nova para boa parte do público daqui. Se a peça só mostrar o logo, o shopper acha bonito e segue andando.",
+    "O display precisava resolver três coisas ao mesmo tempo. Ser visto de longe em loja grande, explicar o produto em poucos segundos e expor os itens principais sem virar uma pilha de embalagem.",
+    "Nas vitrines, outra conta. Cada shopping tem um vão diferente, e a solução tinha que ser leve, rápida de montar e igual em todos."
+  ],
+  "solucao": [
+    "A gente partiu do próprio produto. O contorno serrilhado do Peanut Butter Cup virou o recorte das laterais, com linha de LED acompanhando a borda. No topo, o chocolate em tamanho gigante leva o logo iluminado.",
+    "Uma das laterais faz o papel de vendedor: mostra o chocolate aberto e diz que é recheio de pasta de amendoim com cobertura de chocolate ao leite. A frente concentra os itens de maior saída e a lateral menor abre espaço para o restante do portfólio.",
+    "Na base, o chocolate escorre e continua no piso, em um adesivo com o mesmo serrilhado. Dois displays encostados formam uma ilha com leitura por todos os lados.",
+    "A vitrine usa a mesma forma em camadas de papelão com luz por trás. A base traseira é modular e se adapta a vãos de tamanhos diferentes. Para quem precisa de algo ainda mais simples, existe a versão em adesivo recortado direto no vidro."
+  ],
+  "execucao": [
+    "O projeto passou por várias rodadas de 3D. No caminho, a gente também estudou três formatos compactos, de 60 × 150 × 50 cm: uma face, duas faces e um giratório de bandejas redondas para cruzamento de corredor.",
+    "As vitrines foram fechadas para quatro lojas de shopping, com frentes de 337 a 622 cm. Cada uma tem desenho técnico próprio e arte final com as cores da marca.",
+    "O display segue em desenvolvimento para produção."
+  ],
+  "resultados_esperados": [
+    "Fazer o shopper entender o que é Reese's antes de pegar a embalagem.",
+    "Dar à marca um ponto próprio na loja, reconhecível de longe pela forma.",
+    "Usar a mesma linguagem da vitrine do shopping até o corredor."
+  ],
+  "faq": [
+    {
+      "q": "O display funciona sozinho ou só em dupla?",
+      "a": "Dos dois jeitos. Um módulo encosta em parede ou ponta de corredor. Dois módulos, um de costas para o outro, formam uma ilha com comunicação em toda a volta."
+    },
+    {
+      "q": "Como a mesma vitrine serve em lojas com vão diferente?",
+      "a": "A base traseira é modular e os elementos da frente são peças recortadas soltas. Muda a largura do fundo, a composição continua a mesma."
+    },
+    {
+      "q": "Dá para usar a ideia sem iluminação?",
+      "a": "Dá. A forma serrilhada e o logo gigante já seguram a leitura. O LED reforça o contorno em loja com muita informação em volta."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-hersheys-reeses-display-e-vitrine/01.webp",
+      "leg": "Dois displays de costas formam uma ilha com leitura por todos os lados. Aplicação simulada em loja.",
+      "alt": "Consumidora pega produto em um display laranja da Reese's com recorte serrilhado, dentro de um supermercado"
+    },
+    {
+      "arq": "img/cases/case-hersheys-reeses-display-e-vitrine/02.webp",
+      "leg": "Vitrine em camadas com luz por trás do Peanut Butter Cup gigante. Aplicação simulada.",
+      "alt": "Vitrine de loja laranja com a frase Nada é como Reese's dentro de um chocolate gigante"
+    },
+    {
+      "arq": "img/cases/case-hersheys-reeses-display-e-vitrine/03.webp",
+      "leg": "A mesma vitrine fora da loja: fundo modular e peças recortadas na frente.",
+      "alt": "Estrutura de vitrine em papelão com fundo laranja, chocolates e calda em camadas"
+    },
+    {
+      "arq": "img/cases/case-hersheys-reeses-display-e-vitrine/04.webp",
+      "leg": "Frente com os itens de maior saída e lateral com o restante do portfólio.",
+      "alt": "Ilha laranja da Reese's abastecida, com prateleiras na frente e na lateral e base de chocolate"
+    },
+    {
+      "arq": "img/cases/case-hersheys-reeses-display-e-vitrine/05.webp",
+      "leg": "O logo iluminado no topo e o LED que acompanha o serrilhado.",
+      "alt": "Detalhe do topo do display com o logo Reese's sobre um chocolate gigante e borda iluminada"
+    },
+    {
+      "arq": "img/cases/case-hersheys-reeses-display-e-vitrine/06.webp",
+      "leg": "A lateral explica o recheio. O chocolate da base continua no piso.",
+      "alt": "Lateral do display com chocolate aberto e texto sobre recheio de pasta de amendoim e cobertura de chocolate ao leite"
+    },
+    {
+      "arq": "img/cases/case-hersheys-reeses-display-e-vitrine/07.webp",
+      "leg": "Arte final de uma das quatro vitrines, no formato 598 × 248 cm.",
+      "alt": "Painel horizontal laranja com a frase Nada é como Reese's e três chocolates recheados"
+    },
+    {
+      "arq": "img/cases/case-hersheys-reeses-display-e-vitrine/08.webp",
+      "leg": "Estudo do formato compacto com bandejas redondas e topo que se lê dos dois lados.",
+      "alt": "Bandeja redonda com embalagens Reese's e placa iluminada em forma de chocolate"
+    }
+  ],
+  "resultados_medidos": [],
+  "links": []
+}

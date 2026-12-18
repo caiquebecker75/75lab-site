@@ -1,0 +1,129 @@
+{
+  "slug": "case-klass-vough-estandes-beauty-fair-2026",
+  "cliente": "Klass Vough",
+  "projeto": "Dois estandes na Beauty Fair 2026",
+  "categoria": "Estande",
+  "segmento": "Beleza e moda",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#6B35C9",
+  "titulo": "Klass Vough: dois estandes, uma marca, dois jeitos de vender",
+  "titulo_seo": "Klass Vough na Beauty Fair 2026: estandes · 75 LAB",
+  "descricao": "A 75 LAB projetou dois estandes da Klass Vough para a Beauty Fair 2026: 100 m² de loja e experiência e 48 m² para receber lojistas, com a mesma linguagem.",
+  "resumo": "A Klass Vough, marca de maquiagem e acessórios de beleza, levou para a Beauty Fair dois públicos que não cabem na mesma conversa: a consumidora que quer testar e comprar, e o lojista que quer negociar. A 75 LAB desenhou um espaço para cada um. Anel suspenso, arcos iluminados e roxo amarram os dois.",
+  "ficha": [
+    [
+      "Cliente",
+      "Klass Vough"
+    ],
+    [
+      "Evento",
+      "Beauty Fair 2026"
+    ],
+    [
+      "Áreas",
+      "100 m² de varejo e experiência, 48 m² de atendimento comercial"
+    ],
+    [
+      "Peças",
+      "Anel suspenso, nichos por linha, balcões, totem de vídeo, duas salas de reunião, café e depósito"
+    ],
+    [
+      "Escopo",
+      "Key visual, conceito, projeto 3D e vistas com medidas"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "2",
+      "estandes com funções diferentes"
+    ],
+    [
+      "148 m²",
+      "de projeto somando os dois"
+    ],
+    [
+      "2",
+      "salas de reunião fechadas em vidro"
+    ]
+  ],
+  "desafio": [
+    "O rebranding da Klass Vough ia aparecer para o setor na feira. Não bastava trocar o logo da testeira. O espaço tinha que mostrar a marca nova, mais atual e ligada à beleza como forma de criar.",
+    "O briefing separou bem as funções. No estande de varejo, loja aberta e iluminada, teste de produto, área de ativação, caixa e estoque. No comercial, exposição que ensina o lojista a arrumar a loja dele, café, armário e salas privativas longe do barulho.",
+    "E cada linha da marca pedia território próprio sem quebrar a unidade."
+  ],
+  "solucao": [
+    "O ponto de encontro dos dois estandes é um anel suspenso com o nome da marca e uma cortina de fios iluminados. De longe, é o que se vê. De perto, ele marca o centro do espaço.",
+    "As linhas ficam em nichos com arco de luz, cada uma com sua cor. No estande comercial, esses nichos funcionam como uma gôndola modelo: prateleira, armário embaixo e identificação em cima, do jeito que o lojista pode repetir na loja.",
+    "As duas salas de reunião têm fechamento em vidro. Quem passa enxerga movimento, quem está dentro conversa sem competir com o som do pavilhão.",
+    "No estande de varejo, o centro é um balcão redondo com os mais vendidos e produto à mão para testar. Em volta, ilhas baixas, linha por linha, e caixa na saída."
+  ],
+  "execucao": [
+    "A gente criou também o key visual da feira, com o tema Crie sua própria beleza. Uma pincelada de maquiagem conduz a arte e aparece no totem e nas telas.",
+    "O estande comercial, de 8 × 6 m, tem duas salas com 2,40 × 2,60 m internos, café entre elas e depósito atrás da parede do fundo. O de varejo ocupa 10 × 10 m, com os quatro cantos cortados e uma parede de 4,80 m que esconde o estoque.",
+    "Além das imagens, o projeto saiu com planta e vista medida de cada móvel, para a montadora trabalhar em cima da mesma informação."
+  ],
+  "resultados_esperados": [
+    "Apresentar a marca nova como espaço, e não só como logo.",
+    "Separar venda para consumidora e negociação com lojista sem dividir a identidade.",
+    "Dar ao lojista um modelo de exposição que ele consegue repetir."
+  ],
+  "faq": [
+    {
+      "q": "Por que dois estandes e não um maior?",
+      "a": "Porque os públicos têm ritmo diferente. A consumidora testa, fotografa e compra em minutos. O lojista senta, olha a linha e negocia. Cada espaço foi desenhado para um desses tempos."
+    },
+    {
+      "q": "Como os dois parecem a mesma marca?",
+      "a": "Pelo anel suspenso, pelos arcos iluminados, pelo roxo e pelo key visual, que se repetem nos dois."
+    },
+    {
+      "q": "As salas de vidro não tiram a privacidade?",
+      "a": "O vidro segura o barulho e mantém o estande aberto à vista. A conversa fica protegida e o espaço não parece uma caixa fechada."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-klass-vough-estandes-beauty-fair-2026/01.webp",
+      "leg": "Estande comercial de 48 m²: nichos por linha, balcão de atendimento e anel suspenso.",
+      "alt": "Estande roxo da Klass Vough com anel suspenso iluminado, nichos em arco, mesas altas e balcão"
+    },
+    {
+      "arq": "img/cases/case-klass-vough-estandes-beauty-fair-2026/02.webp",
+      "leg": "Vista lateral, com a sala de reunião em vidro e a parede verde.",
+      "alt": "Lateral do estande Klass Vough com sala envidraçada, mesa redonda e folhagem"
+    },
+    {
+      "arq": "img/cases/case-klass-vough-estandes-beauty-fair-2026/03.webp",
+      "leg": "Planta do estande comercial: duas salas, café no meio e atendimento aberto na frente.",
+      "alt": "Vista de cima do estande com duas salas de reunião, café central, mesas e balcão"
+    },
+    {
+      "arq": "img/cases/case-klass-vough-estandes-beauty-fair-2026/04.webp",
+      "leg": "Nicho com arco de luz e armário embaixo, como uma gôndola modelo para o lojista.",
+      "alt": "Nichos roxos iluminados com os nomes Klass Vough e Skin Care atrás de um balcão com banquetas"
+    },
+    {
+      "arq": "img/cases/case-klass-vough-estandes-beauty-fair-2026/05.webp",
+      "leg": "Mesas de atendimento ao lado da sala 1.",
+      "alt": "Mesas altas com cadeiras roxas em frente aos nichos e à entrada da sala de reunião"
+    },
+    {
+      "arq": "img/cases/case-klass-vough-estandes-beauty-fair-2026/06.webp",
+      "leg": "Estudo de conceito do estande de 100 m²: balcão redondo com os mais vendidos.",
+      "alt": "Balcão circular com maquiagens em volta de uma coluna roxa, sob um anel iluminado da Klass Vough"
+    },
+    {
+      "arq": "img/cases/case-klass-vough-estandes-beauty-fair-2026/07.webp",
+      "leg": "Estudo de conceito do estande de 100 m² visto de cima: ilhas baixas em volta do balcão central.",
+      "alt": "Vista de cima de um estande com balcão circular no centro e ilhas redondas de produto"
+    }
+  ],
+  "resultados_medidos": [],
+  "links": []
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "case-wine-torcida-do-vinho",
+  "cliente": "Wine",
+  "projeto": "Torcida do Vinho: campanha e coleção de brindes",
+  "categoria": "Promoção e campanha",
+  "segmento": "Bebidas",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#F0613F",
+  "titulo": "Wine: o vinho do país que ganha o jogo entra com desconto",
+  "titulo_seo": "Wine: campanha Torcida do Vinho · 75 LAB",
+  "descricao": "A 75 LAB criou para a Wine a campanha Torcida do Vinho: o país vencedor da partida define o vinho com desconto, e a coleção de brindes segue o campeonato.",
+  "resumo": "Em ano de campeonato mundial de futebol, o assunto da mesa é o jogo. A 75 LAB propôs para a Wine uma campanha que liga o placar à taça: o vinho do país vencedor ganha desconto. Junto veio uma identidade visual própria e uma família de brindes, com corta-gotas colecionáveis que mudam a cada fase.",
+  "ficha": [
+    [
+      "Cliente",
+      "Wine"
+    ],
+    [
+      "Mecânica",
+      "O vinho do país vencedor da partida ganha desconto"
+    ],
+    [
+      "Identidade",
+      "Duas rotas de campanha"
+    ],
+    [
+      "Brindes",
+      "Corta-gotas, bases para taça, taça, abridor, boné, cooler, bolsa para garrafa e chaveiro"
+    ],
+    [
+      "Entrega",
+      "KV, selo da campanha e mockups das peças"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "2",
+      "rotas de identidade visual"
+    ],
+    [
+      "4",
+      "corta-gotas, um por fase da campanha"
+    ],
+    [
+      "8",
+      "tipos de brinde desenhados"
+    ]
+  ],
+  "desafio": [
+    "Vinho e futebol raramente aparecem na mesma mesa. Durante um campeonato mundial, a atenção e a compra vão para a cerveja. Quem vende vinho precisa de um motivo para entrar na conversa sem parecer convidado de última hora.",
+    "A Wine tem uma vantagem: vende vinho de vários países que também jogam bola. Faltava uma ideia simples de explicar, que coubesse numa peça de e-commerce e num brinde."
+  ],
+  "solucao": [
+    "A mecânica cabe numa frase: o vinho do país vencedor ganha desconto. Se o Brasil vence, o rótulo brasileiro entra em oferta. Cada partida vira um motivo novo para abrir a loja.",
+    "O nome Torcida do Vinho ganhou duas rotas visuais. A primeira usa a luz do estádio, com azul e roxo, e coloca o confronto do dia no topo da peça. A segunda sai do clichê do gramado e monta o nome em blocos de cor, com a bola no lugar da letra O, a camisa 10 e duas taças brindando.",
+    "O corta-gotas virou a peça de coleção. São quatro modelos, da fase de grupos até a edição de finalistas. Cada um traz uma palavra do nome da campanha, então só quem junta os quatro lê a frase inteira."
+  ],
+  "execucao": [
+    "A rota colorida foi aplicada numa família de brindes para testar a resistência da identidade em superfícies diferentes. O mesmo selo funciona em tecido no boné e na bolsa para garrafa, em plástico no cooler e em metal esmaltado no chaveiro de rolha.",
+    "As bases para taça seguem a lógica da coleção. São quatro peças que, juntas, formam o selo da campanha sobre a mesa.",
+    "Na rota do estádio, o corta-gotas leva a bandeira do país na aba. O consumidor monta a própria seleção de vinhos e reconhece cada origem pela cor."
+  ],
+  "resultados_esperados": [
+    "Um motivo de compra novo a cada partida.",
+    "Vinhos de países diferentes girando ao longo do campeonato.",
+    "Recompra puxada pela coleção de corta-gotas.",
+    "Marca presente na mesa do jogo, com peças que continuam em uso depois."
+  ],
+  "faq": [
+    {
+      "q": "Como funciona a mecânica da Torcida do Vinho?",
+      "a": "O resultado do jogo define a oferta. O vinho do país que venceu a partida entra com desconto, e a comunicação mostra o confronto do dia com as duas bandeiras."
+    },
+    {
+      "q": "Por que usar corta-gotas como brinde?",
+      "a": "Ele é útil, pequeno e tem uma área plana boa para arte. Como fica na garrafa durante o jantar, a marca aparece na mesa. E como ocupa pouco espaço, funciona bem em coleção."
+    },
+    {
+      "q": "Dá para fazer campanha de futebol sem usar marcas oficiais do campeonato?",
+      "a": "Dá. A campanha usa símbolos do futebol que são de todo mundo, como bola, campo, camisa e torcida, sem citar o nome do evento, o troféu ou os escudos."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-wine-torcida-do-vinho/01.webp",
+      "leg": "Bases para taça: as quatro peças juntas formam o selo da campanha.",
+      "alt": "Quatro bases coloridas formando o nome Torcida do Vinho, com uma taça de vinho rosé apoiada em uma delas"
+    },
+    {
+      "arq": "img/cases/case-wine-torcida-do-vinho/02.webp",
+      "leg": "Corta-gotas colecionáveis, da fase de grupos à edição de finalistas.",
+      "alt": "Quatro corta-gotas em forma de gota, nas cores verde, azul, amarelo e rosa, com desenho de campo de futebol"
+    },
+    {
+      "arq": "img/cases/case-wine-torcida-do-vinho/03.webp",
+      "leg": "Primeira rota visual: o confronto do dia e o vinho do país vencedor em oferta.",
+      "alt": "Peça azul com luzes de estádio, duas garrafas de vinho, bandeira do Brasil e as bandeiras de Brasil e França no alto"
+    },
+    {
+      "arq": "img/cases/case-wine-torcida-do-vinho/04.webp",
+      "leg": "Na rota do estádio, a bandeira do país fica na aba do corta-gotas.",
+      "alt": "Vários corta-gotas azuis com a marca Wine e bandeiras de países na aba branca"
+    },
+    {
+      "arq": "img/cases/case-wine-torcida-do-vinho/05.webp",
+      "leg": "O selo em blocos de cor aplicado no boné.",
+      "alt": "Boné laranja com aba verde e o selo Torcida do Vinho na frente"
+    },
+    {
+      "arq": "img/cases/case-wine-torcida-do-vinho/06.webp",
+      "leg": "Cooler da campanha.",
+      "alt": "Cooler cilíndrico com tampa roxa, corpo em faixas laranja, verde e rosa e o selo Torcida do Vinho"
+    },
+    {
+      "arq": "img/cases/case-wine-torcida-do-vinho/07.webp",
+      "leg": "Bolsa térmica para levar a garrafa.",
+      "alt": "Bolsa para garrafas em tecido laranja, verde e rosa com alça e o selo Torcida do Vinho"
+    },
+    {
+      "arq": "img/cases/case-wine-torcida-do-vinho/08.webp",
+      "leg": "Chaveiro em forma de rolha com o selo em esmalte.",
+      "alt": "Chaveiro metálico em forma de rolha com placa esmaltada Torcida do Vinho e corrente"
+    }
+  ],
+  "resultados_medidos": [],
+  "links": []
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "case-alltak-revestfacil-lancamento",
+  "cliente": "Alltak",
+  "projeto": "Lançamento RevestFácil: display e enxoval de PDV",
+  "categoria": "Material de PDV",
+  "segmento": "Casa e construção",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#00205B",
+  "titulo": "Alltak RevestFácil: o display que explica o produto sozinho",
+  "titulo_seo": "Alltak RevestFácil: display e enxoval de PDV · 75 LAB",
+  "descricao": "Display modular em polionda, wobbler, stopper, folder e expositor aramado criados pela 75 LAB para lançar o RevestFácil, revestimento adesivo da Alltak.",
+  "resumo": "O RevestFácil é o revestimento vinílico adesivo da Alltak para quem quer renovar a casa sem obra. Vem em rolo, na caixa, e a própria pessoa aplica. Para o lançamento em home centers, a 75 LAB desenhou um display em formato de pirâmide que atrai, explica e deixa tocar no material, com um enxoval de PDV em volta e estudos de adaptação para expositores que a loja já tem.",
+  "ficha": [
+    [
+      "Cliente",
+      "Alltak"
+    ],
+    [
+      "Produto",
+      "RevestFácil, revestimento vinílico adesivo em rolo de 1,22 × 6 m, com tecnologia Air Flow antibolhas"
+    ],
+    [
+      "Canal",
+      "Home centers e lojas de material de construção"
+    ],
+    [
+      "Display",
+      "Polionda, formato pirâmide, versões para 10 e 12 produtos"
+    ],
+    [
+      "Enxoval",
+      "Wobbler, stopper, mobile, adesivo de piso, precificador, folder, solapa e catálogo digital"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "2",
+      "versões do display: 10 e 12 produtos"
+    ],
+    [
+      "3",
+      "estudos para expositores já existentes"
+    ],
+    [
+      "3",
+      "tipos de loja visitados na pesquisa de campo"
+    ],
+    [
+      "20 × 15 cm",
+      "é o tamanho do wobbler"
+    ]
+  ],
+  "desafio": [
+    "Produto novo, categoria pouco conhecida. O material de estratégia resume o risco numa frase: o maior risco não é o consumidor rejeitar o produto, é ele não perceber o produto dentro da loja.",
+    "Em home center, há pouco promotor e pouco vendedor especializado no corredor. O shopper decide sozinho, na frente da gôndola, e compara com as soluções que já conhece. Uma caixa fechada com um rolo dentro não conta que aquilo renova uma cozinha.",
+    "Tinha ainda uma questão de posição. O RevestFácil não podia ser lido como adesivo decorativo. A conversa é de renovação de ambiente, sem obra e sem quebrar nada."
+  ],
+  "solucao": [
+    "O display faz o papel do vendedor. A jornada tem quatro passos: atrair, conhecer, experimentar e escolher. A testeira mostra o ambiente renovado. Uma lateral explica os benefícios, a outra inspira. E a área de toque traz amostras das superfícies para o shopper sentir o acabamento antes de levar.",
+    "O formato é uma pirâmide em polionda, de montagem simples. A exposição é vertical, com as caixas em pé e a cor do revestimento visível na embalagem, que vira parte do display. São duas versões: uma para 12 produtos e outra para 10, com mais área de toque.",
+    "A peça cresce com o espaço. Um display sozinho resolve um ponto extra. Dois ou três lado a lado formam um bloco. De costas um para o outro, viram ilha.",
+    "O enxoval repete o mesmo recado em cada ponto da loja: renove seus ambientes sem obra e sem quebrar nada."
+  ],
+  "execucao": [
+    "Antes do desenho, a gente foi a campo. A pesquisa passou por três tipos de loja e voltou com quatro aprendizados: exposição vertical economiza espaço, amostra aplicada tem que ficar perto do produto, a comunicação precisa ser simples e falar de transformação, e a embalagem pode trabalhar como display.",
+    "O display foi modelado em 3D, com figura humana para conferir altura e alcance. Da primeira para a segunda versão, a área de amostras ganhou espaço na lateral, com a chamada Conheça nossas superfícies.",
+    "Para lojas que já têm mobiliário, a gente estudou três caminhos: adaptar o expositor de referência da Alltak, simplificar a estrutura com espaço para até três produtos extras e criar uma moldura que veste o móvel existente.",
+    "As peças de apoio vieram com medida definida: wobbler de 20 × 15 cm, stopper de 18 × 40 cm, mobile de 38 × 30 cm, adesivo de piso de 60 × 50 cm, precificador de 13 × 6 cm e folder de 63 × 28 cm aberto, com QR Code. Os arquivos seguiram para arte-final entre agosto e setembro de 2026."
+  ],
+  "resultados_esperados": [
+    "O shopper percebe o produto no corredor e entende para que serve sem precisar de vendedor.",
+    "A textura e a cor são conferidas no toque, antes da compra.",
+    "O RevestFácil é lido como solução de renovação, e não como adesivo decorativo.",
+    "A mesma peça atende loja pequena e loja grande, pela soma de módulos.",
+    "Lojas com expositor próprio também recebem a campanha, sem trocar de móvel."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-alltak-revestfacil-lancamento/01.webp",
+      "leg": "O display em módulos de três e de dois, lado a lado.",
+      "alt": "Render de dois conjuntos de displays azuis em pirâmide com a marca Alltak RevestFácil, um com três módulos e outro com dois, cheios de caixas em pé com amostras de cor, sobre fundo cinza"
+    },
+    {
+      "arq": "img/cases/case-alltak-revestfacil-lancamento/02.webp",
+      "leg": "Estudo de escala: o display ao lado de uma pessoa.",
+      "alt": "Render de um homem em pé com um copo na mão olhando um display azul RevestFácil um pouco mais baixo que ele, com caixas em pé e amostras na lateral"
+    },
+    {
+      "arq": "img/cases/case-alltak-revestfacil-lancamento/03.webp",
+      "leg": "Testeira com o ambiente renovado e a chamada Conheça nossas superfícies.",
+      "alt": "Dois renders do display azul: à esquerda, detalhe da testeira com foto de cozinha e amostras de cor; à direita, a peça inteira"
+    },
+    {
+      "arq": "img/cases/case-alltak-revestfacil-lancamento/04.webp",
+      "leg": "A frente e a lateral com os benefícios do produto.",
+      "alt": "Dois renders do display azul RevestFácil: a peça inteira à esquerda e, à direita, detalhe da base com a marca e a lateral com ícones"
+    },
+    {
+      "arq": "img/cases/case-alltak-revestfacil-lancamento/05.webp",
+      "leg": "Wobbler de 20 × 15 cm, com o canto que descola e revela a cozinha.",
+      "alt": "Arte e mockup de wobbler azul RevestFácil preso por haste transparente, com o texto Renove seus ambientes sem obra e sem quebrar nada"
+    },
+    {
+      "arq": "img/cases/case-alltak-revestfacil-lancamento/06.webp",
+      "leg": "Stopper de 18 × 40 cm, frente e verso, e a aplicação na gôndola.",
+      "alt": "Duas faces de stopper azul RevestFácil em formato de trapézio e um círculo com a peça encaixada entre prateleiras"
+    },
+    {
+      "arq": "img/cases/case-alltak-revestfacil-lancamento/07.webp",
+      "leg": "Folder de três faces, com QR Code no painel do meio.",
+      "alt": "Folder aberto em três painéis azuis com a marca RevestFácil, QR Code, foto de ambiente e a caixa do produto"
+    },
+    {
+      "arq": "img/cases/case-alltak-revestfacil-lancamento/08.webp",
+      "leg": "Estudo em expositor aramado: testeira, régua lateral e painéis.",
+      "alt": "Render de expositor preto de arame com painéis azuis RevestFácil, visto de frente e dos dois lados, com régua vertical de informações"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Como lançar um produto de uma categoria que o shopper ainda não conhece?",
+      "a": "Fazendo o display explicar. No RevestFácil, a testeira mostra o ambiente pronto, uma lateral ensina, a outra inspira e a área de amostras deixa tocar no material. O shopper entende sem depender de vendedor."
+    },
+    {
+      "q": "O mesmo display serve para loja pequena e loja grande?",
+      "a": "Serve, porque é modular. Sozinho, ocupa um ponto extra. Em dois ou três módulos, forma um bloco. Com as costas coladas, vira ilha."
+    },
+    {
+      "q": "E quando a loja já tem expositor próprio?",
+      "a": "A campanha se adapta. A gente estudou três saídas: ajustar o expositor de referência, simplificar a estrutura ou criar uma moldura que veste o móvel que já está na loja."
+    }
+  ]
+}

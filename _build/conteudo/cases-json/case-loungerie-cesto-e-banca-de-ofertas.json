@@ -1,0 +1,127 @@
+{
+  "slug": "case-loungerie-cesto-e-banca-de-ofertas",
+  "cliente": "Loungerie",
+  "projeto": "Família de cestos e banca de ofertas para calcinhas",
+  "categoria": "Material de PDV",
+  "segmento": "Beleza e moda",
+  "ano": "2025",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#E6007E",
+  "titulo": "Loungerie: a banca de ofertas que não parece liquidação",
+  "titulo_seo": "Loungerie: cesto e banca de ofertas · 75 LAB",
+  "descricao": "A 75 LAB projetou para a Loungerie uma banca de ofertas com rodízio, três modelos de cesto e bandeja de balcão para calcinhas, com desenho técnico.",
+  "resumo": "Cesto de oferta em loja de lingerie costuma baixar o nível da vitrine. A 75 LAB desenhou para a Loungerie uma família de expositores para calcinhas que organiza por tamanho e mantém a cara da marca: banca com rodízio para o meio da loja, dois cestos altos e uma bandeja de balcão. Tudo em preto, pink e dourado, com o laço de espartilho recortado no metal.",
+  "ficha": [
+    [
+      "Cliente",
+      "Loungerie"
+    ],
+    [
+      "Peças",
+      "Banca de ofertas, cesto octogonal, cesto redondo e bandeja de balcão"
+    ],
+    [
+      "Banca",
+      "Estrutura em tubo preto, cesto interno pink com quatro divisões e rodízios"
+    ],
+    [
+      "Cestos",
+      "1,97 m de altura, 45 × 45 cm, com haste para cabides"
+    ],
+    [
+      "Bandeja",
+      "35 × 45 × 47 cm, com comunicação de 20 × 30 cm"
+    ],
+    [
+      "Entrega",
+      "3D, estudo de materiais e desenho técnico"
+    ]
+  ],
+  "numeros": [
+    [
+      "4",
+      "peças na mesma família"
+    ],
+    [
+      "8",
+      "compartimentos no cesto para separar tamanho e modelo"
+    ],
+    [
+      "1,97 m",
+      "de altura, com cabides e comunicação no topo"
+    ],
+    [
+      "45 cm",
+      "de base: cabe ao lado do caixa"
+    ]
+  ],
+  "desafio": [
+    "Calcinha em oferta vende por volume e por mão na peça. O formato que todo mundo usa é o cesto aramado cheio, e ele bagunça em meia hora, mistura tamanho e tira da loja o cuidado que o resto da marca construiu.",
+    "A Loungerie precisava dos dois: giro de produto promocional e apresentação de loja de lingerie. A peça também tinha que andar, porque a oferta muda de lugar conforme a data, e caber em lojas de shopping com corredor estreito."
+  ],
+  "solucao": [
+    "A gente tratou a oferta como produto. A banca tem duas alturas de exposição: em cima, uma haste com cabides mostra o modelo aberto. Embaixo, o cesto guarda as peças enroladas, separadas por divisórias. A cliente vê em cima, escolhe a cor e pega embaixo.",
+    "O laço de espartilho da marca virou acabamento. Ele é cortado a laser nos cantos arredondados do cesto e deixa aparecer o pink de dentro. Duas laterais são de tela, para o produto ser visto de longe, e as outras recebem comunicação que desliza em perfil e troca a cada campanha.",
+    "Para lojas com pedidos diferentes, a mesma linguagem gerou três modelos: cesto octogonal com oito divisões, cesto redondo com compartimentos em fatia e uma bandeja para balcão ou mesa. Base dourada nos cestos, preta na banca."
+  ],
+  "execucao": [
+    "O desenho técnico da banca define tubo redondo preto microtexturizado, coluna central, base em metalon 25 × 25 mm que repete o raio do cesto e rodízios de silicone, dois deles com freio. O cesto interno é em acrílico pink de 5 mm, removível para limpeza.",
+    "Nos cestos, corpo em chapa metálica preta, base em metalon com acabamento dourado brilhante e divisórias removíveis em poliestireno pink de toque aveludado. Quatro suportes de 20 × 30 cm recebem a arte nas laterais.",
+    "A banca chegou à segunda revisão de desenho, com a arara de calcinhas destacável da coluna. Nos renders ela aparece vestida com a campanha de Natal \"Presentes que abraçam\", para mostrar a troca de comunicação."
+  ],
+  "resultados_esperados": [
+    "Oferta arrumada por mais tempo, porque cada tamanho tem o seu espaço.",
+    "Giro de produto promocional sem descaracterizar a loja.",
+    "Uma estrutura para o ano todo, trocando só a lâmina de comunicação.",
+    "Mobilidade para acompanhar a data: entrada, meio da loja ou caixa."
+  ],
+  "faq": [
+    {
+      "q": "Como evitar que o cesto de ofertas vire bagunça?",
+      "a": "Com divisórias. O cesto tem compartimentos por tamanho ou modelo e as peças entram enroladas. O modelo aberto fica no cabide em cima, então a cliente não precisa desdobrar tudo para escolher."
+    },
+    {
+      "q": "A comunicação troca sem mexer no móvel?",
+      "a": "Troca. As lâminas entram em perfil nas laterais e no topo. A loja muda a campanha em poucos minutos e guarda a anterior."
+    },
+    {
+      "q": "Qual modelo serve para loja pequena?",
+      "a": "A bandeja de balcão, que ocupa cerca de 45 cm e fica no caixa ou na mesa. Para loja com corredor, o cesto de 45 × 45 cm. A banca com rodízio é para quem tem centro de loja livre."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-loungerie-cesto-e-banca-de-ofertas/01.webp",
+      "leg": "A banca de ofertas em escala com a cliente e vista de cima, com as divisórias do cesto interno.",
+      "alt": "Banca preta com cabides de calcinhas no alto e cesto com interior pink, ao lado de figura feminina em escala e de uma vista superior"
+    },
+    {
+      "arq": "img/cases/case-loungerie-cesto-e-banca-de-ofertas/02.webp",
+      "leg": "O laço de espartilho cortado a laser no canto do cesto e as quatro divisões internas.",
+      "alt": "Detalhe do cesto preto com recorte em forma de laço, tela lateral e interior pink dividido em quatro"
+    },
+    {
+      "arq": "img/cases/case-loungerie-cesto-e-banca-de-ofertas/03.webp",
+      "leg": "Cesto octogonal: montado, e aberto com as divisórias fora.",
+      "alt": "Dois cestos octogonais pretos com interior pink e base dourada, o segundo com divisórias flutuando acima"
+    },
+    {
+      "arq": "img/cases/case-loungerie-cesto-e-banca-de-ofertas/04.webp",
+      "leg": "Cesto redondo, com compartimentos em fatia.",
+      "alt": "Dois cestos redondos pretos com interior pink e base dourada, o segundo com divisórias destacadas"
+    },
+    {
+      "arq": "img/cases/case-loungerie-cesto-e-banca-de-ofertas/05.webp",
+      "leg": "Bandeja para balcão ou mesa, com oito divisões.",
+      "alt": "Bandeja preta de cantos arredondados com interior pink dividido e laço dourado na frente"
+    },
+    {
+      "arq": "img/cases/case-loungerie-cesto-e-banca-de-ofertas/06.webp",
+      "leg": "Desenho técnico da banca: planta, vista frontal e detalhe do perfil que recebe a comunicação.",
+      "alt": "Desenho técnico com planta, vista frontal e notas de material da banca"
+    }
+  ],
+  "links": [],
+  "resultados_medidos": []
+}

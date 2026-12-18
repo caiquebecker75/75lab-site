@@ -1,0 +1,137 @@
+{
+  "slug": "case-ngv-display-savedent",
+  "cliente": "NGV",
+  "projeto": "Display de chão Savedent, em duas versões",
+  "categoria": "Material de PDV",
+  "segmento": "Farma e saúde",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#3FB299",
+  "titulo": "Savedent: o mesmo display em duas versões, para comparar e decidir",
+  "titulo_seo": "Savedent (NGV): display de chão em 2 versões · 75 LAB",
+  "descricao": "A 75 LAB redesenhou o display de chão da Savedent em duas opções com a mesma medida: uma reproduz o modelo atual e a outra troca a comunicação sem ferramenta.",
+  "resumo": "A NGV precisava refazer o display de chão da Savedent, marca de higiene bucal. A 75 LAB entregou duas opções com a mesma medida externa. A primeira reproduz o display atual e simplifica a estrutura. A segunda traz comunicação trocável, níveis reguláveis e etiqueta de preço em cada gancho. As duas saíram com executivo completo para o fornecedor.",
+  "ficha": [
+    [
+      "Cliente",
+      "NGV"
+    ],
+    [
+      "Marca",
+      "Savedent, higiene bucal"
+    ],
+    [
+      "Peça",
+      "Display de chão com 4 níveis e 12 ganchos"
+    ],
+    [
+      "Medida",
+      "35,8 × 152,7 × 24 cm"
+    ],
+    [
+      "Material",
+      "Estrutura de aço com pintura preta, comunicação em PS impresso, porta-preço em PVC cristal"
+    ],
+    [
+      "Entrega",
+      "3D das duas opções, arte aplicada e executivo de produção"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "2",
+      "opções com a mesma medida externa"
+    ],
+    [
+      "12",
+      "ganchos em 4 níveis"
+    ],
+    [
+      "25 mm",
+      "de passo na regulagem de altura da opção 2"
+    ],
+    [
+      "11",
+      "folhas de executivo somando as duas opções"
+    ]
+  ],
+  "desafio": [
+    "Display de chão para escova de dente vive em corredor apertado. Ele precisa ocupar pouco espaço, aguentar reposição e ser visto de lado, que é por onde o shopper chega. O da Savedent já existia e a NGV queria produzir de novo.",
+    "A gente tirou medidas da foto e do desenho do display em uso para reconstruir a peça. A dúvida do cliente era comum: repetir o que já funciona ou aproveitar a nova tiragem para corrigir o que incomoda na loja."
+  ],
+  "solucao": [
+    "Em vez de defender uma resposta, a gente desenhou as duas. Ambas têm a mesma medida externa, a mesma arte e a mesma quantidade de ganchos. Assim a comparação fica justa: muda só a construção.",
+    "A opção 1 reproduz o display atual. A comunicação é colada na estrutura, os ganchos são fixos e cada nível tem uma régua de preço transparente de ponta a ponta. O tampo e o fechamento de trás saíram, para usar menos material.",
+    "A opção 2 muda o que pesa no dia a dia. A arte da lateral sai por trás e a da testeira sai por cima, sem ferramenta. Os níveis sobem e descem de 25 em 25 mm. Os ganchos correm na travessa, para aceitar embalagem de largura diferente, e cada um tem o próprio porta-etiqueta."
+  ],
+  "execucao": [
+    "O 3D veio com a arte da marca aplicada, com vistas de frente, de costas e detalhes de encaixe. O cliente viu como a arte sai do perfil e como o gancho engata antes de pedir qualquer protótipo.",
+    "Cada opção tem um executivo próprio. São folhas de vistas gerais, estrutura e base, comunicação, ganchos e lista de peças com material e medida. A base é um tubo curvado em U que fica à frente do display e dá apoio sem atrapalhar quem pega o produto.",
+    "As medidas foram tiradas de foto e desenho, então o executivo pede uma conferência no display físico antes de produzir. Está escrito na primeira folha."
+  ],
+  "resultados_esperados": [
+    "Decisão entre repetir e melhorar feita com as duas opções lado a lado.",
+    "Troca de campanha sem descartar a estrutura, na opção 2.",
+    "Preço visível em cada gancho ou em cada nível.",
+    "Altura regulável para embalagens de tamanhos diferentes.",
+    "Fornecedor com desenho completo, sem interpretar foto."
+  ],
+  "faq": [
+    {
+      "q": "Vale mais repetir um display que já funciona ou fazer um novo?",
+      "a": "Depende de quantas campanhas ele vai receber. Se a arte fica a mesma, a versão com comunicação colada resolve. Se a marca troca de campanha, a estrutura com perfil paga a diferença porque só a arte é refeita."
+    },
+    {
+      "q": "Dá para trocar a comunicação do display dentro da loja?",
+      "a": "Na opção 2, sim. A placa da lateral desliza para fora por trás e a da testeira sai por cima. O promotor encaixa a arte nova sem ferramenta."
+    },
+    {
+      "q": "Como vocês refazem um display sem o projeto original?",
+      "a": "A gente mede a peça física ou trabalha com foto e desenho antigo, reconstrói em 3D e monta um executivo novo. Antes da produção, as medidas são conferidas no display em uso."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-ngv-display-savedent/01.webp",
+      "leg": "Opção 2: a arte da testeira sai por cima, sem ferramenta.",
+      "alt": "Topo de display preto com a placa verde da Savedent sendo retirada para cima e ganchos metálicos embaixo"
+    },
+    {
+      "arq": "img/cases/case-ngv-display-savedent/02.webp",
+      "leg": "Opção 1, que reproduz o display atual: comunicação colada e régua de preço por nível.",
+      "alt": "Display de chão estreito verde e preto da Savedent com quatro níveis de ganchos e foto de mulher sorrindo na lateral"
+    },
+    {
+      "arq": "img/cases/case-ngv-display-savedent/03.webp",
+      "leg": "Opção 2, com a mesma medida: moldura para troca de arte e níveis reguláveis.",
+      "alt": "Display de chão da Savedent com moldura preta em volta da arte verde e etiquetas transparentes na ponta dos ganchos"
+    },
+    {
+      "arq": "img/cases/case-ngv-display-savedent/04.webp",
+      "leg": "A lateral desliza para fora por trás, e a estrutura fica livre para a próxima campanha.",
+      "alt": "Placa verde da Savedent com foto de mulher e escova saindo da lateral do display preto"
+    },
+    {
+      "arq": "img/cases/case-ngv-display-savedent/05.webp",
+      "leg": "Os ganchos correm na travessa, que encaixa nos rasgos do montante.",
+      "alt": "Detalhe de ganchos metálicos duplos com etiqueta transparente na ponta, presos em uma coluna com rasgos verticais"
+    },
+    {
+      "arq": "img/cases/case-ngv-display-savedent/06.webp",
+      "leg": "Na opção 1, a régua transparente ocupa o nível inteiro e os ganchos passam por ela.",
+      "alt": "Detalhe de três ganchos de arame atravessando uma régua plástica transparente"
+    },
+    {
+      "arq": "img/cases/case-ngv-display-savedent/07.webp",
+      "leg": "Primeira folha do executivo da opção 2, com vistas, cotas e detalhes.",
+      "alt": "Folha de desenho técnico com vistas do display, medidas em vermelho e quatro imagens em 3D"
+    }
+  ],
+  "resultados_medidos": [],
+  "links": []
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "case-hersheys-familia-backwall-atacarejo",
+  "cliente": "Hershey's",
+  "projeto": "Família de expositores de pallet em três tamanhos",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#4A2318",
+  "titulo": "Hershey's: o pallet do atacarejo dentro de uma barra de chocolate",
+  "titulo_seo": "Hershey's: expositor de pallet para atacarejo · 75 LAB",
+  "descricao": "A 75 LAB redesenhou o expositor de pallet da Hershey's em três tamanhos, com tablete 3D na carenagem, frente removível e para-choque duplo para atacarejo.",
+  "resumo": "No atacarejo, o chocolate chega em pallet e a caixa de papelão vira a cara da marca. A 75 LAB redesenhou o expositor da Hershey's para abraçar esse pallet: carenagem com tabletes em relevo, prateleiras de fracionado em cima e laterais com o restante da linha. São três tamanhos, do ponto grande ao ponto apertado.",
+  "ficha": [
+    [
+      "Cliente",
+      "Hershey's"
+    ],
+    [
+      "Canal",
+      "Atacarejo"
+    ],
+    [
+      "Peças",
+      "Expositor de pallet nos tamanhos G, M e P"
+    ],
+    [
+      "Medidas",
+      "G 225 × 200 × 120 cm, M 130 × 180 × 100 cm, P 130 × 140 × 100 cm (L × A × P)"
+    ],
+    [
+      "Material",
+      "Metalon 20 × 20, chapa dobrada, ABS termoformado e letra caixa"
+    ],
+    [
+      "Escopo",
+      "Redesenho, projeto 3D e executivo"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "3",
+      "tamanhos com a mesma linguagem"
+    ],
+    [
+      "10",
+      "caixas no vão do modelo G, contra 9 no anterior"
+    ],
+    [
+      "15°",
+      "de inclinação na prateleira de cima"
+    ]
+  ],
+  "desafio": [
+    "O expositor que existia já funcionava como equipamento, mas apanhava na loja. Empilhadeira, carrinho e troca de pallet cobram caro de qualquer peça bonita.",
+    "O pedido veio com ajustes bem concretos: mais caixa no vão, abastecimento sem desmontar nada, para-choque mais forte e letreiro com destaque, só que sem LED.",
+    "E tinha que caber em lojas com espaço muito diferente sem parecer três projetos."
+  ],
+  "solucao": [
+    "O vão central recebe o pallet inteiro. A frente com os tabletes e o para-choque sai, o pallet entra e ela volta para o lugar. O abastecimento continua prático e a marca não some atrás da caixa.",
+    "A carenagem é feita de tabletes em relevo, termoformados em ABS, com o nome gravado como na barra de verdade. Quem passa entende chocolate antes de ler.",
+    "Sem LED, uma faixa amarela entra no lugar da luz e quebra o marrom sobre marrom. O letreiro em letra caixa manteve o tamanho. Para isso, a gente tirou um andar de exposição e deixou o nome respirar.",
+    "Na parte alta, a prateleira inclinada a 15 graus facilita a pega e mostra a embalagem de frente. As laterais recebem o restante da linha."
+  ],
+  "execucao": [
+    "O modelo G ganhou largura: 225 cm, com lugar para 10 caixas no lugar de 9. Os modelos M e P nasceram depois, com 130 cm de frente e alturas de 180 e 140 cm, para lojas com menos área.",
+    "O executivo saiu com estrutura em metalon 20 × 20, fechamento em chapa, prateleiras dobradas e réguas de arame de 5 mm que seguram o produto na borda.",
+    "Na base, para-choque duplo em tubo e rodízios com freio na frente. É a parte que ninguém elogia e que define quanto tempo a peça dura na loja."
+  ],
+  "resultados_esperados": [
+    "Pallet abastecido com menos esforço e sem perder a identidade da marca.",
+    "Mais caixa por ponto no modelo grande.",
+    "Um mesmo desenho ocupando lojas de tamanhos diferentes."
+  ],
+  "faq": [
+    {
+      "q": "Como o pallet entra no expositor?",
+      "a": "A frente com tabletes e para-choque é removível. A equipe tira a frente, posiciona o pallet no vão central e encaixa a frente de volta."
+    },
+    {
+      "q": "Por que a peça não tem LED?",
+      "a": "Foi uma decisão do projeto. A faixa amarela cumpre o papel de separar o topo da base e o letreiro em letra caixa, com frente branca, segura a leitura à distância."
+    },
+    {
+      "q": "O que muda entre os três tamanhos?",
+      "a": "Muda a largura e a altura. O G tem 225 cm de frente, o M e o P têm 130 cm. Carenagem, prateleira inclinada, laterais e para-choque seguem a mesma construção."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-hersheys-familia-backwall-atacarejo/01.webp",
+      "leg": "Modelo G abastecido: caixas no pallet, fracionado em cima e linha completa nas laterais.",
+      "alt": "Expositor marrom da Hershey's em formato de ilha, com caixas no centro e prateleiras cheias de chocolate"
+    },
+    {
+      "arq": "img/cases/case-hersheys-familia-backwall-atacarejo/02.webp",
+      "leg": "Letreiro em letra caixa e prateleira de cima inclinada para facilitar a pega.",
+      "alt": "Detalhe do topo do expositor com o letreiro Hershey's e três níveis de barras de chocolate"
+    },
+    {
+      "arq": "img/cases/case-hersheys-familia-backwall-atacarejo/03.webp",
+      "leg": "Vão central com o pallet e, dos dois lados, a carenagem de tabletes.",
+      "alt": "Frente do expositor com caixas empilhadas entre colunas que imitam barras de chocolate"
+    },
+    {
+      "arq": "img/cases/case-hersheys-familia-backwall-atacarejo/04.webp",
+      "leg": "O tablete em relevo tem o nome gravado, como na barra.",
+      "alt": "Detalhe da coluna marrom em forma de barra de chocolate com a palavra Hershey's em relevo"
+    },
+    {
+      "arq": "img/cases/case-hersheys-familia-backwall-atacarejo/05.webp",
+      "leg": "Modelo G vazio: 225 × 200 × 120 cm.",
+      "alt": "Expositor grande da Hershey's sem produto, com vão central para pallet e para-choque na base"
+    },
+    {
+      "arq": "img/cases/case-hersheys-familia-backwall-atacarejo/06.webp",
+      "leg": "Modelo M: 130 × 180 × 100 cm.",
+      "alt": "Expositor médio da Hershey's com vão mais estreito e letreiro no topo"
+    },
+    {
+      "arq": "img/cases/case-hersheys-familia-backwall-atacarejo/07.webp",
+      "leg": "Modelo P: 130 × 140 × 100 cm, para loja com pouca área.",
+      "alt": "Expositor baixo da Hershey's com vão central e laterais com prateleiras"
+    }
+  ],
+  "resultados_medidos": [],
+  "links": []
+}

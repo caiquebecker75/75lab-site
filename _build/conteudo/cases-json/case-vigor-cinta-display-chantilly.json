@@ -1,0 +1,121 @@
+{
+  "slug": "case-vigor-cinta-display-chantilly",
+  "cliente": "Vigor",
+  "projeto": "Cinta display para chantilly spray",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2025",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#1B2F8F",
+  "titulo": "Vigor: a cinta que pendura o chantilly ao lado do morango",
+  "titulo_seo": "Vigor: cinta display para chantilly spray · 75 LAB",
+  "descricao": "A 75 LAB desenhou para a Vigor uma cinta display que pendura a lata de chantilly spray onde a sobremesa é decidida: peça única, com faca e arte final.",
+  "resumo": "Chantilly spray costuma ficar escondido no refrigerado, longe da fruta e da gelatina. A 75 LAB desenhou para a Vigor uma cinta que abraça a lata e a pendura em grade, aramado ou borda de gôndola. É uma peça única, cortada e vincada, que monta sem cola e coloca o produto no ponto em que a sobremesa é decidida.",
+  "ficha": [
+    [
+      "Cliente",
+      "Vigor"
+    ],
+    [
+      "Produto",
+      "Creme tipo chantilly spray, lata de 250 g"
+    ],
+    [
+      "Peça",
+      "Cinta display com gancho, uma lata por peça"
+    ],
+    [
+      "Formato aberto",
+      "Peça única de 48,8 × 97,9 cm"
+    ],
+    [
+      "Montagem",
+      "Vincos e encaixe, sem cola"
+    ],
+    [
+      "Entrega",
+      "Engenharia de papel, render, arte final e faca"
+    ]
+  ],
+  "numeros": [
+    [
+      "1",
+      "peça só, cortada e vincada"
+    ],
+    [
+      "2",
+      "ganchos que se sobrepõem e dividem o peso da lata"
+    ],
+    [
+      "3",
+      "faces de marca: frente, verso e fundo"
+    ],
+    [
+      "48,8 × 97,9 cm",
+      "de formato aberto"
+    ]
+  ],
+  "desafio": [
+    "Chantilly é compra de complemento. Ninguém vai ao mercado só por causa dele, mas quase todo mundo leva quando o vê junto do morango, do bolo ou da gelatina. O problema é que ele mora no refrigerado de laticínios.",
+    "Levar a lata para perto da fruta pede um suporte que não ocupe piso, não peça móvel e não dependa de a loja liberar um ponto extra. E a lata é alta, redonda e pesada para uma peça de papel."
+  ],
+  "solucao": [
+    "A gente desenhou uma cinta. Ela passa por baixo da lata, sobe pelas laterais e fecha em cima em um gancho. No meio, uma faixa horizontal abraça o corpo da lata e trava no encaixe lateral, para o produto não escorregar.",
+    "O gancho é duplo: as duas pontas da tira têm o mesmo desenho e se encontram quando a peça fecha. O peso se divide entre as duas faces e o gancho fica com o dobro da espessura, sem reforço extra.",
+    "A comunicação ocupa só onde o olho bate. A faixa repete \"Vigor, creme tipo chantilly spray\" na frente e no verso, e o disco de apoio embaixo também leva a marca, para quem olha de baixo quando a peça está pendurada no alto. O rótulo da lata continua visível."
+  ],
+  "execucao": [
+    "A peça é uma tira só, de 48,8 × 97,9 cm aberta, com linhas de corte e de vinco definidas na faca. Plana, ela viaja empilhada e o promotor monta em segundos na loja.",
+    "A montagem foi estudada em 3D com a lata dentro, vista de frente, de lado e de baixo, para conferir altura do gancho, folga do corpo da lata e apoio do fundo.",
+    "A arte final saiu com o azul da marca chapado na face externa e o papel natural por dentro, o que mantém a impressão em um lado só."
+  ],
+  "resultados_esperados": [
+    "Chantilly exposto junto da fruta e da sobremesa, sem ocupar espaço de piso.",
+    "Montagem rápida pelo promotor, sem cola e sem ferramenta.",
+    "Transporte em volume pequeno, com a peça plana."
+  ],
+  "faq": [
+    {
+      "q": "Onde a cinta pode ser pendurada?",
+      "a": "Em qualquer ponto que aceite um gancho: grade, aramado, borda de balcão refrigerado ou gôndola de fruta. A peça não precisa de móvel próprio."
+    },
+    {
+      "q": "Papel aguenta o peso da lata?",
+      "a": "O desenho foi feito para isso: a lata apoia no disco de baixo, a faixa segura o corpo e o gancho fecha com duas camadas. Antes de produzir em volume, o caminho certo é testar um protótipo carregado."
+    },
+    {
+      "q": "Dá para usar a mesma ideia em outro produto?",
+      "a": "Dá. A faca se ajusta ao diâmetro e à altura da embalagem. Serve para latas, garrafas pequenas e frascos que vendem como complemento de outra categoria."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-vigor-cinta-display-chantilly/01.webp",
+      "leg": "A cinta vista de baixo, vazia e com a lata montada.",
+      "alt": "Três vistas de um suporte de papel azul Vigor com gancho, a última com uma lata de chantilly dentro"
+    },
+    {
+      "arq": "img/cases/case-vigor-cinta-display-chantilly/02.webp",
+      "leg": "Com o produto: a faixa segura a lata e o rótulo continua visível.",
+      "alt": "Lata de chantilly Vigor presa por uma cinta azul pendurada por um gancho"
+    },
+    {
+      "arq": "img/cases/case-vigor-cinta-display-chantilly/03.webp",
+      "leg": "O disco de apoio também leva a marca, para quem vê a peça de baixo.",
+      "alt": "Detalhe da faixa e da base redonda azul com o texto Vigor creme tipo chantilly spray"
+    },
+    {
+      "arq": "img/cases/case-vigor-cinta-display-chantilly/04.webp",
+      "leg": "A peça montada, com gancho duplo e faixa de travamento.",
+      "alt": "Suporte de papel azul em pé, com gancho no topo, faixa central Vigor e base redonda"
+    },
+    {
+      "arq": "img/cases/case-vigor-cinta-display-chantilly/05.webp",
+      "leg": "A faca aberta: uma tira só, com gancho nas duas pontas, faixa e disco de apoio.",
+      "alt": "Arte planificada azul em forma de cruz alongada com ganchos nas pontas e o logo Vigor"
+    }
+  ],
+  "links": [],
+  "resultados_medidos": []
+}

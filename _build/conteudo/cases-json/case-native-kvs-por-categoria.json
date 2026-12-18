@@ -1,0 +1,111 @@
+{
+  "slug": "case-native-kvs-por-categoria",
+  "cliente": "Native",
+  "projeto": "Key visuals por categoria para o ponto de venda",
+  "categoria": "Promoção e campanha",
+  "segmento": "Alimentos",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#007A3D",
+  "titulo": "Native: quatro categorias orgânicas, uma marca só na gôndola",
+  "titulo_seo": "Native: KVs de PDV por categoria · 75 LAB",
+  "descricao": "A 75 LAB criou para a Native key visuals de ponto de venda para suco, água de coco, café e azeite: cada categoria com seu argumento e a mesma marca.",
+  "resumo": "A Native vende orgânicos em corredores muito diferentes: suco, água de coco, café, azeite. A 75 LAB criou um key visual para cada categoria, com a frase que faz sentido naquela prateleira, e um jeito comum de assinar. Os KVs nasceram para virar peça de PDV, da testeira ao stopper.",
+  "ficha": [
+    [
+      "Cliente",
+      "Native, produtos orgânicos"
+    ],
+    [
+      "Categorias",
+      "Suco, água de coco, café e azeite"
+    ],
+    [
+      "Entrega",
+      "Quatro key visuals e guia de desdobramento para PDV"
+    ],
+    [
+      "Peças previstas",
+      "Testeira, faixa de gôndola, régua, stopper, wobbler, cantoneira e topper de pallet"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "4",
+      "key visuals, um por categoria"
+    ],
+    [
+      "7",
+      "formatos de peça previstos no desdobramento"
+    ],
+    [
+      "1",
+      "selo orgânico presente em todos"
+    ]
+  ],
+  "desafio": [
+    "Orgânico não tem um corredor só. O suco da Native disputa com refrigerado e néctar, o café disputa com marca centenária, o azeite disputa com importado premiado. Em cada lugar o shopper pergunta uma coisa diferente.",
+    "Quando a marca usa a mesma peça para tudo, ela fala de orgânico em geral e não responde à dúvida da categoria. Quando faz uma peça solta por produto, ninguém percebe que é a mesma casa.",
+    "O pedido era resolver os dois lados: vender a categoria e somar para a marca, em formatos que a loja já aceita."
+  ],
+  "solucao": [
+    "A gente deu a cada categoria uma promessa curta, na língua de quem está escolhendo. Suco: \"Fruta de verdade. Orgânico de origem\". Água de coco: \"Sabor que cuida de você e do planeta\". Café: \"Da fazenda à xícara, 100% orgânico\". Azeite: \"Sabor premiado começa no cultivo\".",
+    "Cada KV traz de dois a três argumentos prontos para a decisão. No suco, sem conservantes e 50% de fruta. No café, torra fresca, origem rastreável e notas de chocolate e caramelo. No azeite, acidez, extração a frio e origem. Dá para ler em três segundos.",
+    "O que costura os quatro é fixo: produto grande em primeiro plano com a família ao lado, matéria-prima na cena, selo Produto Orgânico Brasil e a assinatura Native. Muda o cenário, do verde da fruta ao olival e ao cafezal.",
+    "A cor ajuda a achar a seção. Verde vivo no suco, azul com verde-limão na água de coco, luz de fim de tarde no café e madeira com verde-escuro no azeite."
+  ],
+  "execucao": [
+    "Os KVs foram montados com respiro lateral e blocos separados de título, argumento e produto. Assim a mesma arte vira uma testeira larga, uma régua fina ou um stopper em pé sem recriar do zero.",
+    "O briefing já definia os formatos de destino: testeira de 60 × 30 cm e 90 × 35 cm, faixa de gôndola de 1 m, stopper de 12 × 25 cm, wobbler de 9 a 12 cm, cantoneira, régua e topper de pallet de 1 m.",
+    "A apresentação passou por uma segunda rodada, com ajuste de textos e de hierarquia entre selo, produto e assinatura. É essa versão que aparece aqui."
+  ],
+  "resultados_esperados": [
+    "Shopper encontra o argumento da categoria antes de comparar preço.",
+    "Quatro corredores trabalhando para a mesma marca.",
+    "Desdobramento rápido de peça, porque título, argumento e produto são blocos independentes.",
+    "Selo orgânico sempre no mesmo papel, como prova e não como enfeite."
+  ],
+  "faq": [
+    {
+      "q": "Por que um KV por categoria e não uma campanha só?",
+      "a": "Porque a dúvida do shopper muda de corredor para corredor. No café ele quer saber de torra e origem, no suco quer saber se é fruta. Um KV por categoria responde à pergunta certa."
+    },
+    {
+      "q": "Como manter unidade de marca com quatro visuais diferentes?",
+      "a": "Fixando o que se repete: produto em primeiro plano, matéria-prima na cena, selo orgânico e assinatura no mesmo peso. O cenário e a cor mudam, a estrutura não."
+    },
+    {
+      "q": "Esses KVs servem para peça pequena de gôndola?",
+      "a": "Servem. Título, argumento e produto foram desenhados como blocos separados, então cabem tanto na testeira quanto no stopper e no wobbler."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-native-kvs-por-categoria/01.webp",
+      "leg": "KV de suco: \"Fruta de verdade. Orgânico de origem\", com a família de sabores no rodapé.",
+      "alt": "Embalagem de suco de manga Native com mangas ao fundo verde e o texto Fruta de verdade"
+    },
+    {
+      "arq": "img/cases/case-native-kvs-por-categoria/02.webp",
+      "leg": "KV de água de coco, em azul e verde-limão.",
+      "alt": "Duas embalagens de água de coco Native com respingos de água sobre céu azul e o texto sabor que cuida de você e do planeta"
+    },
+    {
+      "arq": "img/cases/case-native-kvs-por-categoria/03.webp",
+      "leg": "KV de café: da fazenda à xícara, com torra, origem e notas de sabor.",
+      "alt": "Embalagens de café orgânico Native ao lado de uma xícara fumegante e grãos, com cafezal ao fundo"
+    },
+    {
+      "arq": "img/cases/case-native-kvs-por-categoria/04.webp",
+      "leg": "KV de azeite, com acidez, extração a frio e origem como argumentos.",
+      "alt": "Duas garrafas de azeite Native sobre mesa de madeira com ramos de oliveira e o texto Sabor premiado começa no cultivo"
+    }
+  ],
+  "links": [],
+  "resultados_medidos": []
+}

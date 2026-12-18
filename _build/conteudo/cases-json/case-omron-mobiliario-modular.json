@@ -1,0 +1,140 @@
+{
+  "slug": "case-omron-mobiliario-modular",
+  "cliente": "Omron Healthcare",
+  "projeto": "Mobiliário modular e pórtico de parede",
+  "categoria": "Material de PDV",
+  "segmento": "Farma e saúde",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#005EB8",
+  "titulo": "Omron: um cubo que vira torre, ilha ou balcão de experiência",
+  "titulo_seo": "Omron: mobiliário modular de PDV · 75 LAB",
+  "descricao": "A 75 LAB desenhou para a Omron um mobiliário modular de PDV: um cubo que se empilha em torre ou ilha, um balcão com balança e um pórtico de parede de 2,75 m.",
+  "resumo": "A Omron vende monitores de pressão, termômetros, balanças e aparelhos de eletrocardiograma em lojas de todos os tamanhos. A 75 LAB criou um sistema em que um único módulo resolve vários formatos. Dois cubos formam uma torre, quatro uma ilha compacta e seis uma ilha grande. O projeto inclui ainda uma linha de balcões, com área para testar a balança, e um pórtico para a parede.",
+  "ficha": [
+    [
+      "Cliente",
+      "Omron Healthcare"
+    ],
+    [
+      "Sistema",
+      "Cubo modular de 60 × 50 × 56 cm, com testeira de 13 cm"
+    ],
+    [
+      "Configurações",
+      "Torre, ilha de 4 módulos, ilha de 6 módulos, balcão e ilha de experiência"
+    ],
+    [
+      "Parede",
+      "Pórtico de 275 × 235 × 35 cm, em duas versões"
+    ],
+    [
+      "Entrega",
+      "Apresentação em 3D com vistas explodidas e indicação de materiais"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "1",
+      "módulo como base de todo o sistema"
+    ],
+    [
+      "6",
+      "cubos na maior ilha"
+    ],
+    [
+      "2,75 m",
+      "de largura no pórtico de parede"
+    ],
+    [
+      "2",
+      "versões de pórtico, uma delas com LED"
+    ]
+  ],
+  "desafio": [
+    "Aparelho de saúde para casa não tem um lugar fixo na loja. Ele pode estar na farmácia, no supermercado ou no magazine, e o espaço muda em cada um. Fazer um móvel para cada caso custa caro e quebra a leitura da marca.",
+    "A linha também é variada. Eletrocardiograma, temperatura corporal e linha cardiovascular falam com pessoas diferentes. O shopper precisa achar a categoria dele sem ler o móvel inteiro.",
+    "E tem produto que se vende usando. A balança de bioimpedância pede que a pessoa suba, segure e veja o resultado. Isso exige um espaço que a prateleira comum não oferece."
+  ],
+  "solucao": [
+    "A gente desenhou um cubo. Ele tem nicho com prateleira, régua de categoria e uma face livre para comunicação. Empilhado em dois, vira torre. Em quatro, uma ilha compacta de 60 por 100 cm. Em seis, uma ilha de 120 por 100 cm com frentes para todos os lados.",
+    "Cada face tem uma função. A régua no alto diz a categoria, o nicho expõe o produto e o painel carrega a campanha. Quando a campanha muda, sai só o painel. Em pontos estratégicos, ele dá lugar a um tablet ou a uma tela.",
+    "O balcão usa a mesma linguagem com um módulo mais alto. Na versão ilha, ele recebe a balança de bioimpedância no piso, um puff e uma bancada de apoio. A pessoa tira o sapato, senta, sobe na balança e conhece o produto.",
+    "Para quem só tem parede, o projeto traz um pórtico com testeira, prateleiras de duas profundidades e ganchos. A segunda versão ganha colunas laterais com LED azul."
+  ],
+  "execucao": [
+    "O sistema foi apresentado em 3D, com cada configuração montada e também em vista explodida. A explosão mostra o que é estrutura e o que é comunicação, para o cliente saber o que compra uma vez e o que troca a cada campanha.",
+    "No pórtico, a prancha já indica os materiais: cremalheira fixada na parede, prateleira de MDF com braço metálico, réguas em PS e testeira, fundo e base em polionda. É uma construção leve para uma peça de quase três metros.",
+    "O projeto passou por revisão. A primeira rodada trabalhava com cubos de 50 cm e cabeceira separada. Na segunda, o módulo ficou mais largo e a ilha ganhou a área de experimentação."
+  ],
+  "resultados_esperados": [
+    "Um só desenho atendendo loja pequena, média e grande.",
+    "Troca de campanha sem trocar o móvel.",
+    "Categoria encontrada pela régua colorida no alto de cada nicho.",
+    "Balança testada dentro da loja, com apoio e conforto.",
+    "Presença de marca também onde só existe parede."
+  ],
+  "faq": [
+    {
+      "q": "O que é um mobiliário modular de PDV?",
+      "a": "É um sistema em que uma peça padrão se repete para formar móveis diferentes. No projeto da Omron, o mesmo cubo monta torre, ilha de quatro e ilha de seis módulos, conforme o espaço da loja."
+    },
+    {
+      "q": "Como trocar a campanha sem trocar o móvel?",
+      "a": "Separando estrutura e comunicação. Os painéis, as réguas de categoria e a testeira saem do lugar e a estrutura fica. Só a parte impressa é refeita."
+    },
+    {
+      "q": "Dá para incluir experimentação em um móvel de exposição?",
+      "a": "Dá. Na ilha da Omron, um dos módulos abre espaço para balança, puff e bancada, e os outros continuam expondo produto. A pessoa testa e compra no mesmo ponto."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-omron-mobiliario-modular/01.webp",
+      "leg": "Configuração com seis cubos: ilha de 120 × 100 cm com frentes para todos os lados.",
+      "alt": "Ilha azul da Omron com oito nichos visíveis, réguas de categoria e painéis com foto de mãe e filha e de aparelho de pressão"
+    },
+    {
+      "arq": "img/cases/case-omron-mobiliario-modular/02.webp",
+      "leg": "Dois cubos empilhados formam a torre, a menor versão do sistema.",
+      "alt": "Torre azul com testeira Omron, nichos com prateleira e painel com foto de mãe e filha"
+    },
+    {
+      "arq": "img/cases/case-omron-mobiliario-modular/03.webp",
+      "leg": "Em pontos estratégicos, o painel dá lugar a uma tela.",
+      "alt": "Detalhe do alto do móvel azul da Omron com tela embutida e régua de categoria Eletrocardiogramas"
+    },
+    {
+      "arq": "img/cases/case-omron-mobiliario-modular/04.webp",
+      "leg": "Vista explodida: testeira, réguas e painel saem, a estrutura fica.",
+      "alt": "Cubos azuis separados no ar com setas indicando testeira modular, régua de categoria e comunicação cambiável"
+    },
+    {
+      "arq": "img/cases/case-omron-mobiliario-modular/05.webp",
+      "leg": "Ilha de experiência, com puff, bancada e balança no piso.",
+      "alt": "Balcão azul da Omron com puff claro embaixo da bancada, balança no chão e caixa de produto no topo"
+    },
+    {
+      "arq": "img/cases/case-omron-mobiliario-modular/06.webp",
+      "leg": "A mesma ilha vista pelo lado da exposição.",
+      "alt": "Balcão azul com prateleiras de um lado e painel com foto de aparelho de pressão do outro"
+    },
+    {
+      "arq": "img/cases/case-omron-mobiliario-modular/07.webp",
+      "leg": "Pórtico de parede com prateleiras, ganchos e base comunicada.",
+      "alt": "Painel de parede azul da Omron com quatro níveis de prateleira, testeira curva e base com imagens de produtos"
+    },
+    {
+      "arq": "img/cases/case-omron-mobiliario-modular/08.webp",
+      "leg": "Versão do pórtico com colunas e LED, em vista explodida com os materiais.",
+      "alt": "Peças de um pórtico azul separadas, com setas indicando testeira, fundo, cremalheira, prateleiras e coluna com LED"
+    }
+  ],
+  "resultados_medidos": [],
+  "links": []
+}

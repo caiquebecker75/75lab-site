@@ -1,0 +1,132 @@
+{
+  "slug": "case-dpsp-arraia",
+  "cliente": "Grupo DPSP",
+  "projeto": "Arraiá DPSP",
+  "categoria": "Evento",
+  "segmento": "Farma e saúde",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#39ACE0",
+  "titulo": "Arraiá DPSP: a festa junina que começa na catraca",
+  "titulo_seo": "Arraiá DPSP: festa junina corporativa · 75 LAB",
+  "descricao": "Projeto de festa junina para os colaboradores do Grupo DPSP: identidade em traço de cordel e doze ambientes em 3D, da catraca ao bingo e à pista de dança.",
+  "resumo": "O Grupo DPSP reúne as Drogarias Pacheco e a Drogaria São Paulo. Para a festa junina dos colaboradores de 2025, a 75 LAB criou a identidade Arraiá DPSP e o projeto em 3D de cada ambiente. A ideia é que a festa já apareça na chegada ao prédio e siga a mesma linguagem até a última brincadeira.",
+  "ficha": [
+    [
+      "Cliente",
+      "Grupo DPSP"
+    ],
+    [
+      "Marcas",
+      "Drogarias Pacheco e Drogaria São Paulo"
+    ],
+    [
+      "Público",
+      "Colaboradores"
+    ],
+    [
+      "Escopo",
+      "Identidade visual, ambientação em 3D e peças de cenografia"
+    ],
+    [
+      "Ambientes",
+      "Hall, entrada, barraquinhas, correio elegante, brincadeiras, pista, foto 360, bingo e espaços para foto"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "12",
+      "ambientes projetados"
+    ],
+    [
+      "3",
+      "espaços para foto"
+    ],
+    [
+      "1",
+      "identidade para as duas bandeiras"
+    ]
+  ],
+  "desafio": [
+    "Festa junina de empresa costuma ser resolvida com bandeirinha comprada pronta. O Grupo DPSP pediu uma festa com a cara da casa, para um público que trabalha em duas bandeiras de farmácia e precisa se reconhecer nas duas.",
+    "O lugar também era um desafio. A festa acontece dentro de um prédio corporativo, com catraca, pé-direito de escritório e salas separadas. Era preciso esconder o escritório sem obra e guiar as pessoas de um ambiente ao outro."
+  ],
+  "solucao": [
+    "A identidade parte do cordel. Sol amarelo, cactos, lua, chapéu e pássaro foram desenhados em traço irregular, sobre azul. O nome Arraiá DPSP fica no centro e os logos do grupo, da Pacheco e da Drogaria São Paulo assinam embaixo.",
+    "Das bandeirinhas saiu um padrão geométrico colorido. Ele vira cortina, toldo, toalha, piso e faixa, e liga todos os ambientes. Nas paredes, os desenhos aparecem grandes e recortados, sem cobrir tudo.",
+    "Cada ambiente tem uma função. Tem lugar para comer, para jogar, para dançar, para mandar recado no correio elegante e para tirar foto."
+  ],
+  "execucao": [
+    "A 75 LAB projetou os ambientes em 3D, na ordem em que a pessoa anda. Começa no hall do prédio, com um arco na catraca e o totem de boas-vindas, e passa pela entrada com cortinas.",
+    "As barraquinhas ganharam base azul e toldo colorido. As brincadeiras são tomba-latas, argolas e pescaria, com piso próprio e fila organizada. A pista tem palco, backdrop e globo, e há um ambiente para o bingo.",
+    "Para as fotos são três espaços, além da plataforma 360: um painel amarelo, uma cabine iluminada e uma moldura no formato de post. O letreiro #EUSOUDPSP completa a cena."
+  ],
+  "resultados_esperados": [
+    "Colaboradores das duas bandeiras na mesma festa, com uma identidade que é dos dois.",
+    "Circulação natural entre comida, brincadeira e pista, sem um ambiente vazio e outro lotado.",
+    "Fotos com a marca do evento compartilhadas pelos próprios participantes."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-dpsp-arraia/01.webp",
+      "leg": "Pista de dança com palco, backdrop do Arraiá e piso com o padrão geométrico das bandeirinhas.",
+      "alt": "Imagem 3D de pessoas em frente a um palco com músicos, backdrop azul Arraiá DPSP, bandeirinhas no teto e piso colorido."
+    },
+    {
+      "arq": "img/cases/case-dpsp-arraia/02.webp",
+      "leg": "Identidade da festa: sol, cactos, lua e pássaro em traço de cordel, com os logos do grupo.",
+      "alt": "Arte azul com sol amarelo e o nome Arraiá DPSP, cactos, chapéu de couro, estrelas e faixa de bandeirinhas."
+    },
+    {
+      "arq": "img/cases/case-dpsp-arraia/03.webp",
+      "leg": "Entrada do evento, com cortinas de retalho e totem de boas-vindas.",
+      "alt": "Imagem 3D de um hall com cortinas coloridas, totem Sejam bem-vindos ao Arraiá DPSP e luzes amarelas e azuis."
+    },
+    {
+      "arq": "img/cases/case-dpsp-arraia/04.webp",
+      "leg": "Hall do prédio: arco na catraca e totem na chegada.",
+      "alt": "Imagem 3D das catracas do prédio com um arco de palha e flores azuis e totem do Arraiá DPSP."
+    },
+    {
+      "arq": "img/cases/case-dpsp-arraia/05.webp",
+      "leg": "Barraquinhas de comida com toldo no padrão da festa.",
+      "alt": "Imagem 3D de barracas azuis com toldo colorido, mesa bistrô, bandeirinhas e desenhos de cacto na parede."
+    },
+    {
+      "arq": "img/cases/case-dpsp-arraia/06.webp",
+      "leg": "Letreiro #EUSOUDPSP ao lado da brincadeira de tomba-latas.",
+      "alt": "Imagem 3D com letras grandes #EUSOUDPSP, pilha de latas e fila de participantes sobre piso colorido."
+    },
+    {
+      "arq": "img/cases/case-dpsp-arraia/07.webp",
+      "leg": "Área de brincadeiras, com argolas e pescaria.",
+      "alt": "Imagem 3D de mesas de argolas e pescaria, com painel amarelo de lua e cactos ao fundo."
+    },
+    {
+      "arq": "img/cases/case-dpsp-arraia/08.webp",
+      "leg": "Cabine instagramável, com luz embutida e cenário da festa.",
+      "alt": "Imagem 3D de três pessoas posando dentro de uma caixa iluminada com cactos, lua e o nome Arraiá DPSP."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que a 75 LAB criou para o Arraiá DPSP?",
+      "a": "A identidade da festa, o padrão de bandeirinhas e o projeto em 3D de doze ambientes, da catraca do prédio aos espaços para foto."
+    },
+    {
+      "q": "Dá para fazer festa junina dentro de um prédio corporativo?",
+      "a": "Dá. O projeto usa cortina, piso, recorte de parede e luz para mudar o ambiente sem obra, e aproveita o caminho que as pessoas já fazem, do hall às salas."
+    },
+    {
+      "q": "As imagens são fotos do evento?",
+      "a": "Não. São imagens em 3D do projeto apresentado ao cliente em 2025."
+    }
+  ]
+}

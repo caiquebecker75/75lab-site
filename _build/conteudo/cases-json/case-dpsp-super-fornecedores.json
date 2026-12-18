@@ -1,0 +1,122 @@
+{
+  "slug": "case-dpsp-super-fornecedores",
+  "cliente": "Grupo DPSP",
+  "projeto": "Premiação Super Fornecedores 2024",
+  "categoria": "Evento",
+  "segmento": "Farma e saúde",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#262C44",
+  "titulo": "Super Fornecedores DPSP: um selo criado para durar várias edições",
+  "titulo_seo": "Premiação Super Fornecedores Grupo DPSP · 75 LAB",
+  "descricao": "Identidade da Premiação Super Fornecedores do Grupo DPSP: selo em 3D, azul-marinho e dourado, aplicado em backdrop, crachá, pulseira, camiseta e troféu.",
+  "resumo": "O Grupo DPSP, dono das Drogarias Pacheco e da Drogaria São Paulo, premia os fornecedores que mais se destacaram no ano. Para a edição de 2024, a 75 LAB criou o selo da premiação e todas as peças do evento. A marca foi pensada para continuar nas próximas edições, mudando apenas o ano.",
+  "ficha": [
+    [
+      "Cliente",
+      "Grupo DPSP"
+    ],
+    [
+      "Público",
+      "Diretoria, lideranças e times de supply chain"
+    ],
+    [
+      "Evento",
+      "Março de 2025, em São Paulo"
+    ],
+    [
+      "Duração",
+      "5 horas"
+    ],
+    [
+      "Peças",
+      "Save the date, backdrop, crachá, pulseira, camiseta e troféu"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "300",
+      "convidados previstos"
+    ],
+    [
+      "5 h",
+      "de evento"
+    ],
+    [
+      "6",
+      "peças com a mesma identidade"
+    ]
+  ],
+  "desafio": [
+    "Uma premiação de fornecedores fala com gente que negocia o ano inteiro. O convite, o crachá e o troféu precisavam ter o peso de um reconhecimento, e não de mais uma reunião comercial.",
+    "O briefing pedia formas geométricas, visual limpo e sofisticado e dourado metalizado. Também pedia que a marca do evento conversasse com o grupo, que tem identidade própria e duas bandeiras conhecidas."
+  ],
+  "solucao": [
+    "A 75 LAB partiu da cápsula que já existe no logo do Grupo DPSP. Ela virou um confete geométrico dourado, que aparece no fundo das peças e liga a festa à marca da casa.",
+    "No centro está o selo: um disco azul-marinho em 3D, com filetes dourados e um aperto de mãos. Ele funciona sozinho no troféu, no crachá e na pulseira. A frase Conexão e superação, celebrando a excelência acompanha as peças maiores.",
+    "Como só o ano muda, o mesmo selo serve para as próximas edições. A premiação passa a ter uma marca, e não um layout novo a cada ano."
+  ],
+  "execucao": [
+    "A identidade foi entregue em versão azul-marinho e em versão azul, nos formatos horizontal e vertical. A partir dela saíram as peças do evento, do save the date digital ao que o convidado usa no dia.",
+    "O backdrop alterna o selo e o logo em quadrados, para que os dois apareçam em qualquer foto. O crachá tem área livre para o nome, e a pulseira leva o selo em uma placa. A camiseta identifica a equipe de recepção.",
+    "O troféu foi projetado em camadas de acrílico, com o selo aplicado e a base redonda em metal dourado."
+  ],
+  "resultados_esperados": [
+    "Fornecedores com vontade de mostrar o troféu e a foto da premiação.",
+    "Marca da premiação reconhecida de uma edição para a outra.",
+    "Convidado identificado e bem recebido do convite até a entrega do prêmio."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-dpsp-super-fornecedores/01.webp",
+      "leg": "Identidade da premiação: selo redondo em 3D, azul-marinho e dourado, com o aperto de mãos.",
+      "alt": "Arte azul-marinho com o selo Premiação Super Fornecedores 2024, logo do Grupo DPSP e a frase Conexão e superação, celebrando a excelência."
+    },
+    {
+      "arq": "img/cases/case-dpsp-super-fornecedores/02.webp",
+      "leg": "Backdrop quadriculado para as fotos, alternando o selo e o logo do grupo.",
+      "alt": "Maquete digital de um backdrop com estrutura preta e quadrados brancos e azuis com o logo do Grupo DPSP e o selo da premiação."
+    },
+    {
+      "arq": "img/cases/case-dpsp-super-fornecedores/03.webp",
+      "leg": "Troféu em acrílico com o selo aplicado e base dourada.",
+      "alt": "Imagem 3D de um troféu transparente em forma de arco, com o selo Super Fornecedores 2024 e base redonda dourada."
+    },
+    {
+      "arq": "img/cases/case-dpsp-super-fornecedores/04.webp",
+      "leg": "Crachá com cordão azul-marinho e área livre para o nome.",
+      "alt": "Maquete digital de um crachá azul-marinho com o selo da premiação e confetes dourados."
+    },
+    {
+      "arq": "img/cases/case-dpsp-super-fornecedores/05.webp",
+      "leg": "Pulseira de tecido com placa do selo e fecho dourado.",
+      "alt": "Maquete digital de uma pulseira azul-marinho com o selo Super Fornecedores 2024."
+    },
+    {
+      "arq": "img/cases/case-dpsp-super-fornecedores/06.webp",
+      "leg": "Camiseta da equipe de recepção, frente e costas.",
+      "alt": "Maquete digital de camiseta branca com o selo da premiação na frente e o logo do Grupo DPSP nas costas."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que é a Premiação Super Fornecedores?",
+      "a": "É o evento em que o Grupo DPSP reconhece os fornecedores de destaque do ano. A edição 2024 foi marcada para março de 2025, em São Paulo."
+    },
+    {
+      "q": "O que a 75 LAB criou?",
+      "a": "O selo da premiação, a identidade visual e as peças: save the date, backdrop, crachá, pulseira, camiseta da recepção e troféu."
+    },
+    {
+      "q": "A identidade pode ser usada nos próximos anos?",
+      "a": "Sim. O selo foi desenhado para isso. Basta trocar o ano, e as peças mantêm a mesma base."
+    }
+  ]
+}

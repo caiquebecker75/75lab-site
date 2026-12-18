@@ -1,0 +1,135 @@
+{
+  "slug": "case-ciranda-cultural-espaco-leitura",
+  "cliente": "Ciranda Cultural",
+  "projeto": "Espaço de leitura infantil modular para o varejo",
+  "categoria": "Material de PDV",
+  "segmento": "Varejo",
+  "ano": "2025",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#E0115F",
+  "titulo": "Ciranda Cultural: uma casinha de leitura que cabe em 4 pallets",
+  "titulo_seo": "Ciranda Cultural: espaço de leitura no PDV · 75 LAB",
+  "descricao": "A 75 LAB projetou para a Ciranda Cultural um espaço de leitura infantil para lojas: módulos de 1 a 4 pallets, em compensado ou aramado, com executivo.",
+  "resumo": "A Ciranda Cultural publica livros infantis e queria um canto de leitura dentro da loja, não mais uma estante. A 75 LAB desenhou um espaço modular que ocupa de um a quatro pallets e saiu em duas versões: uma casinha de compensado com telhado colorido e uma estrutura metálica com fundo aramado. Nas duas, a criança senta, mexe no livro e os pais compram ali mesmo.",
+  "ficha": [
+    [
+      "Cliente",
+      "Ciranda Cultural"
+    ],
+    [
+      "Local",
+      "Loja de varejo, área de piso equivalente a até 4 pallets"
+    ],
+    [
+      "Tamanhos",
+      "1, 2 e 4 pallets"
+    ],
+    [
+      "Versão casinha",
+      "Compensado de 15 mm com verniz, telhado em papelão com arte e cerquinha em MDF"
+    ],
+    [
+      "Versão aramada",
+      "Tela de aço, prateleiras e ganchos reguláveis, cobertura tipo parreira"
+    ],
+    [
+      "Entrega",
+      "Conceito, 3D e executivo técnico das duas versões"
+    ]
+  ],
+  "numeros": [
+    [
+      "3",
+      "tamanhos a partir do mesmo módulo"
+    ],
+    [
+      "2",
+      "versões construtivas: compensado e aramado"
+    ],
+    [
+      "4 pallets",
+      "de área no formato maior"
+    ],
+    [
+      "6",
+      "prateleiras de apoio por módulo na casinha"
+    ]
+  ],
+  "desafio": [
+    "Livro infantil se vende na mão da criança. Na gôndola comum ele fica de lombada, no alto, e vira mais um item da lista. A Ciranda queria o contrário: um lugar onde a criança senta, abre o livro e os pais param junto.",
+    "A conta do espaço era apertada. A área disponível na loja ia de um pallet a no máximo quatro, o custo precisava ser baixo e o projeto tinha que repetir em lojas de tamanhos diferentes.",
+    "E tinha a rotina: espaço infantil em loja sofre. A peça precisa aguentar criança apoiada, abastecimento diário e limpeza, sem depender de montador para cada ajuste."
+  ],
+  "solucao": [
+    "A gente partiu de um módulo expositor e montou o espaço em volta dele. Com um pallet, a loja tem o expositor, o puff e o tapete. Com dois e quatro pallets entram mais módulos, a mesinha com quatro banquetas e a cobertura que fecha o cenário.",
+    "A primeira versão é uma casinha. Dois módulos de compensado formam as paredes, um telhado de papelão com arte adesivada liga os dois e uma cerquinha branca marca o limite. A lateral vira brincadeira: lousa para desenhar de um lado, régua de crescimento com astronauta do outro.",
+    "A segunda versão é metálica, pensada para volume. O fundo é tela aramada com arte, a frente recebe prateleiras inclinadas que mostram a capa do livro e o verso recebe ganchos. Em cima, uma cobertura que usa a mesma lógica da parreira de ovos de Páscoa, estrutura que o varejo já conhece.",
+    "O piso de tatame em quatro cores, os puffs amarelos e as caixas plásticas na base são iguais nas duas versões. Elas resolvem reposição: o estoque fica embaixo, à mão, e a criança também pode fuçar."
+  ],
+  "execucao": [
+    "O executivo traz planta, vistas e detalhes das duas versões. Na casinha, módulo em compensado de 15 mm com verniz semibrilho, furação para tarugo de madeira e um kit de seis prateleiras de apoio por módulo, que o repositor muda de lugar sem parafuso.",
+    "Na aramada, tela 50 × 50 com fio de 3 mm, cremalheira, quatro prateleiras e quinze ganchos por módulo, sobre base de MDF de 15 mm com adesivo azul. A comunicação fica em perfil próprio, para trocar a arte sem trocar o móvel.",
+    "Segurança entrou no desenho: poste em metalon com contrapeso na base, cantos arredondados, recomendação de aumentar a profundidade quando o módulo é usado sozinho e trava de ligação entre módulos escondida no telhado.",
+    "O material indica onde economizar. O executivo lista alternativas de acabamento e de material para cotação, com a ressalva do que não pode mudar para a peça continuar estável."
+  ],
+  "resultados_esperados": [
+    "Mais tempo de permanência da família na seção de livros.",
+    "Capa do livro visível e ao alcance da criança, no lugar da lombada.",
+    "O mesmo projeto em lojas de tamanhos diferentes, crescendo por módulo.",
+    "Reposição rápida, com estoque em caixas na base do móvel."
+  ],
+  "faq": [
+    {
+      "q": "Quanto espaço a loja precisa ceder?",
+      "a": "A partir da área de um pallet. Nesse formato entram o expositor, o puff e o tapete. Com dois ou quatro pallets o espaço ganha mesa, banquetas e cobertura."
+    },
+    {
+      "q": "Qual versão escolher, madeira ou aramado?",
+      "a": "A de compensado cria cenário e funciona melhor onde a loja quer chamar a família. A aramada expõe mais títulos e produtos pendurados, e é mais simples de produzir em volume."
+    },
+    {
+      "q": "A comunicação pode mudar sem trocar o móvel?",
+      "a": "Pode. Na versão aramada a arte fica em perfil removível. Na casinha, telhado, régua e laterais são adesivados e trocam separados da estrutura."
+    }
+  ],
+  "imagens": [
+    {
+      "arq": "img/cases/case-ciranda-cultural-espaco-leitura/01.webp",
+      "leg": "Dentro da casinha: lousa na lateral, prateleiras ao alcance da criança, mesa com banquetas e puffs sobre o tatame.",
+      "alt": "Espaço infantil com mesa amarela, banquetas coloridas, puffs amarelos, estante de madeira e cerquinha branca"
+    },
+    {
+      "arq": "img/cases/case-ciranda-cultural-espaco-leitura/02.webp",
+      "leg": "O telhado de papelão liga os dois módulos e a cerquinha fecha o fundo.",
+      "alt": "Módulo de madeira clara com telhado colorido em rosa, azul e amarelo e cerca branca na frente"
+    },
+    {
+      "arq": "img/cases/case-ciranda-cultural-espaco-leitura/03.webp",
+      "leg": "A entrada da casinha, com bandeirinhas, régua de crescimento e puffs.",
+      "alt": "Casinha de leitura com telhado colorido, bandeirinhas azuis, régua de altura com astronauta e cerca branca"
+    },
+    {
+      "arq": "img/cases/case-ciranda-cultural-espaco-leitura/04.webp",
+      "leg": "A versão aramada: três módulos com prateleiras inclinadas que mostram a capa do livro e caixas de estoque na base.",
+      "alt": "Três expositores com logo Ciranda Cultural, prateleiras de arame, caixas azuis, mesa amarela e puff"
+    },
+    {
+      "arq": "img/cases/case-ciranda-cultural-espaco-leitura/05.webp",
+      "leg": "O verso dos módulos, com tela aramada e ganchos para produto pendurado.",
+      "alt": "Verso dos expositores com tela branca sobre fundo rosa e amarelo, ganchos e caixas plásticas azuis"
+    },
+    {
+      "arq": "img/cases/case-ciranda-cultural-espaco-leitura/06.webp",
+      "leg": "Folha do executivo da casinha: planta com mesa e puffs, e vista frontal com telhado e cerquinha.",
+      "alt": "Desenho técnico com planta e vista frontal do espaço em forma de casa, com medidas"
+    },
+    {
+      "arq": "img/cases/case-ciranda-cultural-espaco-leitura/07.webp",
+      "leg": "Detalhe da versão metálica: painel, prateleira aramada e gancho para tela.",
+      "alt": "Desenho técnico do painel aramado, da prateleira e do gancho com medidas"
+    }
+  ],
+  "links": [],
+  "resultados_medidos": []
+}
