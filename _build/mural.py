@@ -35,7 +35,10 @@ def limpa(t):
 def fontes():
     """Grupos de (arquivo, cliente, projeto, link): um grupo por trabalho."""
     grupos = []
+    ign = open(os.path.join(RAIZ, '.gitignore'), encoding='utf-8').read()
     for f in sorted(glob.glob(os.path.join(RAIZ, '_build/conteudo/cases-json/*.json'))):
+        if f'!_build/conteudo/cases-json/{os.path.basename(f)}' not in ign:
+            continue
         c = json.load(open(f, encoding='utf-8'))
         if c.get('publicar') is not True:
             continue

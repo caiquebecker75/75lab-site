@@ -9419,7 +9419,7 @@
   "descricao": "Proposta da 75 LAB para a Agrícola Famosa: piloto exclusivo do Melão Famosa no São Luiz, com 5 lojas, 4 semanas, 6 peças de banca, degustação e metas de giro.",
   "prioridade": "0.8",
   "tipo": "article",
-  "imagem": "/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/01.webp",
+  "imagem": "/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/02.webp",
   "ld": [
    {
     "@type": "CreativeWork",
@@ -9436,8 +9436,8 @@
     },
     "genre": "Estratégia de trade",
     "image": [
-     "https://75lab.com.br/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/01.webp",
      "https://75lab.com.br/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/02.webp",
+     "https://75lab.com.br/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/01.webp",
      "https://75lab.com.br/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/03.webp",
      "https://75lab.com.br/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/04.webp"
     ],

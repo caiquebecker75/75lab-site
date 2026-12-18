@@ -32,6 +32,7 @@ def cores(cor):
 def carregar_cases():
     """Lê os JSON, valida o mínimo e separa publicados de rascunhos."""
     pub, ras, erros = [], [], []
+    ign = open(os.path.join(RAIZ, '.gitignore'), encoding='utf-8').read()
     for arq in sorted(glob.glob(os.path.join(B, 'conteudo', 'cases-json', '*.json'))):
         try:
             c = json.load(open(arq, encoding='utf-8'))
@@ -49,7 +50,8 @@ def carregar_cases():
             erros.append(f'{c["slug"]}: nenhuma imagem encontrada'); continue
         if not c['slug'].startswith('case-'):
             c['slug'] = 'case-' + c['slug']
-        (pub if c.get('publicar') else ras).append(c)
+        # só vai ao ar o case marcado para publicar e com a exceção no .gitignore; sem ela, a imagem não subiria
+        (pub if c.get('publicar') and f'!_build/conteudo/cases-json/{os.path.basename(arq)}' in ign else ras).append(c)
     ordem = {'entregue': 0, 'em-producao': 1, 'proposta': 2}
     pub.sort(key=lambda c: (ordem.get(c.get('status'), 3), -len(c['imagens']), c['cliente']))
     for n, c in enumerate(sorted(pub + ras, key=lambda c: c['slug'])):

@@ -82,14 +82,14 @@
   "resultados_medidos": [],
   "imagens": [
     {
-      "arq": "img/cases/case-agricola-famosa-sao-luiz-piloto-melao/01.webp",
-      "leg": "Key visual exclusivo: o ícone do São Luiz conduz o olhar até o melão, com as duas marcas assinando juntas.",
-      "alt": "Arte azul com a frase colhemos o mais doce pensando em você, melão amarelo com rede e etiqueta Famosa sobre forma verde, três selos e os logotipos Melão Famosa e São Luiz"
-    },
-    {
       "arq": "img/cases/case-agricola-famosa-sao-luiz-piloto-melao/02.webp",
       "leg": "Estudo da Hora do Mais Doce: a degustação acontece na própria bancada do hortifrúti, sem ilha promocional.",
       "alt": "Imagem ilustrativa de promotora de avental servindo cubos de melão em uma bancada de madeira de supermercado, ao lado de melões com cinta azul e uma placa pequena da campanha"
+    },
+    {
+      "arq": "img/cases/case-agricola-famosa-sao-luiz-piloto-melao/01.webp",
+      "leg": "Key visual exclusivo: o ícone do São Luiz conduz o olhar até o melão, com as duas marcas assinando juntas.",
+      "alt": "Arte azul com a frase colhemos o mais doce pensando em você, melão amarelo com rede e etiqueta Famosa sobre forma verde, três selos e os logotipos Melão Famosa e São Luiz"
     },
     {
       "arq": "img/cases/case-agricola-famosa-sao-luiz-piloto-melao/03.webp",
