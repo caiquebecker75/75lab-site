@@ -1,0 +1,85 @@
+{
+ "slug": "case-alltak-caixa-sem-grampo",
+ "cliente": "Alltak",
+ "projeto": "Caixa do rolo sem grampo",
+ "categoria": "Material de PDV",
+ "segmento": "Casa e construção",
+ "ano": "2026",
+ "status": "proposta",
+ "publicar": true,
+ "motivo_publicar": "Proposta técnica R01 de 02/12/2026, ainda sem amostra física nem escolha do cliente. O material de origem traz estimativas de custo e pendências com fornecedor. Publicar só depois da trava escolhida e do OK da Alltak.",
+ "cor": "#3D7BC4",
+ "titulo": "Alltak: oito travas de papelão para tirar o grampo da caixa",
+ "titulo_seo": "Case Alltak: caixa do rolo sem grampo · 75 LAB",
+ "descricao": "Para a Alltak, a 75 LAB desenhou oito travas só de papelão para a caixa do rolo de 20 kg: sem grampo, sem fita, com zíper de abertura e faca 1:1 pronta.",
+ "resumo": "A Alltak fabrica filmes adesivos de envelopamento e despacha cada rolo de 20 kg numa caixa longa de papelão fechada com grampo. A 75 LAB redesenhou o fechamento: oito travas feitas só com o papelão da própria caixa, que lacram a ponta e abrem por um zíper, sem estilete. Cada uma chegou ao cliente com faca em escala 1:1, render e animação de montagem para escolher qual vira amostra.",
+ "ficha": [
+  ["Cliente", "Alltak (linha Wraps)"],
+  ["Projeto", "ALL38, caixa do rolo de vinil"],
+  ["Produto", "Rolo de 20 kg, empilhamento de 9 caixas"],
+  ["Entregas", "8 travas com faca 1:1 em DXF, PDF e SVG, renders e animação de montagem"],
+  ["Revisão", "R01, 02/12/2026"],
+  ["Ano", "2026"]
+ ],
+ "numeros": [
+  ["8", "travas só de papelão, com faca 1:1"],
+  ["0", "insumo na expedição: nem grampo, nem fita, nem cola"],
+  ["20 kg", "de rolo em pilha de 9 caixas"],
+  ["15 s", "meta de fechamento por ponta no teste"]
+ ],
+ "desafio": [
+  "A caixa atual do rolo de vinil fecha as pontas com grampo. O grampo fura a mão de quem fecha na expedição e de quem abre no cliente. E o estilete usado para cortar os grampos e as abas pode riscar o filme.",
+  "O briefing pedia uma caixa nova, com fechamento mais inteligente, que não abrisse depois de fechada. Tudo isso com um rolo de 20 kg dentro e pilha de 9 caixas no estoque.",
+  "Tinha uma restrição física dura. O rolo tem 150 mm de diâmetro num tubo de 154 mm por dentro: sobram 2 mm de folga em volta e 2,5 mm em cada ponta. Qualquer trava que entra na caixa precisa de espaço para abrir, e quase não há espaço."
+ ],
+ "solucao": [
+  "A regra que guiou o desenho: o rolo ocupa quase tudo, então a trava vai onde ele não está. Mapeamos esses lugares: os bolsões dos cantos, o interior do tubete de 76 mm, uma sobra de comprimento, o lado de fora da ponta e a espessura da parede. Cada trava usa um deles.",
+  "A primeira resposta foi a Trava Arpão. Cada ponta fecha em quatro gestos, e dois arpões entram em rasgos no topo e abrem as orelhas por dentro, onde ninguém alcança. Para abrir, o cliente puxa um zíper de papelão, a tampa desce como ponte levadiça e os arpões ficam presos no topo como prova de abertura.",
+  "O cliente pediu mais caminhos e a gente abriu o leque. Na revisão R01 entraram sete travas novas que fecham só com o papelão da própria caixa: Âncora no tubete, Borboleta, Gaveta, Linguetas de canto, Trava lateral, Maleta com alças nas pontas e Bandeja com tampa. Um comparativo dá nota de 1 a 5 para mão segura, inviolabilidade, abertura sem ferramenta, rapidez na expedição e proteção do filme.",
+  "A recomendação veio junto: cortar a primeira amostra da Âncora no tubete, que trava dentro do rolo e ainda o mantém centrado. A Borboleta entra na mesma rodada como plano B, por ter a faca mais simples e não depender do tubete."
+ ],
+ "execucao": [
+  "Todas as medidas vivem numa fonte única que gera a faca em DXF, PDF 1:1 e SVG, com camadas separadas de corte, vinco e picote do zíper. A mesma geometria alimenta o 3D, então o que aparece no render é o que a faca corta.",
+  "Cada trava passou por conferência numérica antes de virar imagem. Na Trava Arpão, a lingueta de 24 mm entra no rasgo de 26 mm e trava com orelhas de 34 mm, e sobram 6 mm até o filme com rolo de 150 mm. Pela conta conservadora, só os vincos da ponta seguram o peso do rolo com fator 12, valor a confirmar no ensaio.",
+  "Os renders foram refeitos para parecer papelão de verdade: placa com espessura real, onda BC aparente no corte, vinco contínuo, impressão fosca e kraft por dentro. Cada trava ganhou uma animação que vai da chapa planificada à caixa lacrada, publicada numa página com barra de arrastar.",
+  "O material fecha com um plano de validação para antes do lote. Amostra em plotter de mesa no papelão real, teste de fechamento com 3 pessoas da expedição, tentativa de violação, queda ISTA 2A, compressão com rolo para confirmar a pilha de 9 e abertura pelo cliente."
+ ],
+ "resultados_esperados": [
+  "Fim do grampo: ninguém fura a mão para fechar na expedição nem para abrir no cliente.",
+  "Abertura pelo zíper de papelão, sem estilete, para o filme chegar sem risco.",
+  "Caixa que só abre rasgando, com prova de abertura visível.",
+  "Fechamento em até 15 segundos por ponta, sem insumo nem equipamento novo na expedição. É a meta do plano de validação.",
+  "Pilha de 9 mantida, a confirmar no ensaio de compressão com rolo.",
+  "Decisão do cliente tomada com faca, render, animação e comparativo na mesa, antes de pagar a faca de aço."
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {"arq": "img/cases/case-alltak-caixa-sem-grampo/01.webp", "leg": "A Trava Arpão aberta pelo zíper: a tampa desce e o rolo desliza para fora, sem estilete.", "alt": "Render da caixa Alltak Wraps aberta pela ponta, com o rolo de vinil azul saindo e a tampa de papelão levantada"},
+  {"arq": "img/cases/case-alltak-caixa-sem-grampo/02.webp", "leg": "A caixa do rolo fechada, com a arte da linha Wraps.", "alt": "Render da caixa longa de papelão Alltak Wraps fechada sobre fundo claro"},
+  {"arq": "img/cases/case-alltak-caixa-sem-grampo/03.webp", "leg": "A ponta fechada: as pontes azuis no topo são o lacre à vista.", "alt": "Close em render da ponta da caixa com a tampa externa, o zíper impresso e dois lacres azuis no topo"},
+  {"arq": "img/cases/case-alltak-caixa-sem-grampo/04.webp", "leg": "Raio X da trava: os arpões abrem por dentro do topo, acima do rolo.", "alt": "Render em corte do topo da caixa mostrando os arpões de papelão travados sobre o rolo azul"},
+  {"arq": "img/cases/case-alltak-caixa-sem-grampo/05.webp", "leg": "Âncora no tubete: a trava entra no próprio rolo e some dentro dele.", "alt": "Render da ponta da caixa com a trava Âncora, um recorte quadrado com moldura azul no centro da tampa"},
+  {"arq": "img/cases/case-alltak-caixa-sem-grampo/06.webp", "leg": "Maleta: a ponta fecha como telhado e vira alça de parede dupla.", "alt": "Render da ponta da caixa na versão Maleta, com fechamento em telhado e alça com furo de mão"},
+  {"arq": "img/cases/case-alltak-caixa-sem-grampo/07.webp", "leg": "Quadro da animação de montagem: a chapa saindo do plano para virar tubo.", "alt": "Render da chapa de papelão impressa da caixa Alltak dobrando para formar o tubo"},
+  {"arq": "img/cases/case-alltak-caixa-sem-grampo/08.webp", "leg": "A pilha de 9 caixas sobre o palete, como na operação.", "alt": "Render de nove caixas Alltak Wraps empilhadas sobre uma base de madeira"}
+ ],
+ "links": [],
+ "faq": [
+  {"q": "Dá para lacrar uma caixa de 20 kg sem grampo, fita ou cola na expedição?", "a": "Dá, com travas recortadas no próprio papelão. As linguetas atravessam um rasgo e abrem as orelhas por dentro, num ponto que ninguém alcança com o rolo lá dentro. A cola fica só na junta lateral, que já vem de fábrica como na caixa de hoje."},
+  {"q": "Como o cliente abre a caixa se ela não tem grampo nem fita para cortar?", "a": "Pelo zíper de papelão, puxando uma aba. São duas linhas de picote que rasgam uma faixa da tampa. Não precisa de estilete, então o filme não corre risco de riscar, e a faixa rasgada fica como prova de que a caixa foi aberta."},
+  {"q": "O que falta para a caixa nova entrar em produção?", "a": "Falta a amostra física e os ensaios. O plano prevê amostra em plotter no papelão real, teste de fechamento com a expedição, tentativa de violação, queda, compressão para a pilha de 9 e abertura pelo cliente. Antes disso é preciso confirmar o diâmetro real do rolo, o tubete e a espessura do papelão."}
+ ],
+ "fontes_internas": [
+  "Projetos/alltak-caixa-sem-grampo/README.md",
+  "Projetos/alltak-caixa-sem-grampo/LEIA-ME.md (R00, revisão da tarde e R01 de 02/12/2026)",
+  "Projetos/alltak-caixa-sem-grampo/index.html (página publicada em projetos.75lab.com.br/alltak-caixa-sem-grampo/)",
+  "Projetos/alltak-caixa-sem-grampo/renders, img/travas e quadros/n4"
+ ],
+ "duvidas": [
+  "Não há registro de qual trava a Alltak escolheu nem de amostra cortada. Por isso status proposta.",
+  "A página pública do projeto mostra estimativa de custo por caixa em reais: não coloquei em links.",
+  "O número '7 + 1' do topo da página conflita com o título 'oito travas': contei 7 novas (N1 a N7) mais a Trava Arpão da R00, total 8.",
+  "Categoria: é embalagem de expedição, não material de PDV. Usei 'Material de PDV' por ser a mais próxima da lista permitida.",
+  "A caixa renderizada mostra o pictograma de empilhamento 6 da arte atual do cliente (a operação empilha 9, ponto levantado no próprio projeto)."
+ ]
+}

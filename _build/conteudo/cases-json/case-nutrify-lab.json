@@ -1,0 +1,133 @@
+{
+ "slug": "case-nutrify-lab",
+ "cliente": "Nutrify",
+ "projeto": "Nutrify Lab",
+ "categoria": "Ativação",
+ "segmento": "Alimentos",
+ "ano": "2026",
+ "status": "proposta",
+ "publicar": true,
+ "motivo_publicar": "Proposta de ativações para 2027, com investimento por loja no deck e sem evidência de aprovação nas fontes. As imagens são ilustrativas, não fotos de ação realizada.",
+ "cor": "#006C52",
+ "titulo": "Nutrify Lab: duas ativações que levam o shopper até a gôndola",
+ "titulo_seo": "Nutrify Lab: ativação de suplementos no varejo · 75 LAB",
+ "descricao": "Proposta da 75 LAB para a Nutrify: Routine Lab e Move Lab, duas ativações de supermercado com equipe, logística, rastreamento e medição no pacote.",
+ "resumo": "A Nutrify é uma marca de suplementos que quer explicar o clean label dentro do varejo alimentar. A 75 LAB propôs o Nutrify Lab, uma plataforma com dois formatos de ativação em supermercado: o Routine Lab, um quiz de rotina no tablet, e o Move Lab, um desafio físico com amostra. A operação inteira fica com a 75 LAB, da promotora ao relatório, para a ação sair da mesa do cliente e voltar como venda medida.",
+ "ficha": [
+  [
+   "Cliente",
+   "Nutrify"
+  ],
+  [
+   "Canal",
+   "Supermercado, lojas menores e maiores"
+  ],
+  [
+   "Formatos",
+   "Routine Lab (quiz de 90 segundos) e Move Lab (desafio de 60 segundos)"
+  ],
+  [
+   "Entregas",
+   "Conceito, demo do quiz, plano de operação, rastreamento, mensuração e cronograma"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
+ ],
+ "numeros": [
+  [
+   "2",
+   "formatos de ativação"
+  ],
+  [
+   "90 s",
+   "por pessoa no Routine Lab"
+  ],
+  [
+   "60 s",
+   "de desafio no Move Lab"
+  ],
+  [
+   "16",
+   "semanas da aprovação à rede"
+  ]
+ ],
+ "desafio": [
+  "Suplemento se vende em busca, review e indicação. Na gôndola, o shopper fica sozinho diante de uma parede de potes. E o supermercado ficou para trás: tem 15% das compras da categoria, contra 48% da farmácia e 24% do e-commerce, segundo as fontes de mercado citadas na proposta.",
+  "O pedido do cliente era ativação, mas a dor era operação. A marca já tinha agência de degustação e já tinha tido agência de material de PDV. Faltava quem cuidasse da ativação completa: promotora, supervisor, logística, material, montagem e o dado no fim.",
+  "As condições vieram junto. Conversão, não só interação. Piloto antes de escalar. E clareza total de custo."
+ ],
+ "solucao": [
+  "O Nutrify Lab é uma plataforma com dois formatos. No Routine Lab, para lojas menores, quatro perguntas no tablet viram uma rota de 2 a 3 produtos do mix daquela loja, e o promotor leva a pessoa até a gôndola. São 90 segundos por pessoa, em 1,4 m², sem cadastro.",
+  "No Move Lab, para lojas maiores, um desafio físico de 60 segundos para o corredor. Quem cumpre leva a amostra na hora e escolhe o território que combina com a rotina. A zona ativa ocupa 2,25 m².",
+  "O acordo é simples: o cliente passa o desafio e a 75 LAB resolve o resto. A Nutrify fica com direcionamento, produto, mix e objetivo comercial. A 75 LAB assume experiência e conteúdo, equipe, materiais, montagem, logística, execução em loja e relatório."
+ ],
+ "execucao": [
+  "A proposta foi apresentada em 13 telas, com o quiz do Routine Lab funcionando dentro da apresentação para o cliente testar. A equipe já entra no pacote: um promotor por PDV, treinado antes de cada onda, supervisor por região, coordenação central e registro em aplicativo com painel por loja.",
+  "A prova de execução vem do plano de rastreamento. No One Shot, o promotor lê o QR impresso na peça, fotografa a fachada e o sistema registra loja, GPS e horário. No On Timing, uma tag acompanha permanência e movimentação da peça durante a onda.",
+  "O cronograma tem 16 semanas e um gate em cada fase. O piloto roda em 2 lojas na semana 7. A onda 1 leva a 8 lojas e a escala chega a 20 lojas, com relatório consolidado. Nada passa para a fase seguinte sem número aprovado."
+ ],
+ "resultados_esperados": [
+  "Metas do piloto, não resultado histórico: de 25% a 35% das abordagens virando participação",
+  "Acima de 85% de quem começa a experiência chegando ao fim",
+  "Conversão assistida de 12% a 20%",
+  "Disponibilidade em campo acima de 98%",
+  "Um funil único por loja e por dia, medido por cupom, QR e nota ou estoque, conforme o varejista permitir"
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {
+   "arq": "img/cases/case-nutrify-lab/01.webp",
+   "leg": "Imagem ilustrativa do Move Lab: desafio de 60 segundos no corredor, com alvos iluminados",
+   "alt": "Ilustração de um homem acertando um alvo redondo com luzes verdes segurado por uma promotora, ao lado de um totem Nutrify Move Lab e uma estante de potes, dentro de um supermercado"
+  },
+  {
+   "arq": "img/cases/case-nutrify-lab/02.webp",
+   "leg": "Imagem ilustrativa do Routine Lab: a abordagem da promotora no balcão",
+   "alt": "Ilustração de uma promotora de camisa verde conversando com uma cliente diante de um balcão redondo Nutrify com potes e um totem Routine Lab"
+  },
+  {
+   "arq": "img/cases/case-nutrify-lab/03.webp",
+   "leg": "Imagem ilustrativa: quatro perguntas no tablet viram uma rota de produto",
+   "alt": "Ilustração de uma promotora mostrando um tablet para uma cliente ao lado de um totem Routine Lab e potes Nutrify em um corredor de supermercado"
+  },
+  {
+   "arq": "img/cases/case-nutrify-lab/04.webp",
+   "leg": "Imagem ilustrativa do Move Lab com expositor de produto ao lado da zona ativa",
+   "alt": "Ilustração de uma promotora segurando um alvo com luzes verdes enquanto um homem faz o desafio, com totem Move Lab, expositor de potes e adesivo de piso"
+  },
+  {
+   "arq": "img/cases/case-nutrify-lab/05.webp",
+   "leg": "Imagem ilustrativa: o Routine Lab ocupa 1,4 m² no corredor",
+   "alt": "Ilustração de uma promotora com tablet ao lado de um totem cilíndrico Routine Lab e um balcão com potes Nutrify, em um corredor de supermercado"
+  }
+ ],
+ "links": [],
+ "faq": [
+  {
+   "q": "Qual é a diferença entre o Routine Lab e o Move Lab?",
+   "a": "O Routine Lab é um quiz de quatro perguntas no tablet, para lojas menores, que indica de 2 a 3 produtos em 90 segundos. O Move Lab é um desafio físico de 60 segundos, para lojas maiores, que entrega amostra a quem cumpre."
+  },
+  {
+   "q": "Quem cuida da equipe e da logística da ativação?",
+   "a": "A 75 LAB. Promotor, supervisor, coordenação, uniforme, insumos, refeição, deslocamento e aplicativo de campo entram no mesmo pacote. O cliente não abre um segundo orçamento para colocar gente na rua."
+  },
+  {
+   "q": "Como a ação prova que foi executada e que vendeu?",
+   "a": "Com rastreamento e funil. O QR na peça registra foto, loja, GPS e horário na montagem. A venda é medida em três níveis, conforme o varejista permitir: cupom do caixa, QR com nota ou contagem de estoque."
+  }
+ ],
+ "fontes_internas": [
+  "/Volumes/hd caique becker/Mac Caique/Projetos/nutrify-lab-75lab/index.html",
+  "/Volumes/hd caique becker/Mac Caique/Projetos/nutrify-lab-75lab/README.md",
+  "Memória do projeto: deck-nutrify-lab.md"
+ ],
+ "duvidas": [
+  "As fontes não dizem se a Nutrify aprovou o piloto.",
+  "As imagens são ilustrativas (o próprio deck avisa que não são imagens finais) e mostram pessoas. Não usar como se fossem foto de ação.",
+  "O deck tem valores por loja e por dia: não linkar.",
+  "O deck fecha citando Integral e Darkness, marcas do mesmo parceiro, como continuação. Ficou fora do texto por não ser escopo fechado.",
+  "As capacidades de 160 e 96 pessoas por dia aparecem no deck e ficaram fora dos números do case por serem estimativa. Os percentuais de canal vêm de BRASNUTRI com Euromonitor, IFEPEC e Future Market Insights, citados juntos no deck, sem separar qual fonte dá qual número."
+ ]
+}

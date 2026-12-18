@@ -1,0 +1,157 @@
+{
+ "slug": "case-friboi-churrasco-verao-carnaval",
+ "cliente": "Friboi",
+ "projeto": "A conta do churrasco: verão e Carnaval",
+ "categoria": "Material de PDV",
+ "segmento": "Alimentos",
+ "ano": "2026",
+ "status": "proposta",
+ "publicar": true,
+ "motivo_publicar": "Proposta-base de PDV criada pela 75 LAB em outubro de 2026 e publicada como deck, one-pager e e-mail. Não há registro de briefing, resposta ou aprovação da Friboi, nem de peça produzida. As cenas de loja são simulações.",
+ "cor": "#D6202A",
+ "titulo": "Friboi: a conta do churrasco fecha no açougue e no freezer",
+ "titulo_seo": "Friboi: kit de PDV para verão e Carnaval · 75 LAB",
+ "descricao": "Proposta da 75 LAB para a Friboi: oito peças de açougue e freezer com receita no QR, em duas ondas, para os churrascos de verão e de Carnaval no ponto de venda.",
+ "resumo": "A 75 LAB desenhou para a Friboi um kit de ponto de venda para os dois grandes churrascos do ciclo: o do verão e o do Carnaval. São oito peças de açougue e freezer em três conjuntos, todas saídas do mesmo key visual, com QR que leva a receitas e a uma calculadora de churrasco. A ideia que guia o kit: no açougue, o shopper não compra carne, compra a conta do churrasco.",
+ "ficha": [
+  [
+   "Cliente",
+   "Friboi"
+  ],
+  [
+   "Produto herói",
+   "Maturatta: fraldinha, picanha e entrecote"
+  ],
+  [
+   "Canal",
+   "Açougue e congelados de hiper, super e atacarejo"
+  ],
+  [
+   "Peças",
+   "8 peças em três conjuntos: pesadas, médias e leves"
+  ],
+  [
+   "Entregas",
+   "Key visual, kit de peças, deck, one-pager e e-mail"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
+ ],
+ "numeros": [
+  [
+   "8",
+   "peças de açougue e freezer"
+  ],
+  [
+   "3",
+   "conjuntos: pesadas atraem, médias explicam, leves convertem"
+  ],
+  [
+   "2",
+   "ondas: verão e Carnaval"
+  ],
+  [
+   "3",
+   "travas do shopper atacadas no açougue"
+  ]
+ ],
+ "desafio": [
+  "O churrasco tem dois picos claros no ciclo: as festas de fim de ano e o Carnaval. Segundo o Google Trends, o interesse de busca por churrasco dobra na semana do Natal e do Réveillon e volta a subir no Carnaval. O desafio era fazer a Friboi ser a marca que fecha essa compra no açougue e no freezer.",
+  "Na hora da compra, o shopper trava em três pontos. Não vê a Friboi entre tantas marcas e cortes. Não sabe a conta: quantos vêm, que corte levar, quanto pesa.",
+  "E não fecha a cesta na hora, porque a receita fica na loja. O prazo também pesava. A loja do verão precisava estar pronta em 1º de dezembro e a do Carnaval em 25 de janeiro."
+ ],
+ "solucao": [
+  "A gente partiu de uma ideia simples: no açougue, ninguém compra carne, compra a conta do churrasco. O key visual \"O verão pede churrasco no ponto\" mostra um açougue de supermercado, com as embalagens da linha Maturatta em destaque. O vermelho é o da marca e o amarelo lembra brasa.",
+  "Do key visual saem oito peças em três conjuntos, seguindo o caminho do shopper. As pesadas atraem: ponta de açougue de 100 x 180 cm e ilha de freezer de 150 x 100 cm. As médias explicam no balcão: topper em A de 90 x 40 cm, guia de cortes de 40 x 45 cm e standee de 44 x 165 cm.",
+  "As leves convertem na borda do balcão e na mão do shopper: stopper de 15 x 20 cm, faixa de freezer de 90 x 12 cm e cartão de receita de 10 x 21 cm. Cada peça resolve uma das três travas. A ponta de açougue tem pele trocável, então a arte muda sem trocar a estrutura.",
+  "O QR é o que fecha a conta. Na ilha de freezer ele abre a Cesta do churrasco, uma calculadora de carne por número de convidados que entrega a lista de compras no celular. Nas outras peças, abre receita em vídeo e lista de compras."
+ ],
+ "execucao": [
+  "O kit foi dividido em duas ondas, por causa do prazo. No verão entram as cinco peças leves e médias: stopper, faixa, cartão de receita, topper e guia de cortes. No Carnaval entram a ponta de açougue, a ilha de freezer e o standee, que pedem produção nova e ganham cena própria, \"A conta do bloco\".",
+  "Cada peça foi apresentada de três jeitos: simulada na loja, recortada em fundo neutro e na vista do projeto executivo, com medida e material. Os materiais são polionda, PP corrugado, cartão triplex e papelão de onda dupla.",
+  "A medição entra junto com a peça. Quem instala escaneia o QR e fotografa a peça, com loja, data e GPS, e a marca vê loja a loja o que foi instalado sem auditoria presencial. Durante a campanha, as leituras de QR e as reposições caem num painel semanal.",
+  "Além do deck, a 75 LAB montou um one-pager e um e-mail com a proposta. O plano de reposição prevê 100 cartões de receita por loja na entrada, 50 repostos a cada 15 dias e uma receita nova por semana no verão."
+ ],
+ "resultados_esperados": [
+  "Friboi vista de longe no açougue e na área de congelados.",
+  "Shopper sabendo que corte levar e quanto comprar para o número de convidados.",
+  "Cesta do churrasco fechada na hora, com a lista de compras no celular.",
+  "Instalação registrada loja a loja pelo QR, sem auditoria presencial.",
+  "Leitura semanal de qual corte e qual rede despertam mais interesse."
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {
+   "arq": "img/cases/case-friboi-churrasco-verao-carnaval/01.webp",
+   "leg": "Key visual do verão: \"O verão pede churrasco no ponto\", com os cortes Maturatta sobre o balcão.",
+   "alt": "Cena de açougue de supermercado com clientes e açougueiro, título O verão pede churrasco no ponto, logo Friboi e três cortes embalados"
+  },
+  {
+   "arq": "img/cases/case-friboi-churrasco-verao-carnaval/02.webp",
+   "leg": "Simulação da ponta de açougue, com pele trocável sobre a estrutura.",
+   "alt": "Simulação de ponta de gôndola escura com a marca Friboi, o título O verão pede churrasco no ponto e prateleiras de cortes embalados"
+  },
+  {
+   "arq": "img/cases/case-friboi-churrasco-verao-carnaval/03.webp",
+   "leg": "Simulação da ilha de freezer Cesta do churrasco, com QR para a calculadora.",
+   "alt": "Simulação de ilha refrigerada no corredor de supermercado, envelopada com a marca Friboi e o título Cesta do churrasco"
+  },
+  {
+   "arq": "img/cases/case-friboi-churrasco-verao-carnaval/04.webp",
+   "leg": "Simulação do stopper \"Corte da vez\" na vitrine de carnes.",
+   "alt": "Simulação de prateleira refrigerada com cortes embalados e um stopper Friboi escrito Corte da vez na lateral"
+  },
+  {
+   "arq": "img/cases/case-friboi-churrasco-verao-carnaval/05.webp",
+   "leg": "Simulação da faixa de freezer \"Fogo aceso\", que marca o bloco da marca.",
+   "alt": "Simulação de expositor refrigerado com faixa escura Friboi escrito Fogo aceso entre duas prateleiras de carne"
+  },
+  {
+   "arq": "img/cases/case-friboi-churrasco-verao-carnaval/06.webp",
+   "leg": "Guia de cortes de balcão, \"Qual corte levar\".",
+   "alt": "Display de balcão em papelão escuro com a marca Friboi, o título Qual corte levar e quatro cortes embalados"
+  },
+  {
+   "arq": "img/cases/case-friboi-churrasco-verao-carnaval/07.webp",
+   "leg": "Topper em A para o topo do freezer, com espaço para os cartões de receita.",
+   "alt": "Display baixo de papelão escuro com a marca Friboi, o título Churrasco Friboi e cortes embalados em pé"
+  },
+  {
+   "arq": "img/cases/case-friboi-churrasco-verao-carnaval/08.webp",
+   "leg": "Standee \"Mestre da brasa\", peça da onda de Carnaval.",
+   "alt": "Totem vertical escuro de papelão com a marca Friboi, o título Mestre da brasa e dois cortes embalados"
+  }
+ ],
+ "links": [],
+ "faq": [
+  {
+   "q": "Por que o kit foi dividido em verão e Carnaval?",
+   "a": "Por prazo de produção. As cinco peças leves e médias cabem no prazo do verão, com loja pronta em 1º de dezembro. Ponta de açougue, ilha de freezer e standee são produção nova e ficam para o Carnaval, com loja pronta em 25 de janeiro."
+  },
+  {
+   "q": "O que é a Cesta do churrasco?",
+   "a": "É uma calculadora aberta pelo QR da ilha de freezer. O shopper informa quantas pessoas vêm e recebe no celular a quantidade de carne e a lista de compras."
+  },
+  {
+   "q": "Como a marca sabe se a peça foi instalada?",
+   "a": "Pelo registro de instalação. Quem monta escaneia o QR da peça e fotografa, e o sistema grava loja, data e GPS. As instalações, as leituras de QR e as reposições aparecem num painel semanal."
+  }
+ ],
+ "fontes_internas": [
+  "repo caiquebecker75/friboi-verao-carnaval-pdv (index.html, README.md, assets), clonado em Downloads/75lab-site-cases/",
+  "repo caiquebecker75/friboi-verao-carnaval-onepager",
+  "repo caiquebecker75/friboi-verao-carnaval-email",
+  "memória feedback-propostas-espontaneas-regras.md"
+ ],
+ "duvidas": [
+  "Tudo indica proposta espontânea da esteira de prospecção (27/10/2026): não há memória de briefing, reunião ou resposta da Friboi. Por isso proposta e publicar false.",
+  "O deck diz que a Friboi já é parceira da 75 LAB num projeto chamado Experiência em loja. Não achei esse projeto nas pastas: ficou fora do texto.",
+  "As cenas de loja (imagens 02 a 05) são simulações, e o KV (01) mostra pessoas em cena de açougue. Confirmar se podem ir ao ar.",
+  "As embalagens Maturatta aparecem recriadas nas simulações. Conferir com a marca antes de publicar.",
+  "Os prazos de 01/12/2026 e 25/01/2027 eram da proposta: não há registro de que as lojas foram montadas.",
+  "Os índices exatos do Google Trends ficam em contadores animados do deck. O texto usa só a descrição do roteiro (dobra no fim de ano).",
+  "Sem link público: o deck traz telefone e e-mail de contato."
+ ]
+}

@@ -280,7 +280,7 @@ def faq_ld(url, itens):
 
 
 def fichas(corpo, meta):
-    """Marcadores aceitos nas páginas livres: {{faq}} {{chamada}} {{form}} {{fontes}} {{whats}} {{ico:nome}} {{claq:01|Texto}}."""
+    """Marcadores aceitos nas páginas livres: {{faq}} {{chamada}} {{form}} {{fontes}} {{whats}} {{ico:nome}} {{claq:01|Texto}} {{clientes:05|white}} {{videos:07|ink}}."""
     faq = [(inline(q), inline(a)) for q, a in meta.get('faq', [])]
     bloco_faq = M.faq_html(faq, meta.get('faq_titulo', 'Perguntas frequentes'), meta.get('faq_apoio', '')) if faq else ''
     fontes = ''
@@ -293,6 +293,8 @@ def fichas(corpo, meta):
         corpo += '\n{{fontes}}\n'
     corpo = corpo.replace('{{faq}}', bloco_faq).replace('{{chamada}}', M.chamada()).replace('{{form}}', M.formulario(meta['slug']))
     corpo = corpo.replace('{{fontes}}', fontes).replace('{{whats}}', M.whats())
+    corpo = re.sub(r'\{\{clientes(?::([^|}]*)\|([^}]*))?\}\}', lambda m: M.mural_clientes(m.group(1) or '05', m.group(2) or 'white'), corpo)
+    corpo = re.sub(r'\{\{videos(?::([^|}]*)\|([^}]*))?\}\}', lambda m: M.videos(m.group(1) or '07', m.group(2) or 'ink'), corpo)
     corpo = re.sub(r'\{\{ico:([a-z]+)\}\}', lambda m: M.ico(m.group(1)), corpo)
     corpo = re.sub(r'\{\{claq:([^|}]+)\|([^}]+)\}\}', lambda m: M.claq(m.group(1), m.group(2)), corpo)
     corpo = re.sub(r'\{\{chamada:([^|}]+)\|([^}]+)\}\}', lambda m: M.chamada(m.group(1), m.group(2)), corpo)

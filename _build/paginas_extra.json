@@ -2671,6 +2671,80 @@
   ],
   "precisa_3d": false
  },
+ "case-movplan-stand-b01.html": {
+  "titulo": "Case Movplan: stand em 3D, tour 360° e AR · 75 LAB",
+  "descricao": "A 75 LAB reconstruiu em 3D o stand B01 da Movplan, de 15 × 9,9 m, aplicou os ajustes da revisão e entregou tour 360°, 18 vistas em 2K e realidade aumentada.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-movplan-stand-b01/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-movplan-stand-b01.html#case",
+    "name": "Movplan: um stand de 15 × 9,9 m refeito em 3D para poder mudar",
+    "headline": "Movplan: um stand de 15 × 9,9 m refeito em 3D para poder mudar",
+    "description": "A 75 LAB reconstruiu em 3D o stand B01 da Movplan, de 15 × 9,9 m, aplicou os ajustes da revisão e entregou tour 360°, 18 vistas em 2K e realidade aumentada.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Movplan"
+    },
+    "genre": "Estande",
+    "image": [
+     "https://75lab.com.br/img/cases/case-movplan-stand-b01/01.webp",
+     "https://75lab.com.br/img/cases/case-movplan-stand-b01/02.webp",
+     "https://75lab.com.br/img/cases/case-movplan-stand-b01/03.webp",
+     "https://75lab.com.br/img/cases/case-movplan-stand-b01/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-movplan-stand-b01.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto entregue"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-movplan-stand-b01.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Dá para ajustar um stand que só existe em imagens prontas?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá, reconstruindo o stand em 3D a partir das próprias imagens. No B01 da Movplan, as medidas saíram da elevação com escala e da vista aérea. Com o modelo pronto, os seis ajustes da revisão foram feitos nele e todas as vistas saíram de novo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre render com ajuste em imagem e stand modelado de verdade?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "No modelo, a mudança vale para todas as vistas de uma vez. Luz, sombra e reflexo são recalculados, e o mesmo arquivo gera imagem, panorama 360° e realidade aumentada. Ajuste em imagem resolve uma vista e precisa ser repetido nas outras."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que entra num pacote de visualização de stand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Neste projeto entraram o tour 360° navegável, 18 vistas em 2K, 7 panoramas 360° em 4K e o stand em realidade aumentada, com modo imersivo para andar por dentro. Tudo numa página só, com as imagens para baixar."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Movplan",
+    "/case-movplan-stand-b01.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
  "case-alltak-novo-site.html": {
   "titulo": "Case Alltak: novo site com 320 cores · 75 LAB",
   "descricao": "A 75 LAB reconstruiu o alltak.com.br: mais de 320 cores com foto e boletim técnico, três idiomas, migração completa do site antigo e manual para o cliente.",
@@ -2815,6 +2889,80 @@
    [
     "Seara",
     "/case-seara-gondola-ideal.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-allmana-radar-newsletter.html": {
+  "titulo": "Case Allmana: newsletter #Radar Allmana · 75 LAB",
+  "descricao": "A 75 LAB produz a newsletter #Radar Allmana: cada edição chega pronta para disparo, com ícones, linhas do tempo e comparativos que funcionam no celular.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-allmana-radar-newsletter/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-allmana-radar-newsletter.html#case",
+    "name": "Allmana: a newsletter que desenha o conteúdo em vez de só escrever",
+    "headline": "Allmana: a newsletter que desenha o conteúdo em vez de só escrever",
+    "description": "A 75 LAB produz a newsletter #Radar Allmana: cada edição chega pronta para disparo, com ícones, linhas do tempo e comparativos que funcionam no celular.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Allmana"
+    },
+    "genre": "Digital e tecnologia",
+    "image": [
+     "https://75lab.com.br/img/cases/case-allmana-radar-newsletter/01.webp",
+     "https://75lab.com.br/img/cases/case-allmana-radar-newsletter/02.webp",
+     "https://75lab.com.br/img/cases/case-allmana-radar-newsletter/03.webp",
+     "https://75lab.com.br/img/cases/case-allmana-radar-newsletter/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-allmana-radar-newsletter.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto entregue"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-allmana-radar-newsletter.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Como deixar uma newsletter de conteúdo denso fácil de ler?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Desenhando o conteúdo, e não só diagramando o texto. No #Radar Allmana, cada insight vira um bloco com ícone e número, comparação vira painel de antes e depois, e calendário vira linha do tempo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Por que usar texto de verdade no e-mail em vez de imagem?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque texto continua legível no celular, pode ser corrigido sem refazer arte e aparece mesmo quando o programa de e-mail bloqueia imagens. Desde a edição 6, os blocos de conteúdo são HTML e empilham em telas pequenas."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que a cliente recebe a cada edição?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Um pacote pronto para disparo: o e-mail em HTML, a versão em texto e as imagens. Junto vai uma prévia de como a edição aparece na caixa de entrada e o PDF para circular internamente."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Allmana",
+    "/case-allmana-radar-newsletter.html"
    ]
   ],
   "precisa_3d": false
@@ -2967,6 +3115,80 @@
   ],
   "precisa_3d": false
  },
+ "case-allmana-area-de-cases.html": {
+  "titulo": "Case Allmana: nova área de cases do site · 75 LAB",
+  "descricao": "A 75 LAB redesenhou a área de Cases do site da Allmana: grade editorial com capa, cliente, categoria, crédito e vídeo em tela cheia, com 12 cases reais no ar.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-allmana-area-de-cases/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-allmana-area-de-cases.html#case",
+    "name": "Allmana: de uma parede de vídeos a uma vitrine de cases com filtro",
+    "headline": "Allmana: de uma parede de vídeos a uma vitrine de cases com filtro",
+    "description": "A 75 LAB redesenhou a área de Cases do site da Allmana: grade editorial com capa, cliente, categoria, crédito e vídeo em tela cheia, com 12 cases reais no ar.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Allmana"
+    },
+    "genre": "Digital e tecnologia",
+    "image": [
+     "https://75lab.com.br/img/cases/case-allmana-area-de-cases/01.webp",
+     "https://75lab.com.br/img/cases/case-allmana-area-de-cases/02.webp",
+     "https://75lab.com.br/img/cases/case-allmana-area-de-cases/03.webp",
+     "https://75lab.com.br/img/cases/case-allmana-area-de-cases/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-allmana-area-de-cases.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto entregue"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-allmana-area-de-cases.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que uma página de cases precisa ter para ajudar a vender?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Contexto antes do play. Cada case precisa mostrar de quem é, o que é e a que tipo de trabalho pertence. Na Allmana, a grade ganhou capa, cliente, nome do case, categoria e filtro por tipo de evento."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para fazer isso num site em Wix Studio?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. A grade foi construída em código e incorporada à página do site, com o mesmo visual. Os cases ficam num arquivo de dados separado, então o portfólio cresce sem mexer no layout."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como aprovar conteúdo novo sem mexer no site que está no ar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Com uma página de prévia separada. A Allmana recebeu um link com a lista final de cases, categorias e créditos, revisou e aprovou. Só depois o conteúdo aprovado substituiu o que estava publicado."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Allmana",
+    "/case-allmana-area-de-cases.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
  "case-alltak-encontro-pro-experts-rsvp.html": {
   "titulo": "Case Alltak: RSVP do Encontro Pro-Experts · 75 LAB",
   "descricao": "Plataforma de RSVP da 75 LAB para o Encontro Pro-Experts Automotivo 2026, Alltak e SENAI: inscrição, e-mail de confirmação e lista em Excel em um dia.",
@@ -3037,6 +3259,154 @@
    [
     "Alltak",
     "/case-alltak-encontro-pro-experts-rsvp.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-3-maos-display-balcao.html": {
+  "titulo": "3 Mãos: display de balcão em 3 peças, sem cola · 75 LAB",
+  "descricao": "Display de balcão da 3 Mãos para livros infantis: 3 peças numa faca só, encaixe sem cola, polionda ou papelão e executivo técnico de 7 folhas. Projeto 75 LAB.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-3-maos-display-balcao/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-3-maos-display-balcao.html#case",
+    "name": "3 Mãos: display de balcão para livros que monta em 30 segundos",
+    "headline": "3 Mãos: display de balcão para livros que monta em 30 segundos",
+    "description": "Display de balcão da 3 Mãos para livros infantis: 3 peças numa faca só, encaixe sem cola, polionda ou papelão e executivo técnico de 7 folhas. Projeto 75 LAB.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "3 Mãos"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-3-maos-display-balcao/01.webp",
+     "https://75lab.com.br/img/cases/case-3-maos-display-balcao/02.webp",
+     "https://75lab.com.br/img/cases/case-3-maos-display-balcao/03.webp",
+     "https://75lab.com.br/img/cases/case-3-maos-display-balcao/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-3-maos-display-balcao.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Em produção"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-3-maos-display-balcao.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "De que material é o display de balcão da 3 Mãos?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Polionda de 3 mm ou papelão microondulado com couché laminado. A faca e a arte são as mesmas nas duas opções. Só muda a largura do rasgo de encaixe, que acompanha a espessura do material."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quantos livros e de que tamanho cabem no display?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Atrás cabem livros de até 16 × 23 cm. Na frente vão duas colunas de pocket books de até 10 × 14 cm. O display montado mede 210 × 163 × 296 mm."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Por que três peças em vez de uma peça única?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque aproveita melhor a chapa. Na comparação do executivo, as três peças conjugadas rendem 9 displays por chapa de 2 × 1 m, contra 3 na peça única, e a montagem continua sem cola."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "3 Mãos",
+    "/case-3-maos-display-balcao.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-alltak-estande-haus-decor-2027.html": {
+  "titulo": "Case Alltak: estande Haus Decor 2027 · 75 LAB",
+  "descricao": "Ilha de 12 × 7 m para a Alltak na Haus Decor 2027: bancada de aplicação com 8 postos, duas testeiras suspensas e executivo técnico de 372 folhas.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-alltak-estande-haus-decor-2027/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-alltak-estande-haus-decor-2027.html#case",
+    "name": "Alltak: o estande que põe o RevestFácil na mão de quem visita",
+    "headline": "Alltak: o estande que põe o RevestFácil na mão de quem visita",
+    "description": "Ilha de 12 × 7 m para a Alltak na Haus Decor 2027: bancada de aplicação com 8 postos, duas testeiras suspensas e executivo técnico de 372 folhas.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Alltak"
+    },
+    "genre": "Estande",
+    "image": [
+     "https://75lab.com.br/img/cases/case-alltak-estande-haus-decor-2027/01.webp",
+     "https://75lab.com.br/img/cases/case-alltak-estande-haus-decor-2027/02.webp",
+     "https://75lab.com.br/img/cases/case-alltak-estande-haus-decor-2027/03.webp",
+     "https://75lab.com.br/img/cases/case-alltak-estande-haus-decor-2027/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-alltak-estande-haus-decor-2027.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Em produção"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-alltak-estande-haus-decor-2027.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Como mostrar um produto de faça você mesmo numa feira de design sem virar sala de aula?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Com uma bancada aberta dos dois lados, e não com palestra. O visitante encosta, escolhe uma das 8 bobinas em pé, corta e aplica num cubo de MDF em um dos 8 postos. Em volta, os quatro cantos mostram o mesmo produto já aplicado em parede, pia, geladeira e móvel."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que acontece com o estande depois da feira?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "As 13 peças desmontam e voltam a trabalhar. Os expositores vão para o corredor da loja, os quatro cantos viram vitrines de showroom, um expositor com um canto e a testeira montam um estande de 4 × 3 m e a bancada vira mesa de workshop. Só o piso e as paredes da cozinha e do depósito ficam no pavilhão."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que o projeto executivo de um estande desse porte entrega para a montadora?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Entrega o estande pronto para orçar e fabricar. São 13 cadernos técnicos com 372 folhas A2 cotadas, planos de corte, DXF, listas de materiais, os 8 pontos de suspensão com carga por ponto, a carga elétrica a pedir ao pavilhão e minutas de memorial para os responsáveis técnicos revisarem e assinarem."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Alltak",
+    "/case-alltak-estande-haus-decor-2027.html"
    ]
   ],
   "precisa_3d": false
@@ -3115,9 +3485,2229 @@
   ],
   "precisa_3d": true
  },
+ "case-panasonic-modulo-lavanderia.html": {
+  "titulo": "Panasonic: módulo de lavanderia em AR e QR · 75 LAB",
+  "descricao": "A 75 LAB levou o módulo de lavanderia da Panasonic para a realidade aumentada em tamanho real e criou a página de montagem com QR, medidas e checklist.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-panasonic-modulo-lavanderia/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-panasonic-modulo-lavanderia.html#case",
+    "name": "Panasonic: o módulo de lavanderia conferido em AR antes de montar",
+    "headline": "Panasonic: o módulo de lavanderia conferido em AR antes de montar",
+    "description": "A 75 LAB levou o módulo de lavanderia da Panasonic para a realidade aumentada em tamanho real e criou a página de montagem com QR, medidas e checklist.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Panasonic"
+    },
+    "genre": "Digital e tecnologia",
+    "image": [
+     "https://75lab.com.br/img/cases/case-panasonic-modulo-lavanderia/01.webp",
+     "https://75lab.com.br/img/cases/case-panasonic-modulo-lavanderia/02.webp",
+     "https://75lab.com.br/img/cases/case-panasonic-modulo-lavanderia/03.webp",
+     "https://75lab.com.br/img/cases/case-panasonic-modulo-lavanderia/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-panasonic-modulo-lavanderia.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Em produção"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-panasonic-modulo-lavanderia.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O módulo de lavanderia cabe em qualquer loja?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não em qualquer uma. Ele precisa de 1,80 m de frente, 1 m de profundidade e 1,45 m de altura livre. A realidade aumentada serve para conferir o ponto antes de levar o material."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O módulo precisa de tomada?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sim. O LED do perímetro, o LED do piso e a tela usam uma tomada comum, de 110 V ou 220 V, a até 2 m do módulo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para ver o módulo sem as lavadoras?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. A página de realidade aumentada tem duas versões: com as lavadoras de 15 kg e 19 kg e com prateleiras, sem nenhuma lavadora no palco."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Panasonic",
+    "/case-panasonic-modulo-lavanderia.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-cafe-com-deus-pai-display-balcao.html": {
+  "titulo": "Café com Deus Pai: display de balcão · 75 LAB",
+  "descricao": "A 75 LAB redesenhou o display de balcão do Café com Deus Pai: mesma faca de papelão, arte 100% institucional, 3D, faca técnica e vídeo de montagem.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-cafe-com-deus-pai-display-balcao/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-cafe-com-deus-pai-display-balcao.html#case",
+    "name": "Café com Deus Pai: display de balcão institucional para livrarias",
+    "headline": "Café com Deus Pai: display de balcão institucional para livrarias",
+    "description": "A 75 LAB redesenhou o display de balcão do Café com Deus Pai: mesma faca de papelão, arte 100% institucional, 3D, faca técnica e vídeo de montagem.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Café com Deus Pai"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-cafe-com-deus-pai-display-balcao/01.webp",
+     "https://75lab.com.br/img/cases/case-cafe-com-deus-pai-display-balcao/02.webp",
+     "https://75lab.com.br/img/cases/case-cafe-com-deus-pai-display-balcao/03.webp",
+     "https://75lab.com.br/img/cases/case-cafe-com-deus-pai-display-balcao/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-cafe-com-deus-pai-display-balcao.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Em produção"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-cafe-com-deus-pai-display-balcao.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Deu para mudar o display sem pagar faca nova?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Deu. A estrutura é a mesma do display anterior, então a gráfica usa a faca que já tem. Mudou só a arte, que passou a ser 100% institucional."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quantos livros cabem no display de balcão?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dez livros no abastecimento do projeto: um Vol. 7, um Teens, dois Kids e seis Livros de Oração, três de cada cor. A peça montada mede 210 × 200 × 205 mm."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como a livraria sabe montar a peça?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pelo vídeo de montagem e pelo passo a passo em oito etapas. A faca chega planificada, dobra nos vincos e a parede interna trava na lateral."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Café com Deus Pai",
+    "/case-cafe-com-deus-pai-display-balcao.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-scala-flow-display-gravitacional.html": {
+  "titulo": "Scala Flow, display gravitacional de requeijão · 75 LAB",
+  "descricao": "Como a 75 LAB desenhou o Scala Flow: display gravitacional em polionda para a bisnaga de requeijão 1,5 kg da Queijos Scala, com executivo, 3D e AR.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-scala-flow-display-gravitacional/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-scala-flow-display-gravitacional.html#case",
+    "name": "Scala Flow: o display gravitacional do requeijão 1,5 kg da Scala",
+    "headline": "Scala Flow: o display gravitacional do requeijão 1,5 kg da Scala",
+    "description": "Como a 75 LAB desenhou o Scala Flow: display gravitacional em polionda para a bisnaga de requeijão 1,5 kg da Queijos Scala, com executivo, 3D e AR.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Queijos Scala"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-scala-flow-display-gravitacional/01.webp",
+     "https://75lab.com.br/img/cases/case-scala-flow-display-gravitacional/02.webp",
+     "https://75lab.com.br/img/cases/case-scala-flow-display-gravitacional/03.webp",
+     "https://75lab.com.br/img/cases/case-scala-flow-display-gravitacional/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-scala-flow-display-gravitacional.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Em produção"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-scala-flow-display-gravitacional.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que o Scala Flow é de polionda e não de acrílico?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque acrílico trinca no frio da geladeira. A polionda 4 mm aguenta a temperatura, sai plana da gráfica e monta só por encaixe, sem fita e sem cola."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quantas bisnagas de 1,5 kg cabem em cada módulo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Cabem 5 bisnagas no Modelo 1, vertical, e 9 no Modelo 2, horizontal. Os módulos se unem lado a lado para ocupar a prateleira conforme o tipo de geladeira."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para ver o display na geladeira da loja antes de produzir?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. As 4 composições estão em realidade aumentada em tamanho real: o time aponta o celular para a prateleira e confere o encaixe, sem instalar aplicativo."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Queijos Scala",
+    "/case-scala-flow-display-gravitacional.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-president-display-fatiados.html": {
+  "titulo": "Président, display organizador de fatiados · 75 LAB",
+  "descricao": "Bandeja de PP 0,6 mm para queijos fatiados Président: 28 unidades de 150 g em pé, montagem 100% por encaixe, executivo, arte final, 3D e AR pela 75 LAB.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-president-display-fatiados/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-president-display-fatiados.html#case",
+    "name": "Président: display de PP que organiza os fatiados na geladeira",
+    "headline": "Président: display de PP que organiza os fatiados na geladeira",
+    "description": "Bandeja de PP 0,6 mm para queijos fatiados Président: 28 unidades de 150 g em pé, montagem 100% por encaixe, executivo, arte final, 3D e AR pela 75 LAB.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Président (Lactalis)"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-president-display-fatiados/01.webp",
+     "https://75lab.com.br/img/cases/case-president-display-fatiados/02.webp",
+     "https://75lab.com.br/img/cases/case-president-display-fatiados/03.webp",
+     "https://75lab.com.br/img/cases/case-president-display-fatiados/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-president-display-fatiados.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Em produção"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-president-display-fatiados.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Quantas embalagens de fatiado cabem no display Président?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Cabem 28 unidades de 150 g ou 14 unidades de 300 g, em pé. A bandeja montada mede 146,2 x 438,6 x 110 mm e respeita o limite de 53 cm de profundidade da prateleira."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O display de PP aguenta ficar dentro da geladeira?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Aguenta, e foi especificado para isso. O PP copolímero 0,6 mm trabalha de -10 a 50 °C, a tinta UV é flexível e a montagem não usa adesivo, que solta com a condensação."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como o display é montado na loja?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Só por encaixe, sem cola, fita ou ferramenta. A peça sai plana da gráfica, dobra nos vincos e trava com 4 linguetas em 4 fendas, mais as abas de canto presas entre as paredes duplas."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Président (Lactalis)",
+    "/case-president-display-fatiados.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-snickers-separador-de-compras.html": {
+  "titulo": "Snickers: separador de compras no caixa · 75 LAB",
+  "descricao": "A 75 LAB projetou um separador de compras Snickers para a esteira do caixa: prisma em PS ou polionda, barras em pé, executivo com facas 1:1 e AR.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-snickers-separador-de-compras/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-snickers-separador-de-compras.html#case",
+    "name": "Snickers: o separador de compras que vende chocolate na esteira",
+    "headline": "Snickers: o separador de compras que vende chocolate na esteira",
+    "description": "A 75 LAB projetou um separador de compras Snickers para a esteira do caixa: prisma em PS ou polionda, barras em pé, executivo com facas 1:1 e AR.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Snickers"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-snickers-separador-de-compras/01.webp",
+     "https://75lab.com.br/img/cases/case-snickers-separador-de-compras/02.webp",
+     "https://75lab.com.br/img/cases/case-snickers-separador-de-compras/03.webp",
+     "https://75lab.com.br/img/cases/case-snickers-separador-de-compras/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-snickers-separador-de-compras.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Em produção"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-snickers-separador-de-compras.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que as barras ficam em pé e não deitadas?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque a peça não pode passar de 30 cm de largura na esteira. Três barras deitadas pediriam mais do que isso. Em pé, cada coluna ocupa um canal de 50 mm."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A barra não cai quando o shopper arrasta o separador?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. Uma trava de PETG cristal de 1 mm fecha a frente das colunas, encaixada nas divisórias. Para pegar o chocolate, o shopper puxa a barra para cima."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para usar o mesmo separador em outra rede?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. O logo do supermercado ocupa uma área de 100 × 50 mm em camada própria da arte. Troca o logo e o restante do arquivo continua igual."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Snickers",
+    "/case-snickers-separador-de-compras.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-alltak-caixa-sem-grampo.html": {
+  "titulo": "Case Alltak: caixa do rolo sem grampo · 75 LAB",
+  "descricao": "Para a Alltak, a 75 LAB desenhou oito travas só de papelão para a caixa do rolo de 20 kg: sem grampo, sem fita, com zíper de abertura e faca 1:1 pronta.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-alltak-caixa-sem-grampo/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-alltak-caixa-sem-grampo.html#case",
+    "name": "Alltak: oito travas de papelão para tirar o grampo da caixa",
+    "headline": "Alltak: oito travas de papelão para tirar o grampo da caixa",
+    "description": "Para a Alltak, a 75 LAB desenhou oito travas só de papelão para a caixa do rolo de 20 kg: sem grampo, sem fita, com zíper de abertura e faca 1:1 pronta.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Alltak"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-alltak-caixa-sem-grampo/01.webp",
+     "https://75lab.com.br/img/cases/case-alltak-caixa-sem-grampo/02.webp",
+     "https://75lab.com.br/img/cases/case-alltak-caixa-sem-grampo/03.webp",
+     "https://75lab.com.br/img/cases/case-alltak-caixa-sem-grampo/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-alltak-caixa-sem-grampo.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-alltak-caixa-sem-grampo.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Dá para lacrar uma caixa de 20 kg sem grampo, fita ou cola na expedição?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá, com travas recortadas no próprio papelão. As linguetas atravessam um rasgo e abrem as orelhas por dentro, num ponto que ninguém alcança com o rolo lá dentro. A cola fica só na junta lateral, que já vem de fábrica como na caixa de hoje."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como o cliente abre a caixa se ela não tem grampo nem fita para cortar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pelo zíper de papelão, puxando uma aba. São duas linhas de picote que rasgam uma faixa da tampa. Não precisa de estilete, então o filme não corre risco de riscar, e a faixa rasgada fica como prova de que a caixa foi aberta."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que falta para a caixa nova entrar em produção?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Falta a amostra física e os ensaios. O plano prevê amostra em plotter no papelão real, teste de fechamento com a expedição, tentativa de violação, queda, compressão para a pilha de 9 e abertura pelo cliente. Antes disso é preciso confirmar o diâmetro real do rolo, o tubete e a espessura do papelão."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Alltak",
+    "/case-alltak-caixa-sem-grampo.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-aperol-spritz-lata-off-trade.html": {
+  "titulo": "Aperol Spritz lata: KV e MPDV no off trade · 75 LAB",
+  "descricao": "Proposta da 75 LAB para o Aperol Spritz em lata no off trade: KV com a palavra PRONTO, jornada do shopper, oito peças de MPDV, ativações e KPIs.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-aperol-spritz-lata-off-trade/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-aperol-spritz-lata-off-trade.html#case",
+    "name": "Aperol Spritz em lata: a palavra PRONTO vira o código de compra",
+    "headline": "Aperol Spritz em lata: a palavra PRONTO vira o código de compra",
+    "description": "Proposta da 75 LAB para o Aperol Spritz em lata no off trade: KV com a palavra PRONTO, jornada do shopper, oito peças de MPDV, ativações e KPIs.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Aperol"
+    },
+    "genre": "Estratégia de trade",
+    "image": [
+     "https://75lab.com.br/img/cases/case-aperol-spritz-lata-off-trade/01.webp",
+     "https://75lab.com.br/img/cases/case-aperol-spritz-lata-off-trade/02.webp",
+     "https://75lab.com.br/img/cases/case-aperol-spritz-lata-off-trade/03.webp",
+     "https://75lab.com.br/img/cases/case-aperol-spritz-lata-off-trade/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-aperol-spritz-lata-off-trade.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-aperol-spritz-lata-off-trade.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que a campanha gira em torno da palavra PRONTO?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque é o benefício da lata em uma palavra: o Spritz já vem preparado. Ela vira o ativo visual da campanha e resolve a dúvida do shopper na frente da gôndola."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "As mesmas peças servem para supermercado e conveniência?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A plataforma é a mesma, com pesos diferentes. No super e no hiper entram ponta, ilha e compra casada. Na conveniência o foco é a lata gelada para consumo imediato."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como o projeto seria medido?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Em camadas: execução em loja, visibilidade, engajamento com QR e conteúdo, e aprendizado de uplift contra o baseline. A leitura de sell-out é semanal durante o piloto."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Aperol",
+    "/case-aperol-spritz-lata-off-trade.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-cepera-enxoval-favo.html": {
+  "titulo": "Cepêra: enxoval de PDV em favo de mel · 75 LAB",
+  "descricao": "Planejamento e enxoval de PDV da 75 LAB para a Cepêra: quatro peças em favo para a Mostarda com Mel 400 g, com 3D em medida real, AR e rastreamento.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-cepera-enxoval-favo/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-cepera-enxoval-favo.html#case",
+    "name": "Cepêra: um favo de mel que leva a Mostarda com Mel do chão à gôndola",
+    "headline": "Cepêra: um favo de mel que leva a Mostarda com Mel do chão à gôndola",
+    "description": "Planejamento e enxoval de PDV da 75 LAB para a Cepêra: quatro peças em favo para a Mostarda com Mel 400 g, com 3D em medida real, AR e rastreamento.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Cepêra"
+    },
+    "genre": "Estratégia de trade",
+    "image": [
+     "https://75lab.com.br/img/cases/case-cepera-enxoval-favo/01.webp",
+     "https://75lab.com.br/img/cases/case-cepera-enxoval-favo/02.webp",
+     "https://75lab.com.br/img/cases/case-cepera-enxoval-favo/03.webp",
+     "https://75lab.com.br/img/cases/case-cepera-enxoval-favo/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-cepera-enxoval-favo.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-cepera-enxoval-favo.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que um favo de mel para vender mostarda?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque o produto é Mostarda com Mel e o favo vira estrutura: cada célula hexagonal é uma frente de produto. A mesma célula monta o display de chão, o satélite e a comunicação da gôndola."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como o enxoval se adapta a lojas de tamanhos diferentes?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Por cluster. A loja A recebe o display maior, de 48 frascos. A loja B recebe a ilha, de 32. A loja C fica com a faixa de 90 cm e os stoppers, que não ocupam piso."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O 3D e a realidade aumentada substituem o protótipo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. Os modelos estão em medida real e servem para aprovar forma, ocupação e circulação. Material, carga e montagem se confirmam no protótipo físico."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Cepêra",
+    "/case-cepera-enxoval-favo.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-friboi-churrasco-verao-carnaval.html": {
+  "titulo": "Friboi: kit de PDV para verão e Carnaval · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Friboi: oito peças de açougue e freezer com receita no QR, em duas ondas, para os churrascos de verão e de Carnaval no ponto de venda.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-friboi-churrasco-verao-carnaval/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-friboi-churrasco-verao-carnaval.html#case",
+    "name": "Friboi: a conta do churrasco fecha no açougue e no freezer",
+    "headline": "Friboi: a conta do churrasco fecha no açougue e no freezer",
+    "description": "Proposta da 75 LAB para a Friboi: oito peças de açougue e freezer com receita no QR, em duas ondas, para os churrascos de verão e de Carnaval no ponto de venda.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Friboi"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-friboi-churrasco-verao-carnaval/01.webp",
+     "https://75lab.com.br/img/cases/case-friboi-churrasco-verao-carnaval/02.webp",
+     "https://75lab.com.br/img/cases/case-friboi-churrasco-verao-carnaval/03.webp",
+     "https://75lab.com.br/img/cases/case-friboi-churrasco-verao-carnaval/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-friboi-churrasco-verao-carnaval.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-friboi-churrasco-verao-carnaval.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que o kit foi dividido em verão e Carnaval?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Por prazo de produção. As cinco peças leves e médias cabem no prazo do verão, com loja pronta em 1º de dezembro. Ponta de açougue, ilha de freezer e standee são produção nova e ficam para o Carnaval, com loja pronta em 25 de janeiro."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que é a Cesta do churrasco?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É uma calculadora aberta pelo QR da ilha de freezer. O shopper informa quantas pessoas vêm e recebe no celular a quantidade de carne e a lista de compras."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como a marca sabe se a peça foi instalada?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pelo registro de instalação. Quem monta escaneia o QR da peça e fotografa, e o sistema grava loja, data e GPS. As instalações, as leituras de QR e as reposições aparecem num painel semanal."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Friboi",
+    "/case-friboi-churrasco-verao-carnaval.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-galbani-da-geladeira-a-mesa.html": {
+  "titulo": "Galbani 2027, trade da geladeira à mesa · 75 LAB",
+  "descricao": "Planejamento de trade da 75 LAB para Galbani em 2027: bloco de marca por ocasião na geladeira, peças por cluster de loja e rastreamento da execução.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-galbani-da-geladeira-a-mesa/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-galbani-da-geladeira-a-mesa.html#case",
+    "name": "Galbani 2027: ser encontrada na geladeira antes de ser escolhida",
+    "headline": "Galbani 2027: ser encontrada na geladeira antes de ser escolhida",
+    "description": "Planejamento de trade da 75 LAB para Galbani em 2027: bloco de marca por ocasião na geladeira, peças por cluster de loja e rastreamento da execução.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Galbani (Lactalis)"
+    },
+    "genre": "Estratégia de trade",
+    "image": [
+     "https://75lab.com.br/img/cases/case-galbani-da-geladeira-a-mesa/01.webp",
+     "https://75lab.com.br/img/cases/case-galbani-da-geladeira-a-mesa/02.webp",
+     "https://75lab.com.br/img/cases/case-galbani-da-geladeira-a-mesa/03.webp",
+     "https://75lab.com.br/img/cases/case-galbani-da-geladeira-a-mesa/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-galbani-da-geladeira-a-mesa.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-galbani-da-geladeira-a-mesa.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que começar por presença e não por giro?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque não existe giro onde a marca não está. Uma marca nova precisa primeiro ser encontrada e entendida na geladeira, para só depois ser experimentada e recomprada."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que é organizar a geladeira por ocasião?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É agrupar o portfólio pelo uso, e não pelo SKU. A régua separa Lanche, Café e Receitas, e o shopper acha o produto pelo que vai fazer com ele."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Toda loja recebe as mesmas peças?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. As lojas são divididas em três clusters, cobertura, crescimento e âncora, e cada uma recebe só as peças que consegue manter abastecidas e no padrão."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Galbani (Lactalis)",
+    "/case-galbani-da-geladeira-a-mesa.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-new-order-enxoval-pdv-fogatti-nardelli.html": {
+  "titulo": "Case New Order: enxoval de PDV de eletros · 75 LAB",
+  "descricao": "Proposta da 75 LAB para o Grupo New Order: enxoval de PDV de Fogatti e Nardelli, com oito peças por marca, três níveis de loja e produção para 250 lojas.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-new-order-enxoval-pdv-fogatti-nardelli.html#case",
+    "name": "New Order: um enxoval de PDV, duas marcas, três níveis de loja",
+    "headline": "New Order: um enxoval de PDV, duas marcas, três níveis de loja",
+    "description": "Proposta da 75 LAB para o Grupo New Order: enxoval de PDV de Fogatti e Nardelli, com oito peças por marca, três níveis de loja e produção para 250 lojas.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Grupo New Order"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/01.webp",
+     "https://75lab.com.br/img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/02.webp",
+     "https://75lab.com.br/img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/03.webp",
+     "https://75lab.com.br/img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-new-order-enxoval-pdv-fogatti-nardelli.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-new-order-enxoval-pdv-fogatti-nardelli.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é um enxoval de PDV?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É o conjunto de peças que uma marca leva para a loja, pensado como sistema. Nesta proposta são oito peças por marca, do adesivo de gôndola à ilha de demonstração, cada uma com uma função na jornada de compra."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como atender 250 lojas sem diluir o investimento?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Separando as lojas por potencial. O plano tem três níveis: Essential para toda a base, Experience nas lojas prioritárias e Signature nos pontos estratégicos. Quanto maior o potencial, mais profundo o kit."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para usar o mesmo projeto de PDV em duas marcas do mesmo grupo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá, quando a engenharia é comum e a linguagem é própria. Fogatti e Nardelli usam as mesmas oito peças e a mesma estrutura, com cor, campanha e argumento diferentes. Isso reduz variedade de componentes e mantém cada marca no seu território."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Grupo New Order",
+    "/case-new-order-enxoval-pdv-fogatti-nardelli.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-lactalis-davo-oratorio-ambientacao.html": {
+  "titulo": "Lactalis no D'avó: ambientação de 5 espaços · 75 LAB",
+  "descricao": "Projeto visual da 75 LAB para a Lactalis no D'avó Oratório: cinco espaços de Parmalat Fit, Batavo e Président modelados em 3D, do antes ao depois.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-lactalis-davo-oratorio-ambientacao/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-lactalis-davo-oratorio-ambientacao.html#case",
+    "name": "Lactalis no D'avó Oratório: cinco espaços, do antes ao depois",
+    "headline": "Lactalis no D'avó Oratório: cinco espaços, do antes ao depois",
+    "description": "Projeto visual da 75 LAB para a Lactalis no D'avó Oratório: cinco espaços de Parmalat Fit, Batavo e Président modelados em 3D, do antes ao depois.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Lactalis"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-lactalis-davo-oratorio-ambientacao/01.webp",
+     "https://75lab.com.br/img/cases/case-lactalis-davo-oratorio-ambientacao/02.webp",
+     "https://75lab.com.br/img/cases/case-lactalis-davo-oratorio-ambientacao/03.webp",
+     "https://75lab.com.br/img/cases/case-lactalis-davo-oratorio-ambientacao/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-lactalis-davo-oratorio-ambientacao.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-lactalis-davo-oratorio-ambientacao.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "A ambientação exige trocar os móveis da loja?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. As peças são aplicadas sobre o mobiliário que a loja já tem: testeiras no topo, réguas no trilho de preço, adesivos nas laterais e rodapés por cima da base atual."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como aprovar o projeto sem ter as medidas finais da loja?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Aprovando primeiro o visual. Os espaços foram modelados em 3D nas medidas levantadas na visita técnica, e a medição na loja fecha cada peça antes do orçamento."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para ter marcas diferentes no mesmo projeto sem misturar as campanhas?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. Cada espaço segue o KV da sua marca, enviado pelo cliente, e o que une os cinco é o sistema: testeira, réguas e laterais com a mesma lógica de aplicação."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Lactalis",
+    "/case-lactalis-davo-oratorio-ambientacao.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-panco-presenca-no-pdv.html": {
+  "titulo": "Panco: PDV organizado por categoria · 75 LAB",
+  "descricao": "Projeto da 75 LAB para a Panco: enxoval por categoria na gôndola, seis estruturas de ponto extra em realidade aumentada e QR que registra a execução na loja.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-panco-presenca-no-pdv/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-panco-presenca-no-pdv.html#case",
+    "name": "Panco: oito categorias organizadas na gôndola e no ponto extra",
+    "headline": "Panco: oito categorias organizadas na gôndola e no ponto extra",
+    "description": "Projeto da 75 LAB para a Panco: enxoval por categoria na gôndola, seis estruturas de ponto extra em realidade aumentada e QR que registra a execução na loja.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Panco"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-panco-presenca-no-pdv/01.webp",
+     "https://75lab.com.br/img/cases/case-panco-presenca-no-pdv/02.webp",
+     "https://75lab.com.br/img/cases/case-panco-presenca-no-pdv/03.webp",
+     "https://75lab.com.br/img/cases/case-panco-presenca-no-pdv/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-panco-presenca-no-pdv.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-panco-presenca-no-pdv.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Precisa trocar o mobiliário da loja para organizar as categorias?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. Na gôndola entram testeira, placa, tag, wobbler e stopper presos no móvel que já existe. Nos pontos extras, a proposta é envelopar ilha, ponta e cabeceira que a loja já tem."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como saber se a ilha cabe no corredor antes de produzir?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pela realidade aumentada. Cinco estruturas estão publicadas em AR: o trade abre o link no celular, aponta para o chão e vê a peça em tamanho real. Se não couber, a instrução é usar o módulo central ou a cabeceira."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O QR funciona em material produzido por outra gráfica?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Funciona. O rastreio por QR entra em qualquer material, feito com a 75 LAB ou com outro fornecedor, e não depende das outras frentes. A página troca de conteúdo sem reimprimir o código."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Panco",
+    "/case-panco-presenca-no-pdv.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-bombril-limpol-perfumes-kv-a-gondola.html": {
+  "titulo": "Limpol Perfumes: do KV à gôndola · 75 LAB",
+  "descricao": "Pitch da 75 LAB para a Bombril: key visual \"Escolha o perfume da sua casa\" e cinco peças de PDV para Limpol Perfumes, com rastreio por QR em cada peça.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-bombril-limpol-perfumes-kv-a-gondola/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-bombril-limpol-perfumes-kv-a-gondola.html#case",
+    "name": "Bombril: Limpol Perfumes vista, entendida e escolhida na gôndola",
+    "headline": "Bombril: Limpol Perfumes vista, entendida e escolhida na gôndola",
+    "description": "Pitch da 75 LAB para a Bombril: key visual \"Escolha o perfume da sua casa\" e cinco peças de PDV para Limpol Perfumes, com rastreio por QR em cada peça.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Bombril"
+    },
+    "genre": "Promoção e campanha",
+    "image": [
+     "https://75lab.com.br/img/cases/case-bombril-limpol-perfumes-kv-a-gondola/01.webp",
+     "https://75lab.com.br/img/cases/case-bombril-limpol-perfumes-kv-a-gondola/02.webp",
+     "https://75lab.com.br/img/cases/case-bombril-limpol-perfumes-kv-a-gondola/03.webp",
+     "https://75lab.com.br/img/cases/case-bombril-limpol-perfumes-kv-a-gondola/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-bombril-limpol-perfumes-kv-a-gondola.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-bombril-limpol-perfumes-kv-a-gondola.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que três conjuntos de peças?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque cada um resolve uma barreira em um lugar da loja. As pesadas fazem a linha ser vista, a média faz ser entendida e as leves fazem ser escolhida."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que é a estação de aroma?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É uma ativação de fim de semana em que o shopper sente as fragrâncias antes de comprar. Fica na entrada ou na área promocional do hiper e do atacarejo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como saber em que loja a peça foi instalada?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pelo QR único de cada material. O promotor escaneia na montagem, e a foto com GPS registra loja, data e hora."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Bombril",
+    "/case-bombril-limpol-perfumes-kv-a-gondola.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-fini-display-universal.html": {
+  "titulo": "Fini: Display Universal modular com LED · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Fini: display modular em torre, ilha e versão de 90 cm, impresso ou com placa de LED, com câmera e sensores embutidos e AR.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-fini-display-universal/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-fini-display-universal.html#case",
+    "name": "Fini: um display modular que troca de arte e conta quem parou",
+    "headline": "Fini: um display modular que troca de arte e conta quem parou",
+    "description": "Proposta da 75 LAB para a Fini: display modular em torre, ilha e versão de 90 cm, impresso ou com placa de LED, com câmera e sensores embutidos e AR.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Fini"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-fini-display-universal/01.webp",
+     "https://75lab.com.br/img/cases/case-fini-display-universal/02.webp",
+     "https://75lab.com.br/img/cases/case-fini-display-universal/03.webp",
+     "https://75lab.com.br/img/cases/case-fini-display-universal/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-fini-display-universal.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-fini-display-universal.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O mesmo display serve para loja pequena e para hipermercado?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Serve, porque tudo sai do mesmo módulo. Um módulo é a torre, dois fazem a dupla e quatro viram ilha ou parede em linha. Para a loja que não aceita display alto existe o pequeno, de 90 cm."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que acontece com o display quando a campanha da Fini muda?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Só a arte muda. A testeira, as laterais e a régua saem e encaixam sem ferramenta, e o móvel continua na loja. Na versão com LED, o filme da placa é trocado."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A câmera do display grava as pessoas na loja?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. A imagem não é gravada: o sistema guarda só os números, sem rosto. A rede precisa autorizar a leitura e avisar quem está na loja."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Fini",
+    "/case-fini-display-universal.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-new-order-estande-yes-movel-show-2027.html": {
+  "titulo": "Case New Order: estande YES Móvel Show · 75 LAB",
+  "descricao": "Proposta da 75 LAB para o estande de Nardelli e Fogatti na YES Móvel Show 2027: cinco zonas, espaço gourmet com cocção ao vivo e duas versões de projeto.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-new-order-estande-yes-movel-show-2027/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-new-order-estande-yes-movel-show-2027.html#case",
+    "name": "New Order: duas marcas de eletros num estande que conduz à venda",
+    "headline": "New Order: duas marcas de eletros num estande que conduz à venda",
+    "description": "Proposta da 75 LAB para o estande de Nardelli e Fogatti na YES Móvel Show 2027: cinco zonas, espaço gourmet com cocção ao vivo e duas versões de projeto.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Grupo New Order"
+    },
+    "genre": "Estande",
+    "image": [
+     "https://75lab.com.br/img/cases/case-new-order-estande-yes-movel-show-2027/01.webp",
+     "https://75lab.com.br/img/cases/case-new-order-estande-yes-movel-show-2027/02.webp",
+     "https://75lab.com.br/img/cases/case-new-order-estande-yes-movel-show-2027/03.webp",
+     "https://75lab.com.br/img/cases/case-new-order-estande-yes-movel-show-2027/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-new-order-estande-yes-movel-show-2027.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-new-order-estande-yes-movel-show-2027.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Como colocar duas marcas no mesmo estande sem uma apagar a outra?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dando a cada uma a sua esquina, com cor, material e assinatura próprios, e um elemento comum que costura o conjunto. Nesta proposta, Fogatti fica em grafite e pedra, Nardelli em vermelho e madeira, e uma torre central carrega as duas."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Por que ter cocção ao vivo num estande de eletrodomésticos?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque o produto ligado vende mais que o produto na prateleira. A bancada funcionando torna a performance visível, vira degustação, gera foto e conteúdo e dá ao vendedor o gancho para começar a conversa."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que muda numa versão otimizada de estande?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Muda a engenharia, não a linguagem. A segunda versão desta proposta foi pedida pelo cliente e usa solução modular, mantendo o impacto da fachada, a leitura das duas marcas e a área de conversão."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Grupo New Order",
+    "/case-new-order-estande-yes-movel-show-2027.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-ketel-one-botanical-pdv.html": {
+  "titulo": "Ketel One Botanical: enxoval de PDV em 3D · 75 LAB",
+  "descricao": "Planejamento e enxoval de PDV da 75 LAB para Ketel One Botanical: cinco peças em 3D para três tamanhos de loja, com AR, clusterização e rastreio.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-ketel-one-botanical-pdv/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-ketel-one-botanical-pdv.html#case",
+    "name": "Ketel One Botanical: a garrafa vira arquitetura, o corredor, jardim",
+    "headline": "Ketel One Botanical: a garrafa vira arquitetura, o corredor, jardim",
+    "description": "Planejamento e enxoval de PDV da 75 LAB para Ketel One Botanical: cinco peças em 3D para três tamanhos de loja, com AR, clusterização e rastreio.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Ketel One"
+    },
+    "genre": "Estratégia de trade",
+    "image": [
+     "https://75lab.com.br/img/cases/case-ketel-one-botanical-pdv/01.webp",
+     "https://75lab.com.br/img/cases/case-ketel-one-botanical-pdv/02.webp",
+     "https://75lab.com.br/img/cases/case-ketel-one-botanical-pdv/03.webp",
+     "https://75lab.com.br/img/cases/case-ketel-one-botanical-pdv/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-ketel-one-botanical-pdv.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-ketel-one-botanical-pdv.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "A Diageo pediu este projeto?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. É uma iniciativa proativa da 75 LAB, feita para abrir conversa com algo concreto. Não houve briefing formal, e SKU, canais e ativos de marca ficam a validar com a Diageo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como o enxoval muda de uma loja grande para uma pequena?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Por cluster. A loja A recebe o Display Garrafa, de 48 ou 60 garrafas. A loja B recebe o display de chão em polionda, de 36. A loja C fica com o glorifier de balcão e o kit gôndola."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como saber se as garrafas cabem e ficam firmes antes do protótipo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O 3D usa a garrafa de 700 ml em medida real e passa por uma verificação automática de colisão e de apoio. As medidas da garrafa ainda precisam ser confirmadas com o produto em mãos."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Ketel One",
+    "/case-ketel-one-botanical-pdv.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-lactalis-gondola-ideal.html": {
+  "titulo": "Jogo Monte sua gôndola ideal da Lactalis · 75 LAB",
+  "descricao": "Jogo de convenção criado pela 75 LAB para a Lactalis Brasil: 101 SKUs de Parmalat, Président, Itambé e Elegê, três formatos de loja e diagnóstico de execução.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-lactalis-gondola-ideal/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-lactalis-gondola-ideal.html#case",
+    "name": "Lactalis: quatro marcas disputando a mesma geladeira",
+    "headline": "Lactalis: quatro marcas disputando a mesma geladeira",
+    "description": "Jogo de convenção criado pela 75 LAB para a Lactalis Brasil: 101 SKUs de Parmalat, Président, Itambé e Elegê, três formatos de loja e diagnóstico de execução.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Lactalis"
+    },
+    "genre": "Digital e tecnologia",
+    "image": [
+     "https://75lab.com.br/img/cases/case-lactalis-gondola-ideal/01.webp",
+     "https://75lab.com.br/img/cases/case-lactalis-gondola-ideal/02.webp",
+     "https://75lab.com.br/img/cases/case-lactalis-gondola-ideal/03.webp",
+     "https://75lab.com.br/img/cases/case-lactalis-gondola-ideal/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-lactalis-gondola-ideal.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-lactalis-gondola-ideal.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Quais marcas da Lactalis entram no jogo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Quatro: Itambé, Président, Parmalat e Elegê. São 101 SKUs reais, 38 de Itambé, 28 de Président, 19 de Parmalat e 16 de Elegê, em 14 categorias de laticínios."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Os dados de giro são da Lactalis?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. Nome e imagem vêm dos sites oficiais das marcas, e os índices de giro e o sortimento por formato são base de referência do jogo. Eles podem ser trocados pelo sell-out real em um arquivo, sem mexer no resto."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O jogo funciona em celular e em totem?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sim. O arraste funciona em mouse e em toque, e um toque simples também posiciona o produto no primeiro vão livre. Para totem único os registros ficam no aparelho, e para vários celulares vão para a nuvem ou para uma planilha."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Lactalis",
+    "/case-lactalis-gondola-ideal.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-ninho-gondola-ideal.html": {
+  "titulo": "Jogo Monte sua gôndola ideal de Ninho · 75 LAB",
+  "descricao": "Jogo de convenção criado pela 75 LAB para Ninho: 33 embalagens reais em 7 linhas, três formatos de loja e diagnóstico de execução do bloco da marca na gôndola.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-ninho-gondola-ideal/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-ninho-gondola-ideal.html#case",
+    "name": "Ninho: o jogo que monta o bloco da marca na gôndola",
+    "headline": "Ninho: o jogo que monta o bloco da marca na gôndola",
+    "description": "Jogo de convenção criado pela 75 LAB para Ninho: 33 embalagens reais em 7 linhas, três formatos de loja e diagnóstico de execução do bloco da marca na gôndola.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Ninho"
+    },
+    "genre": "Digital e tecnologia",
+    "image": [
+     "https://75lab.com.br/img/cases/case-ninho-gondola-ideal/01.webp",
+     "https://75lab.com.br/img/cases/case-ninho-gondola-ideal/02.webp",
+     "https://75lab.com.br/img/cases/case-ninho-gondola-ideal/03.webp",
+     "https://75lab.com.br/img/cases/case-ninho-gondola-ideal/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-ninho-gondola-ideal.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-ninho-gondola-ideal.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que a fórmula infantil não entra no jogo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque a promoção desses produtos é restrita pela Lei 11.265 e pela NBCAL. O jogo usa só as linhas que podem ser anunciadas livremente: leite em pó, UHT, compostos lácteos Fases, iogurtes, orgânicos e especialidades."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que muda em um jogo de marca única?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O desafio deixa de ser a categoria inteira e vira o bloco da marca. As gôndolas são menores, com 15 espaços na vizinhança e 24 no supermercado e no atacarejo, e o participante decide quais fases, formatos e linhas ficam."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Os dados de giro são da marca?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. Nome e imagem das 33 embalagens vêm do site oficial, e os índices de giro e o sortimento por formato são base de referência do jogo. Eles podem ser trocados pelo sell-out real em um arquivo."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Ninho",
+    "/case-ninho-gondola-ideal.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-nutrire-pecas-pdv.html": {
+  "titulo": "Nutrire: kit de PDV em 3D e realidade aumentada · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Nutrire: kit de 7 peças de PDV do Monello Power, do display de chão ao wobbler, todas em 3D e realidade aumentada em tamanho real.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-nutrire-pecas-pdv/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-nutrire-pecas-pdv.html#case",
+    "name": "Nutrire: kit de 7 peças para explicar o Monello Power na gôndola",
+    "headline": "Nutrire: kit de 7 peças para explicar o Monello Power na gôndola",
+    "description": "Proposta da 75 LAB para a Nutrire: kit de 7 peças de PDV do Monello Power, do display de chão ao wobbler, todas em 3D e realidade aumentada em tamanho real.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Nutrire"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-nutrire-pecas-pdv/01.webp",
+     "https://75lab.com.br/img/cases/case-nutrire-pecas-pdv/02.webp",
+     "https://75lab.com.br/img/cases/case-nutrire-pecas-pdv/03.webp",
+     "https://75lab.com.br/img/cases/case-nutrire-pecas-pdv/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-nutrire-pecas-pdv.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-nutrire-pecas-pdv.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Quais peças compõem o kit de PDV proposto para o Monello Power?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "São sete: display de chão, display de balcão, ponta de gôndola, testeira de gôndola, stopper, wobbler e adesivo de chão. Todas repetem o conceito Power para quem não para e os três benefícios da linha."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como o kit muda entre a rede e o pet shop independente?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Na rede, o peso fica na ponta de gôndola vestida e no display de chão, que dão volume. No pet shop independente, entra o display de balcão de 40 × 50 × 30 cm, com porta-folheto e QR code."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para ver as peças antes de produzir?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. As sete peças estão em 3D numa página só e abrem em realidade aumentada no celular, em tamanho real. O time confere medida e posição no próprio ponto de venda."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Nutrire",
+    "/case-nutrire-pecas-pdv.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-president-expositor-parmesao-festval.html": {
+  "titulo": "Président, expositor de chão do parmesão · 75 LAB",
+  "descricao": "Proposta da 75 LAB para o parmesão Président: expositor de chão de 1,40 m em MDF, aramado e metalon, com executivo, simulação na loja e realidade aumentada.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-president-expositor-parmesao-festval/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-president-expositor-parmesao-festval.html#case",
+    "name": "Président: três versões de expositor para o parmesão na Festval",
+    "headline": "Président: três versões de expositor para o parmesão na Festval",
+    "description": "Proposta da 75 LAB para o parmesão Président: expositor de chão de 1,40 m em MDF, aramado e metalon, com executivo, simulação na loja e realidade aumentada.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Président (Lactalis)"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-president-expositor-parmesao-festval/01.webp",
+     "https://75lab.com.br/img/cases/case-president-expositor-parmesao-festval/02.webp",
+     "https://75lab.com.br/img/cases/case-president-expositor-parmesao-festval/03.webp",
+     "https://75lab.com.br/img/cases/case-president-expositor-parmesao-festval/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-president-expositor-parmesao-festval.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-president-expositor-parmesao-festval.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Qual a diferença entre as três versões do expositor Président?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Só o material muda: MDF amadeirado, arame de aço preto ou tubo de aço com pintura amadeirada. A planta, as duas prateleiras, os nove ganchos e as três posições de marca são iguais nas três."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O novo expositor ocupa mais espaço no corredor?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. As três versões têm 1,40 m de altura em 40 x 30 cm de piso, o mesmo pedaço de corredor do expositor atual."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como aprovar um expositor sem ter a peça física?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Com realidade aumentada e simulação na loja. Cada versão abre no celular em tamanho real, por QR, e foi montada sobre a foto real do ponto para comparar antes e depois."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Président (Lactalis)",
+    "/case-president-expositor-parmesao-festval.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-purina-pro-plan-sistema-de-ciencia.html": {
+  "titulo": "Purina Pro Plan, Sistema de Ciência no PDV · 75 LAB",
+  "descricao": "Proposta da 75 LAB para Purina Pro Plan: sistema modular de gôndola com navegação em 3 níveis, cartucho de SKU e rastreio do display, em piloto de 3 lojas.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-purina-pro-plan-sistema-de-ciencia/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-purina-pro-plan-sistema-de-ciencia.html#case",
+    "name": "Purina Pro Plan: um sistema de decisão no ponto natural do pet shop",
+    "headline": "Purina Pro Plan: um sistema de decisão no ponto natural do pet shop",
+    "description": "Proposta da 75 LAB para Purina Pro Plan: sistema modular de gôndola com navegação em 3 níveis, cartucho de SKU e rastreio do display, em piloto de 3 lojas.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Nestlé Purina Pro Plan"
+    },
+    "genre": "Estratégia de trade",
+    "image": [
+     "https://75lab.com.br/img/cases/case-purina-pro-plan-sistema-de-ciencia/01.webp",
+     "https://75lab.com.br/img/cases/case-purina-pro-plan-sistema-de-ciencia/02.webp",
+     "https://75lab.com.br/img/cases/case-purina-pro-plan-sistema-de-ciencia/03.webp",
+     "https://75lab.com.br/img/cases/case-purina-pro-plan-sistema-de-ciencia/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-purina-pro-plan-sistema-de-ciencia.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-purina-pro-plan-sistema-de-ciencia.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que muda entre um display e um sistema de decisão?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Muda a ordem da conversa com o tutor. O display mostra produto e preço, o sistema começa pela necessidade do pet e leva até o produto certo, com navegação em 3 níveis de distância."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O sistema ocupa espaço de corredor na loja?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. Ele se integra à gôndola existente e cresce na vertical, com avanço quase zero no corredor na configuração Compacta."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como garantir que o display continua certo depois da instalação?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Com rastreabilidade por ativo. A proposta prevê QR único em cada peça, histórico por loja, manutenção preventiva e um índice de saúde com nota para cada display."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Nestlé Purina Pro Plan",
+    "/case-purina-pro-plan-sistema-de-ciencia.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-parmalat-fit-hub-ilha-360.html": {
+  "titulo": "Parmalat Fit Hub, ilha promocional 360° · 75 LAB",
+  "descricao": "Estratégia, arquitetura e engenharia da 75 LAB para a ilha promocional 360° da Parmalat Fit: oito famílias de proteína, duas geladeiras e um só destino.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-parmalat-fit-hub-ilha-360/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-parmalat-fit-hub-ilha-360.html#case",
+    "name": "Parmalat Fit Hub: a ilha 360° que junta seco e refrigerado",
+    "headline": "Parmalat Fit Hub: a ilha 360° que junta seco e refrigerado",
+    "description": "Estratégia, arquitetura e engenharia da 75 LAB para a ilha promocional 360° da Parmalat Fit: oito famílias de proteína, duas geladeiras e um só destino.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Parmalat Fit (Lactalis)"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-parmalat-fit-hub-ilha-360/01.webp",
+     "https://75lab.com.br/img/cases/case-parmalat-fit-hub-ilha-360/02.webp",
+     "https://75lab.com.br/img/cases/case-parmalat-fit-hub-ilha-360/03.webp",
+     "https://75lab.com.br/img/cases/case-parmalat-fit-hub-ilha-360/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-parmalat-fit-hub-ilha-360.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-parmalat-fit-hub-ilha-360.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Como juntar produto seco e refrigerado na mesma ilha?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Com duas geladeiras de mercado nas pontas e os secos no núcleo central, tudo sob um halo único. As geladeiras ficam em pontas opostas para preservar acesso técnico, ventilação e abertura das portas."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Por que a ilha não tem tela digital?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque o briefing pedia LED como recurso de arquitetura, sem telas. A luz valoriza o produto e dá profundidade: perfis sob as prateleiras, interior das geladeiras e logo retroiluminada no halo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como saber se a ilha vende mais?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Com piloto medido. O plano compara quatro semanas antes e quatro depois, com loja controle, e acompanha sell-out, ruptura, mix e cestas com mais de uma categoria."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Parmalat Fit (Lactalis)",
+    "/case-parmalat-fit-hub-ilha-360.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-coop-aceleracao-trade.html": {
+  "titulo": "Coop: Pacote de Aceleração de Trade · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Coop: ciclo trimestral que transforma espaços, canais e calendário da rede em oferta de trade vendável para a indústria.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-coop-aceleracao-trade/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-coop-aceleracao-trade.html#case",
+    "name": "Coop: o calendário da rede vira agenda trimestral para a indústria",
+    "headline": "Coop: o calendário da rede vira agenda trimestral para a indústria",
+    "description": "Proposta da 75 LAB para a Coop: ciclo trimestral que transforma espaços, canais e calendário da rede em oferta de trade vendável para a indústria.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Coop"
+    },
+    "genre": "Estratégia de trade",
+    "image": [
+     "https://75lab.com.br/img/cases/case-coop-aceleracao-trade/01.webp",
+     "https://75lab.com.br/img/cases/case-coop-aceleracao-trade/02.webp",
+     "https://75lab.com.br/img/cases/case-coop-aceleracao-trade/03.webp",
+     "https://75lab.com.br/img/cases/case-coop-aceleracao-trade/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-coop-aceleracao-trade.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-coop-aceleracao-trade.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que a Coop passaria a vender para a indústria com esse pacote?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Acesso ao consumidor dentro da loja, e não espaço avulso. Cada campanha vira um produto comercial com conceito, cotas de participação, contrapartidas, abrangência e indicadores, apresentado num Media Kit trimestral."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quem faz o quê no ciclo trimestral?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A Coop cuida de calendário, aprovações, venda das cotas e liberação de espaços. A 75 LAB cuida de planejamento, criação, produção, operação e comprovação, com evidências e relatório no fim de cada ação."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Em quanto tempo o primeiro ciclo fica pronto para vender?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Em 12 semanas. As duas primeiras são de imersão e prioridades, as três seguintes de desenvolvimento das ações, depois cotas, enxoval e cenários, e as quatro últimas fecham o Media Kit e a agenda com as indústrias."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Coop",
+    "/case-coop-aceleracao-trade.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-ftw-vitrine-virtual.html": {
+  "titulo": "FTW: conteúdo rico de e-commerce e 3D em AR · 75 LAB",
+  "descricao": "A 75 LAB criou para a FTW uma vitrine virtual: conteúdo rico que ocupa a descrição do produto no e-commerce do varejo, mais 11 potes em 3D e AR.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-ftw-vitrine-virtual/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-ftw-vitrine-virtual.html#case",
+    "name": "FTW: a descrição do e-commerce virou vitrine de produto",
+    "headline": "FTW: a descrição do e-commerce virou vitrine de produto",
+    "description": "A 75 LAB criou para a FTW uma vitrine virtual: conteúdo rico que ocupa a descrição do produto no e-commerce do varejo, mais 11 potes em 3D e AR.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "FTW"
+    },
+    "genre": "Digital e tecnologia",
+    "image": [
+     "https://75lab.com.br/img/cases/case-ftw-vitrine-virtual/01.webp",
+     "https://75lab.com.br/img/cases/case-ftw-vitrine-virtual/02.webp",
+     "https://75lab.com.br/img/cases/case-ftw-vitrine-virtual/03.webp",
+     "https://75lab.com.br/img/cases/case-ftw-vitrine-virtual/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-ftw-vitrine-virtual.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-ftw-vitrine-virtual.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é a vitrine virtual da FTW?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É o conteúdo rico que entra no lugar da descrição na página de produto do e-commerce do varejista. No lugar de um parágrafo, o shopper encontra nove blocos com uso, modo de tomar, tabela, pureza e o resto da linha."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O conteúdo rico quebra o layout do site da loja?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. A peça roda num escopo próprio, que zera os estilos da loja antes de aplicar os seus, e se ajusta pela largura do bloco. Ela foi testada em duas simulações de loja com layouts bem diferentes."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "De onde vieram as informações técnicas do produto?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Do rótulo real da Creatina Monohidratada 300 g. Recomendação de consumo, ingrediente, tabela nutricional, número de notificação e advertências foram copiados da embalagem, sem acréscimo."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "FTW",
+    "/case-ftw-vitrine-virtual.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-loungerie-vitrine-de-ocasiao.html": {
+  "titulo": "Loungerie: programa de vitrine para 121 lojas · 75 LAB",
+  "descricao": "Programa da 75 LAB para a Loungerie: vitrine modular em três tamanhos, tecido iluminado que troca em minutos e foto por QR que prova a troca em 121 lojas.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-loungerie-vitrine-de-ocasiao/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-loungerie-vitrine-de-ocasiao.html#case",
+    "name": "Loungerie: a mesma vitrine de ocasião em 121 lojas no mesmo dia",
+    "headline": "Loungerie: a mesma vitrine de ocasião em 121 lojas no mesmo dia",
+    "description": "Programa da 75 LAB para a Loungerie: vitrine modular em três tamanhos, tecido iluminado que troca em minutos e foto por QR que prova a troca em 121 lojas.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Loungerie"
+    },
+    "genre": "Estratégia de trade",
+    "image": [
+     "https://75lab.com.br/img/cases/case-loungerie-vitrine-de-ocasiao/01.webp",
+     "https://75lab.com.br/img/cases/case-loungerie-vitrine-de-ocasiao/02.webp",
+     "https://75lab.com.br/img/cases/case-loungerie-vitrine-de-ocasiao/03.webp",
+     "https://75lab.com.br/img/cases/case-loungerie-vitrine-de-ocasiao/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-loungerie-vitrine-de-ocasiao.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-loungerie-vitrine-de-ocasiao.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Como trocar a vitrine de 121 lojas no mesmo dia?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Deixando a estrutura fixa e trocando só o tecido. A estrutura modular entra uma vez por loja. A cada ocasião muda o fundo de tecido iluminado, que a própria equipe da loja troca em minutos."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como saber se a franquia fez a troca?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pela foto. A equipe da loja fotografa a vitrine pelo QR, com localização, na instalação e a cada troca. A 75 LAB entrega o relatório de conformidade em até 5 dias úteis."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O programa mede se a vitrine atrai mais gente?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Mede nas flagships do piloto. O pódio giratório tem um sensor que conta quantas pessoas param diante da vitrine, e o QR conta as leituras por loja e por data. São metas a medir, ainda não resultados."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Loungerie",
+    "/case-loungerie-vitrine-de-ocasiao.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-nutrify-lab.html": {
+  "titulo": "Nutrify Lab: ativação de suplementos no varejo · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Nutrify: Routine Lab e Move Lab, duas ativações de supermercado com equipe, logística, rastreamento e medição no pacote.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-nutrify-lab/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-nutrify-lab.html#case",
+    "name": "Nutrify Lab: duas ativações que levam o shopper até a gôndola",
+    "headline": "Nutrify Lab: duas ativações que levam o shopper até a gôndola",
+    "description": "Proposta da 75 LAB para a Nutrify: Routine Lab e Move Lab, duas ativações de supermercado com equipe, logística, rastreamento e medição no pacote.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Nutrify"
+    },
+    "genre": "Ativação",
+    "image": [
+     "https://75lab.com.br/img/cases/case-nutrify-lab/01.webp",
+     "https://75lab.com.br/img/cases/case-nutrify-lab/02.webp",
+     "https://75lab.com.br/img/cases/case-nutrify-lab/03.webp",
+     "https://75lab.com.br/img/cases/case-nutrify-lab/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-nutrify-lab.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-nutrify-lab.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Qual é a diferença entre o Routine Lab e o Move Lab?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O Routine Lab é um quiz de quatro perguntas no tablet, para lojas menores, que indica de 2 a 3 produtos em 90 segundos. O Move Lab é um desafio físico de 60 segundos, para lojas maiores, que entrega amostra a quem cumpre."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quem cuida da equipe e da logística da ativação?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A 75 LAB. Promotor, supervisor, coordenação, uniforme, insumos, refeição, deslocamento e aplicativo de campo entram no mesmo pacote. O cliente não abre um segundo orçamento para colocar gente na rua."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como a ação prova que foi executada e que vendeu?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Com rastreamento e funil. O QR na peça registra foto, loja, GPS e horário na montagem. A venda é medida em três níveis, conforme o varejista permitir: cupom do caixa, QR com nota ou contagem de estoque."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Nutrify",
+    "/case-nutrify-lab.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-bacio-di-latte-freezer-premium.html": {
+  "titulo": "Bacio di Latte: freezer que vende mais · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Bacio di Latte: testeira iluminada no freezer, vitrine compacta para padaria e piloto de 24 lojas com instalação rastreada.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-bacio-di-latte-freezer-premium/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-bacio-di-latte-freezer-premium.html#case",
+    "name": "Bacio di Latte: fazer cada freezer vender mais, com prova",
+    "headline": "Bacio di Latte: fazer cada freezer vender mais, com prova",
+    "description": "Proposta da 75 LAB para a Bacio di Latte: testeira iluminada no freezer, vitrine compacta para padaria e piloto de 24 lojas com instalação rastreada.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Bacio di Latte"
+    },
+    "genre": "Estratégia de trade",
+    "image": [
+     "https://75lab.com.br/img/cases/case-bacio-di-latte-freezer-premium/01.webp",
+     "https://75lab.com.br/img/cases/case-bacio-di-latte-freezer-premium/02.webp",
+     "https://75lab.com.br/img/cases/case-bacio-di-latte-freezer-premium/03.webp",
+     "https://75lab.com.br/img/cases/case-bacio-di-latte-freezer-premium/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-bacio-di-latte-freezer-premium.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-bacio-di-latte-freezer-premium.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que focar no freezer que já está instalado?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque o equipamento já está na loja e já é o melhor palco da marca. A testeira transforma o freezer em convite de compra, sem negociar espaço novo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como saber se a peça aumentou a venda?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Comparando lojas com a peça e lojas semelhantes sem ela, na mesma rede. O piloto proposto usa 12 pares de lojas e lê a venda semana a semana."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que é o rastreamento One Shot?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É o registro da instalação pelo QR da própria peça. Quem instala escaneia, fotografa, e o sistema grava loja, data, hora e localização."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Bacio di Latte",
+    "/case-bacio-di-latte-freezer-premium.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-omron-home-health-hub.html": {
+  "titulo": "Omron Home Health Hub: trade para a Cencosud · 75 LAB",
+  "descricao": "Planejamento de trade da 75 LAB para a Omron na Cencosud: estratégia de categoria, ilha 360° com quatro territórios, nove frentes de trade e gates de execução.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-omron-home-health-hub/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-omron-home-health-hub.html#case",
+    "name": "Omron: uma ilha 360° de autocuidado para o piloto na Cencosud",
+    "headline": "Omron: uma ilha 360° de autocuidado para o piloto na Cencosud",
+    "description": "Planejamento de trade da 75 LAB para a Omron na Cencosud: estratégia de categoria, ilha 360° com quatro territórios, nove frentes de trade e gates de execução.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Omron Healthcare"
+    },
+    "genre": "Estratégia de trade",
+    "image": [
+     "https://75lab.com.br/img/cases/case-omron-home-health-hub/01.webp",
+     "https://75lab.com.br/img/cases/case-omron-home-health-hub/02.webp",
+     "https://75lab.com.br/img/cases/case-omron-home-health-hub/03.webp",
+     "https://75lab.com.br/img/cases/case-omron-home-health-hub/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-omron-home-health-hub.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-omron-home-health-hub.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é o Home Health Hub da Omron?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É uma ilha 360° de autocuidado para o supermercado, com quatro territórios de categoria: Monitor, Breathe, Measure e Relieve. Ela junta produto real, comparação guiada, conteúdo em tela, estoque e captura de dados."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual é o espaço previsto para o piloto?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O envelope acordado é de 1,20 x 1,20 x 1,30 m. O estudo de capacidade mostrou que o conceito precisa perder massa, altura e quantidade de produto para caber nessa medida."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quando a produção do móvel começa?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Só depois dos gates. O plano prevê alinhamento, imersão, conceito e executivo antes da produção, que depende de protótipo aprovado em fábrica. O rollout só é decidido com a leitura do piloto."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Omron Healthcare",
+    "/case-omron-home-health-hub.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-panco-estacao-cafe-da-manha.html": {
+  "titulo": "Panco: ilha de pães para cash & carry · 75 LAB",
+  "descricao": "Projeto da 75 LAB para a Panco: ilha de pães permanente e modular para cash & carry, com a Bisnaguinha no centro e leitura de café da manhã a 10 metros.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-panco-estacao-cafe-da-manha/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-panco-estacao-cafe-da-manha.html#case",
+    "name": "Panco: a ilha de pães que virou Estação Café da Manhã",
+    "headline": "Panco: a ilha de pães que virou Estação Café da Manhã",
+    "description": "Projeto da 75 LAB para a Panco: ilha de pães permanente e modular para cash & carry, com a Bisnaguinha no centro e leitura de café da manhã a 10 metros.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Panco"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-panco-estacao-cafe-da-manha/01.webp",
+     "https://75lab.com.br/img/cases/case-panco-estacao-cafe-da-manha/02.webp",
+     "https://75lab.com.br/img/cases/case-panco-estacao-cafe-da-manha/03.webp",
+     "https://75lab.com.br/img/cases/case-panco-estacao-cafe-da-manha/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-panco-estacao-cafe-da-manha.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto proposto"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-panco-estacao-cafe-da-manha.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "A mesma ilha serve para lojas com espaço de 1 e de 2 pallets?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sim. O projeto usa um módulo base que ocupa 1 pallet sozinho e vira 2 quando duplicado, com a mesma identidade e componentes substituíveis nos dois tamanhos."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como a loja abastece a Estação Café da Manhã?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Por trás, com palete inteiro. O projeto prevê acesso traseiro para o palete, gavetas para estoque e materiais e base sobre rodízios com trava, que também pode ser movida com paleteira."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para trocar a comunicação sem refazer o móvel?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. Peles e cards são trocáveis, e o painel de combinações muda de conteúdo sem ferramenta. A versão tradição, em madeira e cestos, usa exatamente o mesmo chassi da versão família."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Panco",
+    "/case-panco-estacao-cafe-da-manha.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
  "cases.html": {
   "titulo": "Cases de PDV e trade marketing · 75 LAB",
-  "descricao": "8 cases completos, do desafio aos resultados esperados, e um acervo de 84 projetos de display, ponta de gôndola, enxoval, estande e ativação.",
+  "descricao": "43 cases completos, do desafio aos resultados esperados, e um acervo de 84 projetos de display, ponta de gôndola, enxoval, estande e ativação.",
   "prioridade": "0.9",
   "migalhas": [
    [
@@ -3132,43 +5722,253 @@
     "name": "Cases de PDV e trade marketing da 75 LAB",
     "mainEntity": {
      "@type": "ItemList",
-     "numberOfItems": 8,
+     "numberOfItems": 43,
      "itemListElement": [
       {
        "@type": "ListItem",
        "position": 1,
+       "url": "https://75lab.com.br/case-movplan-stand-b01.html",
+       "name": "Movplan: Stand B01 reconstruído em 3D, com tour 360° e AR"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
        "url": "https://75lab.com.br/case-alltak-novo-site.html",
        "name": "Alltak: Novo site alltak.com.br"
       },
       {
        "@type": "ListItem",
-       "position": 2,
+       "position": 3,
        "url": "https://75lab.com.br/case-seara-gondola-ideal.html",
        "name": "Seara: Jogo Monte sua gôndola ideal"
       },
       {
        "@type": "ListItem",
-       "position": 3,
+       "position": 4,
+       "url": "https://75lab.com.br/case-allmana-radar-newsletter.html",
+       "name": "Allmana: Newsletter #Radar Allmana"
+      },
+      {
+       "@type": "ListItem",
+       "position": 5,
        "url": "https://75lab.com.br/case-mars-whiskas-pedigree-displays.html",
        "name": "Mars Petcare: Displays Whiskas e Pedigree com QR de rastreio"
       },
       {
        "@type": "ListItem",
-       "position": 4,
+       "position": 6,
        "url": "https://75lab.com.br/case-rastreamento-de-pdv.html",
        "name": "75 LAB: Rastreamento de PDV"
       },
       {
        "@type": "ListItem",
-       "position": 5,
+       "position": 7,
+       "url": "https://75lab.com.br/case-allmana-area-de-cases.html",
+       "name": "Allmana: Nova área de Cases do site"
+      },
+      {
+       "@type": "ListItem",
+       "position": 8,
        "url": "https://75lab.com.br/case-alltak-encontro-pro-experts-rsvp.html",
        "name": "Alltak: RSVP do Encontro Pro-Experts 2026"
       },
       {
        "@type": "ListItem",
-       "position": 6,
+       "position": 9,
+       "url": "https://75lab.com.br/case-3-maos-display-balcao.html",
+       "name": "3 Mãos: Display de balcão para livros infantis"
+      },
+      {
+       "@type": "ListItem",
+       "position": 10,
+       "url": "https://75lab.com.br/case-alltak-estande-haus-decor-2027.html",
+       "name": "Alltak: Estande Haus Decor 2027"
+      },
+      {
+       "@type": "ListItem",
+       "position": 11,
        "url": "https://75lab.com.br/case-ngv-stand-conexao-farma-2027.html",
        "name": "NGV Ecossistema: Stand Abradilan Conexão Farma 2027"
+      },
+      {
+       "@type": "ListItem",
+       "position": 12,
+       "url": "https://75lab.com.br/case-panasonic-modulo-lavanderia.html",
+       "name": "Panasonic: Módulo de lavanderia em AR"
+      },
+      {
+       "@type": "ListItem",
+       "position": 13,
+       "url": "https://75lab.com.br/case-cafe-com-deus-pai-display-balcao.html",
+       "name": "Café com Deus Pai: Display de balcão institucional"
+      },
+      {
+       "@type": "ListItem",
+       "position": 14,
+       "url": "https://75lab.com.br/case-scala-flow-display-gravitacional.html",
+       "name": "Queijos Scala: Scala Flow, display gravitacional"
+      },
+      {
+       "@type": "ListItem",
+       "position": 15,
+       "url": "https://75lab.com.br/case-president-display-fatiados.html",
+       "name": "Président (Lactalis): Display organizador de queijos fatiados"
+      },
+      {
+       "@type": "ListItem",
+       "position": 16,
+       "url": "https://75lab.com.br/case-snickers-separador-de-compras.html",
+       "name": "Snickers: Separador de compras para o caixa"
+      },
+      {
+       "@type": "ListItem",
+       "position": 17,
+       "url": "https://75lab.com.br/case-alltak-caixa-sem-grampo.html",
+       "name": "Alltak: Caixa do rolo sem grampo"
+      },
+      {
+       "@type": "ListItem",
+       "position": 18,
+       "url": "https://75lab.com.br/case-aperol-spritz-lata-off-trade.html",
+       "name": "Aperol: Aperol Spritz lata no off trade"
+      },
+      {
+       "@type": "ListItem",
+       "position": 19,
+       "url": "https://75lab.com.br/case-cepera-enxoval-favo.html",
+       "name": "Cepêra: Enxoval Favo para Mostarda com Mel"
+      },
+      {
+       "@type": "ListItem",
+       "position": 20,
+       "url": "https://75lab.com.br/case-friboi-churrasco-verao-carnaval.html",
+       "name": "Friboi: A conta do churrasco: verão e Carnaval"
+      },
+      {
+       "@type": "ListItem",
+       "position": 21,
+       "url": "https://75lab.com.br/case-galbani-da-geladeira-a-mesa.html",
+       "name": "Galbani (Lactalis): Planejamento de trade 2027, Da geladeira à mesa"
+      },
+      {
+       "@type": "ListItem",
+       "position": 22,
+       "url": "https://75lab.com.br/case-new-order-enxoval-pdv-fogatti-nardelli.html",
+       "name": "Grupo New Order: Enxoval de PDV Fogatti e Nardelli"
+      },
+      {
+       "@type": "ListItem",
+       "position": 23,
+       "url": "https://75lab.com.br/case-lactalis-davo-oratorio-ambientacao.html",
+       "name": "Lactalis: Ambientação de cinco espaços no D'avó Oratório"
+      },
+      {
+       "@type": "ListItem",
+       "position": 24,
+       "url": "https://75lab.com.br/case-panco-presenca-no-pdv.html",
+       "name": "Panco: Presença no PDV por categoria"
+      },
+      {
+       "@type": "ListItem",
+       "position": 25,
+       "url": "https://75lab.com.br/case-bombril-limpol-perfumes-kv-a-gondola.html",
+       "name": "Bombril: Limpol Perfumes: do key visual à gôndola"
+      },
+      {
+       "@type": "ListItem",
+       "position": 26,
+       "url": "https://75lab.com.br/case-fini-display-universal.html",
+       "name": "Fini: Display Universal"
+      },
+      {
+       "@type": "ListItem",
+       "position": 27,
+       "url": "https://75lab.com.br/case-new-order-estande-yes-movel-show-2027.html",
+       "name": "Grupo New Order: Estande Nardelli e Fogatti na YES Móvel Show 2027"
+      },
+      {
+       "@type": "ListItem",
+       "position": 28,
+       "url": "https://75lab.com.br/case-ketel-one-botanical-pdv.html",
+       "name": "Ketel One: Ecossistema de PDV Ketel One Botanical"
+      },
+      {
+       "@type": "ListItem",
+       "position": 29,
+       "url": "https://75lab.com.br/case-lactalis-gondola-ideal.html",
+       "name": "Lactalis: Jogo Monte sua gôndola ideal"
+      },
+      {
+       "@type": "ListItem",
+       "position": 30,
+       "url": "https://75lab.com.br/case-ninho-gondola-ideal.html",
+       "name": "Ninho: Jogo Monte sua gôndola ideal"
+      },
+      {
+       "@type": "ListItem",
+       "position": 31,
+       "url": "https://75lab.com.br/case-nutrire-pecas-pdv.html",
+       "name": "Nutrire: Monello Power no ponto de venda"
+      },
+      {
+       "@type": "ListItem",
+       "position": 32,
+       "url": "https://75lab.com.br/case-president-expositor-parmesao-festval.html",
+       "name": "Président (Lactalis): Expositor de chão do parmesão"
+      },
+      {
+       "@type": "ListItem",
+       "position": 33,
+       "url": "https://75lab.com.br/case-purina-pro-plan-sistema-de-ciencia.html",
+       "name": "Nestlé Purina Pro Plan: Sistema de Ciência Pro Plan"
+      },
+      {
+       "@type": "ListItem",
+       "position": 34,
+       "url": "https://75lab.com.br/case-parmalat-fit-hub-ilha-360.html",
+       "name": "Parmalat Fit (Lactalis): Parmalat Fit Hub, ilha promocional 360°"
+      },
+      {
+       "@type": "ListItem",
+       "position": 35,
+       "url": "https://75lab.com.br/case-coop-aceleracao-trade.html",
+       "name": "Coop: Pacote de Aceleração de Trade"
+      },
+      {
+       "@type": "ListItem",
+       "position": 36,
+       "url": "https://75lab.com.br/case-ftw-vitrine-virtual.html",
+       "name": "FTW: Vitrine virtual de e-commerce"
+      },
+      {
+       "@type": "ListItem",
+       "position": 37,
+       "url": "https://75lab.com.br/case-loungerie-vitrine-de-ocasiao.html",
+       "name": "Loungerie: Programa Vitrine de Ocasião"
+      },
+      {
+       "@type": "ListItem",
+       "position": 38,
+       "url": "https://75lab.com.br/case-nutrify-lab.html",
+       "name": "Nutrify: Nutrify Lab"
+      },
+      {
+       "@type": "ListItem",
+       "position": 39,
+       "url": "https://75lab.com.br/case-bacio-di-latte-freezer-premium.html",
+       "name": "Bacio di Latte: Expansão no PDV premium: testeira de freezer e vitrine compacta"
+      },
+      {
+       "@type": "ListItem",
+       "position": 40,
+       "url": "https://75lab.com.br/case-omron-home-health-hub.html",
+       "name": "Omron Healthcare: Home Health Hub"
+      },
+      {
+       "@type": "ListItem",
+       "position": 41,
+       "url": "https://75lab.com.br/case-panco-estacao-cafe-da-manha.html",
+       "name": "Panco: Estação Café da Manhã"
       }
      ]
     }

@@ -1,0 +1,92 @@
+{
+ "slug": "case-snickers-separador-de-compras",
+ "cliente": "Snickers",
+ "projeto": "Separador de compras para o caixa",
+ "categoria": "Material de PDV",
+ "segmento": "Alimentos",
+ "ano": "2026",
+ "status": "em-producao",
+ "publicar": true,
+ "motivo_publicar": "Projeto em revisão depois do protótipo, sem registro de lote produzido nem de aprovação da marca. A arte-final depende dos arquivos oficiais e a peça leva o logo de um varejista.",
+ "cor": "#4E2312",
+ "titulo": "Snickers: o separador de compras que vende chocolate na esteira",
+ "titulo_seo": "Snickers: separador de compras no caixa · 75 LAB",
+ "descricao": "A 75 LAB projetou um separador de compras Snickers para a esteira do caixa: prisma em PS ou polionda, barras em pé, executivo com facas 1:1 e AR.",
+ "resumo": "Snickers é a barra de chocolate da Mars. A 75 LAB transformou o separador de compras do caixa em ponto de venda da marca para uma rede de supermercados: um prisma que o shopper pega na esteira e que leva as barras em pé, com trava. O projeto saiu com executivo técnico completo, facas 1:1, arte nos planificados, 3D e realidade aumentada.",
+ "ficha": [
+  ["Cliente", "Snickers, Mars"],
+  ["Canal", "Check-out de supermercado"],
+  ["Peça", "Separador de compras com barras de 45 g"],
+  ["Materiais", "PS com dobra quente ou polionda, trava de PETG cristal"],
+  ["Entregas", "Executivo em 9 folhas A2, facas 1:1, gabaritos de impressão, 3D e AR"],
+  ["Ano", "2026"]
+ ],
+ "numeros": [
+  ["30 cm", "de largura máxima na esteira"],
+  ["9", "folhas A2 de projeto executivo"],
+  ["5", "separadores por chapa de 2000 × 1000 mm"],
+  ["2", "versões de material: PS e polionda"]
+ ],
+ "desafio": [
+  "O separador de compras é a peça em que todo shopper encosta na fila do caixa. Ele pega, arrasta na esteira e olha para ele enquanto espera. Quase sempre é uma barra sem marca.",
+  "A ideia era fazer desse objeto um ponto de venda de Snickers, com a barra de 45 g ao alcance da mão no momento do impulso. E com espaço para o logo do supermercado e para a etiqueta de preço.",
+  "O ponto de partida era uma imagem de conceito. O pedido foi direto: um desenho técnico que realmente funciona, com encaixes, nada fantasioso. E a peça tinha de caber na esteira, com no máximo 30 cm de largura."
+ ],
+ "solucao": [
+  "Um prisma triangular de 30 × 24,8 × 18,7 cm com uma bandeja na frente. Três colunas levam uma barra em pé cada, em canais de 50 mm entre quatro divisórias encaixadas em trilho. Deitada a barra não cabia nos 30 cm.",
+  "Na frente das barras vai uma trava de PETG cristal de 1 mm, com encaixe cruzado nas divisórias. A barra não cai quando o separador é arrastado e sai puxando para cima.",
+  "A face da frente tem o logo Snickers, a área de 100 × 50 mm para o logo do supermercado e o espaço de 54 × 38 mm para a etiqueta de preço. A chamada \"Quando a fome aperta, vai de Snickers\" corre no lábio da bandeja.",
+  "A peça foi resolvida em dois materiais, para a rede escolher: PS com dobra quente ou polionda com vinco e meio corte."
+ ],
+ "execucao": [
+  "Tudo sai de um modelo paramétrico único. Mudou uma medida, o desenho técnico, a arte e o 3D se refazem coerentes. Foi assim que a primeira versão, de 48 cm e 12 barras, virou a R01 de 30 cm.",
+  "O projeto executivo tem capa e nove folhas A2 em DXF e PDF: vistas gerais, cortes, planificados do corpo e das laterais em PS e em polionda, aproveitamento de chapa, montagem e especificação. As facas saem em 1:1 por peça e por chapa, com camadas separadas de corte, dobra quente, vinco e meio corte.",
+  "A arte foi aplicada nos planificados e entregue em gabaritos de impressão com a faca em camada que não imprime. O logo do supermercado fica em camada própria, para trocar de rede sem refazer o arquivo.",
+  "As duas versões foram para a realidade aumentada em tamanho real, para ver a peça na esteira do caixa pelo celular. Depois do protótipo veio o pedido de uma versão compacta, a R02: 19 × 17,7 × 13,3 cm em PS de 2 mm, com cinco barras lado a lado."
+ ],
+ "resultados_esperados": [
+  "Snickers na mão do shopper no último metro da loja, na hora da compra por impulso.",
+  "Um separador que cabe na esteira e aguenta ser arrastado sem derrubar o produto.",
+  "Peça fabricável do jeito que foi desenhada: prova de corte e dobra com barras reais antes do lote.",
+  "Cinco separadores por chapa de 2000 × 1000 mm, para o custo de material ficar previsível.",
+  "Mesma peça para outras redes, trocando só o logo do supermercado."
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {"arq": "img/cases/case-snickers-separador-de-compras/01.webp", "leg": "Separador de compras Snickers em PS: três barras em pé, logo da rede e etiqueta de preço na face da frente.", "alt": "Display triangular marrom com logo Snickers, três barras de chocolate em pé na bandeja e a frase Quando a fome aperta, vai de Snickers"},
+  {"arq": "img/cases/case-snickers-separador-de-compras/02.webp", "leg": "Detalhe das divisórias e da trava transparente que segura as barras.", "alt": "Close de três barras Snickers em pé entre divisórias brancas, com espaço de preço ao lado"},
+  {"arq": "img/cases/case-snickers-separador-de-compras/03.webp", "leg": "A versão em polionda, com a mesma arte e as mesmas medidas externas.", "alt": "Display triangular Snickers em polionda com três barras na bandeja"},
+  {"arq": "img/cases/case-snickers-separador-de-compras/04.webp", "leg": "Montagem: divisórias entrando nos trilhos da bandeja.", "alt": "Display triangular marrom montado com quatro divisórias brancas e sem as barras"},
+  {"arq": "img/cases/case-snickers-separador-de-compras/05.webp", "leg": "O corpo é uma chapa só, que dobra e fecha sobre as laterais.", "alt": "Display triangular Snickers com a face da frente aberta, mostrando a lateral e a aba de encaixe"},
+  {"arq": "img/cases/case-snickers-separador-de-compras/06.webp", "leg": "Estrutura pronta para receber as barras.", "alt": "Display triangular Snickers vazio com divisórias na bandeja"}
+ ],
+ "modelo3d": {
+  "glb": "https://projetos.75lab.com.br/ar/mars-snickers-display-balcao/ps.glb",
+  "usdz": "https://projetos.75lab.com.br/ar/mars-snickers-display-balcao/ps.usdz",
+  "poster": "img/cases/case-snickers-separador-de-compras/3d.webp",
+  "leg": "Separador em PS com dobra quente, 30 × 24,8 × 18,7 cm. Abra no celular e aponte para a esteira do caixa ou uma mesa."
+ },
+ "links": [
+  {"t": "Ver o separador em realidade aumentada", "u": "https://projetos.75lab.com.br/ar/mars-snickers-display-balcao/"},
+  {"t": "Ver a versão compacta de 20 cm", "u": "https://projetos.75lab.com.br/ar/mars-snickers-separador-20cm/"}
+ ],
+ "faq": [
+  {"q": "Por que as barras ficam em pé e não deitadas?", "a": "Porque a peça não pode passar de 30 cm de largura na esteira. Três barras deitadas pediriam mais do que isso. Em pé, cada coluna ocupa um canal de 50 mm."},
+  {"q": "A barra não cai quando o shopper arrasta o separador?", "a": "Não. Uma trava de PETG cristal de 1 mm fecha a frente das colunas, encaixada nas divisórias. Para pegar o chocolate, o shopper puxa a barra para cima."},
+  {"q": "Dá para usar o mesmo separador em outra rede?", "a": "Dá. O logo do supermercado ocupa uma área de 100 × 50 mm em camada própria da arte. Troca o logo e o restante do arquivo continua igual."}
+ ],
+ "fontes_internas": [
+  "/Volumes/hd caique becker/Mac Caique/Projetos/snickers-display-triangular/projeto-executivo/LEIA-ME.txt",
+  "/Volumes/hd caique becker/Mac Caique/Projetos/snickers-display-triangular/renders/",
+  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/mars-snickers-display-balcao/index.html",
+  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/mars-snickers-separador-20cm/apresentacao/index.html",
+  "~/.claude/projects/-Users-caiquebecker/memory/display-snickers-balcao.md"
+ ],
+ "duvidas": [
+  "O cliente no carimbo foi assumido como 'Mars Brasil · Snickers' (memória pede confirmar). Não está claro se o contratante é a Mars ou a rede de supermercados.",
+  "O material cita o nome da rede (Renato Supermercado) e o logo dela aparece nos renders. No texto ficou 'uma rede de supermercados'. Confirmar se pode nomear e mostrar.",
+  "A R02 de 20 cm foi 'pedida depois do protótipo', mas não há registro de lote produzido nem de peça em loja.",
+  "Os renders usados são da R01 (30 cm, 3 barras). O poster da R02 tem as barras sem textura e ficou de fora.",
+  "A barra e os amendoins da arte são de referência. A arte-final fica com os arquivos oficiais da marca."
+ ]
+}

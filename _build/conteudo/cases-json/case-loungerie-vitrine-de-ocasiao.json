@@ -1,0 +1,134 @@
+{
+ "slug": "case-loungerie-vitrine-de-ocasiao",
+ "cliente": "Loungerie",
+ "projeto": "Programa Vitrine de Ocasião",
+ "categoria": "Estratégia de trade",
+ "segmento": "Beleza e moda",
+ "ano": "2026",
+ "status": "proposta",
+ "publicar": true,
+ "motivo_publicar": "Programa proposto em outubro de 2026, com aprovação prevista para 26/11/2026 e sem confirmação nas fontes. O deck avisa que nenhum resultado é real ainda. As duas imagens principais são conceituais.",
+ "cor": "#AF0064",
+ "titulo": "Loungerie: a mesma vitrine de ocasião em 121 lojas no mesmo dia",
+ "titulo_seo": "Loungerie: programa de vitrine para 121 lojas · 75 LAB",
+ "descricao": "Programa da 75 LAB para a Loungerie: vitrine modular em três tamanhos, tecido iluminado que troca em minutos e foto por QR que prova a troca em 121 lojas.",
+ "resumo": "A Loungerie, rede de lingerie com 121 lojas, trocou de marca em setembro de 2026 com a assinatura 'você faz a ocasião'. A 75 LAB propôs o Programa Vitrine de Ocasião: uma estrutura modular que fica na loja o ano inteiro e um fundo de tecido iluminado que troca a cada data. O objetivo é colocar a mesma cena em toda a rede no mesmo dia e provar por foto que aconteceu.",
+ "ficha": [
+  [
+   "Cliente",
+   "Loungerie"
+  ],
+  [
+   "Canal",
+   "Lojas próprias e franquias em shopping"
+  ],
+  [
+   "Peças",
+   "Estrutura de vitrine em 3 tamanhos, fundo de tecido iluminado, pódio giratório, espelho de provador e display de caixa com QR, kit da franquia"
+  ],
+  [
+   "Calendário",
+   "Verão e Carnaval, Dia da Mulher, Dia das Mães e Dia dos Namorados de 2027"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
+ ],
+ "numeros": [
+  [
+   "121",
+   "lojas na rede"
+  ],
+  [
+   "74",
+   "franquias"
+  ],
+  [
+   "3",
+   "ondas, do piloto à rede inteira"
+  ],
+  [
+   "3",
+   "tamanhos de estrutura: P, M e G"
+  ]
+ ],
+ "desafio": [
+  "A marca mudou em setembro, e a maioria das vitrines ainda não sabia disso. A loja nova chega aos poucos, começando pelas flagships. Enquanto isso, 121 vitrines falam com a cliente todos os dias no corredor do shopping.",
+  "O problema aparente era trocar a vitrine a cada data. O problema real era outro: manter um padrão único em 74 franquias que a marca não opera. E com mais de 45 coleções para uma única vitrine contar.",
+  "A 75 LAB não chegava do zero. No safari com o cliente, tinha visitado 8 lojas e medido 25 equipamentos. As lojas a gente já conhecia por dentro. As vitrines ainda precisavam ser medidas."
+ ],
+ "solucao": [
+  "A ideia: a ocasião muda, a vitrine acompanha. Cada data do calendário vira uma cena, igual em toda a rede. A estrutura que sustenta essa cena fica na loja o ano inteiro, em três tamanhos: P até 2 m, M de 2 a 3,5 m e G acima de 3,5 m.",
+  "Na frente da estrutura vai um fundo de tecido iluminado, com 240 cm de altura, que troca em minutos e sem obra. Nas flagships entra um pódio giratório de 100 cm de diâmetro, com sensor: ele gira quando alguém para diante da vitrine e conta as paradas.",
+  "Dentro da loja, o espelho do provador e o display de caixa têm QR que leva ao conjunto completo e à grade de tamanhos no site. Os links são marcados por loja, para medir. Para a franquia, o kit de troca viaja numa caixa só, de 80 x 30 x 30 cm, com tecido, adesivos, display e manual."
+ ],
+ "execucao": [
+  "A rede entra em camadas. O piloto começa nas 7 flagships de São Paulo e no Outlet Catarina, lojas já visitadas, com as vitrines medidas antes de produzir. Depois vêm as 47 lojas próprias e, por fim, as 74 franquias, com kit fechado.",
+  "O calendário fica travado no início do ano, em três ondas. O piloto é montado em 22 de janeiro, para Verão e Carnaval, com instalação à noite. As próprias entram no Dia da Mulher e trocam só o tecido no Dia das Mães. A rede inteira chega em 25 de maio, para o Dia dos Namorados.",
+  "Toda troca é provada por foto. A equipe da loja troca, fotografa pelo QR, com localização, e a 75 LAB devolve o relatório de conformidade em até 5 dias úteis. Nas flagships do piloto, o sensor do pódio e as leituras do QR alimentam um painel por loja."
+ ],
+ "resultados_esperados": [
+  "A mesma cena de ocasião nas 121 lojas, no mesmo dia",
+  "Meta proposta de 95% das lojas com vitrine conferida no prazo, em cada onda",
+  "Paradas diante da vitrine contadas pelo sensor nas 7 flagships do piloto",
+  "Leituras do QR por loja e por data, para decidir a próxima ocasião com dado",
+  "Relatório final do programa em 30 de junho de 2027"
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {
+   "arq": "img/cases/case-loungerie-vitrine-de-ocasiao/01.webp",
+   "leg": "Imagem conceitual da vitrine de ocasião: uma cena por data, igual em toda a rede",
+   "alt": "Imagem conceitual de fachada de loja Loungerie em shopping, com vitrine de fundo rosa iluminado, três manequins e pessoas passando no corredor"
+  },
+  {
+   "arq": "img/cases/case-loungerie-vitrine-de-ocasiao/02.webp",
+   "leg": "Imagem conceitual do interior da loja, com o produto organizado por conjunto",
+   "alt": "Imagem conceitual de parede rosa iluminada com conjuntos em cabides e uma cliente escolhendo uma peça"
+  },
+  {
+   "arq": "img/cases/case-loungerie-vitrine-de-ocasiao/03.webp",
+   "leg": "Fachada e vitrine de uma loja da rede, registro usado no diagnóstico",
+   "alt": "Foto de fachada preta de loja Loungerie em shopping, com vitrine larga, manequins e painel de campanha ao fundo"
+  },
+  {
+   "arq": "img/cases/case-loungerie-vitrine-de-ocasiao/04.webp",
+   "leg": "Safari de lojas: mesa expositora e módulos de parede medidos na visita",
+   "alt": "Foto do interior de uma loja de lingerie com mesa expositora preta, peças dobradas, um busto e módulos de parede iluminados"
+  },
+  {
+   "arq": "img/cases/case-loungerie-vitrine-de-ocasiao/05.webp",
+   "leg": "Safari de lojas: fachada e vitrine do outlet que entra no piloto",
+   "alt": "Foto de fachada escura de loja Loungerie com letreiro dourado e vitrine com manequins e um pedestal rosa"
+  }
+ ],
+ "links": [],
+ "faq": [
+  {
+   "q": "Como trocar a vitrine de 121 lojas no mesmo dia?",
+   "a": "Deixando a estrutura fixa e trocando só o tecido. A estrutura modular entra uma vez por loja. A cada ocasião muda o fundo de tecido iluminado, que a própria equipe da loja troca em minutos."
+  },
+  {
+   "q": "Como saber se a franquia fez a troca?",
+   "a": "Pela foto. A equipe da loja fotografa a vitrine pelo QR, com localização, na instalação e a cada troca. A 75 LAB entrega o relatório de conformidade em até 5 dias úteis."
+  },
+  {
+   "q": "O programa mede se a vitrine atrai mais gente?",
+   "a": "Mede nas flagships do piloto. O pódio giratório tem um sensor que conta quantas pessoas param diante da vitrine, e o QR conta as leituras por loja e por data. São metas a medir, ainda não resultados."
+  }
+ ],
+ "fontes_internas": [
+  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/loungerie-vitrine-de-ocasiao/index.html",
+  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/loungerie-vitrine-de-ocasiao/README.md",
+  "Memória do projeto: agencia-disparo-cliente-da-casa.md",
+  "Memória do projeto: agencia-prioridade-e-publicacao.md"
+ ],
+ "duvidas": [
+  "As fontes não dizem se a Loungerie aprovou o programa.",
+  "O deck lista trabalhos anteriores da 75 LAB com a rede (Loja JK, retrofit de 5 lojas, vitrine de Dia das Mães, Shopping Plaza Recife). Não achei arquivos desses projetos: podem render cases próprios se houver fotos.",
+  "As imagens 01 e 02 são conceituais, feitas para a proposta. As fotos do safari têm baixa resolução (540 a 800 px) e outras foram descartadas por mostrarem preço.",
+  "A imagem 03 vem de um arquivo chamado 'natal2025-fachada-loja', sem indicação de autoria. Conferir se a foto é da 75 LAB.",
+  "O deck está público em projetos.75lab.com.br/loungerie-vitrine-de-ocasiao/ e ficou fora dos links por ser proposta com telefone de contato."
+ ]
+}

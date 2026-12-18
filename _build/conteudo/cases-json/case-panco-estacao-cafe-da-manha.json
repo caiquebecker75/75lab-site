@@ -1,0 +1,135 @@
+{
+ "slug": "case-panco-estacao-cafe-da-manha",
+ "cliente": "Panco",
+ "projeto": "Estação Café da Manhã",
+ "categoria": "Material de PDV",
+ "segmento": "Alimentos",
+ "ano": "2026",
+ "status": "proposta",
+ "publicar": true,
+ "motivo_publicar": "Proposta comercial preparada para a reunião com a Panco de setembro de 2026. Não há registro de aprovação, protótipo ou peça instalada em loja, então a página fica como rascunho até a Panco aprovar o projeto e a divulgação.",
+ "cor": "#E1251B",
+ "titulo": "Panco: a ilha de pães que virou Estação Café da Manhã",
+ "titulo_seo": "Panco: ilha de pães para cash & carry · 75 LAB",
+ "descricao": "Projeto da 75 LAB para a Panco: ilha de pães permanente e modular para cash & carry, com a Bisnaguinha no centro e leitura de café da manhã a 10 metros.",
+ "resumo": "A Panco pediu uma ilha de pães permanente para cash & carry e grandes supermercados. A 75 LAB respondeu com a Estação Café da Manhã: um móvel modular de 1 ou 2 pallets que põe a Bisnaguinha no centro, organiza o mix por ocasião e abastece por trás com palete. O projeto foi desenhado em 3D, em duas versões de comunicação.",
+ "ficha": [
+  [
+   "Cliente",
+   "Panco"
+  ],
+  [
+   "Canal",
+   "Cash & carry e grandes supermercados"
+  ],
+  [
+   "Peça",
+   "Ilha permanente e modular, 1 ou 2 pallets"
+  ],
+  [
+   "Produto âncora",
+   "Bisnaguinha Panco"
+  ],
+  [
+   "Entrega",
+   "Estratégia, conceito, arquitetura e renders 3D"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
+ ],
+ "numeros": [
+  [
+   "5",
+   "mandatórios do briefing atendidos numa peça"
+  ],
+  [
+   "2",
+   "footprints com o mesmo módulo: 1 ou 2 pallets"
+  ],
+  [
+   "3",
+   "distâncias de leitura: 10 m, 3 a 5 m e 0 a 1 m"
+  ],
+  [
+   "2",
+   "versões de comunicação sobre a mesma engenharia"
+  ]
+ ],
+ "desafio": [
+  "O briefing da Panco pedia uma ilha de pães, mas com cinco mandatórios que iam bem além de um expositor. A peça tinha de ser permanente e modular, funcionar com 1 ou 2 pallets e manter a mesma identidade nos dois tamanhos. A Bisnaguinha precisava dominar o primeiro olhar.",
+  "O shopper deveria ler \"Café da Manhã Panco\", e não \"expositor de pão\". Ao mesmo tempo, a loja precisava abastecer, precificar, limpar e mover o móvel sem esforço. E as receitas e mensagens teriam de trocar sem refazer o mobiliário.",
+  "O canal aumentava a dificuldade. Em cash & carry o ambiente é carregado e a visita é rápida, então a escolha tem de acontecer em poucos segundos. Segundo dado da Kantar citado no estudo, 31% das refeições no Brasil são café da manhã: escala suficiente para uma plataforma de ocasião, não só para uma campanha."
+ ],
+ "solucao": [
+  "A gente transformou a ilha em Estação Café da Manhã Panco, com o território criativo \"O bom dia começa aqui\". A ideia cumpre quatro funções: atrair, inspirar, vender e durar. A Bisnaguinha puxa o olhar e o restante do mix amplia a cesta.",
+  "A arquitetura tem seis pontos. No topo, uma coroa curva e branca leva marca e ocasião para serem lidas a 10 metros. No centro e de frente fica a Bisnaguinha, com a maior massa de frentes, e os demais pães se organizam por ocasião de consumo.",
+  "Na lateral, o painel \"Combinações que agradam\" sugere pão com queijo e café ou pão com frutas e iogurte, e troca de conteúdo sem ferramenta. O porta-preço segue o padrão da rede. Laterais e costas são tratadas, porque a ilha é vista por todos os lados.",
+  "A leitura foi desenhada por distância. A 10 metros, o shopper reconhece Panco, café da manhã e Bisnaguinha. Entre 3 e 5 metros entende a variedade, e de 0 a 1 metro encontra preço, produto e combinação."
+ ],
+ "execucao": [
+  "O projeto partiu do briefing de Ilha de Pães e do Manual de Identidade da Panco: vermelho, azul e amarelo da marca, muito branco, formas curvas e o Panquinho só nas ilustrações oficiais. O time de design da 75 LAB modelou a estação em 3D e entregou as vistas frontal, em perspectiva, laterais e de estrutura.",
+  "A engenharia aparece na vista de trás. O chassi é metálico, lavável e reparável, com montantes furados para regular a altura das prateleiras. O abastecimento é traseiro, com palete inteiro, e as gavetas guardam estoque e materiais. Um para-choque protege a base, que anda sobre rodízios com trava ou sai com paleteira.",
+  "Um módulo base resolve os dois tamanhos: sozinho ocupa 1 pallet, duplicado vira 2. A gente também desenhou uma segunda pele para o público adulto, a versão tradição, com madeira, cestos de vime e pães artesanais. Chassi, prateleiras, gavetas e rodízios são idênticos: um projeto técnico, duas comunicações.",
+  "A proposta foi preparada para a reunião com a Panco de setembro de 2026, com cronograma de engenharia, protótipo, homologação e instalação em loja. O lote inicial previsto era de 10 a 20 unidades. Cada ilha nasceria com ID e QR operacional, reunindo loja, planograma, manual, peças e histórico de manutenção."
+ ],
+ "resultados_esperados": [
+  "Marca, ocasião e Bisnaguinha reconhecidas a 10 metros dentro de um cash & carry.",
+  "Mais frentes para a Bisnaguinha e mix organizado por ocasião, para ampliar a cesta de café da manhã.",
+  "Reposição rápida pela traseira, com palete inteiro, sem desmontar a exposição.",
+  "Troca de receitas, mensagens e peles sem refazer o móvel.",
+  "Piloto instrumentado antes da escala, medindo sell-out da Bisnaguinha e do mix, venda por m², ruptura, reconhecimento e uso do QR."
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {
+   "arq": "img/cases/case-panco-estacao-cafe-da-manha/01.webp",
+   "leg": "A Estação Café da Manhã em perspectiva: coroa curva, Bisnaguinha no centro e painel de combinações na lateral.",
+   "alt": "Render 3D de ilha de pães Panco branca, vermelha e azul, com testeira Café da Manhã Panco, prateleiras iluminadas e base com rodízios"
+  },
+  {
+   "arq": "img/cases/case-panco-estacao-cafe-da-manha/02.webp",
+   "leg": "Vista frontal: a Bisnaguinha ocupa a coluna central, com pães de forma nas duas laterais.",
+   "alt": "Render frontal da ilha Café da Manhã Panco com três colunas de prateleiras e a faixa Bisnaguinha em destaque no centro"
+  },
+  {
+   "arq": "img/cases/case-panco-estacao-cafe-da-manha/03.webp",
+   "leg": "A estrutura por trás: montantes com furação, acesso traseiro para palete, gavetas e para-choque.",
+   "alt": "Render da parte de trás da ilha Panco aberta, com palete de pães, gavetas e legendas técnicas da estrutura"
+  },
+  {
+   "arq": "img/cases/case-panco-estacao-cafe-da-manha/04.webp",
+   "leg": "Versão tradição, para o público adulto: madeira, cestos de vime e a mesma engenharia.",
+   "alt": "Render da ilha Panco em acabamento de madeira, com cestos de vime nas laterais e testeira Amor, carinho e dedicação"
+  }
+ ],
+ "links": [],
+ "faq": [
+  {
+   "q": "A mesma ilha serve para lojas com espaço de 1 e de 2 pallets?",
+   "a": "Sim. O projeto usa um módulo base que ocupa 1 pallet sozinho e vira 2 quando duplicado, com a mesma identidade e componentes substituíveis nos dois tamanhos."
+  },
+  {
+   "q": "Como a loja abastece a Estação Café da Manhã?",
+   "a": "Por trás, com palete inteiro. O projeto prevê acesso traseiro para o palete, gavetas para estoque e materiais e base sobre rodízios com trava, que também pode ser movida com paleteira."
+  },
+  {
+   "q": "Dá para trocar a comunicação sem refazer o móvel?",
+   "a": "Dá. Peles e cards são trocáveis, e o painel de combinações muda de conteúdo sem ferramenta. A versão tradição, em madeira e cestos, usa exatamente o mesmo chassi da versão família."
+  }
+ ],
+ "fontes_internas": [
+  "Projetos/panco-ilha-de-paes/template.html e README.md",
+  "Projetos/panco-ilha-de-paes/assets/render0.jpg a render6.jpg",
+  "Projetos/panco-75lab-deck/index.html (tela 08, o caso máximo)",
+  "memória deck-panco-ilha-de-paes.md"
+ ],
+ "duvidas": [
+  "A reunião estava marcada para 09/09/2026: não há registro de como foi. Não há registro de que a Panco aprovou o projeto, nem de protótipo ou instalação: por isso status proposta e publicar false.",
+  "O cronograma de 2026 (protótipo, homologação e loja em novembro) era proposta. Não foi confirmado se aconteceu.",
+  "As imagens 02 e 04 tiveram as etiquetas de preço ilustrativas (6,99) apagadas das réguas. A imagem 03 ainda traz etiquetas minúsculas e ilegíveis.",
+  "O dado de 31% das refeições (Worldpanel Kantar 2025) vem do deck. A fonte original não foi conferida.",
+  "A fonte oficial Neris não estava disponível: os renders e o deck usaram substituta. Não afeta o texto do case."
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "case-allmana-radar-newsletter",
+ "cliente": "Allmana",
+ "projeto": "Newsletter #Radar Allmana",
+ "categoria": "Digital e tecnologia",
+ "segmento": "Serviços",
+ "ano": "2026",
+ "status": "entregue",
+ "publicar": true,
+ "motivo_publicar": "Allmana não está na lista de clientes liberados para citação. As edições foram entregues e estão numa página pública, mas a publicação como case depende do ok do Caique e da cliente.",
+ "cor": "#FFB000",
+ "titulo": "Allmana: a newsletter que desenha o conteúdo em vez de só escrever",
+ "titulo_seo": "Case Allmana: newsletter #Radar Allmana · 75 LAB",
+ "descricao": "A 75 LAB produz a newsletter #Radar Allmana: cada edição chega pronta para disparo, com ícones, linhas do tempo e comparativos que funcionam no celular.",
+ "resumo": "O #Radar Allmana é a newsletter em que a Allmana, agência de eventos corporativos, comenta o que está mudando no mercado de eventos. A 75 LAB cuida da diagramação e da entrega de cada edição, pronta para importar na ferramenta de disparo. Depois do retorno da cliente, o formato mudou: o conteúdo passou a ser interpretado e desenhado, com ícones, conexões, comparativos e linha do tempo.",
+ "ficha": [
+  ["Cliente", "Allmana, eventos corporativos"],
+  ["Entrega", "Diagramação e montagem da newsletter, uma edição por disparo"],
+  ["Formato", "E-mail em HTML com versão em texto e imagens, pronto para importar"],
+  ["Edições no formato ilustrado", "6 a 9, entre setembro e dezembro de 2026"],
+  ["Apoio", "Página com todas as edições, PDF e pacote do e-mail"],
+  ["Ano", "2026"]
+ ],
+ "numeros": [
+  ["4", "edições no formato ilustrado, da 6 à 9"],
+  ["4", "blocos de insight por edição, cada um com ícone próprio"],
+  ["3", "itens no pacote de entrega: HTML, texto e imagens"],
+  ["600 px", "de largura no computador, empilhando no celular"]
+ ],
+ "desafio": [
+  "As primeiras edições saíam todas com a mesma cara. O retorno da cliente foi direto: as peças estavam muito iguais e faltava interpretar o conteúdo para desenhá-lo. Ela queria ícones, tópicos, setas e conexões, numa leitura gostosa.",
+  "Os temas não ajudam quem diagrama no automático. Uma edição fala de planejar a festa de fim de ano com antecedência. Outra explica o que a reforma tributária muda no custo dos eventos. São assuntos de ler com calma, e e-mail ninguém lê com calma.",
+  "Havia ainda as regras da casa. Capa com foto de confraternização e sem marca de terceiros aparente. Nada de tom negativo. E tudo precisava funcionar na caixa de entrada, onde cada programa de e-mail mostra o HTML de um jeito."
+ ],
+ "solucao": [
+  "Cada edição ganhou um sistema visual em vez de um bloco de texto. Os quatro insights viram blocos numerados, com medalhão amarelo, ícone de linha e um conector vertical que leva de um ao outro. A leitura desce como um percurso.",
+  "O conteúdo define o desenho. Onde o texto compara, entra um painel de antes e depois. Onde há calendário, entra linha do tempo: na edição da festa de fim de ano, de setembro a dezembro; na da reforma tributária, de 2026 a 2033. Frases de efeito viram destaque em caixa creme.",
+  "A capa tem estrutura fixa e foto nova a cada edição: selo com o número, chamada em caixa-alta, título em serifa e a faixa com o padrão gráfico amarelo da marca. As fotos são de eventos reais, sem marca aparente."
+ ],
+ "execucao": [
+  "A partir da edição 6, os blocos de conteúdo passaram a ser texto de verdade, e não imagem. O texto fica editável, legível no celular e as colunas empilham em telas pequenas. Cada edição é testada em largura de celular antes de sair.",
+  "A montagem é feita por um gerador próprio, com uma checagem automática das regras da cliente antes de cada entrega. A edição aprovada serve de teste: o gerador precisa reproduzi-la idêntica.",
+  "A entrega é um pacote com o e-mail em HTML, a versão em texto e a pasta de imagens, no formato que a ferramenta de disparo da cliente importa. Uma página reúne todas as edições, com a prévia como chega na caixa de entrada, o PDF e o pacote para baixar."
+ ],
+ "resultados_esperados": [
+  "Leitura mais rápida: quem abre entende os quatro pontos da edição só de passar o olho.",
+  "Cada edição com cara própria, sem perder a identidade da Allmana.",
+  "E-mail que abre certo no celular, com as colunas empilhadas e o texto legível.",
+  "Menos idas e vindas na aprovação, com as regras da cliente conferidas antes do envio.",
+  "A Allmana lembrada como quem entende do mercado, e não só como quem executa evento."
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {"arq": "img/cases/case-allmana-radar-newsletter/01.webp", "leg": "A capa da edição 6: festa de fim de ano com antecedência.", "alt": "Capa de newsletter com foto de plateia sob chuva de confete, selo Edição 06, título Festa de fim de ano com antecedência e faixa de padrão gráfico amarelo"},
+  {"arq": "img/cases/case-allmana-radar-newsletter/02.webp", "leg": "O topo do e-mail: barra do #Radar Allmana, logo e capa.", "alt": "Topo da newsletter #Radar Allmana com barra escura, logo Allmana, assinatura Insight sobre o futuro dos eventos e a capa da edição 06"},
+  {"arq": "img/cases/case-allmana-radar-newsletter/03.webp", "leg": "Os insights numerados, com medalhão, ícone e conector entre um bloco e outro.", "alt": "Trecho da newsletter com blocos numerados Mais opções de espaços e Mais poder de negociação, cada um com ícone em círculo amarelo e tópicos"},
+  {"arq": "img/cases/case-allmana-radar-newsletter/04.webp", "leg": "A linha do tempo de setembro a dezembro, desenhada dentro do e-mail.", "alt": "Trecho da newsletter com linha do tempo SET, OUT, NOV e DEZ, da escolha do espaço até o dia da festa"},
+  {"arq": "img/cases/case-allmana-radar-newsletter/05.webp", "leg": "Na edição 8, dois tributos lado a lado e o calendário da transição.", "alt": "Trecho da newsletter sobre reforma tributária com dois cartões, CBS e IBS, e uma lista de anos de 2026 a 2033"},
+  {"arq": "img/cases/case-allmana-radar-newsletter/06.webp", "leg": "A página que reúne as edições, com a chamada da newsletter.", "alt": "Topo de página escura com o título Insight sobre o futuro dos eventos em branco e amarelo e a faixa de padrão gráfico da Allmana"}
+ ],
+ "links": [
+  {"t": "Ver as edições do #Radar Allmana", "u": "https://projetos.75lab.com.br/allmana-radar/"}
+ ],
+ "faq": [
+  {"q": "Como deixar uma newsletter de conteúdo denso fácil de ler?", "a": "Desenhando o conteúdo, e não só diagramando o texto. No #Radar Allmana, cada insight vira um bloco com ícone e número, comparação vira painel de antes e depois, e calendário vira linha do tempo."},
+  {"q": "Por que usar texto de verdade no e-mail em vez de imagem?", "a": "Porque texto continua legível no celular, pode ser corrigido sem refazer arte e aparece mesmo quando o programa de e-mail bloqueia imagens. Desde a edição 6, os blocos de conteúdo são HTML e empilham em telas pequenas."},
+  {"q": "O que a cliente recebe a cada edição?", "a": "Um pacote pronto para disparo: o e-mail em HTML, a versão em texto e as imagens. Junto vai uma prévia de como a edição aparece na caixa de entrada e o PDF para circular internamente."}
+ ],
+ "fontes_internas": [
+  "memory/allmana-radar-email-marketing.md (retorno da cliente de 09 e 10/09/2026, edições 5 a 9, convenções do template)",
+  "Projetos/allmana-radar/site (landing e edições 6 a 9), kit (gerador) e entregas (pacotes das edições 8 e 9)",
+  "Capturas das edições 6 e 8 geradas a partir do HTML entregue e da página pública em 18/12/2026"
+ ],
+ "duvidas": [
+  "Allmana não está na lista de clientes liberados.",
+  "Não há dado de taxa de abertura, clique ou tamanho da base. Sem resultado medido.",
+  "Não está claro se os textos são da Allmana e só a diagramação é da 75 LAB. Escrevi que a 75 LAB cuida da diagramação e da entrega.",
+  "A edição 9 tem um tema de tecnologia que citei só de passagem e deixei fora das imagens, por causa da regra do roteiro sobre o termo. A página pública do link mostra essa edição."
+ ]
+}

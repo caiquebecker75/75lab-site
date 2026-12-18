@@ -67,7 +67,7 @@
   var temIO = 'IntersectionObserver' in window;
 
   // números que contam: o valor final já está no HTML; a contagem só roda depois da primeira interação de quem visita
-  var contaveis = d.querySelectorAll('.trio b,.prova-nums b,.knums b,.ficha b,.cupom dd,.barras3 b');
+  var contaveis = d.querySelectorAll('.trio b,.prova-nums b,.knums b,.kbig-i b,.kgal-cab p b,.ficha b,.cupom dd,.barras3 b');
   function contar(el) {
     var no = null, i;
     for (i = 0; i < el.childNodes.length; i++) { if (el.childNodes[i].nodeType === 3 && /\d/.test(el.childNodes[i].nodeValue)) { no = el.childNodes[i]; break; } }
@@ -126,5 +126,86 @@
     addEventListener('pointerup', function () { on = false; });
     p.addEventListener('pointermove', function (e) { if (on) { p.scrollLeft = s0 - (e.clientX - x0); } });
     p.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  });
+})();
+
+/* ---------- abertura em mural e vídeos de projeto ---------- */
+(function () {
+  var d = document, w = window;
+  var calmo = w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var economia = navigator.connection && navigator.connection.saveData;
+  var lacos = [].slice.call(d.querySelectorAll('.abre-q video[data-src]'));
+  if (lacos.length && !calmo && !economia) {
+    var estreito = w.matchMedia('(max-width: 900px)').matches;
+    (estreito ? lacos.slice(0, 1) : lacos).forEach(function (v) {
+      v.muted = true; v.src = v.getAttribute('data-src');
+      var p = v.play(); if (p && p.catch) { p.catch(function () {}); }
+    });
+    var topo = d.querySelector('.abre-topo');
+    if (topo && 'IntersectionObserver' in w) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          lacos.forEach(function (v) {
+            if (!v.src) { return; }
+            if (e.isIntersecting) { var p = v.play(); if (p && p.catch) { p.catch(function () {}); } } else { v.pause(); }
+          });
+        });
+      }).observe(topo);
+    }
+  }
+  d.addEventListener('click', function (ev) {
+    var a = ev.target.closest ? ev.target.closest('a[data-video]') : null;
+    if (!a || a.classList.contains('toca')) { return; }
+    ev.preventDefault();
+    [].forEach.call(d.querySelectorAll('.vid-q.toca video'), function (o) { o.pause(); });
+    var img = a.querySelector('img');
+    var v = d.createElement('video');
+    v.controls = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.preload = 'auto';
+    if (img) { v.poster = img.currentSrc || img.src; }
+    v.src = a.getAttribute('href');
+    a.classList.add('toca'); a.removeAttribute('href');
+    if (img) { a.replaceChild(v, img); } else { a.appendChild(v); }
+    var p = v.play(); if (p && p.catch) { p.catch(function () {}); }
+  });
+})();
+
+/* ---------- case: imagens em tela cheia com zoom ---------- */
+(function () {
+  var d = document, itens = [].slice.call(d.querySelectorAll('a[data-zoom]'));
+  if (!itens.length) { return; }
+  var unicos = [], vistos = {};
+  itens.forEach(function (a) { var h = a.getAttribute('href'); if (!vistos[h]) { vistos[h] = 1; unicos.push({ h: h, l: a.getAttribute('data-leg') || '', alt: (a.querySelector('img') || {}).alt || '' }); } });
+  var luz = d.createElement('div'); luz.className = 'luz'; luz.setAttribute('role', 'dialog'); luz.setAttribute('aria-modal', 'true'); luz.setAttribute('aria-label', 'Imagem ampliada');
+  luz.innerHTML = '<button class="luz-x" type="button" aria-label="Fechar">×</button><div class="luz-palco"><img alt=""></div><div class="luz-pe"><button type="button" class="luz-a" aria-label="Imagem anterior">←</button><p></p><small></small><button type="button" class="luz-p" aria-label="Próxima imagem">→</button></div>';
+  d.body.appendChild(luz);
+  var palco = luz.querySelector('.luz-palco'), img = palco.querySelector('img'), leg = luz.querySelector('p'), cont = luz.querySelector('small'), i = 0, foco = null;
+  function mostra(n) {
+    i = (n + unicos.length) % unicos.length; palco.classList.remove('perto');
+    img.src = unicos[i].h; img.alt = unicos[i].alt; leg.textContent = unicos[i].l; cont.textContent = (i + 1) + ' / ' + unicos.length;
+  }
+  function abre(h) {
+    foco = d.activeElement; var n = 0; unicos.forEach(function (u, k) { if (u.h === h) { n = k; } });
+    luz.classList.add('on'); d.documentElement.classList.add('luz-aberta'); mostra(n); luz.querySelector('.luz-x').focus();
+  }
+  function fecha() { luz.classList.remove('on'); d.documentElement.classList.remove('luz-aberta'); img.removeAttribute('src'); if (foco && foco.focus) { foco.focus(); } }
+  function mira(ev) {
+    var r = img.getBoundingClientRect(), p = ev.touches ? ev.touches[0] : ev;
+    if (!r.width) { return; }
+    palco.style.setProperty('--ox', Math.max(0, Math.min(100, (p.clientX - r.left) / r.width * 100)) + '%');
+    palco.style.setProperty('--oy', Math.max(0, Math.min(100, (p.clientY - r.top) / r.height * 100)) + '%');
+  }
+  d.addEventListener('click', function (ev) {
+    var a = ev.target.closest ? ev.target.closest('a[data-zoom]') : null;
+    if (a) { ev.preventDefault(); abre(a.getAttribute('href')); }
+  });
+  palco.addEventListener('click', function (ev) { if (!palco.classList.contains('perto')) { mira(ev); } palco.classList.toggle('perto'); });
+  palco.addEventListener('mousemove', function (ev) { if (palco.classList.contains('perto')) { mira(ev); } });
+  palco.addEventListener('touchmove', function (ev) { if (palco.classList.contains('perto')) { mira(ev); ev.preventDefault(); } }, { passive: false });
+  luz.querySelector('.luz-x').addEventListener('click', fecha);
+  luz.querySelector('.luz-a').addEventListener('click', function () { mostra(i - 1); });
+  luz.querySelector('.luz-p').addEventListener('click', function () { mostra(i + 1); });
+  d.addEventListener('keydown', function (ev) {
+    if (!luz.classList.contains('on')) { return; }
+    if (ev.key === 'Escape') { fecha(); } else if (ev.key === 'ArrowLeft') { mostra(i - 1); } else if (ev.key === 'ArrowRight') { mostra(i + 1); }
   });
 })();

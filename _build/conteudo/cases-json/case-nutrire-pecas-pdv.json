@@ -1,0 +1,149 @@
+{
+ "slug": "case-nutrire-pecas-pdv",
+ "cliente": "Nutrire",
+ "projeto": "Monello Power no ponto de venda",
+ "categoria": "Material de PDV",
+ "segmento": "Pet",
+ "ano": "2026",
+ "status": "proposta",
+ "publicar": true,
+ "motivo_publicar": "Proposta espontânea de prospecção, sem contratação nem aprovação da Nutrire. Não pode aparecer como case de cliente.",
+ "cor": "#E07119",
+ "titulo": "Nutrire: kit de 7 peças para explicar o Monello Power na gôndola",
+ "titulo_seo": "Nutrire: kit de PDV em 3D e realidade aumentada · 75 LAB",
+ "descricao": "Proposta da 75 LAB para a Nutrire: kit de 7 peças de PDV do Monello Power, do display de chão ao wobbler, todas em 3D e realidade aumentada em tamanho real.",
+ "resumo": "A Nutrire é fabricante de alimentos para cães e gatos, dona das marcas Monello e Select. A 75 LAB propôs um kit de sete peças de ponto de venda para explicar a linha Power em três segundos, na gôndola das redes e no balcão do pet shop independente. Todas as peças foram modeladas em 3D e podem ser vistas em realidade aumentada, em tamanho real.",
+ "ficha": [
+  [
+   "Marca",
+   "Nutrire, linha Monello Power"
+  ],
+  [
+   "Canal",
+   "Redes de pet shop e pet shop independente"
+  ],
+  [
+   "Peças",
+   "7: display de chão, display de balcão, ponta de gôndola, testeira, stopper, wobbler e adesivo de chão"
+  ],
+  [
+   "Materiais",
+   "Papelão ondulado, poliestireno impresso e vinil adesivo"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
+ ],
+ "numeros": [
+  [
+   "7",
+   "peças no kit"
+  ],
+  [
+   "3",
+   "benefícios na comunicação"
+  ],
+  [
+   "7",
+   "modelos em realidade aumentada"
+  ]
+ ],
+ "desafio": [
+  "A proposta parte de uma tarefa bem definida: explicar o Monello Power em três segundos, no ponto em que o tutor decide a compra. A mensagem precisa caber numa leitura rápida, na gôndola e no balcão.",
+  "O kit tinha de funcionar em dois ambientes. Nas redes, com ponta de gôndola negociada e volume para o Natal. No pet shop independente, onde a conversa acontece no balcão."
+ ],
+ "solucao": [
+  "O conceito é Power para quem não para, sustentado por três benefícios que se repetem em todas as peças: energia, músculo e recuperação. A gente desenhou sete peças que levam o tutor do corredor até o produto.",
+  "No chão, o adesivo de 60 cm guia até a gôndola certa e o display de chão, com três bandejas e header, dá volume fora da prateleira. Na gôndola, a testeira de 100 × 25 cm marca o bloco de longe, o stopper mostra os três benefícios em frente e verso e o wobbler leva um QR code para a calculadora de quantidade.",
+  "A ponta de gôndola é vestida com header, faixa de base e dois stoppers laterais. Para o balcão do pet shop independente, o display de 40 × 50 × 30 cm explica o Power com porta-folheto e QR code."
+ ],
+ "execucao": [
+  "Cada peça foi especificada com medida e material. O display de chão, de 60 × 160 × 40 cm, é de papelão ondulado onda BC com verniz, e o de balcão é de papelão microondulado onda E, montado por encaixe. Ponta de gôndola, testeira, stopper e wobbler são de poliestireno impresso. O adesivo de chão é de vinil removível com laminação antiderrapante.",
+  "Os detalhes de fixação já estão no desenho: a testeira usa duas presilhas, o stopper prende na canaleta de preço com aba em L e o wobbler tem haste flexível de PET. A proposta também dimensiona o kit por peça, de 60 displays de chão a 1.720 wobblers.",
+  "As sete peças foram modeladas em 3D e publicadas numa página única. Ali dá para girar cada uma, ver a foto aplicada na loja e abrir a realidade aumentada no celular, em tamanho real, apontando para o chão do ponto de venda."
+ ],
+ "resultados_esperados": [
+  "Tutor entendendo o que é o Monello Power em três segundos, pelos mesmos três benefícios em todas as peças.",
+  "Bloco da linha visível de longe na gôndola e sinalizado no piso.",
+  "Volume e destaque nas redes no período de Natal, com display de chão e ponta de gôndola.",
+  "Presença no balcão do pet shop independente, com folheto e QR code para a calculadora de quantidade.",
+  "Peças conferidas em tamanho real no próprio ponto de venda, pelo celular, antes da produção."
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {
+   "arq": "img/cases/case-nutrire-pecas-pdv/01.webp",
+   "leg": "Ponta de gôndola vestida com header, faixa de base e stoppers laterais.",
+   "alt": "Render de ponta de gôndola em loja de pet com sacos Monello e Select, header azul-escuro com a frase Power para quem não para e stoppers laterais com energia, músculo e recuperação."
+  },
+  {
+   "arq": "img/cases/case-nutrire-pecas-pdv/02.webp",
+   "leg": "Display de chão com três bandejas e header, 60 × 160 × 40 cm.",
+   "alt": "Render de display de chão de papelão azul-escuro e laranja da Nutrire, com três níveis de sacos de ração, num corredor de loja."
+  },
+  {
+   "arq": "img/cases/case-nutrire-pecas-pdv/03.webp",
+   "leg": "Display de balcão para o pet shop independente, com porta-folheto.",
+   "alt": "Render de display de balcão da Nutrire com sacos Monello e Select, header com a frase Power para quem não para e folhetos num suporte de acrílico."
+  },
+  {
+   "arq": "img/cases/case-nutrire-pecas-pdv/04.webp",
+   "leg": "Testeira de 100 × 25 cm marcando o bloco no topo do módulo.",
+   "alt": "Render de gôndola cheia de sacos de ração com uma placa azul-escura no topo trazendo a frase Power para quem não para."
+  },
+  {
+   "arq": "img/cases/case-nutrire-pecas-pdv/05.webp",
+   "leg": "Stopper de 12 × 30 cm com os três benefícios, preso na canaleta de preço.",
+   "alt": "Render de prateleira com sacos Monello e Select e uma placa vertical azul-escura perpendicular à gôndola com as palavras energia, músculo e recuperação."
+  },
+  {
+   "arq": "img/cases/case-nutrire-pecas-pdv/06.webp",
+   "leg": "Wobbler de 10 cm com QR code para a calculadora de quantidade.",
+   "alt": "Render de prateleira de ração com um wobbler redondo laranja com QR code preso à frente da gôndola."
+  },
+  {
+   "arq": "img/cases/case-nutrire-pecas-pdv/07.webp",
+   "leg": "Adesivo de chão de 60 cm em frente ao bloco da linha.",
+   "alt": "Render de corredor de loja com gôndola de ração e um adesivo redondo laranja e azul-escuro aplicado no piso."
+  }
+ ],
+ "modelo3d": {
+  "glb": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/display-chao.glb",
+  "usdz": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/display-chao.usdz",
+  "poster": "img/cases/case-nutrire-pecas-pdv/3d.webp",
+  "leg": "Display de chão do Monello Power em tamanho real: 60 × 160 × 40 cm."
+ },
+ "links": [
+  {
+   "t": "Ver as 7 peças em realidade aumentada",
+   "u": "https://projetos.75lab.com.br/ar/nutrire-pecas-pdv/"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quais peças compõem o kit de PDV proposto para o Monello Power?",
+   "a": "São sete: display de chão, display de balcão, ponta de gôndola, testeira de gôndola, stopper, wobbler e adesivo de chão. Todas repetem o conceito Power para quem não para e os três benefícios da linha."
+  },
+  {
+   "q": "Como o kit muda entre a rede e o pet shop independente?",
+   "a": "Na rede, o peso fica na ponta de gôndola vestida e no display de chão, que dão volume. No pet shop independente, entra o display de balcão de 40 × 50 × 30 cm, com porta-folheto e QR code."
+  },
+  {
+   "q": "Dá para ver as peças antes de produzir?",
+   "a": "Dá. As sete peças estão em 3D numa página só e abrem em realidade aumentada no celular, em tamanho real. O time confere medida e posição no próprio ponto de venda."
+  }
+ ],
+ "fontes_internas": [
+  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/nutrire-pecas-pdv/index.html (conceito, 7 peças, medidas, materiais, quantidades, glb e usdz)",
+  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/nutrire-pecas-pdv (fotos de loja e poster baixados do armazenamento do projeto)",
+  "~/.claude/projects/-Users-caiquebecker/memory/agencia-ar-pdv-realista.md, ar-75lab-displays.md, feedback-propostas-espontaneas-regras.md, feedback-envio-automatico-com-checagem.md"
+ ],
+ "duvidas": [
+  "É proposta espontânea de prospecção. As memórias não registram contato, reunião ou aprovação da Nutrire.",
+  "Não confirmei se Monello Power é uma linha já lançada pela Nutrire nem se o conceito Power para quem não para é da marca ou criado na proposta.",
+  "Deck, pesquisa e briefing da proposta não estão em pasta local, só a página de AR. O desafio foi escrito a partir do texto dessa página.",
+  "As quantidades por peça são o dimensionamento da proposta, não pedido do cliente.",
+  "As imagens são renders com fotos de embalagens reais e uma foto de pessoa no header. Conferir direito de uso antes de qualquer publicação."
+ ]
+}

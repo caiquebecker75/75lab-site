@@ -1,0 +1,79 @@
+{
+ "slug": "case-bacio-di-latte-freezer-premium",
+ "cliente": "Bacio di Latte",
+ "projeto": "Expansão no PDV premium: testeira de freezer e vitrine compacta",
+ "categoria": "Estratégia de trade",
+ "segmento": "Alimentos",
+ "ano": "2026",
+ "status": "proposta",
+ "publicar": true,
+ "motivo_publicar": "Proposta proativa, feita com dados públicos e ainda sem validação da Bacio di Latte. As imagens são conceito, não peça instalada.",
+ "cor": "#A8642A",
+ "titulo": "Bacio di Latte: fazer cada freezer vender mais, com prova",
+ "titulo_seo": "Bacio di Latte: freezer que vende mais · 75 LAB",
+ "descricao": "Proposta da 75 LAB para a Bacio di Latte: testeira iluminada no freezer, vitrine compacta para padaria e piloto de 24 lojas com instalação rastreada.",
+ "resumo": "A Bacio di Latte vende a linha Bacio Casa em supermercados, em freezers próprios. A 75 LAB levou à marca uma proposta para vender mais com a estrutura que já está instalada: uma testeira iluminada para o freezer exclusivo, uma vitrine compacta para padaria e café e um piloto com lojas de comparação. Cada peça sai com QR, para provar onde e quando foi instalada.",
+ "ficha": [
+  ["Cliente", "Bacio di Latte"],
+  ["Linha", "Bacio Casa, potes de 490 ml"],
+  ["Canais", "Supermercado com freezer exclusivo, padaria e café"],
+  ["Peças", "Testeira iluminada de freezer e vitrine compacta de balcão"],
+  ["Materiais", "Testeira com laterais impressas e foil cobre no logo; vitrine em acrílico jateado"],
+  ["Território", "\"A sobremesa do seu fim de semana\""]
+ ],
+ "numeros": [
+  ["2", "peças para duas condições de loja"],
+  ["24", "lojas no desenho do piloto: 12 com a testeira e 12 de comparação"],
+  ["10 semanas", "de piloto, com 4 de campo"],
+  ["5", "indicadores para decidir se o piloto escala"]
+ ],
+ "desafio": [
+  "A liderança da Bacio di Latte reportou mais de 12 mil pontos e refrigeradores (EXAME, 14/05/2026). Com essa escala, a pergunta da 75 LAB foi outra: como fazer cada freezer vender mais, sem depender de conquistar mais espaço?",
+  "A leitura partiu só de dados públicos, e a proposta diz isso em cada tela. O premium ganhou volume com preço médio em queda, então vender mais unidades não basta. E no freezer, quem facilita a escolha leva a compra: sabor, formato e preço em uma olhada.",
+  "Nem toda loja tem o mesmo espaço. Há o freezer exclusivo da marca no supermercado e há o balcão compacto de padaria e café. São duas condições, que pedem duas peças diferentes."
+ ],
+ "solucao": [
+  "A estratégia de trade tem quatro pilares. Onde agir: poucas lojas, com demanda, sortimento abastecido e autorização para implantar. Como exibir: uma peça para cada condição de loja. O que mostrar: sabor, formato e preço legíveis. Como provar: lojas teste, lojas de comparação e instalação registrada.",
+  "No marketing, a mensagem é uma só: \"A sobremesa do seu fim de semana\". O produto fica no centro, com apetite, textura e sabor. O kit acompanha o shopper em quatro momentos: encontrar, escolher, comprar e, quando couber, experimentar.",
+  "A primeira peça é a testeira iluminada, de 130 × 22 cm, no topo do freezer vertical. Tem laterais impressas e foil cobre no logo, a cor das tampas dos potes. A frente troca por campanha, sem mexer no equipamento.",
+  "A segunda é a vitrine compacta de 45 × 55 × 30 cm, em acrílico jateado, com três degraus. Vai no balcão de padaria e café, organiza os sabores em uma régua legível e leva um QR para a lista de lojas. O arco superior também troca por campanha."
+ ],
+ "execucao": [
+  "A proposta foi montada em 21 telas e quatro capítulos: leitura, estratégia, solução, execução e medição. As duas peças foram modeladas em 3D e publicadas em realidade aumentada, para a marca ver no espaço real pelo QR da apresentação.",
+  "O plano de rastreamento tem duas modalidades. No One Shot, quem instala escaneia o QR da peça, fotografa e o sistema grava loja, data, hora e GPS. No On Timing, a peça é acompanhada durante a campanha, com tag.",
+  "O piloto foi desenhado com 24 lojas em uma região de São Paulo: 12 com a testeira e 12 de comparação, em pares dentro da mesma rede, com perfil, histórico e tipo de freezer parecidos. A diferença entre os grupos é só a testeira.",
+  "São dez semanas. Duas de diagnóstico, com histórico de venda por loja e SKU. Duas de projeto, protótipo, produção e instalação. Quatro de campo, com medição semanal. Duas de leitura e decisão sobre o que escalar."
+ ],
+ "resultados_esperados": [
+  "Unidades adicionais por loja por semana, lidas contra as lojas de comparação.",
+  "Shopper entendendo a oferta antes de abrir a porta do freezer.",
+  "Presença da marca em padaria e café, onde não cabe sinalização grande.",
+  "Registro de cada instalação com loja, data e foto, sem auditoria presencial.",
+  "Decisão de escalar com número. As metas ficam a combinar com a marca antes do início."
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {"arq": "img/cases/case-bacio-di-latte-freezer-premium/01.webp", "leg": "Conceito da testeira e da lateral no freezer exclusivo: \"A sobremesa do seu fim de semana\".", "alt": "Corredor de supermercado com freezer vertical da Bacio di Latte, testeira com o logo e lateral impressa com um pote de gelato"},
+  {"arq": "img/cases/case-bacio-di-latte-freezer-premium/02.webp", "leg": "O freezer com a testeira e as laterais impressas, em estúdio.", "alt": "Freezer vertical de duas portas com potes de gelato, testeira Bacio di Latte no topo e lateral com foto de produto"},
+  {"arq": "img/cases/case-bacio-di-latte-freezer-premium/03.webp", "leg": "Conceito da vitrine compacta no balcão da padaria.", "alt": "Vitrine de acrílico com potes de gelato e placa Bacio Casa, escolha seu sabor, sobre um balcão ao lado de um freezer"},
+  {"arq": "img/cases/case-bacio-di-latte-freezer-premium/04.webp", "leg": "Vitrine compacta Bacio Casa: três degraus e arco que troca por campanha.", "alt": "Display de acrílico com três fileiras de potes coloridos de gelato e painel superior com a frase Bacio Casa, escolha seu sabor"}
+ ],
+ "links": [],
+ "faq": [
+  {"q": "Por que focar no freezer que já está instalado?", "a": "Porque o equipamento já está na loja e já é o melhor palco da marca. A testeira transforma o freezer em convite de compra, sem negociar espaço novo."},
+  {"q": "Como saber se a peça aumentou a venda?", "a": "Comparando lojas com a peça e lojas semelhantes sem ela, na mesma rede. O piloto proposto usa 12 pares de lojas e lê a venda semana a semana."},
+  {"q": "O que é o rastreamento One Shot?", "a": "É o registro da instalação pelo QR da própria peça. Quem instala escaneia, fotografa, e o sistema grava loja, data, hora e localização."}
+ ],
+ "fontes_internas": [
+  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/bacio-di-latte-expansao-pdv/index.html",
+  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/bacio-di-latte-expansao-pdv/assets/",
+  "/Volumes/hd caique becker/Mac Caique/Downloads/75lab-site-cases/bacio-di-latte-piloto/ (só redireciona para o deck)"
+ ],
+ "duvidas": [
+  "Proposta proativa de outubro de 2026. Não há registro de reunião, resposta ou aprovação da Bacio di Latte.",
+  "As imagens são conceitos de apresentação, não fotos de peça instalada. Apaguei os preços fictícios das etiquetas na imagem 03.",
+  "O modelo 3D das peças está em um link de armazenamento externo, não em projetos.75lab.com.br, e o render 3D é simples. Não usei como modelo3d.",
+  "Os dados de mercado citados no deck são de fontes públicas (EXAME, Scanntech, Worldpanel). Usei só o número de pontos, com a fonte. Os concorrentes citados no deck ficaram fora.",
+  "O deck é público (projetos.75lab.com.br/bacio-di-latte-expansao-pdv/), mas não entrou em links por ser proposta e trazer contato e nomes dos sócios."
+ ]
+}

@@ -5,7 +5,7 @@ import datetime, html, urllib.parse
 SITE = 'https://75lab.com.br'
 FONE = '5511986765634'
 ANO = datetime.date.today().year
-VERSAO = datetime.date.today().strftime('%Y%m%d') + 'l'
+VERSAO = datetime.date.today().strftime('%Y%m%d') + 'n'
 
 
 def whats(texto='Olá, vim pelo site da 75 LAB e quero falar sobre um projeto.'):
@@ -199,6 +199,55 @@ def rodape(lang='pt'):
 # ---------- blocos repetidos ----------
 def claq(n, t):
     return f'<span class="claq"><b>{n}</b><span>{html.escape(t)}</span></span>'
+
+CLIENTES = [('3coracoes', '3 Corações', 220, 221), ('alltak', 'Alltak', 220, 165), ('boticario', 'O Boticário', 220, 41),
+            ('brastemp', 'Brastemp', 220, 24), ('consul', 'Consul', 220, 56), ('dpsp', 'Grupo DPSP', 220, 95),
+            ('drogasp', 'Drogaria São Paulo', 220, 40), ('pacheco', 'Drogarias Pacheco', 220, 55), ('eudora', 'Eudora', 220, 51),
+            ('berenice', 'Quem disse, Berenice?', 220, 58), ('evino', 'Evino', 220, 43), ('grand-cru', 'Grand Cru', 220, 44),
+            ('hersheys', "Hershey's", 220, 80), ('kelco', 'Kelco Pet Care', 220, 81), ('keldog', 'Keldog', 220, 220),
+            ('kelcat', 'Kelcat', 220, 203), ('pipicat', 'Pipicat', 220, 220), ('lactalis', 'Lactalis', 220, 70),
+            ('parmalat', 'Parmalat', 220, 124), ('loungerie', 'Loungerie', 220, 60), ('madalena', 'Madalena', 220, 240),
+            ('panasonic', 'Panasonic', 220, 35), ('pedigree', 'Pedigree', 220, 130), ('whiskas', 'Whiskas', 220, 99),
+            ('petz', 'Petz', 220, 49), ('premierpet', 'PremieRpet', 220, 54), ('seara', 'Seara', 220, 148),
+            ('unilever', 'Unilever', 220, 243)]
+
+
+def mural_clientes(n='05', fundo='white'):
+    """Mural com o logo de cada marca atendida. Texto igual ao das Credenciais."""
+    itens = ''.join(f'<li><img src="/img/clientes/{a}.png" alt="{html.escape(nome)}" width="{w}" height="{h}" loading="lazy" decoding="async"></li>'
+                    for a, nome, w, h in CLIENTES)
+    return f"""<section class="sec sec--{fundo} clientes" aria-labelledby="h-clientes">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div>{claq(n, 'Clientes')}<h2 id="h-clientes">Marcas e redes que já aceleraram <em>com a gente.</em></h2></div>
+      <p>Marcas atendidas pela 75 LAB. A referência pode ser pedida a qualquer uma delas.</p>
+    </div>
+    <ul class="logos">{itens}</ul>
+  </div>
+</section>"""
+
+
+VIDEOS = [('depoimento-alltak-decor', '1min19', 'Depoimento · estande Alltak Decor', 'Marcelo Abreu, da Alltak, conta como foi o cronograma do estande.'),
+          ('boticario-display-flex', '53s', 'O Boticário · display flex', 'Uma estrutura que troca de marca: Oui, O Boticário e Eudora.'),
+          ('evino-corta-gotas', '1min25', 'Evino · corta-gotas', 'A arte do brinde, do rascunho à peça pronta, contada por quem contratou.'),
+          ('alltak-fortaleza', '41s', 'Alltak em Fortaleza', 'O estande da Alltak Signs montado e cheio na feira.'),
+          ('bastidores-display-kelco', '1min35', 'Bastidores · display Kelco', 'A realidade da produção: ajuste de prateleira antes de ir para a loja.')]
+
+
+def videos(n='07', fundo='ink'):
+    """Vídeos reais de projeto. Sem JS, o link abre o arquivo; com JS, toca no próprio quadro."""
+    itens = ''.join(f"""<figure class="vid"><a class="vid-q" href="/video/{a}.mp4" data-video aria-label="Assistir: {html.escape(t)} ({d})"><img src="/video/{a}.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="vid-play" aria-hidden="true"></span><span class="vid-d">{d}</span></a><figcaption><b>{html.escape(t)}</b><span>{html.escape(s)}</span></figcaption></figure>"""
+                    for a, d, t, s in VIDEOS)
+    return f"""<section class="sec sec--{fundo} videos" aria-labelledby="h-videos">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div>{claq(n, 'Em vídeo')}<h2 id="h-videos">Os projetos <em>em movimento.</em></h2></div>
+      <p>Depoimento de cliente, bastidor de produção e peça montada. Toque em um vídeo para assistir.</p>
+    </div>
+    <div class="vids">{itens}</div>
+  </div>
+</section>"""
+
 
 
 def faq_html(itens, titulo='Perguntas frequentes', apoio='', escuro=False, n='FAQ'):

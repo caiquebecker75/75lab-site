@@ -55,18 +55,50 @@ def carregar_cases():
     return pub, ras, erros
 
 
+_ICO_NUM = [(('loja', 'pdv', 'ponto', 'rede', 'cidade', 'estado', 'praça'), 'pin'), (('dia', 'hora', 'semana', 'prazo', 'mês', 'mes', 'minuto', 'segundo'), 'relogio'),
+            (('peça', 'peca', 'display', 'estrutura', 'móvel', 'movel', 'expositor', 'módulo', 'modulo', 'kit'), 'display'),
+            (('gôndola', 'gondola', 'prateleira', 'categoria', 'sku', 'produto', 'sortimento'), 'gondola'), (('estande', 'stand', 'feira', 'metro', 'm²'), 'estande'),
+            (('realidade aumentada', ' ar', '3d'), 'ar'), (('qr', 'rastre'), 'qr'), (('tela', 'página', 'pagina', 'site', 'app', 'jogo', 'digital'), 'tela'),
+            (('pessoa', 'time', 'vendedor', 'promotor', 'participante', 'convidado'), 'pessoas'), (('%', 'venda', 'sell', 'resultado', 'crescimento'), 'grafico'),
+            (('marca', 'campanha', 'frente', 'versão', 'versao', 'etapa', 'fase'), 'camadas'), (('evento', 'ativação', 'ativacao', 'ação', 'acao'), 'evento')]
+_ICO_ATO = {'desafio': 'lupa', 'solucao': 'raio', 'execucao': 'fabrica', 'resultados': 'grafico'}
+_ICO_FICHA = {'cliente': 'aperto', 'canal': 'carrinho', 'peças': 'display', 'pecas': 'display', 'ano': 'relogio', 'situação': 'check', 'tecnologia': 'ar',
+              'categoria': 'gondola', 'categorias': 'gondola', 'evento': 'evento', 'local': 'pin', 'formato': 'camadas', 'entrega': 'caixa', 'escopo': 'camadas'}
+
+
+def _ico_num(rotulo, i):
+    r = ' ' + rotulo.lower()
+    for chaves, nome in _ICO_NUM:
+        if any(k in r for k in chaves):
+            return nome
+    return ('camadas', 'check', 'raio', 'display')[i % 4]
+
+
+def _zoom(img, classe=''):
+    """Imagem que abre em tela cheia com zoom (sem JS, o link abre o arquivo)."""
+    alt = e(limpa(img.get("alt") or img.get("leg", "")))
+    return (f'<a class="kz{(" " + classe) if classe else ""}" href="/{e(img["arq"])}" data-zoom data-leg="{e(limpa(img.get("leg", "")))}">'
+            f'<img loading="lazy" src="/{e(img["arq"])}" alt="{alt}"><span class="kz-mais" aria-hidden="true">{M.ico("lupa")}</span></a>')
+
+
+def _selo_mini(c):
+    if c.get('status') == 'entregue':
+        return ''
+    return '<i class="kselo kselo--mini">' + {'em-producao': 'Em produção', 'proposta': 'Projeto proposto'}.get(c.get('status'), 'Projeto') + '</i>'
+
+
 def _paras(lista):
     return ''.join(f'<p>{e(limpa(p))}</p>' for p in lista)
 
 
 def _tela(img, rot=''):
     tom = f'<span class="tomada" aria-hidden="true"><b>{e(rot)}</b><span>75 LAB</span></span>' if rot else ''
-    return (f'<figure class="ktela">{tom}<img loading="lazy" src="/{e(img["arq"])}" alt="{e(limpa(img.get("alt") or img.get("leg", "")))}">'
+    return (f'<figure class="ktela">{tom}{_zoom(img)}'
             f'<figcaption>{e(limpa(img.get("leg", "")))}</figcaption></figure>')
 
 
 def _par(a, b):
-    f = lambda i: (f'<figure><img loading="lazy" src="/{e(i["arq"])}" alt="{e(limpa(i.get("alt") or i.get("leg", "")))}">'
+    f = lambda i: (f'<figure>{_zoom(i)}'
                    f'<figcaption>{e(limpa(i.get("leg", "")))}</figcaption></figure>')
     return f'<div class="kpar">{f(a)}{f(b)}</div>'
 
@@ -81,8 +113,17 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
     pega = lambda: resto.pop(0) if resto else None
     status = {'entregue': 'Projeto entregue', 'em-producao': 'Em produção', 'proposta': 'Projeto proposto'}.get(c.get('status'), 'Projeto')
     ficha = [(limpa(k), limpa(v)) for k, v in c.get('ficha', [])][:5] + [('Situação', status)]
-    ficha_html = ''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k, v in ficha)
-    nums = ''.join(f'<div><b>{e(limpa(n))}</b><span>{e(limpa(l))}</span></div>' for n, l in c.get('numeros', [])[:4])
+    todas = list(im)
+    ficha_html = ''.join(f'<div>{M.ico(_ICO_FICHA.get(k.lower().strip(), "check"))}<dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k, v in ficha)
+    nums = ''
+    variante = sum(ord(x) for x in c['slug']) % 3 + 1
+    lista_n = [(limpa(n), limpa(l)) for n, l in c.get('numeros', [])[:4]]
+    kbig = ''
+    if lista_n:
+        kbig = ('<section class="kbig" aria-labelledby="tnum"><div class="wrap"><h2 id="tnum" class="so-leitor">O projeto em números</h2><div class="kbig-g">'
+                + ''.join(f'<div class="kbig-i">{M.ico(_ico_num(l, i))}<b>{e(n)}</b><span>{e(l)}</span></div>' for i, (n, l) in enumerate(lista_n))
+                + f'<a class="kbig-i kbig-i--gal" href="#galeria">{M.ico("lupa")}<b>{len(todas)}</b><span>imagens do projeto para ampliar</span></a></div></div></section>')
+    selo = f'<i class="kselo kselo--{e(c.get("status", "x"))}">{e(status)}</i>'
     i1 = pega()
     bloco3d = ''
     m3 = c.get('modelo3d') or {}
@@ -104,11 +145,10 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
     if c.get('resultados_medidos'):
         medidos = ('<h3 style="margin:44px 0 6px;font-size:clamp(30px,3.6vw,52px)">O que já foi medido</h3><ul class="kres">'
                    + ''.join(f'<li>{e(limpa(r))}</li>' for r in c['resultados_medidos']) + '</ul>')
-    galeria = ''
-    if resto:
-        galeria = ('<div class="pelicula" tabindex="0" aria-label="Mais imagens do projeto"><div class="pelicula-t">' + ''.join(
-            f'<figure class="quadro"><img loading="lazy" src="/{e(g["arq"])}" alt="{e(limpa(g.get("alt") or g.get("leg", "")))}">'
-            f'<figcaption class="quadro-c"><p>{e(limpa(g.get("leg", "")))}</p></figcaption></figure>' for g in resto) + '</div></div>')
+    galeria = ('<section class="kgal" id="galeria" aria-labelledby="tgal"><div class="wrap"><div class="kgal-cab">'
+               f'<h2 id="tgal">Todas as imagens, <em>bem de perto.</em></h2><p><b>{len(todas)}</b> imagens do projeto. Toque em qualquer uma para ampliar.</p></div>'
+               '<div class="kmosaico">' + ''.join(
+                   f'<figure>{_zoom(g)}<figcaption>{e(limpa(g.get("leg", "")))}</figcaption></figure>' for g in todas) + '</div></div></section>')
     links = ''.join(f'<a class="btn btn--fio" href="{e(l["u"])}" target="_blank" rel="noopener">{e(limpa(l["t"]))} <span class="arr">→</span></a>'
                     for l in c.get('links', []) if l.get('u', '').startswith('https://'))
     faq = [(e(limpa(f['q'])), e(limpa(f['a']))) for f in c.get('faq', [])]
@@ -123,7 +163,7 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
     faixa = f'<div class="kfaixa" aria-hidden="true"><div>{fx}{fx}</div></div>'
     aviso = ('<p class="rascunho">Rascunho interno · fora do site público até a 75 LAB liberar · '
              + e(limpa(c.get('motivo_publicar', ''))) + '</p>') if rascunho else ''
-    miolo = f'''<article class="kase" style="{cores(c.get('cor'))}">
+    miolo = f'''<article class="kase kase--v{variante}" style="{cores(c.get('cor'))}">
 {aviso}
 <div class="kprog" aria-hidden="true"></div>
 <header class="kapa{tam}">
@@ -133,39 +173,39 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
     {M.claq('CASE', f"{limpa(c.get('categoria', 'Projeto'))} · {c.get('ano', '')}")}
   </div></div>
   <div class="wrap kapa-c">
-    <p class="cli"><b>{e(cli)}</b><span>{e(proj)}</span></p>
+    <p class="cli"><b>{e(cli)}</b><span>{e(proj)}</span></p>{selo}
     <h1>{e(limpa(c['titulo']))}</h1>
     <div class="kapa-base"><p>{e(limpa(c['resumo']))}</p><span class="rolar" aria-hidden="true">Role</span></div>
   </div>
 </header>
 <dl class="kficha"><div class="wrap">{ficha_html}</div></dl>
 {faixa}
-
+{kbig}
 <section class="kato kato--white" id="desafio" aria-labelledby="t1">
   <div class="wrap kato-grid">
-    <div class="kato-cab"><div class="kato-n" aria-hidden="true">01</div><h2 id="t1">O desafio</h2></div>
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">01</div><span class="kato-ico">{M.ico(_ICO_ATO['desafio'])}</span><h2 id="t1">O desafio</h2></div>
     <div class="kato-txt">{_paras(c['desafio'])}</div>
   </div>
 </section>
 {_tela(i1, 'Vista 01') if i1 else ''}
 <section class="kato kato--ink" id="solucao" aria-labelledby="t2">
   <div class="wrap kato-grid">
-    <div class="kato-cab"><div class="kato-n" aria-hidden="true">02</div><h2 id="t2">A solução</h2></div>
-    <div class="kato-txt">{_paras(c['solucao'])}{f'<div class="knums">{nums}</div>' if nums else ''}</div>
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">02</div><span class="kato-ico">{M.ico(_ICO_ATO['solucao'])}</span><h2 id="t2">A solução</h2></div>
+    <div class="kato-txt">{_paras(c['solucao'])}</div>
   </div>
 </section>
 {bloco3d}
 {par}
 <section class="kato kato--white" id="execucao" aria-labelledby="t3">
   <div class="wrap kato-grid">
-    <div class="kato-cab"><div class="kato-n" aria-hidden="true">03</div><h2 id="t3">A execução</h2></div>
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">03</div><span class="kato-ico">{M.ico(_ICO_ATO['execucao'])}</span><h2 id="t3">A execução</h2></div>
     <div class="kato-txt">{_paras(c['execucao'])}{f'<div class="acoes">{links}</div>' if links else ''}</div>
   </div>
 </section>
 {_tela(i2, 'Vista 02') if i2 else ''}
 <section class="kato kato--cor" id="resultados" aria-labelledby="t4">
   <div class="wrap kato-grid">
-    <div class="kato-cab"><div class="kato-n" aria-hidden="true">04</div><h2 id="t4">Resultados esperados</h2></div>
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">04</div><span class="kato-ico">{M.ico(_ICO_ATO['resultados'])}</span><h2 id="t4">Resultados esperados</h2></div>
     <div class="kato-txt"><ul class="kres">{''.join(f'<li>{e(limpa(r))}</li>' for r in c['resultados_esperados'])}</ul>{medidos}
       <p class="kres-nota">Resultados esperados são os objetivos para os quais o projeto foi desenhado. Não são números medidos.</p></div>
   </div>
@@ -195,7 +235,7 @@ def rolo(cases_pub, n=10):
     """Quadros do rolo de cases da home."""
     q = ''.join(
         f'<a class="quadro" href="/{c["slug"]}.html"><img loading="lazy" src="/{e(c["imagens"][0]["arq"])}" alt="{e(limpa(c["imagens"][0].get("alt") or c["titulo"]))}">'
-        f'<div class="quadro-c"><span class="n">{e(limpa(c["cliente"]))} · {e(limpa(c.get("categoria", "")))}</span><h3>{e(limpa(c["projeto"]))}</h3>'
+        f'<div class="quadro-c"><span class="n">{e(limpa(c["cliente"]))} · {e(limpa(c.get("categoria", "")))}</span>{_selo_mini(c)}<h3>{e(limpa(c["projeto"]))}</h3>'
         f'<p>{e(limpa(c["resumo"]))[:120].rsplit(" ", 1)[0]}...</p><span class="go">Ver o case →</span></div></a>' for c in cases_pub[:n])
     q += ('<a class="quadro" href="/case-ngv-display-universal.html"><img loading="lazy" src="/img/cases/ngv-ilha.webp" alt="Ilha de quatro faces da NGV" style="object-fit:contain">'
           '<div class="quadro-c"><span class="n">NGV · Material de PDV</span><h3>Um display para quatro marcas</h3><p>Display Universal adaptado para quatro marcas, ilha de quatro faces e estande, tudo em AR.</p><span class="go">Ver o case →</span></div></a>'
@@ -252,17 +292,19 @@ def portfolio(cases_pub):
     <div class="destaques">{dest}</div>
   </div>
 </section>
+{M.videos('02', 'ink')}
 {M.chamada('Seu projeto pode ser o <em>próximo.</em>', 'Em uma conversa de 30 minutos a gente entende o produto, o canal e o prazo.')}
 <section class="sec sec--papel2" id="acervo">
   <div class="wrap">
     <div class="sec-cab">
-      <div>{M.claq('02', 'Acervo')}<h2>{len(acervo)} trabalhos, <em>lado a lado.</em></h2></div>
+      <div>{M.claq('03', 'Acervo')}<h2>{len(acervo)} trabalhos, <em>lado a lado.</em></h2></div>
       <p>Filtre por tipo de solução. São projetos reais de display, ponta de gôndola, enxoval, estande, evento, promoção e digital.</p>
     </div>
     <div class="filtros" role="group" aria-label="Filtrar por tipo">{botoes}</div>
     <div class="acervo">{cards}</div>
   </div>
 </section>
+{M.mural_clientes('04', 'white')}
 {M.faq_html(FAQ_CASES, 'Sobre os cases')}
 {M.chamada()}
 '''

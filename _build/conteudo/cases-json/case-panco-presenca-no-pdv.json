@@ -1,0 +1,173 @@
+{
+ "slug": "case-panco-presenca-no-pdv",
+ "cliente": "Panco",
+ "projeto": "Presença no PDV por categoria",
+ "categoria": "Material de PDV",
+ "segmento": "Alimentos",
+ "ano": "2026",
+ "status": "proposta",
+ "publicar": true,
+ "motivo_publicar": "Proposta comercial em negociação com a Panco (decks de setembro e outubro de 2026). As peças estão desenhadas e em AR, mas não há registro de aprovação nem de produção. O próprio deck avisa que a comunicação das peças não saiu de briefing da Panco.",
+ "cor": "#E1251B",
+ "titulo": "Panco: oito categorias organizadas na gôndola e no ponto extra",
+ "titulo_seo": "Panco: PDV organizado por categoria · 75 LAB",
+ "descricao": "Projeto da 75 LAB para a Panco: enxoval por categoria na gôndola, seis estruturas de ponto extra em realidade aumentada e QR que registra a execução na loja.",
+ "resumo": "A Panco tem oito categorias na loja e nenhuma peça que separe uma da outra na gôndola. Depois de um Trade Visit, a 75 LAB desenhou um sistema em três frentes: identificação por categoria na gôndola, estruturas de ponto extra envelopadas e QR em cada peça para orientar o promotor e registrar a instalação.",
+ "ficha": [
+  [
+   "Cliente",
+   "Panco"
+  ],
+  [
+   "Canal",
+   "Supermercado e cash & carry"
+  ],
+  [
+   "Categorias",
+   "Pães, bolos, bolinhos, biscoitos, massas instantâneas, salgadinhos, panettones e farináceos"
+  ],
+  [
+   "Peças",
+   "Enxoval de gôndola por categoria e seis estruturas de ponto extra"
+  ],
+  [
+   "Tecnologia",
+   "Realidade aumentada e QR de execução"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
+ ],
+ "numeros": [
+  [
+   "8",
+   "categorias com peça própria já desenhada"
+  ],
+  [
+   "3",
+   "frentes: gôndola, ponto extra e controle por QR"
+  ],
+  [
+   "6",
+   "estruturas de ponto extra para envelopar"
+  ],
+  [
+   "5",
+   "estruturas em realidade aumentada, no tamanho real"
+  ]
+ ],
+ "desafio": [
+  "A Panco já tem espaço na loja. O Trade Visit da 75 LAB mostrou que esse espaço não trabalha pela marca. A gôndola é uma faixa contínua de produto e, a dez metros, o bloco inteiro vira uma coisa só.",
+  "São oito categorias da mesma marca: pães, bolos, bolinhos, biscoitos, massas instantâneas, salgadinhos, panettones e farináceos. Sem nada que separe uma da outra, o shopper que procura bolo encontra pão. Em aramado e nicho na sombra, a embalagem perde cor bem onde a decisão acontece.",
+  "O material que existia era display de ponta. Na gôndola, onde está o giro, não havia peça. A tarefa era organizar todas as categorias no ponto de venda sem criar complexidade nem investimento desnecessário para o Trade e para a loja."
+ ],
+ "solucao": [
+  "A resposta veio em três frentes. Na gôndola, cada categoria ganha a sua identificação: testeira, placa, móbile aéreo, tag, wobbler de 15 x 15 cm e stopper de 15 x 25 cm. São oito artes, uma por categoria, em formatos que se ajustam a qualquer móvel e não pedem mobiliário novo.",
+  "Nos pontos extras, a gente trabalha com o que a loja já tem. São seis estruturas para envelopar: cubo de 45 x 45 cm, módulo central, cabeceira, ilha de 1 palete, ilha de 2 paletes e pórtico por vão de loja. Para destacar outra categoria, muda o key visual e o mix, não a estrutura.",
+  "A terceira frente é o controle. Cada peça leva um QR que abre a página de montagem para o promotor, com função da peça, passo a passo, medidas, checklist e AR. No fim da instalação, o mesmo QR registra a positivação com promotor, rede, loja, peças, GPS e foto da fachada."
+ ],
+ "execucao": [
+  "O trabalho começou em campo, com registro fotográfico da gôndola da Panco em loja. A partir dele a gente desenhou o enxoval de categorização e dois territórios visuais: um infantil, \"Pequenos sabores, grandes momentos\", e um adulto, \"Amor, carinho e dedicação\". Eles foram aplicados em display de balcão, torre de cubos, pallet wrap e mídia aérea.",
+  "As estruturas de ponto extra foram modeladas em 3D. Cinco delas estão publicadas em realidade aumentada: ilha de 1 palete, módulo de cabeceira, módulo central, cubos e pórtico. O trade aponta o celular para o chão do corredor e vê a peça em tamanho real, sem instalar aplicativo.",
+  "As nove peças da proposta já estão cadastradas no sistema de QR da 75 LAB. O promotor marca só as peças que tem em mãos naquela loja e recebe a instrução de cada uma. A regra de ouro da página é simples: cada categoria no seu lugar, a arte tem de bater com o produto que está embaixo dela.",
+  "A apresentação fecha com uma escolha de rota para a mesma verba. Concentrar em uma peça âncora, como a Estação Café da Manhã, ou espalhar pontas envelopadas por muitas lojas no mesmo ciclo. A comunicação das peças é de marcação e a linguagem final depende do marketing da Panco."
+ ],
+ "resultados_esperados": [
+  "Shopper identificando onde cada categoria Panco começa e termina na gôndola.",
+  "Marca lida de longe e produto destacado, sem móvel novo na loja.",
+  "Mesma estrutura de ponto extra servindo a qualquer categoria, só com troca de envelopamento e mix.",
+  "Tamanho de cada peça conferido em AR no corredor antes de produzir.",
+  "Execução registrada loja a loja pelo QR, com foto da fachada e painel por rede e cidade."
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {
+   "arq": "img/cases/case-panco-presenca-no-pdv/01.webp",
+   "leg": "As seis estruturas de ponto extra: ilhas de 2 e de 1 palete, cubos, cabeceira, módulo central e pórtico.",
+   "alt": "Seis renders 3D de expositores vermelhos da Panco lado a lado, com ilhas aramadas, torre de cubos e pórtico de entrada de corredor"
+  },
+  {
+   "arq": "img/cases/case-panco-presenca-no-pdv/02.webp",
+   "leg": "Simulação da ponta de gôndola envelopada para a categoria Sobremesa, sem móvel novo.",
+   "alt": "Ponta de gôndola de supermercado envelopada em vinho com a marca Panco Sobremesa e quatro prateleiras de bolos e biscoitos"
+  },
+  {
+   "arq": "img/cases/case-panco-presenca-no-pdv/03.webp",
+   "leg": "Placa de categoria Pães: uma das oito artes do enxoval de gôndola.",
+   "alt": "Placa recortada com o logo Panco, a palavra Pães e uma cesta de pães, nas cores vermelho, azul e amarelo"
+  },
+  {
+   "arq": "img/cases/case-panco-presenca-no-pdv/04.webp",
+   "leg": "Testeira de gôndola da categoria Bolos.",
+   "alt": "Testeira horizontal com o logo Panco, a palavra Bolos e uma fatia de bolo mesclado com cobertura de chocolate"
+  },
+  {
+   "arq": "img/cases/case-panco-presenca-no-pdv/05.webp",
+   "leg": "Cubo envelopado da categoria Salgadinhos.",
+   "alt": "Cubo expositor com as faces impressas com o logo Panco, a palavra Salgadinhos e tigelas de salgadinhos"
+  },
+  {
+   "arq": "img/cases/case-panco-presenca-no-pdv/06.webp",
+   "leg": "Pallet wrap de pães no território adulto, \"Amor, carinho e dedicação\".",
+   "alt": "Envelopamento de pallet com pães de forma Panco, pão fatiado sobre tábua e a frase Amor, carinho e dedicação"
+  },
+  {
+   "arq": "img/cases/case-panco-presenca-no-pdv/07.webp",
+   "leg": "O pórtico no modelo de realidade aumentada, com figura humana para escala.",
+   "alt": "Render 3D de pórtico vermelho da Panco formado por duas colunas de cubos e uma testeira, com silhueta de pessoa passando"
+  },
+  {
+   "arq": "img/cases/case-panco-presenca-no-pdv/08.webp",
+   "leg": "A página das peças Panco no sistema de QR da 75 LAB, vista no celular do promotor.",
+   "alt": "Tela de celular com o título Peças de PDV, organização por categoria, logo Panco e botão Registrar instalação"
+  }
+ ],
+ "modelo3d": {
+  "glb": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/ilha-1-palete.glb",
+  "usdz": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/ilha-1-palete.usdz",
+  "poster": "img/cases/case-panco-presenca-no-pdv/3d.webp",
+  "leg": "Ilha de 1 palete envelopada. Gire o modelo ou abra no celular para ver no chão da loja, em tamanho real."
+ },
+ "links": [
+  {
+   "t": "Ver as peças em realidade aumentada",
+   "u": "https://projetos.75lab.com.br/ar/panco-pecas-pdv/"
+  },
+  {
+   "t": "Abrir a página de montagem das peças",
+   "u": "https://projetos.75lab.com.br/produtos/panco-pecas-pdv/"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Precisa trocar o mobiliário da loja para organizar as categorias?",
+   "a": "Não. Na gôndola entram testeira, placa, tag, wobbler e stopper presos no móvel que já existe. Nos pontos extras, a proposta é envelopar ilha, ponta e cabeceira que a loja já tem."
+  },
+  {
+   "q": "Como saber se a ilha cabe no corredor antes de produzir?",
+   "a": "Pela realidade aumentada. Cinco estruturas estão publicadas em AR: o trade abre o link no celular, aponta para o chão e vê a peça em tamanho real. Se não couber, a instrução é usar o módulo central ou a cabeceira."
+  },
+  {
+   "q": "O QR funciona em material produzido por outra gráfica?",
+   "a": "Funciona. O rastreio por QR entra em qualquer material, feito com a 75 LAB ou com outro fornecedor, e não depende das outras frentes. A página troca de conteúdo sem reimprimir o código."
+  }
+ ],
+ "fontes_internas": [
+  "Projetos/panco-75lab-deck/index.html (deck Presença no PDV, 14 telas, 29/10/2026)",
+  "Projetos/panco-sistema-pdv/index.html (deck Sistema de presença no PDV, 10/09/2026)",
+  "Projetos/ar-75lab/panco-pecas-pdv/index.html",
+  "Projetos/produtos-75lab/panco-pecas-pdv/index.html",
+  "memórias deck-panco-75lab-pdv.md e deck-panco-sistema-pdv.md"
+ ],
+ "duvidas": [
+  "Nenhum registro de aprovação da Panco nem de produção das peças: status proposta, publicar false.",
+  "O deck de outubro avisa que as peças vêm de momentos diferentes e que nenhuma comunicação saiu de briefing da Panco. Vale confirmar com a marca antes de mostrar as artes.",
+  "Medidas: o deck dá a base das estruturas (ilha de 1 palete 1,20 x 1,00 m) e a página de AR dá o volume do modelo 3D (128 x 100 x 161 cm). O texto usa só as do deck para cubo, wobbler e stopper.",
+  "A ilha de 2 paletes não tem AR publicado. Wobbler e stopper não têm 3D.",
+  "O deck de setembro tinha uma terceira frente, de lançamento confidencial, que a Panco mandou tirar. Ela ficou fora do case.",
+  "A capa (01) é uma montagem dos seis renders individuais do deck, fora de escala entre si.",
+  "A imagem 02 (ponta Sobremesa em loja) é simulação, não foto de loja.",
+  "O deck panco-diagnostico-trade (out/2026) não entrou: é diagnóstico espontâneo, com embalagem recriada e pendências abertas."
+ ]
+}

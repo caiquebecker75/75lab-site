@@ -1,0 +1,152 @@
+{
+ "slug": "case-ftw-vitrine-virtual",
+ "cliente": "FTW",
+ "projeto": "Vitrine virtual de e-commerce",
+ "categoria": "Digital e tecnologia",
+ "segmento": "Alimentos",
+ "ano": "2026",
+ "status": "proposta",
+ "publicar": true,
+ "motivo_publicar": "Peça de demonstração criada dentro de uma proposta comercial para a FTW, sem evidência de contratação nas fontes. As simulações usam o layout de lojas de terceiros (Sonda Delivery e Decathlon) e os packshots são da marca.",
+ "cor": "#E1091E",
+ "titulo": "FTW: a descrição do e-commerce virou vitrine de produto",
+ "titulo_seo": "FTW: conteúdo rico de e-commerce e 3D em AR · 75 LAB",
+ "descricao": "A 75 LAB criou para a FTW uma vitrine virtual: conteúdo rico que ocupa a descrição do produto no e-commerce do varejo, mais 11 potes em 3D e AR.",
+ "resumo": "A FTW é a marca de nutrição esportiva da Fitoway, de Tarumã, São Paulo. Dentro de uma proposta de trade por projetos, a 75 LAB construiu uma vitrine virtual de demonstração: o conteúdo rico que entra no lugar da descrição na página de produto do varejo, usando a Creatina Monohidratada 300 g. Para completar, levantou 11 potes da linha em 3D e realidade aumentada a partir das fotos oficiais.",
+ "ficha": [
+  [
+   "Cliente",
+   "FTW (Fitoway)"
+  ],
+  [
+   "Canal",
+   "E-commerce do varejo: alimentar e loja especializada"
+  ],
+  [
+   "Peças",
+   "Conteúdo rico em 9 blocos, 2 lojas simuladas e 11 produtos em 3D e AR"
+  ],
+  [
+   "Produto",
+   "Creatina Monohidratada 300 g"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
+ ],
+ "numeros": [
+  [
+   "9",
+   "blocos de conteúdo rico"
+  ],
+  [
+   "11",
+   "produtos em 3D e AR"
+  ],
+  [
+   "2",
+   "lojas simuladas"
+  ],
+  [
+   "1",
+   "arquivo de entrega, pronto para colar"
+  ]
+ ],
+ "desafio": [
+  "A FTW vende em farmácias independentes, no varejo alimentar, em lojas especializadas e por distribuidores. No site de cada varejista, o produto disputa atenção num campo só: a descrição. A proposta era mostrar esse campo trabalhando como vitrine.",
+  "Conteúdo rico roda dentro do site da loja, com um CSS que a gente não conhece e não controla. A peça precisava aguentar layouts diferentes sem quebrar e sem herdar a fonte, a cor e o espaçamento de cada varejista.",
+  "E suplemento tem regra. Toda a informação técnica tinha de sair do rótulo real: a recomendação de consumo, o ingrediente, a alegação permitida, a tabela nutricional e as advertências. Nada inventado."
+ ],
+ "solucao": [
+  "A vitrine da creatina tem nove blocos: capa, para que serve, micronizada, como tomar, tabela nutricional, pureza, o resto da linha, a marca e perguntas frequentes, mais o rodapé legal. No bloco da micronizada, quem visita arrasta um comparador e vê a diferença entre a partícula comum e a reduzida.",
+  "A copy técnica veio do rótulo, recuperado do packshot: 3 g por dia, meio dosador, 200 ml de água ou suco, 100 porções no pote de 300 g. O bloco de confiança mostra o laudo de pureza por QR, a notificação na Anvisa e a fábrica própria em Tarumã.",
+  "Para provar que a peça aguenta o mundo real, ela foi montada em duas lojas simuladas: a do Sonda Delivery, canal alimentar da proposta, e a da Decathlon. A mesma linha ganhou uma galeria em 3D: 11 potes que o shopper gira na tela e vê em realidade aumentada."
+ ],
+ "execucao": [
+  "A peça vive num escopo próprio, que zera os estilos da loja antes de aplicar os seus. Usa um prefixo exclusivo nas classes e se ajusta pela largura do bloco, não pela largura da tela. Funciona sem JavaScript: as perguntas frequentes abrem com o recurso nativo do navegador, e o script só acrescenta o comparador e as animações.",
+  "A montagem gera três saídas: a simulação da loja, o conteúdo rico isolado para conferência e o arquivo de entrega. Esse arquivo é um HTML só, com estilo, imagens e fonte embutidos, sem nenhuma requisição externa. É colar no campo de descrição da loja.",
+  "Não existia 3D de nenhum pote. Os 11 modelos foram levantados dos packshots oficiais: o rótulo cilíndrico foi desentortado e costurado nos 360 graus, e a silhueta medida na foto gerou tampa, ombro e base. Cada modelo pesa menos de 500 KB, leve para abrir no celular."
+ ],
+ "resultados_esperados": [
+  "Um ativo que fica com a marca: o mesmo arquivo serve para qualquer loja que aceite conteúdo rico",
+  "Informação de rótulo completa na página de produto, sem depender do texto do varejista",
+  "A mesma peça funcionando no canal alimentar e na loja especializada",
+  "Produto visto em 3D e em tamanho de referência pela realidade aumentada"
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {
+   "arq": "img/cases/case-ftw-vitrine-virtual/01.webp",
+   "leg": "Capa do conteúdo rico: o produto, a promessa e os quatro selos",
+   "alt": "Bloco escuro com o logo FTW, o título Um ingrediente, zero enrolação e a foto do pote vermelho de Creatina Monohidratada 300 g"
+  },
+  {
+   "arq": "img/cases/case-ftw-vitrine-virtual/02.webp",
+   "leg": "Bloco da micronizada, com o comparador de partícula que se arrasta",
+   "alt": "Bloco claro com o título Partícula menor, copo sem areia e dois quadros comparando creatina comum e FTW micronizada"
+  },
+  {
+   "arq": "img/cases/case-ftw-vitrine-virtual/03.webp",
+   "leg": "A tabela nutricional inteira, como está no rótulo",
+   "alt": "Bloco com o título O rótulo inteiro e a tabela nutricional da creatina por porção de 3 g"
+  },
+  {
+   "arq": "img/cases/case-ftw-vitrine-virtual/04.webp",
+   "leg": "O resto da linha: cinco produtos que combinam com a creatina",
+   "alt": "Fileira de cinco cartões com potes da linha FTW: whey, pré-treino, BCAA, glutamina e multivitamínico"
+  },
+  {
+   "arq": "img/cases/case-ftw-vitrine-virtual/05.webp",
+   "leg": "Bloco da marca: fabricante, onde é feito e a assinatura",
+   "alt": "Bloco escuro com o título FTW é Feito para Vencer, os dados da Fitoway em Tarumã e o logo FTW"
+  }
+ ],
+ "modelo3d": {
+  "glb": "https://projetos.75lab.com.br/ar/ftw-vitrine/creatina.glb",
+  "usdz": "https://projetos.75lab.com.br/ar/ftw-vitrine/creatina.usdz",
+  "poster": "img/cases/case-ftw-vitrine-virtual/3d.webp",
+  "leg": "Creatina Monohidratada 300 g em 3D, levantada do packshot oficial. Medidas de referência, não de fabricação"
+ },
+ "links": [
+  {
+   "t": "Ver os 11 produtos em 3D e realidade aumentada",
+   "u": "https://projetos.75lab.com.br/ar/ftw-vitrine/"
+  },
+  {
+   "t": "Abrir o conteúdo rico da creatina",
+   "u": "https://projetos.75lab.com.br/ftw-vitrine-ecommerce/conteudo-rico.html"
+  }
+ ],
+ "faq": [
+  {
+   "q": "O que é a vitrine virtual da FTW?",
+   "a": "É o conteúdo rico que entra no lugar da descrição na página de produto do e-commerce do varejista. No lugar de um parágrafo, o shopper encontra nove blocos com uso, modo de tomar, tabela, pureza e o resto da linha."
+  },
+  {
+   "q": "O conteúdo rico quebra o layout do site da loja?",
+   "a": "Não. A peça roda num escopo próprio, que zera os estilos da loja antes de aplicar os seus, e se ajusta pela largura do bloco. Ela foi testada em duas simulações de loja com layouts bem diferentes."
+  },
+  {
+   "q": "De onde vieram as informações técnicas do produto?",
+   "a": "Do rótulo real da Creatina Monohidratada 300 g. Recomendação de consumo, ingrediente, tabela nutricional, número de notificação e advertências foram copiados da embalagem, sem acréscimo."
+  }
+ ],
+ "fontes_internas": [
+  "/Volumes/hd caique becker/Mac Caique/Projetos/ftw-vitrine-ecommerce/README.md e docs/conteudo-rico.html",
+  "/Volumes/hd caique becker/Mac Caique/Projetos/ar-75lab/ftw-vitrine/",
+  "/Volumes/hd caique becker/Mac Caique/Projetos/ftw-projetos-75lab/README.md (proposta por projetos, agrupada neste case)",
+  "/Volumes/hd caique becker/Mac Caique/Projetos/ftw-trade-75lab/README.md (proposta mensal, substituída)",
+  "Memória do projeto: ftw-vitrine-ecommerce.md",
+  "Memória do projeto: ar-ftw-vitrine.md",
+  "Memória do projeto: deck-ftw-projetos-75lab.md",
+  "Memória do projeto: deck-ftw-trade-75lab.md"
+ ],
+ "duvidas": [
+  "As fontes não dizem se a FTW fechou a proposta nem se o conteúdo rico foi publicado em alguma loja de verdade.",
+  "As imagens 01 a 05 são capturas da própria peça (docs/conteudo-rico.html), sem a loja em volta, porque a simulação do Sonda mostra preço.",
+  "Os decks ftw-projetos-75lab e ftw-trade-75lab são propostas com valores e não viraram case nem link.",
+  "A simulação usa o layout do Sonda Delivery e da Decathlon. Conferir se dá para citar as duas redes numa página pública.",
+  "Segmento Alimentos: o suplemento é notificado na Anvisa como alimento. Trocar se o site tratar suplemento como Farma e saúde."
+ ]
+}
