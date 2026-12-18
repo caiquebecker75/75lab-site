@@ -130,5 +130,15 @@
       "q": "Como saber em que loja a peça foi instalada?",
       "a": "Pelo QR único de cada material. O promotor escaneia na montagem, e a foto com GPS registra loja, data e hora."
     }
+  ],
+  "videos": [
+    {
+      "src": "video/cases/bombril-limpol-ponta.mp4",
+      "leg": "Volta completa na ponta de gôndola proposta para a linha, com prateleiras, lateral e testeira.",
+      "laco": true,
+      "vertical": true,
+      "w": 864,
+      "h": 1080
+    }
   ]
 }

@@ -1,6 +1,6 @@
 """Páginas de case em cenas (desafio, solução, execução, resultados esperados) e o portfólio.
 Fonte: _build/conteudo/cases-json/<slug>.json (formato no LEIAME.md da pasta) e _build/conteudo/portfolio.json."""
-import glob, html, json, os, re
+import glob, html, json, os, re, unicodedata
 import molde as M
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -297,10 +297,30 @@ _VITRINE = ('mars-whiskas-pedigree-displays', 'movplan-stand-b01', 'seara-gondol
             'alltak-estande-haus-decor-2027', 'scala-flow-display-gravitacional', 'fini-display-universal', 'panasonic-modulo-lavanderia',
             'parmalat-fit-hub-ilha-360', 'snickers-separador-de-compras', 'panco-estacao-cafe-da-manha', 'bombril-limpol-perfumes-kv-a-gondola',
             'cepera-enxoval-favo', 'friboi-churrasco-verao-carnaval', 'ketel-one-botanical-pdv', 'coop-aceleracao-trade', 'cafe-com-deus-pai-display-balcao',
-            'nutrify-lab', 'rastreamento-de-pdv')
+            'nutrify-lab', 'rastreamento-de-pdv', 'pringles-plataforma-modular-assai-marsil', 'codice-displays-por-assinatura',
+            'boticario-natal-pdv-em-ar', 'alltak-estande-haus-decor-2026', 'tcl-cabine-de-som-soundbar', 'dpsp-mini-campeoes',
+            'agricola-famosa-melao-pdv', 'lg-dia-das-maes-ativacao-pdv')
 
 
-def rolo(cases_pub, n=20):
+def alterna(cases):
+    """Vitrine primeiro; depois um case de cada cliente por vez, para a grade não juntar dez da mesma marca."""
+    por = {c['slug']: c for c in cases}
+    ordem = [por.pop('case-' + s) for s in _VITRINE if 'case-' + s in por]
+    filas = {}
+    for c in por.values():
+        filas.setdefault(limpa(c['cliente']).split(' (')[0].split()[0].lower(), []).append(c)
+    while filas:
+        for k in sorted(filas, key=lambda k: -len(filas[k])):
+            ordem.append(filas[k].pop(0))
+        filas = {k: v for k, v in filas.items() if v}
+    return ordem
+
+
+def sem_acento(s):
+    return ''.join(ch for ch in unicodedata.normalize('NFD', s.lower()) if unicodedata.category(ch) != 'Mn')
+
+
+def rolo(cases_pub, n=24):
     """Carrossel de cases da home: um cartão por case, na ordem da vitrine."""
     por = {c['slug']: c for c in cases_pub}
     lista = [por['case-' + s] for s in _VITRINE if 'case-' + s in por][:n]
@@ -326,7 +346,7 @@ def rolo(cases_pub, n=20):
 CATS = [('all', 'Todos'), ('pdv', 'Material de PDV'), ('ativacao', 'Ativações'), ('stand', 'Estandes'), ('evento', 'Eventos'),
         ('promo', 'Promoção'), ('campanha', 'Campanhas'), ('digital', 'Digital')]
 FAQ_CASES = [
-    ('Quantos cases a 75 LAB tem publicados?', 'O acervo desta página reúne 84 projetos de material de PDV, ativações, estandes, eventos, promoções, campanhas e digital. Os projetos em destaque no topo têm página própria, com desafio, solução, execução e resultados esperados.'),
+    ('Quantos cases a 75 LAB tem publicados?', 'São <!--N_DEST--> cases com página própria, com desafio, solução, execução e resultados esperados, e um acervo de <!--N_ACERVO--> trabalhos de material de PDV, ativações, estandes, eventos, promoções, campanhas e digital.'),
     ('Os resultados dos cases são reais?', 'Cada case separa o que foi medido do que era esperado. Resultado esperado é o objetivo para o qual o projeto foi desenhado. Número medido só aparece quando existe fonte.'),
     ('Posso ver um display em realidade aumentada antes de contratar?', 'Pode. Vários cases têm o modelo 3D na própria página: no celular, o display aparece em tamanho real no seu espaço, sem instalar aplicativo.'),
     ('Como peço um projeto parecido com um destes cases?', 'Mande o produto, o canal e o prazo pelo formulário ou pelo WhatsApp (11) 98676-5634. A 75 LAB responde com o caminho e o cronograma em até um dia útil.'),
@@ -335,21 +355,31 @@ FAQ_CASES = [
 
 def portfolio(cases_pub):
     acervo = json.load(open(os.path.join(B, 'conteudo', 'portfolio.json'), encoding='utf-8'))
+    cases_pub = alterna(cases_pub)
+
+    def busca(*partes):
+        return e(sem_acento(limpa(' '.join(str(p) for p in partes))))
     dest = ''.join(
-        f'<a class="dcase" href="/{c["slug"]}.html" style="{cores(c.get("cor"))}">'
+        f'<a class="dcase" data-tipo="{e(limpa(c.get("categoria", "")))}" data-q="{busca(c["cliente"], c["projeto"], c.get("categoria", ""), c.get("ano", ""))}" href="/{c["slug"]}.html" style="{cores(c.get("cor"))}">'
         f'<img loading="lazy" src="/{e(c["imagens"][0]["arq"])}" alt="{e(limpa(c["imagens"][0].get("alt") or c["titulo"]))}">'
         f'<div class="dcase-c"><span class="n" style="color:var(--cor-t)">{e(limpa(c["cliente"]))}</span><h3>{e(limpa(c["projeto"]))}</h3>'
         f'<p>{e(limpa(c["resumo"]))[:170].rsplit(" ", 1)[0]}...</p></div></a>' for c in cases_pub)
-    fixos = [('case-ngv-display-universal', 'NGV', 'Um display para quatro marcas', 'Display Universal adaptado para Vitalitabs, De Llares, Bella Fio e Savedent, ilha de quatro faces e estande, tudo em realidade aumentada.', 'img/cases/ngv-ilha.webp'),
-             ('case-alltak-revest-facil', 'Alltak', 'Estande Revest Fácil', 'Estande de 12 por 7 metros aprovado em realidade aumentada e modo imersivo, com duas versões comparadas antes da construção.', 'img/cases/alltak-r05.webp')]
-    dest += ''.join(f'<a class="dcase" href="/{s}.html"><img loading="lazy" src="/{i}" alt="{e(c)}: {e(p)}" style="object-fit:contain;background:#fff">'
-                    f'<div class="dcase-c"><span class="n">{e(c)}</span><h3>{e(p)}</h3><p>{e(d)}</p></div></a>' for s, c, p, d, i in fixos)
+    fixos = [('case-ngv-display-universal', 'NGV', 'Um display para quatro marcas', 'Display Universal adaptado para Vitalitabs, De Llares, Bella Fio e Savedent, ilha de quatro faces e estande, tudo em realidade aumentada.', 'img/cases/ngv-ilha.webp', 'Material de PDV'),
+             ('case-alltak-revest-facil', 'Alltak', 'Estande Revest Fácil', 'Estande de 12 por 7 metros aprovado em realidade aumentada e modo imersivo, com duas versões comparadas antes da construção.', 'img/cases/alltak-r05.webp', 'Estande')]
+    dest += ''.join(f'<a class="dcase" data-tipo="{t}" data-q="{busca(c, p, t)}" href="/{s}.html"><img loading="lazy" src="/{i}" alt="{e(c)}: {e(p)}" style="object-fit:contain;background:#fff">'
+                    f'<div class="dcase-c"><span class="n">{e(c)}</span><h3>{e(p)}</h3><p>{e(d)}</p></div></a>' for s, c, p, d, i, t in fixos)
     botoes = ''.join(f'<button type="button" data-filtro="{k}" aria-pressed="{"true" if k == "all" else "false"}">{n}</button>' for k, n in CATS)
     cards = ''.join(
         f'<article class="acase" data-cat="{e(a["cat"])}"><a class="acase-z" href="/img/{e(a["ph"][0])}" data-zoom data-leg="{e(a["cli"])}{": " + e(a["proj"]) if a["proj"] else ""}"><img loading="lazy" decoding="async" src="/img/{e(a["ph"][0])}" alt="{e(a["cli"])}{": " + e(a["proj"]) if a["proj"] else ""}, {e(a["tag"]).lower()}" width="1200" height="675"></a>'
         f'<div class="acase-c"><span class="n">{e(a["tag"])}</span><h3>{e(a["cli"])}{" · " + e(a["proj"]) if a["proj"] else ""}</h3><p>{e(limpa(a["story"]))}</p></div></article>'
         for a in acervo)
     n_dest = len(cases_pub) + len(fixos)
+    tipos = {}
+    for t in [limpa(c.get('categoria', '')) for c in cases_pub] + [f[5] for f in fixos]:
+        tipos[t] = tipos.get(t, 0) + 1
+    chips = f'<button type="button" data-tipo="" aria-pressed="true">Todos <small>{n_dest}</small></button>' + ''.join(
+        f'<button type="button" data-tipo="{e(t)}" aria-pressed="false">{e(t)} <small>{n}</small></button>' for t, n in sorted(tipos.items(), key=lambda x: -x[1]) if t)
+    faq = [(q, a.replace('<!--N_DEST-->', str(n_dest)).replace('<!--N_ACERVO-->', str(len(acervo)))) for q, a in FAQ_CASES]
     corpo = f'''
 <section class="phero">
   <div class="wrap inner">
@@ -363,10 +393,16 @@ def portfolio(cases_pub):
 <section class="sec sec--paper" id="destaques">
   <div class="wrap">
     <div class="sec-cab">
-      <div>{M.claq('01', 'Em destaque')}<h2>Cada projeto, <em>do desafio à loja.</em></h2></div>
+      <div>{M.claq('01', 'Cases completos')}<h2>Cada projeto, <em>do desafio à loja.</em></h2></div>
       <p>Abra um case para ver o projeto por inteiro: o desafio, a solução, a execução e o que ele foi desenhado para entregar. Vários têm o modelo 3D para girar e levar para a loja em AR.</p>
     </div>
-    <div class="destaques">{dest}</div>
+    <div class="achar" data-achar hidden>
+      <label class="achar-q"><span class="sr">Buscar case por marca ou tipo</span><input type="search" placeholder="Busque por marca: LG, Alltak, estande..." autocomplete="off"></label>
+      <div class="filtros" role="group" aria-label="Filtrar cases por tipo">{chips}</div>
+      <p class="achar-n" role="status" aria-live="polite"></p>
+    </div>
+    <div class="destaques" id="lista-cases">{dest}</div>
+    <p class="mais-cases" hidden><button class="btn btn--ink" type="button">Mostrar mais cases <span class="arr">↓</span></button></p>
   </div>
 </section>
 {M.videos('02', 'ink')}
@@ -379,10 +415,11 @@ def portfolio(cases_pub):
     </div>
     <div class="filtros" role="group" aria-label="Filtrar por tipo">{botoes}</div>
     <div class="acervo">{cards}</div>
+    <p class="mais-cases mais-acervo" hidden><button class="btn btn--ink" type="button">Mostrar mais trabalhos <span class="arr">↓</span></button></p>
   </div>
 </section>
 {M.mural_clientes('04', 'white')}
-{M.faq_html(FAQ_CASES, 'Sobre os cases')}
+{M.faq_html(faq, 'Sobre os cases')}
 {M.chamada()}
 '''
     ld = [{'@type': 'CollectionPage', '@id': SITE + '/cases.html#colecao', 'name': 'Cases de PDV e trade marketing da 75 LAB',
@@ -390,7 +427,7 @@ def portfolio(cases_pub):
                {'@type': 'ListItem', 'position': i + 1, 'url': f'{SITE}/{c["slug"]}.html', 'name': f'{limpa(c["cliente"])}: {limpa(c["projeto"])}'}
                for i, c in enumerate(cases_pub)]}},
           {'@type': 'FAQPage', '@id': SITE + '/cases.html#faq', 'mainEntity': [
-              {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ_CASES]}]
+              {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]
     reg = {'titulo': 'Cases de PDV e trade marketing · 75 LAB',
            'descricao': f'{n_dest} cases completos, do desafio aos resultados esperados, e um acervo de {len(acervo)} projetos de display, ponta de gôndola, enxoval, estande e ativação.',
            'prioridade': '0.9', 'migalhas': [('Cases', '/cases.html')], 'ld': ld}

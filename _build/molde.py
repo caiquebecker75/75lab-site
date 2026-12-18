@@ -5,7 +5,7 @@ import datetime, html, json, os, urllib.parse
 SITE = 'https://75lab.com.br'
 FONE = '5511986765634'
 ANO = datetime.date.today().year
-VERSAO = datetime.date.today().strftime('%Y%m%d') + 's'
+VERSAO = datetime.date.today().strftime('%Y%m%d') + 't'
 
 
 def whats(texto='Olá, vim pelo site da 75 LAB e quero falar sobre um projeto.'):

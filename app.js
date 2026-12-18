@@ -31,15 +31,62 @@
     });
   });
 
-  // filtro do acervo de cases
-  var filtros = d.querySelectorAll('.filtros button[data-filtro]');
-  filtros.forEach(function (b) {
-    b.addEventListener('click', function () {
-      var k = b.getAttribute('data-filtro');
-      filtros.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-      d.querySelectorAll('.acase').forEach(function (c) { c.hidden = !(k === 'all' || c.getAttribute('data-cat') === k); });
+  // filtro do acervo de cases, em blocos
+  var filtros = d.querySelectorAll('.filtros button[data-filtro]'), acervo = [].slice.call(d.querySelectorAll('.acase'));
+  if (filtros.length && acervo.length) {
+    var botaoAcervo = d.querySelector('.mais-acervo'), passo = innerWidth < 700 ? 12 : 24, ate = passo, qual = 'all';
+    var pintaAcervo = function () {
+      var n = 0;
+      acervo.forEach(function (c) {
+        var ok = qual === 'all' || c.getAttribute('data-cat') === qual;
+        if (ok) n++;
+        c.hidden = !ok || n > ate;
+      });
+      if (botaoAcervo) botaoAcervo.hidden = n <= ate;
+    };
+    filtros.forEach(function (b) {
+      b.addEventListener('click', function () {
+        qual = b.getAttribute('data-filtro'); ate = passo;
+        filtros.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        pintaAcervo();
+      });
     });
-  });
+    if (botaoAcervo) botaoAcervo.querySelector('button').addEventListener('click', function () { ate += passo; pintaAcervo(); });
+    pintaAcervo();
+  }
+
+  // cases completos: filtro por tipo, busca por marca e lista em blocos
+  var achar = d.querySelector('[data-achar]');
+  if (achar) {
+    var lista = [].slice.call(d.querySelectorAll('#lista-cases .dcase')), grade = d.getElementById('lista-cases');
+    var campo = achar.querySelector('input'), chips = [].slice.call(achar.querySelectorAll('button')), conta = achar.querySelector('.achar-n');
+    var mais = d.querySelector('.mais-cases'), BLOCO = innerWidth < 700 ? 12 : 25, ver = BLOCO, tipo = '';
+    var liso = function (s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim(); };
+    var pinta = function () {
+      var termos = liso(campo.value).split(/\s+/).filter(Boolean), n = 0;
+      var filtrando = !!(tipo || termos.length);
+      lista.forEach(function (c) {
+        var q = c.getAttribute('data-q');
+        var ok = (!tipo || c.getAttribute('data-tipo') === tipo) && termos.every(function (x) { return q.indexOf(x) > -1; });
+        if (ok) n++;
+        c.hidden = !ok || (n > ver);
+      });
+      grade.classList.toggle('filtrada', filtrando);
+      mais.hidden = n <= ver;
+      conta.textContent = !n ? 'Nenhum case com esse nome. Tente a marca, o tipo de peça ou fale com a gente no WhatsApp.' : filtrando ? n + (n === 1 ? ' case encontrado' : ' cases encontrados') : 'Mostrando ' + Math.min(ver, n) + ' de ' + n + ' cases';
+    };
+    chips.forEach(function (b) {
+      b.addEventListener('click', function () {
+        tipo = b.getAttribute('data-tipo'); ver = BLOCO;
+        chips.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        pinta();
+      });
+    });
+    campo.addEventListener('input', function () { ver = BLOCO; pinta(); });
+    mais.querySelector('button').addEventListener('click', function () { ver += BLOCO; pinta(); });
+    achar.hidden = false;
+    pinta();
+  }
 
   // modelo 3D: o visualizador só é baixado quando a peça chega perto da tela
   var mvs = d.querySelectorAll('[data-mv]');
