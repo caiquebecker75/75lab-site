@@ -1,0 +1,133 @@
+{
+ "slug": "case-rastreamento-de-pdv",
+ "cliente": "75 LAB",
+ "projeto": "Rastreamento de PDV",
+ "categoria": "Digital e tecnologia",
+ "segmento": "Serviços",
+ "ano": "2026",
+ "status": "entregue",
+ "publicar": true,
+ "motivo_publicar": "Produto próprio da 75 LAB, no ar desde setembro de 2026 e usado nas peças que a agência produz. O texto não traz preço nem nome de parceiro, e as telas são de demonstração.",
+ "cor": "#C0EE4E",
+ "titulo": "75 LAB: um QR em cada peça prova que o material chegou à loja",
+ "titulo_seo": "Rastreamento de PDV com QR code na peça · 75 LAB",
+ "descricao": "Rastreamento de PDV da 75 LAB: um QR em cada peça registra loja, foto da fachada e GPS, ensina a montar e mostra a execução ao vivo no painel e para o cliente.",
+ "resumo": "O Rastreamento de PDV é um produto da 75 LAB para marcas e produtoras de material de ponto de venda. Cada peça sai da produção com um QR code único. Quando o promotor aponta a câmera, o sistema registra a loja, a foto da fachada e a localização, mostra como montar e alimenta na hora o painel da equipe e um link ao vivo para o cliente.",
+ "ficha": [
+  [
+   "Projeto",
+   "Produto próprio da 75 LAB"
+  ],
+  [
+   "Para quem",
+   "Indústria, trade marketing e produtoras de material de PDV"
+  ],
+  [
+   "Como funciona",
+   "QR code único por peça, lido pela câmera do celular"
+  ],
+  [
+   "Frentes",
+   "Página de montagem, painel de execução e link ao vivo do cliente"
+  ],
+  [
+   "Ano",
+   "2026"
+  ]
+ ],
+ "numeros": [
+  [
+   "1",
+   "QR code único em cada peça"
+  ],
+  [
+   "3",
+   "frentes: montagem, painel e link do cliente"
+  ],
+  [
+   "4",
+   "paradas na jornada do código"
+  ],
+  [
+   "0",
+   "aplicativo para baixar"
+  ]
+ ],
+ "desafio": [
+  "Quando a peça sai do CD, quem cuida de trade perde o material de vista. A prova de execução é foto solta no grupo de WhatsApp, sem loja, sem hora e sem quem instalou. A planilha diz cem por cento executado e o vendedor liga dizendo que naquela loja nunca chegou nada.",
+  "Sem treinamento na mão, cada promotor monta de um jeito e a marca aparece torta na gôndola. Display de valor some da loja e a conta só fecha meses depois, no inventário.",
+  "Na hora de prestar contas, alguém junta foto, planilha e e-mail à mão. Quando o relatório fica pronto, a ação já acabou. Nenhuma dessas dores é de planejamento: todas são falta de dado no momento em que a coisa acontece."
+ ],
+ "solucao": [
+  "A gente pôs um QR code único em cada peça, impresso na arte ou em etiqueta aplicada. Na loja, o promotor aponta a câmera do celular, sem aplicativo, sem cadastro e sem senha para decorar. Ele confirma a loja e tira a foto da fachada, e o celular manda junto a localização e a hora.",
+  "O mesmo código que prova a instalação ensina a montar. A página que o QR abre traz o passo a passo com foto de cada encaixe, vídeo com capítulos, a peça em 3D e em realidade aumentada e o checklist do que conferir antes de sair.",
+  "Cada leitura vira linha, mapa e gráfico no painel de execução: lojas positivadas, peças executadas, penetração por rede, cidade e estado, tempo de positivação, ritmo diário e lojas sem visita há mais de 30 dias. Ninguém digita planilha.",
+  "O cliente acompanha por um link ao vivo, um endereço por campanha, sem login. Quem contrata bloqueia, edita ou dá validade ao link quando quiser. Para display de valor, que roda meses e passa por CD, a oferta prevê uma segunda tecnologia: a tag ao vivo, que informa onde a peça está sem ninguém precisar ler."
+ ],
+ "execucao": [
+  "O rastreamento nasceu das páginas de produto que a 75 LAB cria para as peças que produz. Cada projeto ganha uma página de montagem e os arquivos do QR prontos para impressão, em etiqueta, cartão ou versão mini.",
+  "O registro é pedido antes de a montagem abrir: quem está instalando, em qual loja e a localização do celular. No painel interno, os registros viram mapa, filtros e exportação para Excel. As lojas são agrupadas por GPS num raio de 150 m e os nomes de rede digitados errado são corrigidos automaticamente.",
+  "O link do cliente é criado por campanha e se atualiza a cada leitura. Ele mostra números gerais, ritmo de execução, mapa, cobertura por rede, lojas positivadas e fotos das fachadas.",
+  "A apresentação do produto existe em três versões: a da 75 LAB e duas para parceiros de produção, cada uma na identidade do parceiro. Nelas a divisão é clara: o parceiro produz e entrega o material, e a 75 LAB cuida do código, da página de montagem, do painel e do link do cliente."
+ ],
+ "resultados_esperados": [
+  "Prova de instalação por peça, com loja, foto da fachada, localização e hora, no lugar da foto solta no grupo.",
+  "Positivação por rede, cidade e estado visível no mesmo dia, sem esperar o fim da ação.",
+  "Montagem padronizada, porque o manual chega junto com o material, no celular de quem instala.",
+  "Prestação de contas pronta: o cliente acompanha a execução pelo link ao vivo em vez de esperar um relatório.",
+  "Entrada simples no campo: o promotor aprende em cerca de dez minutos, na primeira loja."
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {
+   "arq": "img/cases/case-rastreamento-de-pdv/01.webp",
+   "leg": "Painel de execução com dados de demonstração: lojas positivadas, peças executadas e ritmo diário.",
+   "alt": "Tela do painel Instalações da 75 LAB com filtros de projeto e período, cartões de indicadores como lojas positivadas e auditoria com foto, e um gráfico de barras do ritmo de execução."
+  },
+  {
+   "arq": "img/cases/case-rastreamento-de-pdv/02.webp",
+   "leg": "Link ao vivo do cliente, sem login, numa campanha de demonstração.",
+   "alt": "Tela pública de acompanhamento de uma campanha de exemplo, com selo ao vivo, cartões de lojas positivadas, peças instaladas e cidades alcançadas e gráfico do ritmo de execução."
+  },
+  {
+   "arq": "img/cases/case-rastreamento-de-pdv/03.webp",
+   "leg": "Cruzamentos do painel: cobertura por rede, promotor próprio ou compartilhado, funil do QR e horários do campo.",
+   "alt": "Tela do painel com barras de lojas por rede, gráfico de rosca de promotores, funil das leituras do QR até a auditoria completa e mapa de calor por dia e horário."
+  },
+  {
+   "arq": "img/cases/case-rastreamento-de-pdv/04.webp",
+   "leg": "No link do cliente: mapa das instalações, cobertura por rede e lista de lojas positivadas.",
+   "alt": "Tela com trecho de mapa com marcadores verdes, barras de cobertura por rede varejista e lista de lojas com a peça instalada e a data."
+  }
+ ],
+ "links": [],
+ "faq": [
+  {
+   "q": "O promotor precisa baixar aplicativo para registrar a instalação?",
+   "a": "Não. O QR code abre direto na câmera do celular, no navegador, sem aplicativo e sem cadastro. O promotor confirma a loja, tira a foto da fachada e o registro sobe com localização e hora."
+  },
+  {
+   "q": "O que a marca enxerga depois que a peça é instalada?",
+   "a": "Enxerga em qual loja a peça foi instalada, por quem, com foto da fachada e localização. O painel soma isso em lojas positivadas, peças executadas, cobertura por rede, cidade e estado, tempo de positivação e lojas sem visita há mais de 30 dias."
+  },
+  {
+   "q": "Dá para usar o rastreamento em material produzido por outro fornecedor?",
+   "a": "Dá. O código entra na arte ou em etiqueta aplicada, no mesmo fluxo de produção. O fornecedor produz e entrega a peça, e a 75 LAB cuida do QR, da página de montagem, do painel e do link do cliente."
+  }
+ ],
+ "fontes_internas": [
+  "/Volumes/hd caique becker/Mac Caique/Projetos/rastreamento-75lab/index.html e README.md (deck base do produto, 16 telas)",
+  "/Volumes/hd caique becker/Mac Caique/Projetos/rastreamento-fpsolucoes/index.html e /Volumes/hd caique becker/Mac Caique/Projetos/rastreamento-neoband/index.html (versões para parceiros de produção)",
+  "/Volumes/hd caique becker/Mac Caique/Projetos/rastreamento-75lab/img/tela-*.webp (prints de demonstração com dados fictícios)",
+  "/Volumes/hd caique becker/Mac Caique/Projetos/produtos-75lab (sistema de páginas de produto, QR e painel)",
+  "~/.claude/projects/-Users-caiquebecker/memory/deck-rastreamento-pdv.md, deck-rastreamento-neoband.md, deck-rastreamento-fpsolucoes.md, paginas-produto-75lab.md, codice-rastreamento-tags.md, acordo-exclusividade-neoband-75lab.md"
+ ],
+ "duvidas": [
+  "Os dois parceiros de produção não foram citados pelo nome: cada um tem um link próprio de apresentação e existe acordo de exclusividade com um deles em outra frente. Confirmar se algum pode aparecer no case.",
+  "As telas são de uma demonstração com dados fictícios, mas mostram nomes reais de redes varejistas nos rankings. Avaliar se o site deve usar essas telas ou gerar outras com nomes genéricos.",
+  "A tag ao vivo aparece nos decks como segunda tecnologia. Não confirmei se já está em operação comercial, por isso o texto só diz que a oferta prevê.",
+  "Não há número público de campanhas, lojas ou peças rastreadas para usar como resultado medido.",
+  "Nenhum deck entrou em links: a versão da 75 LAB mostra preço e as versões de parceiros trazem nomes e telefones de pessoas.",
+  "As telas de celular (página de montagem e registro) mostram marca de cliente e ficaram fora das imagens."
+ ]
+}

@@ -1,1 +1,21 @@
 .DS_Store
+
+.claude/
+
+# Cases ainda sem liberação do cliente: ficam só na máquina, fora do repositório.
+# Para publicar um case, marque "publicar": true no JSON e libere aqui o JSON e a pasta de imagens.
+_build/rascunhos/
+_build/conteudo/cases-json/case-*.json
+!_build/conteudo/cases-json/case-alltak-encontro-pro-experts-rsvp.json
+!_build/conteudo/cases-json/case-alltak-novo-site.json
+!_build/conteudo/cases-json/case-mars-whiskas-pedigree-displays.json
+!_build/conteudo/cases-json/case-ngv-stand-conexao-farma-2027.json
+!_build/conteudo/cases-json/case-rastreamento-de-pdv.json
+!_build/conteudo/cases-json/case-seara-gondola-ideal.json
+img/cases/case-*/
+!img/cases/case-alltak-encontro-pro-experts-rsvp/
+!img/cases/case-alltak-novo-site/
+!img/cases/case-mars-whiskas-pedigree-displays/
+!img/cases/case-ngv-stand-conexao-farma-2027/
+!img/cases/case-rastreamento-de-pdv/
+!img/cases/case-seara-gondola-ideal/

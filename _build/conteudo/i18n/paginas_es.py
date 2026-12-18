@@ -9,7 +9,7 @@ SOL = ('Soluciones', '/solucoes.html')
 CAS = ('Cases', '/cases.html')
 REL_PADRAO = [('Realidad aumentada para PDV', 'es/realidad-aumentada-pdv.html'),
               ('Rastreo de material de PDV', 'es/rastreo-material-pdv.html'),
-              ('Cases detallados (en portugués)', 'cases.html#detalhados'),
+              ('Cases detallados (en portugués)', 'cases.html#destaques'),
               ('Guías de PDV (en portugués)', 'guias.html')]
 REL_CASES = [('Exhibidor de PDV', 'es/exhibidor-pdv.html'), ('Realidad aumentada para PDV', 'es/realidad-aumentada-pdv.html'),
              ('Rastreo de material de PDV', 'es/rastreo-material-pdv.html'), ('Todos los cases (en portugués)', 'cases.html')]

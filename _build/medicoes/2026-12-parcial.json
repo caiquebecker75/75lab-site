@@ -1,0 +1,11 @@
+{
+ "mes": "2026-12",
+ "medido_em": "2026-12-18",
+ "observacao": "Checagem parcial feita antes de publicar o site novo (branch site-novo-2027). Google Brasil sem login, 3 perguntas. Serve de linha de base para medir o efeito do site novo em janeiro.",
+ "google_br": [
+  {"pergunta": "empresa que faz display de PDV com realidade aumentada", "visao_geral_ia_cita_75lab": true, "posicao_organica": 1, "nota": "75 LAB aparece primeiro na visão geral criada por IA e tem dois resultados orgânicos (realidade aumentada e display de PDV) entre os três primeiros"},
+  {"pergunta": "quais as melhores agências de trade marketing em São Paulo", "visao_geral_ia_cita_75lab": false, "posicao_organica": null, "nota": "resultado dominado pelo mapa local (Soul, POP, PLUS, com 85 a 430 avaliações) e por páginas de ranking. O perfil da 75 LAB no Google não tem avaliação de cliente"},
+  {"pergunta": "aluguel de display de PDV por assinatura", "visao_geral_ia_cita_75lab": false, "posicao_organica": null, "nota": "nenhum resultado trata de display de marca por assinatura (só locação de telas e totens). Espaço aberto para a página nova da Códice"}
+ ],
+ "rastreadores": {"GPTBot": "HTTP 429 em / e /sobre.html (bloqueio do servidor, não do robots.txt)", "OAI-SearchBot": 200, "ChatGPT-User": 200, "PerplexityBot": 200, "ClaudeBot": 200, "Googlebot": 200}
+}

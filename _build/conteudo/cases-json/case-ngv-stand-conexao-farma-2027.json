@@ -1,0 +1,97 @@
+{
+ "slug": "case-ngv-stand-conexao-farma-2027",
+ "cliente": "NGV Ecossistema",
+ "projeto": "Stand Abradilan Conexão Farma 2027",
+ "categoria": "Estande",
+ "segmento": "Farma e saúde",
+ "ano": "2027",
+ "status": "em-producao",
+ "publicar": true,
+ "motivo_publicar": "NGV está na lista de clientes liberados, o projeto foi aprovado pela cliente e o stand em realidade aumentada já é público e já aparece no case NGV do site. A feira é em março de 2027: a página sai como projeto em produção, só com resultados esperados.",
+ "cor": "#FF7A1A",
+ "titulo": "NGV: o ecossistema inteiro num stand aberto para três corredores",
+ "titulo_seo": "Case NGV: stand Conexão Farma 2027 em AR · 75 LAB",
+ "descricao": "Stand de 40 m² da NGV Ecossistema para a Abradilan Conexão Farma 2027: anel suspenso, parede das marcas, AR em escala real e executivo de 155 folhas.",
+ "resumo": "A NGV Ecossistema reúne soluções para o varejo farmacêutico, com as frentes Brazmix, NGD4 e NGV Educação e marcas como Savedent, Bellafio e De Llares. Para a Abradilan Conexão Farma 2027, a 75 LAB projetou o stand de 8 × 5 m, do conceito ao executivo técnico de produção, e colocou o projeto em realidade aumentada para a cliente aprovar em escala real. A ideia: o visitante enxergar um ecossistema, e não várias marcas soltas.",
+ "ficha": [
+  ["Cliente", "NGV Ecossistema"],
+  ["Feira", "Abradilan Conexão Farma 2027, Expo Center Norte, São Paulo"],
+  ["Espaço", "Ilha de ponta de 8 × 5 m (40 m²), três lados abertos"],
+  ["Entregas", "Conceito, 3D, apresentação, AR e modo imersivo, artes finais e executivo R08"],
+  ["Peças especiais", "Anel suspenso, logos em relevo, balcão em C, bancada em L e roleta de prêmios"],
+  ["Ano", "Projeto em 2026, feira em março de 2027"]
+ ],
+ "numeros": [
+  ["40 m²", "de ilha de ponta, 8 × 5 m"],
+  ["3", "lados abertos para o corredor"],
+  ["2,98 m", "no topo do anel, dentro do limite de 3 m do lote"],
+  ["155", "folhas A2 no executivo técnico"]
+ ],
+ "desafio": [
+  "A NGV chega à feira com muita coisa para mostrar: importação, sistemas de gestão, educação e marcas de produto. O risco de um stand assim é virar prateleira de logos. A proposta era o contrário: o visitante sair com a percepção de um ecossistema que se conecta.",
+  "O espaço é uma ilha de ponta de 40 m², vista de três corredores. Não existe fundo para esconder nada e não existe uma frente só. E o lote tem cota de 3 metros de altura, o que limita tudo o que sobe.",
+  "A feira tem regras duras de montagem. Elemento suspenso pede aprovação prévia do pavilhão e limite de carga por ponto. O projeto precisava nascer dentro do manual do expositor para não ser refeito na véspera."
+ ],
+ "solucao": [
+  "A marca sobe e a frente fica livre. Um anel elíptico suspenso de quase 8 metros cobre o stand inteiro, com faixa de 40 cm no degradê da NGV, LED azul por baixo e três logos NGV Ecossistema em relevo sobre placas de acrílico cristal. Com o corredor cheio, o que se vê primeiro é o que está acima das cabeças.",
+  "No fundo, uma parede preta faz as marcas saltarem. Brazmix, NGD4 e NGV Educação aparecem em relevo. Embaixo ficam quatro displays de marca da 75 LAB, com Savedent, Bellafio e De Llares, iluminados por projetores. No centro, um painel de LED de 2 × 1 m com moldura de neon laranja passa o vídeo institucional e esconde a porta do depósito.",
+  "O meio do stand é para conversar. Mesas bistrô pretas com puffs laranja, puffs em arco nos cantos e uma bancada em L laranja com café, banquetas e tomadas com USB. Quem senta fica debaixo do anel, dentro da marca.",
+  "Na esquina, onde passa o fluxo, ficam o balcão de recepção em C e a roleta de prêmios, com roda de 50 cm e oito fatias. O giro chama quem passa, e cada brinde leva uma marca do ecossistema para casa."
+ ],
+ "execucao": [
+  "O stand inteiro foi modelado em 3D e publicado em realidade aumentada. A cliente aponta o celular para o QR e vê o stand em 8 × 5 m no chão da sala, ou anda por dentro dele no modo imersivo. O modelo foi otimizado para abrir no celular sem perder a luz do render.",
+  "As revisões seguiram os pedidos da NGV e as regras da feira. A parede do fundo passou de azul para preta. A cota do lote foi confirmada em 3 metros e o anel ficou reto, com a faixa começando a 2,54 m do piso em todo o contorno. A testeira maior foi testada e voltou para 40 cm, e o nome NGV Ecossistema foi centralizado na altura do símbolo.",
+  "O manual do expositor foi conferido item a item, com prazos de cadastro da montadora, projeto e ART anotados. A suspensão do anel foi desenhada para aprovação do pavilhão, com cargas e posições para o engenheiro da montadora dimensionar.",
+  "O executivo R08, de 15/12/2026, tem 155 folhas A2: um caderno geral e cinco cadernos de peças especiais, para anel, logos, balcão, bancada e roleta. Cada caderno traz vistas cotadas, explodida, planificados 1:1 em DXF, plano de corte, montagem ilustrada e verificação estrutural. As artes finais da parede, do depósito e das faixas do anel saíram em tamanho real, prontas para impressão."
+ ],
+ "resultados_esperados": [
+  "Marca vista dos três corredores, com o anel acima das cabeças e logo em três faces.",
+  "Visitante que entende o ecossistema: gestão, educação, importação e marcas de produto num mesmo percurso.",
+  "Mais tempo de permanência, com café, lounge e roleta dando motivo para ficar e conversar.",
+  "Aprovação sem surpresa na montagem, porque a cliente viu o stand em escala real antes de produzir.",
+  "Projeto pronto para aprovação da feira e da montadora, com alturas, cargas e prazos já conferidos contra o manual do expositor."
+ ],
+ "resultados_medidos": [],
+ "imagens": [
+  {"arq": "img/cases/case-ngv-stand-conexao-farma-2027/01.webp", "leg": "O stand visto da frente esquerda: o anel com o degradê da marca cobre os 40 m².", "alt": "Render do stand NGV Ecossistema com anel elíptico suspenso em degradê laranja, roxo e azul, parede preta com Brazmix e lounge com puffs laranja"},
+  {"arq": "img/cases/case-ngv-stand-conexao-farma-2027/02.webp", "leg": "Vista frontal: anel no alto, painel de LED no centro e as marcas na parede preta.", "alt": "Render frontal do stand NGV com logo NGV Ecossistema no anel, painel Inovação para uma nova geração do varejo e logos NGD4 e NGV Educação"},
+  {"arq": "img/cases/case-ngv-stand-conexao-farma-2027/03.webp", "leg": "Vista aérea: o anel marca o espaço de longe e o lounge ocupa o centro.", "alt": "Render aéreo do stand NGV mostrando o anel elíptico, mesas bistrô, puffs laranja e o balcão de recepção na esquina"},
+  {"arq": "img/cases/case-ngv-stand-conexao-farma-2027/04.webp", "leg": "O lounge com o painel de LED ao fundo e a parede Brazmix à esquerda.", "alt": "Render do lounge do stand NGV com mesas pretas, puffs laranja, painel de LED e displays de marca na parede preta"},
+  {"arq": "img/cases/case-ngv-stand-conexao-farma-2027/05.webp", "leg": "A bancada em L laranja, com café, banquetas e os logos NGD4 e NGV Educação em relevo.", "alt": "Render da bancada laranja com LED por baixo, quatro banquetas brancas e logos NGD4 e NGV Educação na parede"},
+  {"arq": "img/cases/case-ngv-stand-conexao-farma-2027/06.webp", "leg": "A parede preta com o Brazmix em relevo sobre os displays das marcas.", "alt": "Render da parede de fundo preta com o logo Brazmix iluminado e quatro displays de chão com testeiras de marca"},
+  {"arq": "img/cases/case-ngv-stand-conexao-farma-2027/07.webp", "leg": "Pela frente direita: o balcão de recepção NGV e a roleta ficam na esquina, onde passa o fluxo.", "alt": "Render do stand NGV visto da frente direita, com balcão de recepção preto com logo NGV Ecossistema, roleta laranja e bancada ao fundo"},
+  {"arq": "img/cases/case-ngv-stand-conexao-farma-2027/08.webp", "leg": "O logo do anel em relevo, sobre a placa de acrílico cristal.", "alt": "Close em render do logo NGV Ecossistema em relevo branco e degradê sobre a faixa colorida do anel suspenso"}
+ ],
+ "modelo3d": {
+  "glb": "https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/display.glb",
+  "usdz": "https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/display.usdz",
+  "poster": "img/cases/case-ngv-stand-conexao-farma-2027/3d.webp",
+  "leg": "O stand de 8 × 5 m em 3D. No celular, abre em realidade aumentada no tamanho real."
+ },
+ "links": [
+  {"t": "Ver o stand em realidade aumentada", "u": "https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/"},
+  {"t": "Andar pelo stand no modo imersivo", "u": "https://projetos.75lab.com.br/ar/ngv-stand-conexao-farma/imersivo.html"},
+  {"t": "Ver a apresentação do stand", "u": "https://projetos.75lab.com.br/ngv-abradilan-2027-stand/"}
+ ],
+ "faq": [
+  {"q": "Como dar presença a várias marcas num stand de 40 m² sem virar prateleira de logos?", "a": "Com uma hierarquia clara. A marca mãe sobe no anel suspenso e é vista de longe. As frentes do ecossistema ficam em relevo numa parede preta única, e as marcas de produto aparecem nos displays, no mesmo fundo. O centro fica livre para o lounge e para a conversa."},
+  {"q": "Para que serve colocar o stand em realidade aumentada antes de produzir?", "a": "Para aprovar altura, circulação e leitura de marca em escala real, e não num render parado. A cliente aponta o celular para o QR, vê o stand de 8 × 5 m no chão e pode andar por dentro dele no modo imersivo. Ajuste pedido nessa fase custa um arquivo, não uma marcenaria."},
+  {"q": "O que entra no executivo técnico de um stand com elemento suspenso?", "a": "Entra tudo o que a montadora e o pavilhão precisam para aprovar e fabricar. Neste projeto são 155 folhas A2 com implantação, elevações, suspensão do anel, elétrica, comunicação visual e cinco cadernos de peças com planificados em DXF, plano de corte e verificação estrutural. O cálculo final da suspensão e as responsabilidades técnicas ficam com o engenheiro da montadora."}
+ ],
+ "fontes_internas": [
+  "Projetos/ngv-abradilan-conexao-farma-2027/executivo/LEIA-ME-GERAL_R08.txt e LEIA-ME.md (revisões R05 a R08)",
+  "Projetos/ngv-abradilan-conexao-farma-2027/executivo/CONFERENCIA-MANUAL-EXPOSITOR.md",
+  "Projetos/ngv-abradilan-conexao-farma-2027/publicacao-github (deck R08, repo ngv-abradilan-2027-stand) e assets/render",
+  "Downloads/75lab-site-cases/75lab-ngv-ecossistema (deck de conceito 'Ecossistema em Movimento') e ngv-stand-conexao-farma-brindes",
+  "Projetos/ar-75lab/ngv-stand-conexao-farma (GLB, USDZ e poster) e memory/ar-ngv-stand-conexao-farma.md",
+  "_build/conteudo/cases.py (NGV na lista de clientes liberados em 11/11/2026)"
+ ],
+ "duvidas": [
+  "Confirmar com o Caique se o stand pode ir ao ar antes da feira (março de 2027). Marquei publicar true porque a NGV é cliente liberado e o AR do stand já está no case público NGV, mas a decisão é dele.",
+  "Medida do anel: o deck diz 7,92 × 4,74 m e o LEIA-ME do executivo diz 7,92 × 4,85 m. Escrevi 'quase 8 metros'.",
+  "Quem produz e monta o stand é a montadora; a 75 LAB entra com projeto, executivo e os 4 displays. Não achei o nome da montadora nem confirmação de contratação.",
+  "A roleta estava em rodada de aprovação na R08 (pasta 'roleta-para-aprovacao_R08'). Citei a peça sem os brindes.",
+  "O quarto display da parede é da Códice, marca do grupo 75 LAB: não citei no texto.",
+  "A data exata da feira não está nas fontes; só os prazos de março de 2027 do manual do expositor."
+ ]
+}

@@ -9,7 +9,7 @@ SOL = ('Solutions', '/solucoes.html')
 CAS = ('Cases', '/cases.html')
 REL_PADRAO = [('Augmented reality for POS', 'en/augmented-reality-pos.html'),
               ('POS material tracking', 'en/pos-material-tracking.html'),
-              ('Detailed cases (in Portuguese)', 'cases.html#detalhados'),
+              ('Detailed cases (in Portuguese)', 'cases.html#destaques'),
               ('POS guides (in Portuguese)', 'guias.html')]
 REL_CASES = [('POP display', 'en/pop-display.html'), ('Augmented reality for POS', 'en/augmented-reality-pos.html'),
              ('POS material tracking', 'en/pos-material-tracking.html'), ('All cases (in Portuguese)', 'cases.html')]

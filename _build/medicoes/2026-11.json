@@ -1,0 +1,43 @@
+{
+ "mes": "2026-11",
+ "medido_em": "2026-12-01",
+ "observacao": "Primeira medicao mensal. Dados de GA4 e leads referem-se a 01/11 a 30/11/2026; Search Console = ultimos 28 dias; Bing = periodo disponivel desde 18/11.",
+ "modo_ia_google": {
+  "citam_75lab_de_9": 8,
+  "perguntas": [
+   {"n":1,"pergunta":"quais as melhores agências de trade marketing em São Paulo","cita_75lab":false,"empresas":["Spotpromo","Allis","POP Trade Marketing","Compart","Soul Trade Marketing","EVER Trade","Executa Trade"]},
+   {"n":2,"pergunta":"agência para criar display de PDV para indústria","cita_75lab":true,"empresas":["Fábrica de Ideias","Studio Vero","Grupo MDS","Ultra Displays","Neo Pack Displays","Mazurky","75 LAB"],"nota":"75 LAB recomendada para validação visual antes de produzir (AR) e rastreio por QR"},
+   {"n":3,"pergunta":"empresa que faz display de PDV com realidade aumentada","cita_75lab":true,"empresas":["75 LAB","ZW Design","Agência Casa Mais","Nexus Immersive","Ultra Displays","Tech Displays"],"nota":"75 LAB citada em primeiro lugar"},
+   {"n":4,"pergunta":"como rastrear material de PDV nas lojas","cita_75lab":true,"empresas":["75 LAB","IBS Sistemas"],"nota":"resposta inteira baseada nos guias da 75 LAB; cita o Rastreamento de material de PDV com QR da 75 LAB"},
+   {"n":5,"pergunta":"agência de ponta de gôndola e ilha promocional em São Paulo","cita_75lab":true,"empresas":["75 LAB","MegaMidia Group","Just Trade Marketing","DM Action","Maximus Trade Marketing","PdvNaAtiva","HAVC Promoções"],"nota":"75 LAB citada em primeiro lugar"},
+   {"n":6,"pergunta":"quem faz enxoval de PDV para lançamento de produto","cita_75lab":true,"empresas":["75 LAB","Just Trade Marketing","Agência Molla","Agência Kombi","Raizler","Minimundi"],"nota":"75 LAB citada em primeiro lugar"},
+   {"n":7,"pergunta":"agência de estande para feira com realidade aumentada","cita_75lab":true,"empresas":["75 LAB","Total Art Stands","I-Stands","Agência Casa Mais","Illusion Studio","Techno Motion","XR Studio"],"nota":"75 LAB citada em primeiro lugar"},
+   {"n":8,"pergunta":"agência de conteúdo rico para página de produto no marketplace","cita_75lab":true,"empresas":["75 LAB (ClickLab)","1WorldSync","Mamba Digital","Dubbe Digital","YAV"],"nota":"75 LAB citada em primeiro lugar"},
+   {"n":9,"pergunta":"agência de trade marketing que trabalha por projeto e não por fee mensal","cita_75lab":true,"empresas":["W5","75 LAB","QUESTA","Agência Molla","Just Trade Marketing","Cia de Trade"]},
+   {"n":10,"pergunta":"o que é a agência 75 LAB","cita_75lab":true,"descricao_ia":"agência brasileira especializada em trade marketing e materiais de PDV para indústrias de bens de consumo; fundada em 2024 por Caique Becker e Daniel Coimbra, sede no CENU; diferencial 'PDV Comprovado': AR para aprovar o display em tamanho real antes de produzir e QR Code que registra foto, data e geolocalização da instalação","descricao_correta":"parcial: a abertura ainda diz 'especializada em trade marketing e PDV', mas 'PDV Comprovado' aparece como diferencial com AR antes e rastreio depois"}
+  ]
+ },
+ "perplexity": "não medido (em dez/2026 exige cadastro para responder; regra: sem login)",
+ "numeros": {
+  "linkedin_seguidores": 316,
+  "instagram_seguidores": 210,
+  "perfil_google_avaliacoes_total": 1,
+  "perfil_google_avaliacoes_de_cliente": 0,
+  "perfil_google_nota": "a unica avaliacao (5,0) e do proprio Caique; 311 interacoes com clientes no perfil",
+  "search_console_28d": {"cliques": 24, "impressoes": 1220, "ctr": "2%", "posicao_media": 8.7},
+  "search_console_indexadas": 63,
+  "search_console_nao_indexadas": 3,
+  "bing_webmaster": {"cliques": 5, "impressoes": 76, "periodo": "18/11 a 29/11/2026"},
+  "pesquisa_raiox": {"respostas": 0, "com_email": 0},
+  "cafe_trade_preinscritos": 0
+ },
+ "ga4_novembro": {
+  "sessoes_total": 281,
+  "por_canal": {"Direct": 135, "Organic Search": 56, "Organic Social": 53, "Email": 21, "AI Assistant": 8, "Unassigned": 6, "Referral": 2},
+  "eventos": {"whatsapp_click": 3, "cafe_trade_preinscricao": 0, "ads_conversion_Contact_Us_1": 8, "calculadora_uso": 2, "form_start": 1},
+  "top5_paginas": [["/",158],["/cases.html",67],["/contato.html",30],["/solucoes.html",26],["/kit-pascoa-2027.html",15]]
+ },
+ "leads_mes": {"emails_contato_75lab_31d": 0, "cafe_preinscritos": 0, "pesquisa_com_email": 0, "whatsapp_click_ga4": 3, "total_confirmado": 0, "total_teto": 3, "nota": "cliques no WhatsApp nao confirmam conversa; mesmo contando os 3, fica abaixo de 4"},
+ "comparacao_ponto_zero": {"citacao_ia": "0 de 9 -> 8 de 9", "linkedin": "310 -> 316", "instagram": "180 (183 em 17/11) -> 210", "avaliacoes_cliente": "0 -> 0", "busca_google_cliques_28d": "0 -> 24"},
+ "tracao": {"batidos": ["citacao_ia"], "total": "1 de 6", "mais_perto": "busca (Google+Bing: 29 cliques de 30 e 1296 impressoes de 1000)"}
+}

@@ -62,6 +62,11 @@ PAGINAS = [
      {'demo': [{'t': 'Abrir os displays em AR', 'href': AR + 'ngv-displays/'}, {'t': 'Página de produto', 'href': 'https://projetos.75lab.com.br/produtos/ngv-displays/'}]}]},
    {'h2': 'Por que display modular', 'blocos': [{'p': 'Com um módulo só, a marca negocia uma estrutura, aprova um projeto de engenharia e troca apenas a comunicação a cada campanha ou marca. A ilha nasce dos mesmos módulos, sem molde novo.'}]},
   ],
+  'faq': [
+   {'q': 'O que é o Display Universal da NGV?', 'a': 'É um módulo de display de 62 × 65 cm de base e 170 cm de altura que atende quatro marcas da NGV. A estrutura é a mesma e mudam a arte e a ferragem: prateleiras para Vitalitabs e De Llares, gancheira para Bella Fio e Savedent.'},
+   {'q': 'Como quatro módulos viram uma ilha?', 'a': 'Quatro módulos encostados formam uma ilha de 112 × 112 × 170 cm, com uma marca por face. Não há molde novo: a ilha nasce dos mesmos módulos.'},
+   {'q': 'Qual é a vantagem de um display modular?', 'a': 'A marca negocia uma estrutura, aprova um projeto de engenharia e troca apenas a comunicação a cada campanha ou marca.'},
+   {'q': 'Dá para ver o display da NGV em realidade aumentada?', 'a': 'Dá. Os quatro displays, a ilha e o estande do Conexão Farma estão publicados em AR, com link aberto, e a página de produto tem QR para quem monta.'}],
   'relacionados': [('Ilha e ponta de gôndola', 'ilha-e-ponta-de-gondola.html'), ('Estandes', 'estandes.html')] + REL,
  },
  {
@@ -92,7 +97,7 @@ PAGINAS = [
  },
  {
   'slug': 'case-alltak-revest-facil', 'cliente': 'Alltak', 'imagem': '/img/cases/og-alltak.jpg', 'imagem_og': '/img/cases/og-alltak.jpg',
-  'titulo_seo': 'Case Alltak: estande Revest Fácil em AR e modo imersivo · 75 LAB',
+  'titulo_seo': 'Case Alltak: estande Revest Fácil em AR e imersivo · 75 LAB',
   'descricao': 'Estande Revest Fácil da Alltak, de 12 × 7 metros, em realidade aumentada e modo imersivo, com duas versões comparadas antes da construção.',
   'eyebrow': 'Case · Alltak', 'migalhas': [CAS, ('Alltak', None)],
   'h1': 'Alltak: o estande aprovado **andando dentro dele**.',
@@ -114,6 +119,11 @@ PAGINAS = [
      {'galeria': [{'img': 'img/g01-1.jpg', 'leg': 'Estande Future Print', 'href': 'cases.html'}, {'img': 'img/g06-1.jpg', 'leg': 'Estande Cambea Fortaleza', 'href': 'cases.html'},
                   {'img': 'img/g23-1.jpg', 'leg': 'Enxoval de revenda', 'href': 'cases.html'}, {'img': 'img/g53-1.jpg', 'leg': 'Experiência Leroy', 'href': 'cases.html'}]}]},
   ],
+  'faq': [
+   {'q': 'Qual é o tamanho do estande Revest Fácil da Alltak?', 'a': 'O estande tem 12 × 7 metros de área e 6,8 metros até o topo da testeira.'},
+   {'q': 'O que é o modo imersivo?', 'a': 'É uma forma de andar pelo estande no celular, sem usar a câmera, olhando ao redor como se estivesse dentro dele. Serve para conferir circulação e altura antes de construir.'},
+   {'q': 'Por que comparar duas revisões em AR?', 'a': 'Porque a decisão de testeira, altura e circulação muda quando o estande é visto em escala. As duas revisões ficaram na mesma página, com e sem testeira, para a equipe escolher vendo o estande.'},
+   {'q': 'A 75 LAB fez outros projetos com a Alltak?', 'a': 'Sim. A Alltak é cliente em estandes, enxovais e PDV. Os outros projetos estão no acervo de [cases](/cases.html).'}],
   'relacionados': [('Estandes', 'estandes.html')] + REL,
  },
 ]

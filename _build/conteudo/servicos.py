@@ -6,7 +6,7 @@ AR = 'https://projetos.75lab.com.br/ar/'
 SOL = ('Soluções', '/solucoes.html')
 REL_PADRAO = [('Realidade aumentada para PDV', 'realidade-aumentada-pdv.html'),
               ('Rastreamento de material de PDV', 'rastreamento-material-pdv.html'),
-              ('Cases detalhados', 'cases.html#detalhados'), ('Guias de PDV', 'guias.html')]
+              ('Cases detalhados', 'cases.html#destaques'), ('Guias de PDV', 'guias.html')]
 
 
 def g(n, leg):
@@ -17,7 +17,7 @@ PAGINAS = [
  {
   'slug': 'display-de-pdv', 'servico': 'Projeto e produção de display de PDV',
   'titulo_seo': 'Display de PDV para indústria: projeto e produção · 75 LAB',
-  'descricao': 'Displays de chão, de balcão, clip strips e modulares para a indústria, com engenharia, aprovação em realidade aumentada antes de produzir e rastreio por QR depois de instalado.',
+  'descricao': 'Displays de chão, de balcão, clip strips e modulares para a indústria, com engenharia, aprovação em realidade aumentada antes de produzir e rastreio por QR.',
   'eyebrow': 'Display de PDV', 'migalhas': [SOL, ('Display de PDV', None)],
   'h1': 'Display de PDV para a indústria, do projeto à **loja**.',
   'lead': 'Criamos, projetamos e produzimos displays que ficam de pé, aguentam o produto e chegam montados. Antes de produzir, você vê o display em tamanho real na sua gôndola pelo celular.',
@@ -145,7 +145,7 @@ PAGINAS = [
    {'q': 'Preciso instalar algum aplicativo para ver o estande em AR?', 'a': 'Não. O link abre no navegador do iPhone e do Android. No computador, o estande aparece em 3D com um QR para abrir no celular.'},
    {'q': 'A 75 LAB também cuida da montagem na feira?', 'a': 'Sim, com parceiros homologados de montagem e um responsável único da 75 LAB do projeto à desmontagem.'},
   ],
-  'relacionados': [('Realidade aumentada para PDV', 'realidade-aumentada-pdv.html'), ('Display de PDV', 'display-de-pdv.html'), ('Cases detalhados', 'cases.html#detalhados')],
+  'relacionados': [('Realidade aumentada para PDV', 'realidade-aumentada-pdv.html'), ('Display de PDV', 'display-de-pdv.html'), ('Cases detalhados', 'cases.html#destaques')],
  },
  {
   'slug': 'realidade-aumentada-pdv', 'servico': 'Realidade aumentada para PDV',

@@ -8,11 +8,14 @@ Uso, na raiz do repositório:
 Marcação aceita nos textos: [texto](url) vira link e **texto** vira negrito. Nunca use travessão.
 """
 import glob, html, importlib.util, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import molde as M
+from cinema import case_cinema, portfolio, carregar_cases, rolo
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 B = os.path.join(RAIZ, '_build')
 SITE = 'https://75lab.com.br'
-WHATS = 'https://wa.me/5511986765634'
+WHATS = M.whats()
 HOJE = __import__('datetime').date.today().isoformat()
 
 
@@ -84,69 +87,86 @@ PARES = [
 ]
 
 
-def molde():
-    h = open(os.path.join(RAIZ, 'sobre.html'), encoding='utf-8').read()
-    topo = h[:h.index('</header>') + len('</header>')]
-    rodape = h[h.index('<footer>'):]
-    return topo, rodape
+def molde(lang='pt'):
+    return M.topo(lang), M.rodape(lang)
+
+
+def data_br(iso):
+    a, m, d = iso.split('-'); return f'{d}/{m}/{a}'
+
+
+def fontes_html(fontes):
+    if not fontes: return ''
+    return '<div class="fontes"><h2>FONTES</h2><ol>' + ''.join(f'<li>{inline(f)}</li>' for f in fontes) + '</ol></div>'
+
+
+def absolutiza(t):
+    """Troca caminho relativo por absoluto em href/src, fora de <script>. Assim a página funciona em qualquer pasta, sem <base>."""
+    partes = re.split(r'(<script.*?</script>)', t, flags=re.S)
+    rx = re.compile(r'(\s(?:href|src|poster))="(?!https?:|/|#|mailto:|tel:|data:|javascript:|\{)([^"]+)"')
+    return ''.join(x if x.startswith('<script') else rx.sub(r'\1="/\2"', x) for x in partes)
 
 
 def pagina(p, tipo, lang='pt'):
-    topo, rodape = molde()
+    topo, rodape = molde(lang)
     u = UI[lang]
-    if lang != 'pt':
-        topo = topo.replace('<html lang="pt-BR"', f'<html lang="{u["html"]}"', 1)
-        topo = topo.replace('<head>', f'<head>\n<base href="/">\n<script>try{{localStorage.setItem("lang75","{lang}")}}catch(e){{}}</script>', 1)
     migalhas = p['migalhas']  # [(nome, caminho)]
-    crumbs = f'<a href="{u["home"]}">{u["inicio"]}</a>' + (' / ' if migalhas else '') + ' / '.join(
-        (f'<a href="{c.lstrip("/")}">{html.escape(n)}</a>' if c else html.escape(n)) for n, c in migalhas)
+    crumbs = f'<a href="{u["home"] if lang != "pt" else "/"}">{u["inicio"]}</a>' + (' / ' if migalhas else '') + ' / '.join(
+        (f'<a href="{c}">{html.escape(n)}</a>' if c else html.escape(n)) for n, c in migalhas)
     secoes = []
     for s in p['secoes']:
         secoes.append(f'<h2>{inline(s["h2"])}</h2>' + ''.join(bloco(b) for b in s['blocos']))
     faq = ''
     if p.get('faq'):
-        faq = f'<h2>{u["faq"]}</h2><div class="faq">' + ''.join(
+        faq = f'<h2 id="faq">{u["faq"]}</h2><div class="faq">' + ''.join(
             f'<details><summary>{inline(f["q"])}</summary><p>{inline(f["a"])}</p></details>' for f in p['faq']) + '</div>'
     rel = ''
     if p.get('relacionados'):
-        rel = f'<div class="rel"><span class="k">{u["rel"]}</span>' + ''.join(
-            f'<a href="{u}">{html.escape(t)}</a>' for t, u in p['relacionados']) + '</div>'
+        rel = f'<nav class="rel" aria-label="{u["rel"]}"><span class="k">{u["rel"]}</span>' + ''.join(
+            f'<a href="{u}">{html.escape(t)}</a>' for t, u in p['relacionados']) + '</nav>'
     cta = p.get('cta') or u['cta']
+    contato = WHATS if lang != 'pt' else '/contato.html'
+    autor = (f'<p class="autor"><span>Por <b>75 LAB</b>, time de engenharia e trade</span><span>Atualizado em {data_br(HOJE)}</span></p>'
+             if tipo == 'guia' else '')
     meio = f'''
-<section class="phero"><span class="glow g1"></span><span class="glow g2"></span>
+<section class="phero">
   <div class="wrap inner">
-    <div class="crumbs fx">{crumbs}</div>
-    <span class="eyebrow fx" data-n="">{html.escape(p['eyebrow'])}</span>
-    <h1 class="fx" data-fx="left">{inline(p['h1']).replace('<strong>','<em>').replace('</strong>','</em>')}</h1>
-    <p class="fx">{inline(p['lead'])}</p>
+    <nav class="crumbs" aria-label="Você está em">{crumbs}</nav>
+    <span class="eyebrow">{html.escape(p['eyebrow'])}</span>
+    <h1>{inline(p['h1']).replace('<strong>','<em>').replace('</strong>','</em>')}</h1>
+    <p>{inline(p['lead'])}</p>
+    <div class="acoes"><a class="btn btn--lime" href="{contato}">{u['band_btn']} <span class="arr">→</span></a><a class="btn btn--fio" href="{WHATS}" target="_blank" rel="noopener">{u['whats']} <span class="arr">→</span></a></div>
   </div>
 </section>
-<section class="section--paper artigo">
+<section class="artigo">
   <div class="wrap art-grid">
     <article class="art-main">
       <p class="resumo">{inline(p['resumo'])}</p>
+      {autor}
       {''.join(secoes)}
       {faq}
+      {fontes_html(p.get('fontes'))}
     </article>
     <aside class="art-aside">
       <div class="cta-card"><span class="k">{html.escape(cta['k'])}</span><h3>{html.escape(cta['h'])}</h3><p>{html.escape(cta['p'])}</p>
-        <a class="btn btn--onink" href="{WHATS}" target="_blank" rel="noopener">{u['whats']} <span class="arr">→</span></a></div>
+        <a class="btn btn--lime" href="{WHATS}" target="_blank" rel="noopener">{u['whats']} <span class="arr">→</span></a>
+        {'<a class="btn btn--claro" href="/contato.html">Pedir orçamento <span class="arr">→</span></a>' if lang == 'pt' else ''}</div>
       {rel}
     </aside>
   </div>
 </section>
 <section class="cta-band">
   <div class="wrap">
-    <span class="eyebrow plain fx">{u['band_k']}</span>
-    <h2 class="fx" data-fx="scale">{u['band_h']}</h2>
-    <a class="btn btn--lg fx" href="{WHATS if lang != 'pt' else 'contato.html'}" data-magnetic>{u['band_btn']} <span class="arr">→</span></a>
+    <span class="eyebrow">{u['band_k']}</span>
+    <h2>{u['band_h']}</h2>
+    <a class="btn btn--lg" href="{contato}">{u['band_btn']} <span class="arr">→</span></a>
   </div>
 </section>
 
 '''
     destino = os.path.join(RAIZ, p['slug'] + '.html')
     os.makedirs(os.path.dirname(destino), exist_ok=True)
-    open(destino, 'w', encoding='utf-8').write(topo + meio + rodape)
+    open(destino, 'w', encoding='utf-8').write(topo + absolutiza(meio) + rodape)
 
     url = f'{SITE}/{p["slug"]}.html'
     ld = []
@@ -164,6 +184,7 @@ def pagina(p, tipo, lang='pt'):
                    'author': {'@id': SITE + '/#org'}, 'publisher': {'@id': SITE + '/#org'},
                    'datePublished': p.get('data', HOJE), 'dateModified': HOJE, 'inLanguage': u['html'],
                    'mainEntityOfPage': url, 'image': SITE + p.get('imagem', '/img/og-75lab.jpg'),
+                   'citation': [re.sub(r'\*\*|\[|\]\([^)]*\)', '', f) for f in p.get('fontes', [])],
                    'keywords': ', '.join(p.get('palavras_chave', []))})
     if p.get('faq'):
         ld.append({'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
@@ -200,11 +221,18 @@ def guia_de_json(g):
         secoes.append({'h2': s['h2'], 'blocos': blocos})
     return {'slug': g['slug'], 'titulo_seo': g['titulo_seo'], 'descricao': g['descricao'], 'eyebrow': 'Guia',
             'h1': g['titulo'], 'lead': g['descricao'], 'resumo': g['resumo'], 'secoes': secoes,
-            'faq': g.get('faq', []), 'palavras_chave': g.get('palavras_chave', []),
+            'faq': g.get('faq', []), 'palavras_chave': g.get('palavras_chave', []), 'fontes': g.get('fontes', []),
             'migalhas': [('Guias', '/guias.html'), (g['titulo'].split(':')[0], None)],
             'relacionados': [('Kit Páscoa 2027 (PDF grátis)', 'kit-pascoa-2027.html'), ('Calculadora de display de PDV', 'calculadora-display-pdv.html'), ('Display de PDV', 'display-de-pdv.html'), ('Realidade aumentada para PDV', 'realidade-aumentada-pdv.html'),
                              ('Todos os guias', 'guias.html')],
             'prioridade': '0.7', 'data': g.get('data', HOJE)}
+
+
+FAQ_GUIAS = [
+    ('Os guias da 75 LAB são gratuitos?', 'Sim. Todos os guias, o glossário, a calculadora de display e o Kit Páscoa são abertos e gratuitos, sem cadastro para ler.'),
+    ('Quem escreve os guias?', 'O time de engenharia e trade da 75 LAB, a partir de projetos reais de display, ponta de gôndola, enxoval e estande. Cada guia traz a data da última revisão.'),
+    ('Posso usar os guias em treinamento interno?', 'Pode. Cite a 75 LAB como fonte e, se precisar de uma versão com a sua marca e os seus produtos, fale com a gente.'),
+]
 
 
 def indice_guias(guias):
@@ -220,22 +248,55 @@ def indice_guias(guias):
         f'<a class="lcard" href="{g["slug"]}.html"><span class="k">Guia</span><h3>{html.escape(g["titulo"])}</h3>'
         f'<p>{html.escape(g["resumo"][:180].rsplit(" ", 1)[0])}...</p><span class="go">Ler guia →</span></a>' for g in guias)
     meio = f'''
-<section class="phero"><span class="glow g1"></span><span class="glow g2"></span>
+<section class="phero">
   <div class="wrap inner">
-    <div class="crumbs fx"><a href="index.html">Início</a> / Guias</div>
-    <span class="eyebrow fx" data-n="">Guias</span>
-    <h1 class="fx" data-fx="left">Guias práticos de <em>PDV</em>.</h1>
-    <p class="fx">O que a 75 LAB aprendeu projetando e produzindo PDV para a indústria, escrito para quem toca trade marketing no dia a dia.</p>
+    <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / Guias</nav>
+    <span class="eyebrow">Guias</span>
+    <h1>Guias práticos de <em>PDV</em>.</h1>
+    <p>O que a 75 LAB aprendeu projetando e produzindo PDV para a indústria, escrito para quem toca trade marketing no dia a dia.</p>
   </div>
 </section>
 <section class="section section--paper">
   <div class="wrap"><div class="lista-cards">{cards}</div></div>
 </section>
+{M.faq_html(FAQ_GUIAS, 'Sobre os guias')}
+{M.chamada()}
 '''
     open(os.path.join(RAIZ, 'guias.html'), 'w', encoding='utf-8').write(topo + meio + rodape)
-    return {'titulo': 'Guias práticos de PDV e trade marketing · 75 LAB',
+    return {'faq_auto': True, 'titulo': 'Guias práticos de PDV e trade marketing · 75 LAB',
             'descricao': 'Guias da 75 LAB sobre display de PDV, materiais, estabilidade, executivo técnico, realidade aumentada e rastreamento de material de PDV.',
             'prioridade': '0.8', 'migalhas': [('Guias', '/guias.html')], 'ld': []}
+
+
+def extrair_faq(corpo):
+    """Perguntas escritas no HTML (details/summary) viram dados estruturados, sem repetir o texto em outro lugar."""
+    limpo = lambda x: html.unescape(re.sub(r'<[^>]+>', '', x)).strip()
+    return [(limpo(q), limpo(a)) for q, a in re.findall(r'<details[^>]*>\s*<summary>(.*?)</summary>(.*?)</details>', corpo, flags=re.S)]
+
+
+def faq_ld(url, itens):
+    return {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in itens]}
+
+
+def fichas(corpo, meta):
+    """Marcadores aceitos nas páginas livres: {{faq}} {{chamada}} {{form}} {{fontes}} {{whats}} {{ico:nome}} {{claq:01|Texto}}."""
+    faq = [(inline(q), inline(a)) for q, a in meta.get('faq', [])]
+    bloco_faq = M.faq_html(faq, meta.get('faq_titulo', 'Perguntas frequentes'), meta.get('faq_apoio', '')) if faq else ''
+    fontes = ''
+    if meta.get('fontes'):
+        fontes = ('<section class="sec sec--papel2" style="padding:44px 0"><div class="wrap"><div class="fontes" style="margin:0;padding:0;background:none"><h2 style="font-family:var(--mono);font-size:12px;letter-spacing:.12em;margin-bottom:10px">FONTES CITADAS NESTA PÁGINA</h2><ol style="list-style:decimal;padding-left:20px;display:grid;gap:6px;font-size:14px">'
+                  + ''.join(f'<li>{inline(f)}</li>' for f in meta['fontes']) + '</ol></div></div></section>')
+    if faq and '{{faq}}' not in corpo:
+        corpo += '\n{{faq}}\n' + ('' if 'class="chamada"' in corpo or '{{chamada}}' in corpo or 'cta-band' in corpo else '{{chamada}}\n')
+    if fontes and '{{fontes}}' not in corpo:
+        corpo += '\n{{fontes}}\n'
+    corpo = corpo.replace('{{faq}}', bloco_faq).replace('{{chamada}}', M.chamada()).replace('{{form}}', M.formulario(meta['slug']))
+    corpo = corpo.replace('{{fontes}}', fontes).replace('{{whats}}', M.whats())
+    corpo = re.sub(r'\{\{ico:([a-z]+)\}\}', lambda m: M.ico(m.group(1)), corpo)
+    corpo = re.sub(r'\{\{claq:([^|}]+)\|([^}]+)\}\}', lambda m: M.claq(m.group(1), m.group(2)), corpo)
+    corpo = re.sub(r'\{\{chamada:([^|}]+)\|([^}]+)\}\}', lambda m: M.chamada(m.group(1), m.group(2)), corpo)
+    return corpo
 
 
 def main():
@@ -253,23 +314,68 @@ def main():
         extra[g['slug'] + '.html'] = pagina(guia_de_json(g), 'guia')
     extra['guias.html'] = indice_guias(guias)
     paginas_traduzidas(extra)
-    # páginas livres: _build/conteudo/livres/*.html, 1ª linha = <!--{json com slug, titulo, descricao, prioridade, migalhas}-->
     topo, rodape = molde()
+
+    # cases em cenas: _build/conteudo/cases-json/*.json
+    pub, ras, erros = carregar_cases()
+    for i, c in enumerate(pub):
+        miolo, reg = case_cinema(c, pub[i - 1] if i else None, pub[i + 1] if i + 1 < len(pub) else None)
+        open(os.path.join(RAIZ, c['slug'] + '.html'), 'w', encoding='utf-8').write(M.topo('pt') + miolo + rodape)
+        extra[c['slug'] + '.html'] = reg
+    pasta_ras = os.path.join(B, 'rascunhos')
+    os.makedirs(pasta_ras, exist_ok=True)
+    for velho in glob.glob(os.path.join(pasta_ras, '*.html')):
+        os.remove(velho)
+    for c in ras:
+        miolo, _ = case_cinema(c, rascunho=True)
+        t = M.topo('pt').replace('<!-- seo:inicio -->\n<!-- seo:fim -->', f'<title>RASCUNHO · {html.escape(c["cliente"])}</title>\n<meta name="robots" content="noindex, nofollow">')
+        open(os.path.join(pasta_ras, c['slug'] + '.html'), 'w', encoding='utf-8').write(t + miolo + rodape)
+    # índice local dos rascunhos, para o dono revisar e liberar (a pasta _build é bloqueada no servidor)
+    linhas = ''.join(
+        f'<tr><td><a href="/_build/rascunhos/{c["slug"]}.html">{html.escape(c["cliente"])}</a></td><td>{html.escape(c["projeto"])}</td>'
+        f'<td>{html.escape(c.get("status", ""))}</td><td>{html.escape(c.get("motivo_publicar", ""))}</td></tr>' for c in ras)
+    idx = (M.topo('pt').replace('<!-- seo:inicio -->\n<!-- seo:fim -->', '<title>Rascunhos de cases · uso interno</title>\n<meta name="robots" content="noindex, nofollow">')
+           + f'<section class="sec sec--paper"><div class="wrap"><h1 style="font-size:clamp(40px,6vw,90px)">Rascunhos de cases</h1>'
+             f'<p class="txt-g" style="margin:14px 0 26px">{len(ras)} páginas prontas e fora do ar. Para publicar uma, troque "publicar" para true no JSON em _build/conteudo/cases-json e rode o gerador.</p>'
+             f'<div class="tabela"><table><thead><tr><th>Cliente</th><th>Projeto</th><th>Situação</th><th>Por que está fora do ar</th></tr></thead><tbody>{linhas}</tbody></table></div></div></section>' + rodape)
+    open(os.path.join(pasta_ras, 'index.html'), 'w', encoding='utf-8').write(idx)
+    corpo, reg = portfolio(pub)
+    open(os.path.join(RAIZ, 'cases.html'), 'w', encoding='utf-8').write(topo + corpo + rodape)
+    extra['cases.html'] = reg
+
+    # páginas livres: _build/conteudo/livres/*.html, 1ª linha = <!--{json com slug, titulo, descricao, prioridade, migalhas, faq, fontes}-->
     for arq in sorted(glob.glob(os.path.join(B, 'conteudo', 'livres', '*.html'))):
         t = open(arq, encoding='utf-8').read()
         meta = json.loads(t[t.index('<!--') + 4:t.index('-->')])
-        corpo = t[t.index('-->') + 3:]
-        open(os.path.join(RAIZ, meta['slug'] + '.html'), 'w', encoding='utf-8').write(topo + '\n' + corpo + '\n' + rodape)
-        extra[meta['slug'] + '.html'] = {'titulo': meta['titulo'], 'descricao': meta['descricao'],
-                                         'prioridade': meta.get('prioridade', '0.6'), 'migalhas': meta.get('migalhas', []), 'ld': meta.get('ld', [])}
-    # trava de qualidade: nada de travessão nas páginas geradas
+        corpo = absolutiza(fichas(t[t.index('-->') + 3:], meta).replace('<!--CASES_ROLO-->', rolo(pub)))
+        open(os.path.join(RAIZ, meta['slug'] + '.html'), 'w', encoding='utf-8').write(M.topo('pt', meta.get('cor')) + '\n' + corpo + '\n' + rodape)
+        ld = list(meta.get('ld', []))
+        url = f'{SITE}/' + ('' if meta['slug'] == 'index' else meta['slug'] + '.html')
+        perguntas = extrair_faq(corpo)
+        if perguntas and not any(x.get('@type') == 'FAQPage' for x in ld):
+            ld.append(faq_ld(url, perguntas))
+        extra[meta['slug'] + '.html'] = {'titulo': meta['titulo'], 'descricao': meta['descricao'], 'tipo': meta.get('tipo', 'website'),
+                                         'prioridade': meta.get('prioridade', '0.6'), 'migalhas': meta.get('migalhas', []), 'ld': ld,
+                                         'imagem': meta.get('imagem'), 'noindex': meta.get('noindex', False)}
+    if extra.get('guias.html', {}).pop('faq_auto', None):
+        extra['guias.html']['ld'] = [faq_ld(SITE + '/guias.html', FAQ_GUIAS)]
+
+    # travas de qualidade: sem travessão, um h1 por página e FAQ em toda página de conteúdo
+    avisos = []
     for arq in extra:
         t = open(os.path.join(RAIZ, arq), encoding='utf-8').read()
-        corpo = t[t.index('<section class="phero"'):t.index('<footer>')]
+        corpo = t[t.index('<main'):t.index('</main>')]
         if '—' in corpo or '–' in corpo:
             sys.exit(f'travessão em {arq}: corrija o conteúdo')
+        if len(re.findall(r'<h1[ >]', corpo)) != 1:
+            sys.exit(f'{arq}: precisa de exatamente um h1')
+        if '<details' not in corpo and not arq.startswith(('en/', 'es/')) and arq not in ('links.html',) and not extra[arq].get('noindex'):
+            avisos.append(arq)
+        extra[arq]['precisa_3d'] = 'data-mv' in corpo
     json.dump(extra, open(os.path.join(B, 'paginas_extra.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print(f'ok: {len(extra)} páginas geradas')
+    print(f'ok: {len(extra)} páginas geradas · {len(pub)} cases em cenas · {len(ras)} rascunhos em _build/rascunhos/')
+    for x in erros: print('  case recusado:', x)
+    if avisos: print('  sem FAQ:', ', '.join(avisos))
 
 
 if __name__ == '__main__':

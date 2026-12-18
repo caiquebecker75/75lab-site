@@ -1,0 +1,278 @@
+"""Páginas de case em cenas (desafio, solução, execução, resultados esperados) e o portfólio.
+Fonte: _build/conteudo/cases-json/<slug>.json (formato no LEIAME.md da pasta) e _build/conteudo/portfolio.json."""
+import glob, html, json, os, re
+import molde as M
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+B = os.path.join(RAIZ, '_build')
+SITE = M.SITE
+VETADOS = ('pokémon', 'pokemon', 'savencia', 'polenghi', 'polenguinho', 'frescatino', 'split hw', '75search')
+e = lambda s: html.escape(str(s), quote=True)
+
+
+def limpa(s):
+    return re.sub(r'\s*[—–]\s*', ', ', str(s)).strip()
+
+
+def _lum(hexa):
+    h = hexa.lstrip('#')
+    if len(h) == 3: h = ''.join(c * 2 for c in h)
+    r, g, b = (int(h[i:i + 2], 16) / 255 for i in (0, 2, 4))
+    f = lambda c: c / 12.92 if c <= .03928 else ((c + .055) / 1.055) ** 2.4
+    return .2126 * f(r) + .7152 * f(g) + .0722 * f(b)
+
+
+def cores(cor):
+    if not re.fullmatch(r'#[0-9a-fA-F]{3}(?:[0-9a-fA-F]{3})?', cor or ''):
+        cor = '#C0EE4E'
+    l = _lum(cor)
+    return f'--cor:{cor};--cor-t:{"#000" if l > .32 else "#fff"};--cor-c:{cor if l > .16 else "#fff"}'
+
+
+def carregar_cases():
+    """Lê os JSON, valida o mínimo e separa publicados de rascunhos."""
+    pub, ras, erros = [], [], []
+    for arq in sorted(glob.glob(os.path.join(B, 'conteudo', 'cases-json', '*.json'))):
+        try:
+            c = json.load(open(arq, encoding='utf-8'))
+        except Exception as ex:
+            erros.append(f'{os.path.basename(arq)}: JSON inválido ({ex})'); continue
+        falta = [k for k in ('slug', 'cliente', 'projeto', 'titulo', 'resumo', 'desafio', 'solucao', 'execucao', 'resultados_esperados', 'imagens') if not c.get(k)]
+        if falta:
+            erros.append(f'{c.get("slug", arq)}: faltam {falta}'); continue
+        texto = json.dumps({k: v for k, v in c.items() if k not in ('fontes_internas', 'duvidas', 'motivo_publicar')}, ensure_ascii=False).lower()
+        veto = [v for v in VETADOS if v in texto]
+        if veto:
+            erros.append(f'{c["slug"]}: cita marca vetada {veto}'); continue
+        c['imagens'] = [i for i in c['imagens'] if os.path.exists(os.path.join(RAIZ, i['arq']))]
+        if not c['imagens']:
+            erros.append(f'{c["slug"]}: nenhuma imagem encontrada'); continue
+        if not c['slug'].startswith('case-'):
+            c['slug'] = 'case-' + c['slug']
+        (pub if c.get('publicar') else ras).append(c)
+    ordem = {'entregue': 0, 'em-producao': 1, 'proposta': 2}
+    pub.sort(key=lambda c: (ordem.get(c.get('status'), 3), -len(c['imagens']), c['cliente']))
+    return pub, ras, erros
+
+
+def _paras(lista):
+    return ''.join(f'<p>{e(limpa(p))}</p>' for p in lista)
+
+
+def _tela(img, rot=''):
+    tom = f'<span class="tomada" aria-hidden="true"><b>{e(rot)}</b><span>75 LAB</span></span>' if rot else ''
+    return (f'<figure class="ktela">{tom}<img loading="lazy" src="/{e(img["arq"])}" alt="{e(limpa(img.get("alt") or img.get("leg", "")))}">'
+            f'<figcaption>{e(limpa(img.get("leg", "")))}</figcaption></figure>')
+
+
+def _par(a, b):
+    f = lambda i: (f'<figure><img loading="lazy" src="/{e(i["arq"])}" alt="{e(limpa(i.get("alt") or i.get("leg", "")))}">'
+                   f'<figcaption>{e(limpa(i.get("leg", "")))}</figcaption></figure>')
+    return f'<div class="kpar">{f(a)}{f(b)}</div>'
+
+
+def case_cinema(c, ant=None, prox=None, rascunho=False):
+    """Devolve (html_do_miolo, registro_para_seo)."""
+    slug, cli, proj = c['slug'], limpa(c['cliente']), limpa(c['projeto'])
+    url = f'{SITE}/{slug}.html'
+    im = c['imagens']
+    capa = im[0]
+    resto = im[1:]
+    pega = lambda: resto.pop(0) if resto else None
+    status = {'entregue': 'Projeto entregue', 'em-producao': 'Em produção', 'proposta': 'Projeto proposto'}.get(c.get('status'), 'Projeto')
+    ficha = [(limpa(k), limpa(v)) for k, v in c.get('ficha', [])][:5] + [('Situação', status)]
+    ficha_html = ''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k, v in ficha)
+    nums = ''.join(f'<div><b>{e(limpa(n))}</b><span>{e(limpa(l))}</span></div>' for n, l in c.get('numeros', [])[:4])
+    i1 = pega()
+    bloco3d = ''
+    m3 = c.get('modelo3d') or {}
+    if m3.get('glb'):
+        poster = '/' + m3['poster'] if m3.get('poster') and os.path.exists(os.path.join(RAIZ, m3['poster'])) else '/' + capa['arq']
+        ios = f' ios-src="{e(m3["usdz"])}"' if m3.get('usdz') else ''
+        bloco3d = f'''<section class="k3d" aria-labelledby="t3d">
+  <div class="wrap k3d-grid">
+    <div>{M.claq('3D', 'Gire, aproxime, leve para a loja')}<h2 id="t3d">A peça de verdade, em 3D.</h2>
+      <p>{e(limpa(m3.get('leg') or 'Este é o modelo usado para aprovar o projeto. No celular, toque em ver na loja e a peça aparece em tamanho real no seu espaço.'))}</p></div>
+    <div><div class="k3d-palco"><model-viewer data-mv src="{e(m3['glb'])}"{ios} poster="{e(poster)}" alt="Modelo 3D: {e(proj)} para {e(cli)}" camera-controls auto-rotate rotation-per-second="18deg" shadow-intensity="1" ar ar-modes="webxr scene-viewer quick-look" loading="lazy" reveal="auto" touch-action="pan-y"><img slot="poster" src="{e(poster)}" alt="{e(proj)} para {e(cli)}" loading="lazy"></model-viewer></div><p class="k3d-leg"><span>Modelo 3D do projeto</span><span>Arraste para girar</span></p></div>
+  </div>
+</section>'''
+    par = ''
+    if len(resto) >= 2:
+        par = _par(pega(), pega())
+    i2 = pega()
+    medidos = ''
+    if c.get('resultados_medidos'):
+        medidos = ('<h3 style="margin:44px 0 6px;font-size:clamp(30px,3.6vw,52px)">O que já foi medido</h3><ul class="kres">'
+                   + ''.join(f'<li>{e(limpa(r))}</li>' for r in c['resultados_medidos']) + '</ul>')
+    galeria = ''
+    if resto:
+        galeria = ('<div class="pelicula" tabindex="0" aria-label="Mais imagens do projeto"><div class="pelicula-t">' + ''.join(
+            f'<figure class="quadro"><img loading="lazy" src="/{e(g["arq"])}" alt="{e(limpa(g.get("alt") or g.get("leg", "")))}">'
+            f'<figcaption class="quadro-c"><p>{e(limpa(g.get("leg", "")))}</p></figcaption></figure>' for g in resto) + '</div></div>')
+    links = ''.join(f'<a class="btn btn--fio" href="{e(l["u"])}" target="_blank" rel="noopener">{e(limpa(l["t"]))} <span class="arr">→</span></a>'
+                    for l in c.get('links', []) if l.get('u', '').startswith('https://'))
+    faq = [(e(limpa(f['q'])), e(limpa(f['a']))) for f in c.get('faq', [])]
+    viz = ''
+    if ant or prox:
+        a = f'<a href="/{ant["slug"]}.html" rel="prev"><small>← Case anterior</small><b>{e(limpa(ant["cliente"]))}</b><span>{e(limpa(ant["projeto"]))}</span></a>' if ant else '<a href="/cases.html"><small>← Voltar</small><b>Todos os cases</b></a>'
+        p = f'<a href="/{prox["slug"]}.html" rel="next"><small>Próximo case →</small><b>{e(limpa(prox["cliente"]))}</b><span>{e(limpa(prox["projeto"]))}</span></a>' if prox else '<a href="/cases.html"><small>Ver tudo →</small><b>Todos os cases</b></a>'
+        viz = f'<nav class="kprox" aria-label="Outros cases">{a}{p}</nav>'
+    nt = len(limpa(c['titulo']))
+    tam = ' kapa--g' if nt > 58 else ' kapa--m' if nt > 34 else ''
+    fx = f'<span>{e(cli)}</span><span>{e(proj)}</span>' * 3
+    faixa = f'<div class="kfaixa" aria-hidden="true"><div>{fx}{fx}</div></div>'
+    aviso = ('<p class="rascunho">Rascunho interno · fora do site público até a 75 LAB liberar · '
+             + e(limpa(c.get('motivo_publicar', ''))) + '</p>') if rascunho else ''
+    miolo = f'''<article class="kase" style="{cores(c.get('cor'))}">
+{aviso}
+<div class="kprog" aria-hidden="true"></div>
+<header class="kapa{tam}">
+  <img src="/{e(capa['arq'])}" alt="{e(limpa(capa.get('alt') or capa.get('leg', '')))}" fetchpriority="high">
+  <div class="kapa-topo"><div class="wrap">
+    <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / <a href="/cases.html">Cases</a> / {e(cli)}</nav>
+    {M.claq('CASE', f"{limpa(c.get('categoria', 'Projeto'))} · {c.get('ano', '')}")}
+  </div></div>
+  <div class="wrap kapa-c">
+    <p class="cli"><b>{e(cli)}</b><span>{e(proj)}</span></p>
+    <h1>{e(limpa(c['titulo']))}</h1>
+    <div class="kapa-base"><p>{e(limpa(c['resumo']))}</p><span class="rolar" aria-hidden="true">Role</span></div>
+  </div>
+</header>
+<dl class="kficha"><div class="wrap">{ficha_html}</div></dl>
+{faixa}
+
+<section class="kato kato--white" id="desafio" aria-labelledby="t1">
+  <div class="wrap kato-grid">
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">01</div><h2 id="t1">O desafio</h2></div>
+    <div class="kato-txt">{_paras(c['desafio'])}</div>
+  </div>
+</section>
+{_tela(i1, 'Vista 01') if i1 else ''}
+<section class="kato kato--ink" id="solucao" aria-labelledby="t2">
+  <div class="wrap kato-grid">
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">02</div><h2 id="t2">A solução</h2></div>
+    <div class="kato-txt">{_paras(c['solucao'])}{f'<div class="knums">{nums}</div>' if nums else ''}</div>
+  </div>
+</section>
+{bloco3d}
+{par}
+<section class="kato kato--white" id="execucao" aria-labelledby="t3">
+  <div class="wrap kato-grid">
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">03</div><h2 id="t3">A execução</h2></div>
+    <div class="kato-txt">{_paras(c['execucao'])}{f'<div class="acoes">{links}</div>' if links else ''}</div>
+  </div>
+</section>
+{_tela(i2, 'Vista 02') if i2 else ''}
+<section class="kato kato--cor" id="resultados" aria-labelledby="t4">
+  <div class="wrap kato-grid">
+    <div class="kato-cab"><div class="kato-n" aria-hidden="true">04</div><h2 id="t4">Resultados esperados</h2></div>
+    <div class="kato-txt"><ul class="kres">{''.join(f'<li>{e(limpa(r))}</li>' for r in c['resultados_esperados'])}</ul>{medidos}
+      <p class="kres-nota">Resultados esperados são os objetivos para os quais o projeto foi desenhado. Não são números medidos.</p></div>
+  </div>
+</section>
+{galeria}
+{M.faq_html(faq, f'Sobre o projeto {e(cli)}', 'O que mais perguntam sobre este case.') if faq else ''}
+{M.chamada('Quer um projeto assim <em>na sua gôndola?</em>', 'Conte o produto, o canal e o prazo. A gente responde com o caminho e o cronograma.')}
+{viz}
+</article>
+'''
+    ld = [{'@type': 'CreativeWork', '@id': url + '#case', 'name': limpa(c['titulo']), 'headline': limpa(c['titulo']),
+           'description': limpa(c.get('descricao') or c['resumo']), 'creator': {'@id': SITE + '/#org'},
+           'about': {'@type': 'Organization', 'name': cli}, 'genre': limpa(c.get('categoria', '')),
+           'image': [SITE + '/' + i['arq'] for i in im[:4]], 'url': url, 'inLanguage': 'pt-BR',
+           'creativeWorkStatus': status}]
+    if faq:
+        ld.append({'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
+            {'@type': 'Question', 'name': html.unescape(q), 'acceptedAnswer': {'@type': 'Answer', 'text': html.unescape(a)}} for q, a in faq]})
+    reg = {'titulo': limpa(c.get('titulo_seo') or f'Case {cli}: {proj} · 75 LAB')[:70],
+           'descricao': limpa(c.get('descricao') or c['resumo'])[:170], 'prioridade': '0.8', 'tipo': 'article',
+           'imagem': '/' + capa['arq'], 'ld': ld, 'migalhas': [('Cases', '/cases.html'), (cli, f'/{slug}.html')],
+           'precisa_3d': bool(bloco3d)}
+    return miolo, reg
+
+
+def rolo(cases_pub, n=10):
+    """Quadros do rolo de cases da home."""
+    q = ''.join(
+        f'<a class="quadro" href="/{c["slug"]}.html"><img loading="lazy" src="/{e(c["imagens"][0]["arq"])}" alt="{e(limpa(c["imagens"][0].get("alt") or c["titulo"]))}">'
+        f'<div class="quadro-c"><span class="n">{e(limpa(c["cliente"]))} · {e(limpa(c.get("categoria", "")))}</span><h3>{e(limpa(c["projeto"]))}</h3>'
+        f'<p>{e(limpa(c["resumo"]))[:120].rsplit(" ", 1)[0]}...</p><span class="go">Ver o case →</span></div></a>' for c in cases_pub[:n])
+    q += ('<a class="quadro" href="/case-ngv-display-universal.html"><img loading="lazy" src="/img/cases/ngv-ilha.webp" alt="Ilha de quatro faces da NGV" style="object-fit:contain">'
+          '<div class="quadro-c"><span class="n">NGV · Material de PDV</span><h3>Um display para quatro marcas</h3><p>Display Universal adaptado para quatro marcas, ilha de quatro faces e estande, tudo em AR.</p><span class="go">Ver o case →</span></div></a>'
+          '<a class="quadro" href="/case-alltak-revest-facil.html"><img loading="lazy" src="/img/cases/alltak-r05.webp" alt="Estande Revest Fácil da Alltak" style="object-fit:contain">'
+          '<div class="quadro-c"><span class="n">Alltak · Estande</span><h3>Estande Revest Fácil</h3><p>Estande de 12 por 7 metros aprovado em AR e modo imersivo antes da construção.</p><span class="go">Ver o case →</span></div></a>'
+          '<a class="quadro" href="/cases.html"><div class="quadro-c" style="justify-content:center;min-height:300px"><span class="n">Acervo</span><h3>Mais 84 trabalhos</h3><p>Display, ponta de gôndola, enxoval, estande, evento e promoção.</p><span class="go">Abrir o portfólio →</span></div></a>')
+    return q
+
+
+# ---------- portfólio ----------
+CATS = [('all', 'Todos'), ('pdv', 'Material de PDV'), ('ativacao', 'Ativações'), ('stand', 'Estandes'), ('evento', 'Eventos'),
+        ('promo', 'Promoção'), ('campanha', 'Campanhas'), ('digital', 'Digital')]
+FAQ_CASES = [
+    ('Quantos cases a 75 LAB tem publicados?', 'O acervo desta página reúne 84 projetos de material de PDV, ativações, estandes, eventos, promoções, campanhas e digital. Os projetos em destaque no topo têm página própria, com desafio, solução, execução e resultados esperados.'),
+    ('Os resultados dos cases são reais?', 'Cada case separa o que foi medido do que era esperado. Resultado esperado é o objetivo para o qual o projeto foi desenhado. Número medido só aparece quando existe fonte.'),
+    ('Posso ver um display em realidade aumentada antes de contratar?', 'Pode. Vários cases têm o modelo 3D na própria página: no celular, o display aparece em tamanho real no seu espaço, sem instalar aplicativo.'),
+    ('Como peço um projeto parecido com um destes cases?', 'Mande o produto, o canal e o prazo pelo formulário ou pelo WhatsApp (11) 98676-5634. A 75 LAB responde com o caminho e o cronograma em até um dia útil.'),
+]
+
+
+def portfolio(cases_pub):
+    acervo = json.load(open(os.path.join(B, 'conteudo', 'portfolio.json'), encoding='utf-8'))
+    dest = ''.join(
+        f'<a class="dcase" href="/{c["slug"]}.html" style="{cores(c.get("cor"))}">'
+        f'<img loading="lazy" src="/{e(c["imagens"][0]["arq"])}" alt="{e(limpa(c["imagens"][0].get("alt") or c["titulo"]))}">'
+        f'<div class="dcase-c"><span class="n" style="color:var(--cor-t)">{e(limpa(c["cliente"]))}</span><h3>{e(limpa(c["projeto"]))}</h3>'
+        f'<p>{e(limpa(c["resumo"]))[:170].rsplit(" ", 1)[0]}...</p></div></a>' for c in cases_pub)
+    fixos = [('case-ngv-display-universal', 'NGV', 'Um display para quatro marcas', 'Display Universal adaptado para Vitalitabs, De Llares, Bella Fio e Savedent, ilha de quatro faces e estande, tudo em realidade aumentada.', 'img/cases/ngv-ilha.webp'),
+             ('case-alltak-revest-facil', 'Alltak', 'Estande Revest Fácil', 'Estande de 12 por 7 metros aprovado em realidade aumentada e modo imersivo, com duas versões comparadas antes da construção.', 'img/cases/alltak-r05.webp')]
+    dest += ''.join(f'<a class="dcase" href="/{s}.html"><img loading="lazy" src="/{i}" alt="{e(c)}: {e(p)}" style="object-fit:contain;background:#fff">'
+                    f'<div class="dcase-c"><span class="n">{e(c)}</span><h3>{e(p)}</h3><p>{e(d)}</p></div></a>' for s, c, p, d, i in fixos)
+    botoes = ''.join(f'<button type="button" data-filtro="{k}" aria-pressed="{"true" if k == "all" else "false"}">{n}</button>' for k, n in CATS)
+    cards = ''.join(
+        f'<article class="acase" data-cat="{e(a["cat"])}"><img loading="lazy" src="/img/{e(a["ph"][0])}" alt="{e(a["cli"])}{": " + e(a["proj"]) if a["proj"] else ""}, {e(a["tag"]).lower()}" width="1200" height="675">'
+        f'<div class="acase-c"><span class="n">{e(a["tag"])}</span><h3>{e(a["cli"])}{" · " + e(a["proj"]) if a["proj"] else ""}</h3><p>{e(limpa(a["story"]))}</p></div></article>'
+        for a in acervo)
+    n_dest = len(cases_pub) + len(fixos)
+    corpo = f'''
+<section class="phero">
+  <div class="wrap inner">
+    <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / Cases</nav>
+    <span class="eyebrow">Cases</span>
+    <h1>A prova está na <em>gôndola.</em></h1>
+    <p>{n_dest} projetos contados por inteiro, do desafio aos resultados esperados, e um acervo de {len(acervo)} trabalhos de PDV, ativação, estande, evento e promoção.</p>
+    <div class="acoes"><a class="btn btn--lime" href="/contato.html">Quero um projeto assim <span class="arr">→</span></a><a class="btn btn--fio" href="#acervo">Ver o acervo <span class="arr">↓</span></a></div>
+  </div>
+</section>
+<section class="sec sec--paper" id="destaques">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div>{M.claq('01', 'Em destaque')}<h2>Cada projeto, <em>do desafio à loja.</em></h2></div>
+      <p>Abra um case para ver o projeto por inteiro: o desafio, a solução, a execução e o que ele foi desenhado para entregar. Vários têm o modelo 3D para girar e levar para a loja em AR.</p>
+    </div>
+    <div class="destaques">{dest}</div>
+  </div>
+</section>
+{M.chamada('Seu projeto pode ser o <em>próximo.</em>', 'Em uma conversa de 30 minutos a gente entende o produto, o canal e o prazo.')}
+<section class="sec sec--papel2" id="acervo">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div>{M.claq('02', 'Acervo')}<h2>{len(acervo)} trabalhos, <em>lado a lado.</em></h2></div>
+      <p>Filtre por tipo de solução. São projetos reais de display, ponta de gôndola, enxoval, estande, evento, promoção e digital.</p>
+    </div>
+    <div class="filtros" role="group" aria-label="Filtrar por tipo">{botoes}</div>
+    <div class="acervo">{cards}</div>
+  </div>
+</section>
+{M.faq_html(FAQ_CASES, 'Sobre os cases')}
+{M.chamada()}
+'''
+    ld = [{'@type': 'CollectionPage', '@id': SITE + '/cases.html#colecao', 'name': 'Cases de PDV e trade marketing da 75 LAB',
+           'mainEntity': {'@type': 'ItemList', 'numberOfItems': n_dest, 'itemListElement': [
+               {'@type': 'ListItem', 'position': i + 1, 'url': f'{SITE}/{c["slug"]}.html', 'name': f'{limpa(c["cliente"])}: {limpa(c["projeto"])}'}
+               for i, c in enumerate(cases_pub)]}},
+          {'@type': 'FAQPage', '@id': SITE + '/cases.html#faq', 'mainEntity': [
+              {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ_CASES]}]
+    reg = {'titulo': 'Cases de PDV e trade marketing · 75 LAB',
+           'descricao': f'{n_dest} cases completos, do desafio aos resultados esperados, e um acervo de {len(acervo)} projetos de display, ponta de gôndola, enxoval, estande e ativação.',
+           'prioridade': '0.9', 'migalhas': [('Cases', '/cases.html')], 'ld': ld}
+    return corpo, reg

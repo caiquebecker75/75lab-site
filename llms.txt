@@ -1,23 +1,32 @@
 # 75 LAB
 
-> Agência de PDV e trade marketing em São Paulo. Cria, projeta e produz displays, ilhas, pontas de gôndola, enxovais de PDV e estandes para a indústria, com teste em realidade aumentada antes de produzir e rastreamento do material por QR depois de instalado. Posicionamento: PDV comprovado. Assinatura: ideia boa é a que acontece.
+> Agência de PDV e trade marketing em São Paulo. Cria, projeta e produz displays, ilhas, pontas de gôndola, enxovais de PDV e estandes para a indústria, com teste em realidade aumentada antes de produzir e rastreamento do material por QR depois de instalado. Posicionamento: PDV comprovado. Assinatura: ideia boa é a que acontece. O grupo também opera a Ariuno (plataforma de gestão de operação), a Códice (display por assinatura e mídia de loja) e o TRATO (plataforma de JBP entre indústria e varejo).
 
 Fatos:
 - Razão social: 75 LAB ESTRATÉGIA, DESIGN E PRODUÇÃO LTDA, CNPJ 55.470.982/0001-77, fundada em 2024.
-- Sócios: Caique Becker (cofundador e Head de Trade, veio do varejo) e Daniel Coimbra (cofundador e CEO, veio da indústria).
+- Sócios: Daniel Coimbra (cofundador e CEO, veio da indústria) e Caique Becker (cofundador e Head de Trade, veio do varejo).
 - Endereço: CENU, Torre Norte, Av. das Nações Unidas, 12.901, Brooklin, São Paulo, SP, 04578-910.
 - Contato: contato@75lab.com.br, WhatsApp +55 11 98676-5634.
 - Redes: https://www.instagram.com/setecincolab/ e https://www.linkedin.com/company/75lab
-- Modelo comercial: projetos com escopo, prazo e preço fechados (não trabalha com fee mensal).
+- Modelo comercial: projetos com escopo, prazo e preço fechados, cada um terminando em algo que fica com a marca do cliente.
+- Números da operação (Ariuno, 28/10/2025 a 27/10/2026): 1.811 entregas concluídas, 513 jobs de ponta a ponta, 94 clientes com demanda.
+- Marcas do grupo: Ariuno (gestão de operação, https://conheca.ariuno.com.br), Códice (display por assinatura), TRATO (plataforma de JBP), ClickLab (conteúdo rico para e-commerce).
+
+## Grupo 75 LAB
+- [Ariuno: plataforma de gestão de operação · Grupo 75 LAB](https://75lab.com.br/ariuno-plataforma-de-gestao.html): Ariuno é a plataforma de gestão criada e usada pela 75 LAB: briefing, kanban, prazos, horas, aprovação do cliente e financeiro no mesmo sistema. Teste grátis por 15 dias.
+- [Códice: aluguel de display por assinatura · Grupo 75 LAB](https://75lab.com.br/codice-display-por-assinatura.html): A Códice fabrica, instala, mantém e troca a comunicação do display nas lojas que a marca escolher, a partir de R$ 499 por mês. Para a rede, o espaço vira receita.
+- [Grupo 75 LAB: agência, Ariuno, Códice, TRATO e ClickLab](https://75lab.com.br/grupo.html): Conheça o grupo 75 LAB: a agência de PDV e trade marketing e as plataformas Ariuno (gestão), Códice (display por assinatura), TRATO (JBP) e ClickLab (conteúdo rico).
+- [TRATO: plataforma de gestão de JBP · Grupo 75 LAB](https://75lab.com.br/trato-plataforma-de-jbp.html): TRATO é a plataforma de JBP da 75 LAB: indústria e varejo montam juntos o plano de doze meses, com volume, preço, verba, estoque e a margem dos dois lados.
 
 ## Serviços
-- [Display de PDV para indústria: projeto e produção](https://75lab.com.br/display-de-pdv.html): Displays de chão, de balcão, clip strips e modulares para a indústria, com engenharia, aprovação em realidade aumentada antes de produzir e rastreio por QR depois de instalado.
+- [Display de PDV para indústria: projeto e produção](https://75lab.com.br/display-de-pdv.html): Displays de chão, de balcão, clip strips e modulares para a indústria, com engenharia, aprovação em realidade aumentada antes de produzir e rastreio por QR.
 - [Ilha promocional e ponta de gôndola para indústria](https://75lab.com.br/ilha-e-ponta-de-gondola.html): Projeto e produção de ilhas promocionais, pontas de gôndola e enxovais de gôndola, aprovados em realidade aumentada no corredor antes de produzir.
 - [Enxoval e material de PDV para lançamento](https://75lab.com.br/enxoval-de-pdv.html): Enxoval completo de material de PDV para lançamento e campanha: testeira, wobbler, régua, totem, backdrop e mais, com página de montagem e QR em cada peça.
 - [Estande para feira com tour em realidade aumentada](https://75lab.com.br/estandes.html): Estandes para feiras e eventos B2B com aprovação em realidade aumentada e modo imersivo: a equipe caminha pelo estande antes de construir.
 - [Realidade aumentada para PDV: veja o display na loja](https://75lab.com.br/realidade-aumentada-pdv.html): Veja o display, a ilha ou o estande em tamanho real na loja pelo celular antes de produzir. AR no navegador, sem aplicativo, para aprovar e vender o projeto.
 - [Rastreamento de material de PDV com QR e painel](https://75lab.com.br/rastreamento-material-pdv.html): Saiba onde cada display e peça de PDV foi montado: QR na peça, registro com foto e localização, painel com mapa e link ao vivo para o cliente.
 - [Conteúdo rico para página de produto no e-commerce](https://75lab.com.br/conteudo-rico-ecommerce.html): ClickLab: conteúdo rico em HTML para a descrição do produto no marketplace e na loja virtual, com 3D, realidade aumentada, vídeo e simulação da loja.
+- [Soluções de PDV e trade marketing](https://75lab.com.br/solucoes.html): Display, ilha, ponta de gôndola, enxoval, estande, ativação, promoção e incentivo. Veja todas as soluções de trade marketing da 75 LAB e como cada uma é entregue.
 
 ## Por segmento
 - [Display e material de PDV para alimentos](https://75lab.com.br/pdv-para-alimentos.html): Displays, pontas de gôndola, clip strips e enxovais de PDV para indústrias de alimentos, do seco ao refrigerado, com aprovação em AR e rastreio por QR.
@@ -28,33 +37,51 @@ Fatos:
 - [Display e enxoval de PDV para eletro e linha branca](https://75lab.com.br/pdv-para-eletro.html): Ilhas, pórticos, toppers e enxovais de PDV para eletro e linha branca, com o produto real em exposição, aprovação em AR e conteúdo rico para o e-commerce.
 
 ## Cases
-- [Case Savencia: displays Frescatino e Polenguinho em AR](https://75lab.com.br/case-savencia-frescatino.html): Clip strip, display PP, gravitacional e glorifier da Savencia em realidade aumentada, com página de montagem e QR de rastreio em cada peça.
 - [Case NGV: um display para quatro marcas, em AR](https://75lab.com.br/case-ngv-display-universal.html): Display Universal adaptado para Vitalitabs, De Llares, Bella Fio e Savedent, ilha de quatro faces e estande Conexão Farma, tudo em realidade aumentada.
-- [Case SEMP: enxoval do Split HW em realidade aumentada](https://75lab.com.br/case-semp-split-hw.html): O enxoval de PDV do ar-condicionado SEMP Split HW, com 15 peças, em realidade aumentada, página de montagem e conteúdo rico para marketplace.
-- [Case Alltak: estande Revest Fácil em AR e modo imersivo](https://75lab.com.br/case-alltak-revest-facil.html): Estande Revest Fácil da Alltak, de 12 × 7 metros, em realidade aumentada e modo imersivo, com duas versões comparadas antes da construção.
-- [Portfólio com 84 cases](https://75lab.com.br/cases.html)
+- [Case Alltak: estande Revest Fácil em AR e imersivo](https://75lab.com.br/case-alltak-revest-facil.html): Estande Revest Fácil da Alltak, de 12 × 7 metros, em realidade aumentada e modo imersivo, com duas versões comparadas antes da construção.
+- [Case Alltak: novo site com 320 cores](https://75lab.com.br/case-alltak-novo-site.html): A 75 LAB reconstruiu o alltak.com.br: mais de 320 cores com foto e boletim técnico, três idiomas, migração completa do site antigo e manual para o cliente.
+- [Jogo Monte sua gôndola ideal da Seara](https://75lab.com.br/case-seara-gondola-ideal.html): Jogo de convenção da Seara criado pela 75 LAB: 82 SKUs reais, três formatos de loja, diagnóstico de positivação de 0 a 1000 e painel de dados do evento.
+- [Displays Whiskas e Pedigree com QR de rastreio](https://75lab.com.br/case-mars-whiskas-pedigree-displays.html): Kit de ponto extra Whiskas e Pedigree da Mars Petcare: quatro displays, precificadores e página de montagem com QR que registra cada instalação na loja.
+- [Rastreamento de PDV com QR code na peça](https://75lab.com.br/case-rastreamento-de-pdv.html): Rastreamento de PDV da 75 LAB: um QR em cada peça registra loja, foto da fachada e GPS, ensina a montar e mostra a execução ao vivo no painel e para o cliente.
+- [Case Alltak: RSVP do Encontro Pro-Experts](https://75lab.com.br/case-alltak-encontro-pro-experts-rsvp.html): Plataforma de RSVP da 75 LAB para o Encontro Pro-Experts Automotivo 2026, Alltak e SENAI: inscrição, e-mail de confirmação e lista em Excel em um dia.
+- [Case NGV: stand Conexão Farma 2027 em AR](https://75lab.com.br/case-ngv-stand-conexao-farma-2027.html): Stand de 40 m² da NGV Ecossistema para a Abradilan Conexão Farma 2027: anel suspenso, parede das marcas, AR em escala real e executivo de 155 folhas.
+- [Cases de PDV e trade marketing](https://75lab.com.br/cases.html): 8 cases completos, do desafio aos resultados esperados, e um acervo de 84 projetos de display, ponta de gôndola, enxoval, estande e ativação.
 
-## Ferramentas
-- [Kit Páscoa 2027 para trade marketing](https://75lab.com.br/kit-pascoa-2027.html): cronograma reverso até 28/03/2027, briefing da parreira, calculadora de carga e checklist de montagem; PDF grátis.
-- [Display de PDV por categoria de produto](https://75lab.com.br/displays-por-categoria.html): chocolate, biscoitos, cerveja, vinhos, refrigerante e água, pet, cosméticos, higiene, MIP e suplementos, pilhas e eletrônicos.
-- [Glossário de trade marketing e PDV](https://75lab.com.br/glossario-trade-marketing.html): 65 termos de trade marketing e ponto de venda definidos em linguagem direta.
-- [Calculadora de display de PDV](https://75lab.com.br/calculadora-display-pdv.html): ferramenta grátis para escolher o material do display, conferir carga e flecha da prateleira (com fluência do MDF) e a carga do clip strip por gancho.
+## Pesquisa e dados próprios
+- [Pesquisa: 12 meses de operação de PDV em números](https://75lab.com.br/pesquisa-operacao-pdv.html): Dados próprios da 75 LAB: 1.811 entregas, 513 jobs e 94 clientes em doze meses, prazos medianos por complexidade e a composição de um acervo de 84 projetos de trade.
+- [Raio-X do PDV 2027: pesquisa com quem toca trade](https://75lab.com.br/raio-x-pdv.html): Pesquisa da 75 LAB com profissionais de trade marketing sobre material de PDV: quanto chega montado na loja, como se confirma a instalação e o que mais gera retrabalho.
 
 ## Guias
+- [Briefing de display de PDV: 6 respostas](https://75lab.com.br/guia-briefing-display-pdv.html): Como escrever o briefing de um display de PDV: produto e carga, lugar na loja, medida da rede, montagem, reposição, campanha e logística.
 - [Checklist do executivo de PDV para produção](https://75lab.com.br/guia-checklist-executivo-pdv.html): O que um executivo técnico de PDV precisa ter antes de ir para a fábrica: vistas, cotas, materiais, faca, planificado, lista de materiais, montagem e embalagem.
 - [Clip strip no PDV: quando usar e como especificar](https://75lab.com.br/guia-clip-strip.html): Quando usar clip strip no PDV, onde pendurar, como calcular a carga por gancho, escolher material e comprimento da tira e evitar que rasgue ou caia na loja.
 - [Como rastrear material de PDV e a montagem](https://75lab.com.br/guia-como-rastrear-material-de-pdv.html): Como rastrear material de PDV e saber se foi montado: foto do promotor, auditoria, QR com página de montagem e RFID, o que medir e como usar o dado na campanha.
 - [Display que não tomba e prateleira firme](https://75lab.com.br/guia-display-que-nao-tomba.html): Como conferir no projeto se o display de PDV fica de pé e a prateleira aguenta o produto: carga real, flecha, fluência do MDF, tombamento, fixações e testes.
 - [Material do display de PDV: como escolher](https://75lab.com.br/guia-material-display-pdv.html): Papelão, MDF, metal, acrílico ou arame: como escolher o material do display de PDV por tempo de exposição, peso do produto, canal, custo por loja e montagem.
 - [Enxoval de PDV: o que é e quais peças entram](https://75lab.com.br/guia-o-que-e-enxoval-de-pdv.html): O que é enxoval de PDV, quais peças entram em cada lugar da loja, como montar o kit de lançamento ou de campanha e como definir quantidades por perfil de loja.
+- [Parreira de Páscoa organizada: guia](https://75lab.com.br/guia-parreira-de-pascoa.html): Como organizar a parreira de Páscoa em blocos por quem ganha, faixa de preço e tamanho, com o paradoxo da escolha aplicado ao PDV de chocolate.
 - [Ponta de gôndola: planejar, negociar e montar](https://75lab.com.br/guia-ponta-de-gondola.html): O que é ponta de gôndola, diferença para ilha, componentes, como dimensionar pela gôndola da rede, guia de implantação, conferência da montagem e erros comuns.
 - [Realidade aumentada no PDV: como funciona](https://75lab.com.br/guia-realidade-aumentada-no-pdv.html): Como funciona a realidade aumentada no PDV pelo navegador, sem app: peça em tamanho real para aprovar, vender ao varejo, conferir medida e treinar montagem.
 - [Guias práticos de PDV e trade marketing](https://75lab.com.br/guias.html): Guias da 75 LAB sobre display de PDV, materiais, estabilidade, executivo técnico, realidade aumentada e rastreamento de material de PDV.
 
-## Pesquisa
-- [Raio-X do PDV 2027: pesquisa com quem toca trade](https://75lab.com.br/raio-x-pdv.html): Pesquisa da 75 LAB com profissionais de trade marketing sobre material de PDV: quanto chega montado na loja, como se confirma a instalação e o que mais gera retrabalho.
+## Ferramentas e referência
+- [Calculadora de display de PDV: material e carga](https://75lab.com.br/calculadora-display-pdv.html): Calculadora grátis para display de PDV: qual material usar, se a prateleira aguenta o produto (carga, flecha e fluência do MDF) e a carga do clip strip por gancho.
+- [Display para biscoitos e snacks no PDV](https://75lab.com.br/display-para-biscoitos-e-snacks.html): Como expor biscoito e salgadinho no PDV: display de chão, gancheira, clip strip em cross merchandising, ponta de gôndola, material, volume da embalagem e checklist.
+- [Display de PDV para cerveja: peças e carga](https://75lab.com.br/display-para-cerveja.html): Como expor cerveja no PDV: ilha de fardos, ponta de gôndola, comunicação de geladeira, display de chão, carga de lata e garrafa, umidade e checklist de projeto.
+- [Display para chocolate e confeitos no PDV](https://75lab.com.br/display-para-chocolate-e-confeitos.html): Como expor chocolate, bala e confeito no PDV: display de checkout, clip strip, parreiral de Páscoa, material indicado, cuidado com calor e checklist de projeto.
+- [Display para cosméticos e maquiagem](https://75lab.com.br/display-para-cosmeticos-e-maquiagem.html): Como expor cosméticos e maquiagem no PDV: display com testador, expositor de parede, display de checkout, material, acabamento, antifurto, iluminação e checklist.
+- [Display para higiene e cuidados pessoais](https://75lab.com.br/display-para-higiene-e-cuidados-pessoais.html): Como expor higiene pessoal no PDV: ponta de gôndola, clip strip em cross merchandising, ilha de volume, gancheira com trava, material, carga de frascos e checklist.
+- [Display para MIP e suplementos na farmácia](https://75lab.com.br/display-para-mip-e-suplementos.html): Como expor medicamentos isentos de prescrição e suplementos no PDV: display de balcão, gancheira para blister, ilha modular, regras de exposição, validade e checklist.
+- [Display para pilhas e acessórios eletrônicos](https://75lab.com.br/display-para-pilhas-e-acessorios-eletronicos.html): Como expor pilhas, cabos, fones e acessórios no PDV: clip strip, display de checkout, gancheira com trava, cross merchandising, carga por gancho e checklist.
+- [Display para ração e petiscos pet no PDV](https://75lab.com.br/display-para-racao-e-petiscos-pet.html): Como expor ração e petisco no PDV: display para saco de ração, ilha em pet shop, clip strip de petisco, material lavável, carga de embalagem grande e checklist.
+- [Display para refrigerante e água no PDV](https://75lab.com.br/display-para-refrigerante-e-agua.html): Como expor refrigerante e água no PDV: ilha de fardos, display de chão para PET, ponta de gôndola, geladeira no checkout, carga de garrafa cheia e checklist de projeto.
+- [Display para vinhos e destilados no PDV](https://75lab.com.br/display-para-vinhos-e-destilados.html): Como expor vinho e destilado no PDV: expositor de garrafas, ilha de Natal, vitrine para destilado premium, carga de vidro, fluência do MDF, antifurto e checklist.
+- [Display de PDV por categoria de produto](https://75lab.com.br/displays-por-categoria.html): Como expor cada categoria no PDV: chocolate, snacks, cerveja, vinhos, refrigerante e água, pet, cosméticos, higiene, MIP e suplementos, pilhas e acessórios.
+- [Glossário de trade marketing e PDV: 65 termos](https://75lab.com.br/glossario-trade-marketing.html): O que é ponta de gôndola, planograma, enxoval de PDV, clip strip, ruptura, sell-out, wobbler e mais 58 termos de trade marketing e ponto de venda, em linguagem direta.
+- [Kit Páscoa 2027: cronograma, parreira e carga](https://75lab.com.br/kit-pascoa-2027.html): Planejamento do PDV de Páscoa 2027: cronograma reverso até 28/03, briefing da parreira, calculadora de carga e checklist de montagem. PDF grátis para baixar.
 
 ## Institucional
-- [Sobre](https://75lab.com.br/sobre.html)
-- [Na imprensa](https://75lab.com.br/midia.html)
-- [Contato](https://75lab.com.br/contato.html)
+- [Contato e orçamento de PDV](https://75lab.com.br/contato.html): Peça um orçamento de display, ilha, enxoval ou estande. A 75 LAB responde em até um dia útil com caminho e cronograma. WhatsApp (11) 98676-5634.
+- [Kit de imprensa da 75 LAB: fatos, logos e contato](https://75lab.com.br/imprensa.html): Texto institucional, fatos oficiais, sócios, logos para download e contato de imprensa da 75 LAB, agência de PDV e trade marketing de São Paulo.
+- [75 LAB na imprensa · Propmark, Giro News e ABCCOM](https://75lab.com.br/midia.html): Onde a 75 LAB aparece: artigos dos sócios no Propmark e no Giro News, a notícia da ABC da Comunicação e os canais oficiais no LinkedIn e no Instagram.
+- [Sobre a 75 LAB · agência de PDV fundada por varejo e indústria](https://75lab.com.br/sobre.html): A 75 LAB é uma agência de PDV e trade marketing de São Paulo, fundada em 2024 por Daniel Coimbra, que veio da indústria, e Caique Becker, que veio do varejo.

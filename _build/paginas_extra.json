@@ -1,7 +1,7 @@
 {
  "display-de-pdv.html": {
   "titulo": "Display de PDV para indústria: projeto e produção · 75 LAB",
-  "descricao": "Displays de chão, de balcão, clip strips e modulares para a indústria, com engenharia, aprovação em realidade aumentada antes de produzir e rastreio por QR depois de instalado.",
+  "descricao": "Displays de chão, de balcão, clip strips e modulares para a indústria, com engenharia, aprovação em realidade aumentada antes de produzir e rastreio por QR.",
   "prioridade": "0.8",
   "lang": "pt",
   "imagem": null,
@@ -12,7 +12,7 @@
     "@id": "https://75lab.com.br/display-de-pdv.html#servico",
     "name": "Projeto e produção de display de PDV",
     "serviceType": "Projeto e produção de display de PDV",
-    "description": "Displays de chão, de balcão, clip strips e modulares para a indústria, com engenharia, aprovação em realidade aumentada antes de produzir e rastreio por QR depois de instalado.",
+    "description": "Displays de chão, de balcão, clip strips e modulares para a indústria, com engenharia, aprovação em realidade aumentada antes de produzir e rastreio por QR.",
     "provider": {
      "@id": "https://75lab.com.br/#org"
     },
@@ -78,7 +78,8 @@
     "Display de PDV",
     "/display-de-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "ilha-e-ponta-de-gondola.html": {
   "titulo": "Ilha promocional e ponta de gôndola para indústria · 75 LAB",
@@ -151,7 +152,8 @@
     "Ilha e ponta de gôndola",
     "/ilha-e-ponta-de-gondola.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "enxoval-de-pdv.html": {
   "titulo": "Enxoval e material de PDV para lançamento · 75 LAB",
@@ -224,7 +226,8 @@
     "Enxoval e material de PDV",
     "/enxoval-de-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "estandes.html": {
   "titulo": "Estande para feira com tour em realidade aumentada · 75 LAB",
@@ -289,7 +292,8 @@
     "Estandes",
     "/estandes.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "realidade-aumentada-pdv.html": {
   "titulo": "Realidade aumentada para PDV: veja o display na loja · 75 LAB",
@@ -362,7 +366,8 @@
     "Realidade aumentada para PDV",
     "/realidade-aumentada-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "rastreamento-material-pdv.html": {
   "titulo": "Rastreamento de material de PDV com QR e painel · 75 LAB",
@@ -435,7 +440,8 @@
     "Rastreamento de material de PDV",
     "/rastreamento-material-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "conteudo-rico-ecommerce.html": {
   "titulo": "Conteúdo rico para página de produto no e-commerce · 75 LAB",
@@ -500,7 +506,8 @@
     "Conteúdo rico para e-commerce",
     "/conteudo-rico-ecommerce.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "pdv-para-alimentos.html": {
   "titulo": "Display e material de PDV para alimentos · 75 LAB",
@@ -565,7 +572,8 @@
     "PDV para alimentos",
     "/pdv-para-alimentos.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "pdv-para-pet.html": {
   "titulo": "Display e material de PDV para o mercado pet · 75 LAB",
@@ -630,7 +638,8 @@
     "PDV para pet",
     "/pdv-para-pet.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "pdv-para-farma.html": {
   "titulo": "Display e material de PDV para farmácia · 75 LAB",
@@ -695,7 +704,8 @@
     "PDV para farmácia",
     "/pdv-para-farma.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "pdv-para-beleza-e-moda.html": {
   "titulo": "Display e material de PDV para beleza e moda · 75 LAB",
@@ -760,7 +770,8 @@
     "PDV para beleza e moda",
     "/pdv-para-beleza-e-moda.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "pdv-para-bebidas.html": {
   "titulo": "Display e material de PDV para bebidas · 75 LAB",
@@ -825,7 +836,8 @@
     "PDV para bebidas",
     "/pdv-para-bebidas.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "pdv-para-eletro.html": {
   "titulo": "Display e enxoval de PDV para eletro e linha branca · 75 LAB",
@@ -890,7 +902,8 @@
     "PDV para eletro",
     "/pdv-para-eletro.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "case-savencia-frescatino.html": {
   "titulo": "Case Savencia: displays Frescatino e Polenguinho em AR · 75 LAB",
@@ -926,7 +939,8 @@
     "Savencia",
     "/case-savencia-frescatino.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "case-ngv-display-universal.html": {
   "titulo": "Case NGV: um display para quatro marcas, em AR · 75 LAB",
@@ -951,6 +965,44 @@
     "image": "https://75lab.com.br/img/cases/og-ngv.jpg",
     "url": "https://75lab.com.br/case-ngv-display-universal.html",
     "inLanguage": "pt-BR"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-ngv-display-universal.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é o Display Universal da NGV?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É um módulo de display de 62 × 65 cm de base e 170 cm de altura que atende quatro marcas da NGV. A estrutura é a mesma e mudam a arte e a ferragem: prateleiras para Vitalitabs e De Llares, gancheira para Bella Fio e Savedent."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como quatro módulos viram uma ilha?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Quatro módulos encostados formam uma ilha de 112 × 112 × 170 cm, com uma marca por face. Não há molde novo: a ilha nasce dos mesmos módulos."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual é a vantagem de um display modular?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A marca negocia uma estrutura, aprova um projeto de engenharia e troca apenas a comunicação a cada campanha ou marca."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para ver o display da NGV em realidade aumentada?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. Os quatro displays, a ilha e o estande do Conexão Farma estão publicados em AR, com link aberto, e a página de produto tem QR para quem monta."
+      }
+     }
+    ]
    }
   ],
   "migalhas": [
@@ -962,7 +1014,8 @@
     "NGV",
     "/case-ngv-display-universal.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "case-semp-split-hw.html": {
   "titulo": "Case SEMP: enxoval do Split HW em realidade aumentada · 75 LAB",
@@ -998,10 +1051,11 @@
     "SEMP",
     "/case-semp-split-hw.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "case-alltak-revest-facil.html": {
-  "titulo": "Case Alltak: estande Revest Fácil em AR e modo imersivo · 75 LAB",
+  "titulo": "Case Alltak: estande Revest Fácil em AR e imersivo · 75 LAB",
   "descricao": "Estande Revest Fácil da Alltak, de 12 × 7 metros, em realidade aumentada e modo imersivo, com duas versões comparadas antes da construção.",
   "prioridade": "0.8",
   "lang": "pt",
@@ -1023,6 +1077,44 @@
     "image": "https://75lab.com.br/img/cases/og-alltak.jpg",
     "url": "https://75lab.com.br/case-alltak-revest-facil.html",
     "inLanguage": "pt-BR"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-alltak-revest-facil.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Qual é o tamanho do estande Revest Fácil da Alltak?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O estande tem 12 × 7 metros de área e 6,8 metros até o topo da testeira."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que é o modo imersivo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É uma forma de andar pelo estande no celular, sem usar a câmera, olhando ao redor como se estivesse dentro dele. Serve para conferir circulação e altura antes de construir."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Por que comparar duas revisões em AR?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque a decisão de testeira, altura e circulação muda quando o estande é visto em escala. As duas revisões ficaram na mesma página, com e sem testeira, para a equipe escolher vendo o estande."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A 75 LAB fez outros projetos com a Alltak?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sim. A Alltak é cliente em estandes, enxovais e PDV. Os outros projetos estão no acervo de cases."
+      }
+     }
+    ]
    }
   ],
   "migalhas": [
@@ -1034,7 +1126,8 @@
     "Alltak",
     "/case-alltak-revest-facil.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "guia-briefing-display-pdv.html": {
   "titulo": "Briefing de display de PDV: 6 respostas · 75 LAB",
@@ -1056,10 +1149,11 @@
      "@id": "https://75lab.com.br/#org"
     },
     "datePublished": "2026-11-17",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-18",
     "inLanguage": "pt-BR",
     "mainEntityOfPage": "https://75lab.com.br/guia-briefing-display-pdv.html",
     "image": "https://75lab.com.br/img/og-75lab.jpg",
+    "citation": [],
     "keywords": "briefing de display, briefing de PDV, como fazer briefing de display, display de PDV, projeto de display, material de ponto de venda, trade marketing, display modular"
    },
    {
@@ -1110,7 +1204,8 @@
     "Como fazer o briefing de um display de PDV",
     "/guia-briefing-display-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "guia-checklist-executivo-pdv.html": {
   "titulo": "Checklist do executivo de PDV para produção · 75 LAB",
@@ -1131,11 +1226,12 @@
     "publisher": {
      "@id": "https://75lab.com.br/#org"
     },
-    "datePublished": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
     "inLanguage": "pt-BR",
     "mainEntityOfPage": "https://75lab.com.br/guia-checklist-executivo-pdv.html",
     "image": "https://75lab.com.br/img/og-75lab.jpg",
+    "citation": [],
     "keywords": "executivo de PDV, checklist de produção de display, desenho técnico de display, faca de display, planificado de chapa, lista de materiais de PDV, normas ABNT de desenho técnico, retrabalho em produção de PDV, trade marketing"
    },
    {
@@ -1194,7 +1290,8 @@
     "Checklist do executivo de PDV antes de mandar para produção",
     "/guia-checklist-executivo-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "guia-clip-strip.html": {
   "titulo": "Clip strip no PDV: quando usar e como especificar · 75 LAB",
@@ -1215,11 +1312,12 @@
     "publisher": {
      "@id": "https://75lab.com.br/#org"
     },
-    "datePublished": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
     "inLanguage": "pt-BR",
     "mainEntityOfPage": "https://75lab.com.br/guia-clip-strip.html",
     "image": "https://75lab.com.br/img/og-75lab.jpg",
+    "citation": [],
     "keywords": "clip strip, o que é clip strip, clip strip PDV, tira de ganchos para produto, cross merchandising, ponto extra de venda, material de PDV, trade marketing, compra por impulso"
    },
    {
@@ -1278,7 +1376,8 @@
     "Clip strip",
     "/guia-clip-strip.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "guia-como-rastrear-material-de-pdv.html": {
   "titulo": "Como rastrear material de PDV e a montagem · 75 LAB",
@@ -1299,11 +1398,12 @@
     "publisher": {
      "@id": "https://75lab.com.br/#org"
     },
-    "datePublished": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
     "inLanguage": "pt-BR",
     "mainEntityOfPage": "https://75lab.com.br/guia-como-rastrear-material-de-pdv.html",
     "image": "https://75lab.com.br/img/og-75lab.jpg",
+    "citation": [],
     "keywords": "rastrear material de PDV, comprovação de montagem PDV, lojas positivadas, QR code material de PDV, RFID no ponto de venda, auditoria de PDV, mensuração de trade marketing, retorno do trade marketing, execução no ponto de venda"
    },
    {
@@ -1362,7 +1462,8 @@
     "Como rastrear material de PDV e saber se foi montado",
     "/guia-como-rastrear-material-de-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "guia-display-que-nao-tomba.html": {
   "titulo": "Display que não tomba e prateleira firme · 75 LAB",
@@ -1383,11 +1484,12 @@
     "publisher": {
      "@id": "https://75lab.com.br/#org"
     },
-    "datePublished": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
     "inLanguage": "pt-BR",
     "mainEntityOfPage": "https://75lab.com.br/guia-display-que-nao-tomba.html",
     "image": "https://75lab.com.br/img/og-75lab.jpg",
+    "citation": [],
     "keywords": "display que não tomba, tombamento de display, flecha de prateleira, prateleira de MDF envergando, fluência do MDF, centro de gravidade display, projeto estrutural de PDV, cálculo de prateleira, segurança de display no ponto de venda"
    },
    {
@@ -1454,7 +1556,8 @@
     "Display que não tomba e prateleira que não enverga",
     "/guia-display-que-nao-tomba.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "guia-material-display-pdv.html": {
   "titulo": "Material do display de PDV: como escolher · 75 LAB",
@@ -1475,11 +1578,12 @@
     "publisher": {
      "@id": "https://75lab.com.br/#org"
     },
-    "datePublished": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
     "inLanguage": "pt-BR",
     "mainEntityOfPage": "https://75lab.com.br/guia-material-display-pdv.html",
     "image": "https://75lab.com.br/img/og-75lab.jpg",
+    "citation": [],
     "keywords": "material de display de PDV, display de papelão, display de MDF, display de metal, display de acrílico, expositor de arame, display temporário x permanente, custo por loja de display, trade marketing, material de ponto de venda"
    },
    {
@@ -1538,7 +1642,8 @@
     "Papelão, MDF, metal, acrílico ou arame",
     "/guia-material-display-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "guia-o-que-e-enxoval-de-pdv.html": {
   "titulo": "Enxoval de PDV: o que é e quais peças entram · 75 LAB",
@@ -1559,11 +1664,12 @@
     "publisher": {
      "@id": "https://75lab.com.br/#org"
     },
-    "datePublished": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
     "inLanguage": "pt-BR",
     "mainEntityOfPage": "https://75lab.com.br/guia-o-que-e-enxoval-de-pdv.html",
     "image": "https://75lab.com.br/img/og-75lab.jpg",
+    "citation": [],
     "keywords": "enxoval de PDV, o que é enxoval de PDV, kit de PDV, materiais de ponto de venda, peças de PDV, guia de implantação de PDV, enxoval de lançamento, trade marketing, merchandising no ponto de venda"
    },
    {
@@ -1622,7 +1728,8 @@
     "O que é enxoval de PDV e quais peças entram nele",
     "/guia-o-que-e-enxoval-de-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "guia-parreira-de-pascoa.html": {
   "titulo": "Parreira de Páscoa organizada: guia · 75 LAB",
@@ -1644,10 +1751,11 @@
      "@id": "https://75lab.com.br/#org"
     },
     "datePublished": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-18",
     "inLanguage": "pt-BR",
     "mainEntityOfPage": "https://75lab.com.br/guia-parreira-de-pascoa.html",
     "image": "https://75lab.com.br/img/og-75lab.jpg",
+    "citation": [],
     "keywords": "parreira de Páscoa, como organizar parreira de Páscoa, PDV de Páscoa, ovos de Páscoa no PDV, paradoxo da escolha, trade marketing Páscoa, material de PDV de Páscoa, display de chocolate"
    },
    {
@@ -1706,7 +1814,8 @@
     "Parreira de Páscoa",
     "/guia-parreira-de-pascoa.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "guia-ponta-de-gondola.html": {
   "titulo": "Ponta de gôndola: planejar, negociar e montar · 75 LAB",
@@ -1727,11 +1836,12 @@
     "publisher": {
      "@id": "https://75lab.com.br/#org"
     },
-    "datePublished": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
     "inLanguage": "pt-BR",
     "mainEntityOfPage": "https://75lab.com.br/guia-ponta-de-gondola.html",
     "image": "https://75lab.com.br/img/og-75lab.jpg",
+    "citation": [],
     "keywords": "ponta de gôndola, o que é ponta de gôndola, ponta de gôndola x ilha, como negociar ponta de gôndola, projeto de ponta de gôndola, guia de implantação, ponto extra no supermercado, trade marketing, material de PDV"
    },
    {
@@ -1790,7 +1900,8 @@
     "Ponta de gôndola",
     "/guia-ponta-de-gondola.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "guia-realidade-aumentada-no-pdv.html": {
   "titulo": "Realidade aumentada no PDV: como funciona · 75 LAB",
@@ -1811,11 +1922,12 @@
     "publisher": {
      "@id": "https://75lab.com.br/#org"
     },
-    "datePublished": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
     "inLanguage": "pt-BR",
     "mainEntityOfPage": "https://75lab.com.br/guia-realidade-aumentada-no-pdv.html",
     "image": "https://75lab.com.br/img/og-75lab.jpg",
+    "citation": [],
     "keywords": "realidade aumentada no PDV, realidade aumentada trade marketing, WebAR, display em realidade aumentada, AR Quick Look, aprovação de PDV, visualização 3D de display, projeto de PDV, ponto de venda"
    },
    {
@@ -1882,7 +1994,8 @@
     "Realidade aumentada no PDV",
     "/guia-realidade-aumentada-no-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "guias.html": {
   "titulo": "Guias práticos de PDV e trade marketing · 75 LAB",
@@ -1894,7 +2007,39 @@
     "/guias.html"
    ]
   ],
-  "ld": []
+  "ld": [
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/guias.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Os guias da 75 LAB são gratuitos?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sim. Todos os guias, o glossário, a calculadora de display e o Kit Páscoa são abertos e gratuitos, sem cadastro para ler."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quem escreve os guias?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O time de engenharia e trade da 75 LAB, a partir de projetos reais de display, ponta de gôndola, enxoval e estande. Cada guia traz a data da última revisão."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Posso usar os guias em treinamento interno?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pode. Cite a 75 LAB como fonte e, se precisar de uma versão com a sua marca e os seus produtos, fale com a gente."
+      }
+     }
+    ]
+   }
+  ],
+  "precisa_3d": false
  },
  "en/index.html": {
   "titulo": "Proven point of sale agency in São Paulo · 75 LAB",
@@ -1904,7 +2049,8 @@
   "imagem": null,
   "tipo": "website",
   "ld": [],
-  "migalhas": []
+  "migalhas": [],
+  "precisa_3d": false
  },
  "en/pop-display.html": {
   "titulo": "POP display design and production for brands · 75 LAB",
@@ -1985,7 +2131,8 @@
     "POP display",
     "/en/pop-display.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "en/augmented-reality-pos.html": {
   "titulo": "Augmented reality for POS: see the display in store · 75 LAB",
@@ -2058,7 +2205,8 @@
     "Augmented reality for POS",
     "/en/augmented-reality-pos.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "en/pos-material-tracking.html": {
   "titulo": "POS material tracking with QR codes and a dashboard · 75 LAB",
@@ -2131,7 +2279,8 @@
     "POS material tracking",
     "/en/pos-material-tracking.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "en/case-ngv-universal-display.html": {
   "titulo": "NGV case: one display for four brands, in AR · 75 LAB",
@@ -2167,7 +2316,8 @@
     "NGV",
     "/en/case-ngv-universal-display.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "en/case-semp-split-hw.html": {
   "titulo": "SEMP case: Split HW in-store kit in AR · 75 LAB",
@@ -2203,7 +2353,8 @@
     "SEMP",
     "/en/case-semp-split-hw.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "es/index.html": {
   "titulo": "Agencia de PDV comprobado en São Paulo · 75 LAB",
@@ -2213,7 +2364,8 @@
   "imagem": null,
   "tipo": "website",
   "ld": [],
-  "migalhas": []
+  "migalhas": [],
+  "precisa_3d": false
  },
  "es/exhibidor-pdv.html": {
   "titulo": "Exhibidor de PDV: diseño y producción para industria · 75 LAB",
@@ -2294,7 +2446,8 @@
     "Exhibidor de PDV",
     "/es/exhibidor-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "es/realidad-aumentada-pdv.html": {
   "titulo": "Realidad aumentada para PDV: el exhibidor en tienda · 75 LAB",
@@ -2367,7 +2520,8 @@
     "Realidad aumentada para PDV",
     "/es/realidad-aumentada-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "es/rastreo-material-pdv.html": {
   "titulo": "Rastreo de material de PDV con QR y panel · 75 LAB",
@@ -2440,7 +2594,8 @@
     "Rastreo de material de PDV",
     "/es/rastreo-material-pdv.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "es/caso-ngv-exhibidor-universal.html": {
   "titulo": "Caso NGV: un exhibidor para cuatro marcas, en AR · 75 LAB",
@@ -2476,7 +2631,8 @@
     "NGV",
     "/es/caso-ngv-exhibidor-universal.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
  },
  "es/caso-semp-split-hw.html": {
   "titulo": "Caso SEMP: kit de PDV del Split HW en AR · 75 LAB",
@@ -2512,11 +2668,678 @@
     "SEMP",
     "/es/caso-semp-split-hw.html"
    ]
-  ]
+  ],
+  "precisa_3d": false
+ },
+ "case-alltak-novo-site.html": {
+  "titulo": "Case Alltak: novo site com 320 cores · 75 LAB",
+  "descricao": "A 75 LAB reconstruiu o alltak.com.br: mais de 320 cores com foto e boletim técnico, três idiomas, migração completa do site antigo e manual para o cliente.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-alltak-novo-site/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-alltak-novo-site.html#case",
+    "name": "Alltak: o site novo que virou catálogo vivo de 320 cores",
+    "headline": "Alltak: o site novo que virou catálogo vivo de 320 cores",
+    "description": "A 75 LAB reconstruiu o alltak.com.br: mais de 320 cores com foto e boletim técnico, três idiomas, migração completa do site antigo e manual para o cliente.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Alltak"
+    },
+    "genre": "Digital e tecnologia",
+    "image": [
+     "https://75lab.com.br/img/cases/case-alltak-novo-site/01.webp",
+     "https://75lab.com.br/img/cases/case-alltak-novo-site/02.webp",
+     "https://75lab.com.br/img/cases/case-alltak-novo-site/03.webp",
+     "https://75lab.com.br/img/cases/case-alltak-novo-site/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-alltak-novo-site.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto entregue"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-alltak-novo-site.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Como trocar de site sem perder o conteúdo e o Google do site antigo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Migrando tudo com auditoria e redirecionando cada endereço antigo. No projeto da Alltak, mais de 220 URLs foram conferidas uma a uma, com rota nova e conteúdo preservado, e cada link antigo aponta de forma permanente para a página nova."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A equipe do cliente consegue atualizar o site sozinha?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Consegue, no que muda toda semana. Lojas ficam numa planilha, e boletins técnicos, catálogos e imagens de cor numa pasta compartilhada. O que mexe em estrutura, como página nova, linha nova e tradução, passa pela 75 LAB. O manual do site e o treinamento explicam essa divisão."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Para que serve um catálogo de cores online para quem vende adesivo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Serve para o instalador e o lojista decidirem sem pedir amostra a cada dúvida. Cada cor aparece com foto do produto aplicado, acabamento e código, dentro da linha certa, com o boletim técnico a um clique. O download de catálogo ainda identifica o lead para o comercial."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Alltak",
+    "/case-alltak-novo-site.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-seara-gondola-ideal.html": {
+  "titulo": "Jogo Monte sua gôndola ideal da Seara · 75 LAB",
+  "descricao": "Jogo de convenção da Seara criado pela 75 LAB: 82 SKUs reais, três formatos de loja, diagnóstico de positivação de 0 a 1000 e painel de dados do evento.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-seara-gondola-ideal/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-seara-gondola-ideal.html#case",
+    "name": "Seara: o jogo que mostra o gap de execução na gôndola",
+    "headline": "Seara: o jogo que mostra o gap de execução na gôndola",
+    "description": "Jogo de convenção da Seara criado pela 75 LAB: 82 SKUs reais, três formatos de loja, diagnóstico de positivação de 0 a 1000 e painel de dados do evento.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Seara"
+    },
+    "genre": "Digital e tecnologia",
+    "image": [
+     "https://75lab.com.br/img/cases/case-seara-gondola-ideal/01.webp",
+     "https://75lab.com.br/img/cases/case-seara-gondola-ideal/02.webp",
+     "https://75lab.com.br/img/cases/case-seara-gondola-ideal/03.webp",
+     "https://75lab.com.br/img/cases/case-seara-gondola-ideal/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-seara-gondola-ideal.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto entregue"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-seara-gondola-ideal.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O jogo usa o sell-out real da Seara?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não nesta versão. Nome, EAN e imagem dos 82 SKUs vêm do portfólio publicado em seara.com.br, e os índices de giro e o sortimento por formato são base de referência do jogo. Para rodar com dado real basta trocar esses atributos em um arquivo, sem mexer no resto."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como os cadastros são coletados em um evento com vários aparelhos?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "De três jeitos, escolhidos em um arquivo de configuração. No totem único o registro fica no próprio aparelho, e com vários celulares ele vai para um banco na nuvem com painel ao vivo ou para uma planilha do Google. Em qualquer modo o registro também fica salvo no aparelho, então queda de rede não perde dado."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como a nota do participante é calculada?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "São 1000 pontos em quatro blocos. Positivação do obrigatório vale 400, espaço proporcional à venda vale 250, qualidade do mix vale 200 e cobertura das necessidades do shopper vale 150."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Seara",
+    "/case-seara-gondola-ideal.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-mars-whiskas-pedigree-displays.html": {
+  "titulo": "Displays Whiskas e Pedigree com QR de rastreio · 75 LAB",
+  "descricao": "Kit de ponto extra Whiskas e Pedigree da Mars Petcare: quatro displays, precificadores e página de montagem com QR que registra cada instalação na loja.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-mars-whiskas-pedigree-displays/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-mars-whiskas-pedigree-displays.html#case",
+    "name": "Whiskas e Pedigree: cada display instalado, registrado por QR",
+    "headline": "Whiskas e Pedigree: cada display instalado, registrado por QR",
+    "description": "Kit de ponto extra Whiskas e Pedigree da Mars Petcare: quatro displays, precificadores e página de montagem com QR que registra cada instalação na loja.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Mars Petcare"
+    },
+    "genre": "Material de PDV",
+    "image": [
+     "https://75lab.com.br/img/cases/case-mars-whiskas-pedigree-displays/01.webp",
+     "https://75lab.com.br/img/cases/case-mars-whiskas-pedigree-displays/02.webp",
+     "https://75lab.com.br/img/cases/case-mars-whiskas-pedigree-displays/03.webp",
+     "https://75lab.com.br/img/cases/case-mars-whiskas-pedigree-displays/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-mars-whiskas-pedigree-displays.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto entregue"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-mars-whiskas-pedigree-displays.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Como o promotor aprende a montar cada display?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pelo QR que vai na embalagem. Ele abre a página do kit no celular, escolhe as peças daquela loja e segue o passo a passo, com medidas e checklist. No Flex e no Polionda há também vídeo de montagem."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como o trade sabe em que loja o material foi instalado?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pelo registro feito na própria página. Depois de escolher as peças, o promotor registra a loja e o celular informa a localização. Os dados ficam no painel de rastreamento da 75 LAB."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para ver o display no ponto antes de instalar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "No Display Polionda, sim. Ele abre em realidade aumentada no celular, em tamanho real, com 147 × 33 × 45 cm. As outras peças do kit não têm modelo 3D publicado."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Mars Petcare",
+    "/case-mars-whiskas-pedigree-displays.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "case-rastreamento-de-pdv.html": {
+  "titulo": "Rastreamento de PDV com QR code na peça · 75 LAB",
+  "descricao": "Rastreamento de PDV da 75 LAB: um QR em cada peça registra loja, foto da fachada e GPS, ensina a montar e mostra a execução ao vivo no painel e para o cliente.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-rastreamento-de-pdv/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-rastreamento-de-pdv.html#case",
+    "name": "75 LAB: um QR em cada peça prova que o material chegou à loja",
+    "headline": "75 LAB: um QR em cada peça prova que o material chegou à loja",
+    "description": "Rastreamento de PDV da 75 LAB: um QR em cada peça registra loja, foto da fachada e GPS, ensina a montar e mostra a execução ao vivo no painel e para o cliente.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "75 LAB"
+    },
+    "genre": "Digital e tecnologia",
+    "image": [
+     "https://75lab.com.br/img/cases/case-rastreamento-de-pdv/01.webp",
+     "https://75lab.com.br/img/cases/case-rastreamento-de-pdv/02.webp",
+     "https://75lab.com.br/img/cases/case-rastreamento-de-pdv/03.webp",
+     "https://75lab.com.br/img/cases/case-rastreamento-de-pdv/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-rastreamento-de-pdv.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto entregue"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-rastreamento-de-pdv.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O promotor precisa baixar aplicativo para registrar a instalação?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. O QR code abre direto na câmera do celular, no navegador, sem aplicativo e sem cadastro. O promotor confirma a loja, tira a foto da fachada e o registro sobe com localização e hora."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que a marca enxerga depois que a peça é instalada?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Enxerga em qual loja a peça foi instalada, por quem, com foto da fachada e localização. O painel soma isso em lojas positivadas, peças executadas, cobertura por rede, cidade e estado, tempo de positivação e lojas sem visita há mais de 30 dias."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para usar o rastreamento em material produzido por outro fornecedor?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. O código entra na arte ou em etiqueta aplicada, no mesmo fluxo de produção. O fornecedor produz e entrega a peça, e a 75 LAB cuida do QR, da página de montagem, do painel e do link do cliente."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "75 LAB",
+    "/case-rastreamento-de-pdv.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-alltak-encontro-pro-experts-rsvp.html": {
+  "titulo": "Case Alltak: RSVP do Encontro Pro-Experts · 75 LAB",
+  "descricao": "Plataforma de RSVP da 75 LAB para o Encontro Pro-Experts Automotivo 2026, Alltak e SENAI: inscrição, e-mail de confirmação e lista em Excel em um dia.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-alltak-encontro-pro-experts-rsvp/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-alltak-encontro-pro-experts-rsvp.html#case",
+    "name": "Alltak: a confirmação de presença do Encontro Pro-Experts",
+    "headline": "Alltak: a confirmação de presença do Encontro Pro-Experts",
+    "description": "Plataforma de RSVP da 75 LAB para o Encontro Pro-Experts Automotivo 2026, Alltak e SENAI: inscrição, e-mail de confirmação e lista em Excel em um dia.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "Alltak"
+    },
+    "genre": "Digital e tecnologia",
+    "image": [
+     "https://75lab.com.br/img/cases/case-alltak-encontro-pro-experts-rsvp/01.webp",
+     "https://75lab.com.br/img/cases/case-alltak-encontro-pro-experts-rsvp/02.webp",
+     "https://75lab.com.br/img/cases/case-alltak-encontro-pro-experts-rsvp/03.webp",
+     "https://75lab.com.br/img/cases/case-alltak-encontro-pro-experts-rsvp/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-alltak-encontro-pro-experts-rsvp.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Projeto entregue"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-alltak-encontro-pro-experts-rsvp.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Quanto tempo leva para pôr um RSVP de evento no ar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Neste projeto, um dia. A plataforma do Encontro Pro-Experts foi criada, configurada e publicada em 30/07/2026, com página, formulário, e-mail de confirmação e painel funcionando."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como evitar inscrição duplicada na lista de presença?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Usando o e-mail como identidade da inscrição. Cada e-mail só entra uma vez no banco: se a pessoa tentar de novo, a plataforma bloqueia. A lista que a organização baixa já sai limpa."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A organização precisa de sistema ou de alguém técnico para ver os inscritos?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. Ela entra numa área restrita com e-mail e senha, vê as inscrições em tempo real e baixa tudo em Excel com um botão."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "Alltak",
+    "/case-alltak-encontro-pro-experts-rsvp.html"
+   ]
+  ],
+  "precisa_3d": false
+ },
+ "case-ngv-stand-conexao-farma-2027.html": {
+  "titulo": "Case NGV: stand Conexão Farma 2027 em AR · 75 LAB",
+  "descricao": "Stand de 40 m² da NGV Ecossistema para a Abradilan Conexão Farma 2027: anel suspenso, parede das marcas, AR em escala real e executivo de 155 folhas.",
+  "prioridade": "0.8",
+  "tipo": "article",
+  "imagem": "/img/cases/case-ngv-stand-conexao-farma-2027/01.webp",
+  "ld": [
+   {
+    "@type": "CreativeWork",
+    "@id": "https://75lab.com.br/case-ngv-stand-conexao-farma-2027.html#case",
+    "name": "NGV: o ecossistema inteiro num stand aberto para três corredores",
+    "headline": "NGV: o ecossistema inteiro num stand aberto para três corredores",
+    "description": "Stand de 40 m² da NGV Ecossistema para a Abradilan Conexão Farma 2027: anel suspenso, parede das marcas, AR em escala real e executivo de 155 folhas.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "about": {
+     "@type": "Organization",
+     "name": "NGV Ecossistema"
+    },
+    "genre": "Estande",
+    "image": [
+     "https://75lab.com.br/img/cases/case-ngv-stand-conexao-farma-2027/01.webp",
+     "https://75lab.com.br/img/cases/case-ngv-stand-conexao-farma-2027/02.webp",
+     "https://75lab.com.br/img/cases/case-ngv-stand-conexao-farma-2027/03.webp",
+     "https://75lab.com.br/img/cases/case-ngv-stand-conexao-farma-2027/04.webp"
+    ],
+    "url": "https://75lab.com.br/case-ngv-stand-conexao-farma-2027.html",
+    "inLanguage": "pt-BR",
+    "creativeWorkStatus": "Em produção"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/case-ngv-stand-conexao-farma-2027.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Como dar presença a várias marcas num stand de 40 m² sem virar prateleira de logos?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Com uma hierarquia clara. A marca mãe sobe no anel suspenso e é vista de longe. As frentes do ecossistema ficam em relevo numa parede preta única, e as marcas de produto aparecem nos displays, no mesmo fundo. O centro fica livre para o lounge e para a conversa."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Para que serve colocar o stand em realidade aumentada antes de produzir?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Para aprovar altura, circulação e leitura de marca em escala real, e não num render parado. A cliente aponta o celular para o QR, vê o stand de 8 × 5 m no chão e pode andar por dentro dele no modo imersivo. Ajuste pedido nessa fase custa um arquivo, não uma marcenaria."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que entra no executivo técnico de um stand com elemento suspenso?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Entra tudo o que a montadora e o pavilhão precisam para aprovar e fabricar. Neste projeto são 155 folhas A2 com implantação, elevações, suspensão do anel, elétrica, comunicação visual e cinco cadernos de peças com planificados em DXF, plano de corte e verificação estrutural. O cálculo final da suspensão e as responsabilidades técnicas ficam com o engenheiro da montadora."
+      }
+     }
+    ]
+   }
+  ],
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ],
+   [
+    "NGV Ecossistema",
+    "/case-ngv-stand-conexao-farma-2027.html"
+   ]
+  ],
+  "precisa_3d": true
+ },
+ "cases.html": {
+  "titulo": "Cases de PDV e trade marketing · 75 LAB",
+  "descricao": "8 cases completos, do desafio aos resultados esperados, e um acervo de 84 projetos de display, ponta de gôndola, enxoval, estande e ativação.",
+  "prioridade": "0.9",
+  "migalhas": [
+   [
+    "Cases",
+    "/cases.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "CollectionPage",
+    "@id": "https://75lab.com.br/cases.html#colecao",
+    "name": "Cases de PDV e trade marketing da 75 LAB",
+    "mainEntity": {
+     "@type": "ItemList",
+     "numberOfItems": 8,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "url": "https://75lab.com.br/case-alltak-novo-site.html",
+       "name": "Alltak: Novo site alltak.com.br"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "url": "https://75lab.com.br/case-seara-gondola-ideal.html",
+       "name": "Seara: Jogo Monte sua gôndola ideal"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "url": "https://75lab.com.br/case-mars-whiskas-pedigree-displays.html",
+       "name": "Mars Petcare: Displays Whiskas e Pedigree com QR de rastreio"
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "url": "https://75lab.com.br/case-rastreamento-de-pdv.html",
+       "name": "75 LAB: Rastreamento de PDV"
+      },
+      {
+       "@type": "ListItem",
+       "position": 5,
+       "url": "https://75lab.com.br/case-alltak-encontro-pro-experts-rsvp.html",
+       "name": "Alltak: RSVP do Encontro Pro-Experts 2026"
+      },
+      {
+       "@type": "ListItem",
+       "position": 6,
+       "url": "https://75lab.com.br/case-ngv-stand-conexao-farma-2027.html",
+       "name": "NGV Ecossistema: Stand Abradilan Conexão Farma 2027"
+      }
+     ]
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/cases.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Quantos cases a 75 LAB tem publicados?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O acervo desta página reúne 84 projetos de material de PDV, ativações, estandes, eventos, promoções, campanhas e digital. Os projetos em destaque no topo têm página própria, com desafio, solução, execução e resultados esperados."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Os resultados dos cases são reais?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Cada case separa o que foi medido do que era esperado. Resultado esperado é o objetivo para o qual o projeto foi desenhado. Número medido só aparece quando existe fonte."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Posso ver um display em realidade aumentada antes de contratar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pode. Vários cases têm o modelo 3D na própria página: no celular, o display aparece em tamanho real no seu espaço, sem instalar aplicativo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como peço um projeto parecido com um destes cases?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Mande o produto, o canal e o prazo pelo formulário ou pelo WhatsApp (11) 98676-5634. A 75 LAB responde com o caminho e o cronograma em até um dia útil."
+      }
+     }
+    ]
+   }
+  ],
+  "precisa_3d": false
+ },
+ "404.html": {
+  "titulo": "Página não encontrada · 75 LAB",
+  "descricao": "Esta página não existe ou mudou de endereço. Veja as soluções, os cases e o contato da 75 LAB.",
+  "tipo": "website",
+  "prioridade": "0.6",
+  "migalhas": [],
+  "ld": [],
+  "imagem": null,
+  "noindex": true,
+  "precisa_3d": false
+ },
+ "ariuno-plataforma-de-gestao.html": {
+  "titulo": "Ariuno: plataforma de gestão de operação · Grupo 75 LAB",
+  "descricao": "Ariuno é a plataforma de gestão criada e usada pela 75 LAB: briefing, kanban, prazos, horas, aprovação do cliente e financeiro no mesmo sistema. Teste grátis por 15 dias.",
+  "tipo": "website",
+  "prioridade": "0.9",
+  "migalhas": [
+   [
+    "Grupo",
+    "/grupo.html"
+   ],
+   [
+    "Ariuno",
+    "/ariuno-plataforma-de-gestao.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "SoftwareApplication",
+    "@id": "https://75lab.com.br/ariuno-plataforma-de-gestao.html#app",
+    "name": "Ariuno",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "Plataforma de gestão de operação: briefing, planejamento, execução, horas, aprovação do cliente e financeiro no mesmo sistema.",
+    "url": "https://conheca.ariuno.com.br",
+    "publisher": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "offers": {
+     "@type": "AggregateOffer",
+     "priceCurrency": "BRL",
+     "lowPrice": "119",
+     "highPrice": "199",
+     "offerCount": "8",
+     "description": "Preço por usuário por mês, conforme a faixa de usuários e o prazo do contrato"
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/ariuno-plataforma-de-gestao.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é a Ariuno?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A Ariuno é uma plataforma de gestão de operação criada e usada pela 75 LAB. Ela reúne briefing, planejamento, execução, apontamento de horas, aprovação do cliente e financeiro no mesmo sistema, do briefing à nota fiscal."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Para quem a Ariuno serve?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Para operações que vivem de projeto e de prazo: agências e times de trade, indústria, varejo e PDV, serviços cobrados por hora (jurídico, contábil, arquitetura, TI) e times internos de RH, compras e financeiro. Não é um software só de agência: é um sistema de operação."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quanto custa a Ariuno?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O preço é por usuário por mês e cai conforme o tamanho do time: de R$ 179 (até 5 usuários) a R$ 119 (acima de 15) no contrato com prazo de seis meses ou mais, e de R$ 199 a R$ 139 no mensal sem fidelidade. O usuário do cliente é ilimitado e gratuito e todos os módulos estão incluídos. Valores de dezembro de 2026; a tabela vigente fica em conheca.ariuno.com.br."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Em quanto tempo a Ariuno entra em operação?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A implantação é feita em até 21 dias, em cinco etapas: descoberta, configuração, migração, treinamento e entrada em operação. Implantação e treinamento custam R$ 3.900, pagos uma vez."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O meu cliente paga licença para aprovar e acompanhar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. O usuário do cliente é ilimitado e gratuito. Ele aprova peças, abre pedidos e acompanha o relatório de horas consumidas e contratadas sem custo por acesso."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A Ariuno pode rodar com a marca da minha empresa?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pode. A opção de marca própria (white-label) custa R$ 690 por mês."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como os dados ficam protegidos?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Cada empresa tem os dados isolados no servidor. A infraestrutura roda em Google Cloud e Firebase."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para testar antes de contratar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. O teste é gratuito por 15 dias em ariuno.com.br. O suporte é em português, com resposta em um dia útil."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": "/img/grupo/ariuno-kanban.webp",
+  "noindex": false,
+  "precisa_3d": false
  },
  "cafe-de-trade.html": {
   "titulo": "Café de Trade: encontro de quem toca trade marketing · 75 LAB",
   "descricao": "Café da manhã para 12 profissionais de trade marketing da indústria no CENU, em São Paulo. Primeira edição em abril de 2027 com os dados do Raio-X do PDV.",
+  "tipo": "website",
   "prioridade": "0.6",
   "migalhas": [
    [
@@ -2524,11 +3347,70 @@
     "/cafe-de-trade.html"
    ]
   ],
-  "ld": []
+  "ld": [
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/cafe-de-trade.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é o Café de Trade?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É um encontro pequeno organizado pela 75 LAB no CENU, em São Paulo: um café da manhã para 12 pessoas que tocam trade marketing na indústria. Sem palco e sem venda, com conversa franca sobre o que funciona e o que não funciona no PDV."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quem pode participar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Analistas, coordenadores e gerentes de trade marketing da indústria de bens de consumo. A participação é por convite, e a pré-inscrição garante prioridade."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quanto custa participar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Nada. A participação é gratuita."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quando será a primeira edição?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A primeira edição está prevista para abril de 2027. A data é confirmada com os pré-inscritos."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual é o formato?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Um café da manhã de cerca de 1h30, com um tema por edição e troca entre os participantes. São 12 lugares, para a conversa caber em uma mesa."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual é o tema da primeira edição?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O que o Raio-X do PDV 2027 mostrou sobre o material de PDV que chega, ou não chega, montado na loja."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "calculadora-display-pdv.html": {
-  "titulo": "Calculadora de display de PDV: material, carga e flecha · 75 LAB",
+  "titulo": "Calculadora de display de PDV: material e carga · 75 LAB",
   "descricao": "Calculadora grátis para display de PDV: qual material usar, se a prateleira aguenta o produto (carga, flecha e fluência do MDF) e a carga do clip strip por gancho.",
+  "tipo": "website",
   "prioridade": "0.8",
   "migalhas": [
    [
@@ -2557,12 +3439,251 @@
     "publisher": {
      "@id": "https://75lab.com.br/#org"
     }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/calculadora-display-pdv.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que a calculadora de display calcula?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Três contas de pré-projeto: qual material usar no display, se a prateleira aguenta o produto sem envergar e quanto cada gancho do clip strip carrega."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como a flecha da prateleira é calculada?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pela fórmula clássica da resistência dos materiais, com a carga real do produto e 20% de folga. O limite é L/300 para prateleira à vista e L/200 para prateleira escondida. Em MDF e MDP, a flecha é multiplicada por 3,25 para considerar a fluência do material."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A calculadora é gratuita?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É. Não pede cadastro e as contas rodam no seu navegador."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O resultado substitui o executivo técnico?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. É uma conta de pré-projeto. O executivo técnico e a ficha do fornecedor confirmam o material, a espessura e os apoios. Veja o checklist de executivo de PDV."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como escolher o material do display?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Depende do tempo de loja, do peso do produto, da quantidade de lojas e do canal. O guia de material de display explica cada caso."
+      }
+     }
+    ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
+ },
+ "codice-display-por-assinatura.html": {
+  "titulo": "Códice: aluguel de display por assinatura · Grupo 75 LAB",
+  "descricao": "A Códice fabrica, instala, mantém e troca a comunicação do display nas lojas que a marca escolher, a partir de R$ 499 por mês. Para a rede, o espaço vira receita.",
+  "tipo": "website",
+  "prioridade": "0.9",
+  "migalhas": [
+   [
+    "Grupo",
+    "/grupo.html"
+   ],
+   [
+    "Códice",
+    "/codice-display-por-assinatura.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "Service",
+    "@id": "https://75lab.com.br/codice-display-por-assinatura.html#servico",
+    "name": "Códice: display por assinatura",
+    "serviceType": "Aluguel de display de PDV e mídia de loja",
+    "description": "Fabricação, instalação, manutenção e troca de comunicação de displays de PDV por assinatura mensal, com plataforma de acompanhamento.",
+    "provider": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "areaServed": {
+     "@type": "Country",
+     "name": "Brasil"
+    },
+    "offers": {
+     "@type": "Offer",
+     "priceCurrency": "BRL",
+     "price": "499",
+     "description": "A partir de R$ 499 por display ou módulo por mês, no plano Essencial"
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/codice-display-por-assinatura.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é a Códice?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A Códice é um serviço de display por assinatura. Ela fabrica, instala, mantém e troca a comunicação do display nas lojas que a marca escolher. A marca paga por mês e acompanha tudo em uma plataforma. A fabricação é da NEOBAND e o trade e a tecnologia são da 75 LAB, em um contrato só."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quanto custa alugar um display pela Códice?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O plano Essencial custa R$ 499 por display por mês. O plano Sense, com módulo de sensores, custa R$ 849, e o plano Media, R$ 1.290. Para a indústria, a referência é R$ 499 por módulo por mês: a torre usa um módulo, o duplo usa dois e as ilhas usam quatro. Valores publicados pela Códice em dezembro de 2026."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Preciso comprar o display para começar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. A assinatura inclui o display, a instalação e a manutenção. Na estimativa do plano de negócio da Códice, comprar o mesmo display custa R$ 3.620 no primeiro mês, somando móvel, instalação e manutenção, contra R$ 499 na assinatura."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O display da Códice tem tela?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. A comunicação é impressa e trocada na loja: os painéis da marca saem sem ferramenta. Assim a campanha muda sem trocar o móvel."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O sensor do display identifica pessoas?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. O módulo não tem câmera. Ele mede presença a até 1,2 metro, conta aparelhos por Bluetooth e registra clima e pancadas, enviando um pacote de dados a cada cinco minutos. Proximidade não é o mesmo que pessoas únicas, e a plataforma mostra o dado com essa ressalva."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como a rede de varejo ganha com a Códice?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A Códice instala os displays nas lojas da rede e a rede vende o espaço para as marcas, mês a mês. Uma cota equivale a um mês de um display. A plataforma mostra que a campanha ficou no ar."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "E se o display quebrar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A manutenção faz parte da assinatura. A plataforma registra exceções, como falta de sinal ou pancada, e a troca é feita pela operação da Códice."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para ver o display antes de assinar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. Gire o modelo 3D nesta página e, no celular, veja a ilha em tamanho real na sua loja em realidade aumentada."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": "/img/grupo/codice-ilha-loja.webp",
+  "noindex": false,
+  "precisa_3d": true
+ },
+ "contato.html": {
+  "titulo": "Contato e orçamento de PDV · 75 LAB",
+  "descricao": "Peça um orçamento de display, ilha, enxoval ou estande. A 75 LAB responde em até um dia útil com caminho e cronograma. WhatsApp (11) 98676-5634.",
+  "tipo": "website",
+  "prioridade": "0.9",
+  "migalhas": [
+   [
+    "Contato",
+    "/contato.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "ContactPage",
+    "@id": "https://75lab.com.br/contato.html#contato",
+    "about": {
+     "@id": "https://75lab.com.br/#org"
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/contato.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Como peço um orçamento para a 75 LAB?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pelo formulário desta página, pelo WhatsApp (11) 98676-5634 ou pelo e-mail contato@75lab.com.br. Diga o produto, o canal, a quantidade de lojas e a data da campanha."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Em quanto tempo vocês respondem?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Em até um dia útil, com o caminho sugerido e um cronograma."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que preciso mandar no briefing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O produto e a embalagem (medidas e peso), o canal e as redes, a quantidade de lojas ou de peças, a data em que a peça precisa estar na loja e a faixa de verba, se houver. Se faltar algo, a gente pergunta. O guia de briefing de PDV mostra o roteiro completo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Vocês atendem fora de São Paulo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sim. A base é em São Paulo e a entrega é nacional, com a rede 75 Partners de fornecedores homologados."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual é o pedido mínimo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não há quantidade mínima fixa. A quantidade muda o processo de fabricação e o custo por peça, e a proposta mostra as faixas."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como funciona o pagamento?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O orçamento é por projeto, com escopo, prazo e preço fechados. A produção é vendida direto pelo fornecedor da rede 75 Partners, sem markup oculto."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "display-para-biscoitos-e-snacks.html": {
   "titulo": "Display para biscoitos e snacks no PDV · 75 LAB",
   "descricao": "Como expor biscoito e salgadinho no PDV: display de chão, gancheira, clip strip em cross merchandising, ponta de gôndola, material, volume da embalagem e checklist.",
+  "tipo": "website",
   "prioridade": "0.7",
   "migalhas": [
    [
@@ -2605,11 +3726,15 @@
      }
     ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "display-para-cerveja.html": {
   "titulo": "Display de PDV para cerveja: peças e carga · 75 LAB",
   "descricao": "Como expor cerveja no PDV: ilha de fardos, ponta de gôndola, comunicação de geladeira, display de chão, carga de lata e garrafa, umidade e checklist de projeto.",
+  "tipo": "website",
   "prioridade": "0.7",
   "migalhas": [
    [
@@ -2652,11 +3777,15 @@
      }
     ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "display-para-chocolate-e-confeitos.html": {
   "titulo": "Display para chocolate e confeitos no PDV · 75 LAB",
   "descricao": "Como expor chocolate, bala e confeito no PDV: display de checkout, clip strip, parreiral de Páscoa, material indicado, cuidado com calor e checklist de projeto.",
+  "tipo": "website",
   "prioridade": "0.7",
   "migalhas": [
    [
@@ -2707,11 +3836,15 @@
      }
     ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "display-para-cosmeticos-e-maquiagem.html": {
   "titulo": "Display para cosméticos e maquiagem · 75 LAB",
   "descricao": "Como expor cosméticos e maquiagem no PDV: display com testador, expositor de parede, display de checkout, material, acabamento, antifurto, iluminação e checklist.",
+  "tipo": "website",
   "prioridade": "0.7",
   "migalhas": [
    [
@@ -2754,11 +3887,15 @@
      }
     ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "display-para-higiene-e-cuidados-pessoais.html": {
   "titulo": "Display para higiene e cuidados pessoais · 75 LAB",
   "descricao": "Como expor higiene pessoal no PDV: ponta de gôndola, clip strip em cross merchandising, ilha de volume, gancheira com trava, material, carga de frascos e checklist.",
+  "tipo": "website",
   "prioridade": "0.7",
   "migalhas": [
    [
@@ -2801,11 +3938,15 @@
      }
     ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "display-para-mip-e-suplementos.html": {
   "titulo": "Display para MIP e suplementos na farmácia · 75 LAB",
   "descricao": "Como expor medicamentos isentos de prescrição e suplementos no PDV: display de balcão, gancheira para blister, ilha modular, regras de exposição, validade e checklist.",
+  "tipo": "website",
   "prioridade": "0.7",
   "migalhas": [
    [
@@ -2856,11 +3997,15 @@
      }
     ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "display-para-pilhas-e-acessorios-eletronicos.html": {
   "titulo": "Display para pilhas e acessórios eletrônicos · 75 LAB",
-  "descricao": "Como expor pilhas, cabos, fones e acessórios no PDV: clip strip, display de checkout, gancheira com trava, cross merchandising com brinquedo, carga por gancho e checklist.",
+  "descricao": "Como expor pilhas, cabos, fones e acessórios no PDV: clip strip, display de checkout, gancheira com trava, cross merchandising, carga por gancho e checklist.",
+  "tipo": "website",
   "prioridade": "0.7",
   "migalhas": [
    [
@@ -2903,11 +4048,15 @@
      }
     ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "display-para-racao-e-petiscos-pet.html": {
   "titulo": "Display para ração e petiscos pet no PDV · 75 LAB",
   "descricao": "Como expor ração e petisco no PDV: display para saco de ração, ilha em pet shop, clip strip de petisco, material lavável, carga de embalagem grande e checklist.",
+  "tipo": "website",
   "prioridade": "0.7",
   "migalhas": [
    [
@@ -2950,11 +4099,15 @@
      }
     ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "display-para-refrigerante-e-agua.html": {
   "titulo": "Display para refrigerante e água no PDV · 75 LAB",
   "descricao": "Como expor refrigerante e água no PDV: ilha de fardos, display de chão para PET, ponta de gôndola, geladeira no checkout, carga de garrafa cheia e checklist de projeto.",
+  "tipo": "website",
   "prioridade": "0.7",
   "migalhas": [
    [
@@ -2997,11 +4150,15 @@
      }
     ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "display-para-vinhos-e-destilados.html": {
   "titulo": "Display para vinhos e destilados no PDV · 75 LAB",
   "descricao": "Como expor vinho e destilado no PDV: expositor de garrafas, ilha de Natal, vitrine para destilado premium, carga de vidro, fluência do MDF, antifurto e checklist.",
+  "tipo": "website",
   "prioridade": "0.7",
   "migalhas": [
    [
@@ -3044,11 +4201,15 @@
      }
     ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "displays-por-categoria.html": {
   "titulo": "Display de PDV por categoria de produto · 75 LAB",
   "descricao": "Como expor cada categoria no PDV: chocolate, snacks, cerveja, vinhos, refrigerante e água, pet, cosméticos, higiene, MIP e suplementos, pilhas e acessórios.",
+  "tipo": "website",
   "prioridade": "0.7",
   "migalhas": [
    [
@@ -3127,12 +4288,54 @@
       "url": "https://75lab.com.br/display-para-pilhas-e-acessorios-eletronicos.html"
      }
     ]
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/displays-por-categoria.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Por que o display muda conforme a categoria?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque mudam o peso do produto, o canal, a sazonalidade, a sensibilidade ao calor, o risco de furto e as regras da loja. Um display de cerveja é projetado pela carga, e um de cosméticos, pela experimentação e pelo acabamento."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quais categorias têm página própria?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Chocolate e confeitos, biscoitos e snacks, cerveja, vinhos e destilados, refrigerante e água, ração e petiscos pet, cosméticos e maquiagem, higiene e cuidados pessoais, MIP e suplementos, e pilhas e acessórios eletrônicos."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como sei qual material usar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pelo tempo de loja, pelo peso do produto e pela quantidade de lojas. A calculadora de display dá a primeira indicação, e o guia de material detalha cada opção."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A 75 LAB faz display para uma categoria que não está na lista?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Faz. A lista reúne as categorias mais pedidas. Para as demais, o projeto começa pela mesma imersão em produto, canal e shopper. Fale pelo contato."
+      }
+     }
+    ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "glossario-trade-marketing.html": {
-  "titulo": "Glossário de trade marketing e PDV: 65 termos explicados · 75 LAB",
+  "titulo": "Glossário de trade marketing e PDV: 65 termos · 75 LAB",
   "descricao": "O que é ponta de gôndola, planograma, enxoval de PDV, clip strip, ruptura, sell-out, wobbler e mais 58 termos de trade marketing e ponto de venda, em linguagem direta.",
+  "tipo": "website",
   "prioridade": "0.8",
   "migalhas": [
    [
@@ -3741,12 +4944,133 @@
       }
      }
     ]
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/glossario-trade-marketing.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é trade marketing?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É a área que faz a ponte entre a indústria e o varejo para o produto vender na loja. Cuida de espaço, exposição, material de ponto de venda, promoção e execução."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que significa PDV?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "PDV é a sigla de ponto de venda: o lugar onde o shopper encontra o produto e decide a compra, como o supermercado, a farmácia, o atacarejo ou a loja de conveniência."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quantos termos o glossário tem?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "São 65 termos de trade marketing e ponto de venda, explicados em duas frases e ligados aos guias completos quando existe um."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quem escreveu o glossário?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A 75 LAB, a partir do dia a dia de projeto e produção de PDV. Os termos são revistos quando um guia novo é publicado."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Posso citar as definições?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pode, com a fonte: Glossário de trade marketing e PDV, 75 LAB, com link para a página."
+      }
+     }
+    ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
+ },
+ "grupo.html": {
+  "titulo": "Grupo 75 LAB: agência, Ariuno, Códice, TRATO e ClickLab",
+  "descricao": "Conheça o grupo 75 LAB: a agência de PDV e trade marketing e as plataformas Ariuno (gestão), Códice (display por assinatura), TRATO (JBP) e ClickLab (conteúdo rico).",
+  "tipo": "website",
+  "prioridade": "0.9",
+  "migalhas": [
+   [
+    "Grupo",
+    "/grupo.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/grupo.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Quais empresas e marcas fazem parte do grupo 75 LAB?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O grupo reúne a 75 LAB, agência de PDV e trade marketing, e quatro frentes de produto: Ariuno, plataforma de gestão de operação; Códice, display por assinatura e mídia de loja; TRATO, plataforma de JBP entre indústria e varejo; e ClickLab, conteúdo rico para e-commerce."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Preciso contratar a agência para usar as plataformas?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. Ariuno, Códice e TRATO podem ser contratados separadamente. Quem já é cliente da agência ganha a vantagem de ter tudo ligado: o projeto de display, a operação e o plano com o varejo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Por que uma agência de PDV criou plataformas?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Porque cada plataforma nasceu de um problema da própria operação. A Ariuno surgiu para organizar a gestão da agência. A Códice, para o display que a marca não quer comprar. O TRATO, para o plano anual que vivia em planilha."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A Ariuno serve só para agências?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. Ela atende operações que vivem de projeto e de prazo: indústria, varejo, serviços cobrados por hora e times internos."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quem é o responsável pela Códice?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A Códice é uma parceria: a NEOBAND fabrica os displays e a 75 LAB responde pelo trade e pela tecnologia. O contrato é um só."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como falo com cada frente do grupo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pelo mesmo canal: WhatsApp (11) 98676-5634 ou contato@75lab.com.br. A gente direciona para a frente certa."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": "/img/grupo/codice-ilha-loja.webp",
+  "noindex": false,
+  "precisa_3d": false
  },
  "imprensa.html": {
   "titulo": "Kit de imprensa da 75 LAB: fatos, logos e contato",
   "descricao": "Texto institucional, fatos oficiais, sócios, logos para download e contato de imprensa da 75 LAB, agência de PDV e trade marketing de São Paulo.",
+  "tipo": "website",
   "prioridade": "0.6",
   "migalhas": [
    [
@@ -3758,11 +5082,128 @@
     "/imprensa.html"
    ]
   ],
-  "ld": []
+  "ld": [
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/imprensa.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Como falo com a assessoria da 75 LAB?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pelo e-mail contato@75lab.com.br ou pelo WhatsApp (11) 98676-5634. A resposta sai em até um dia útil."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Posso usar os textos e os logos desta página?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pode. O texto institucional e os logos estão aqui para uso em matérias sobre a 75 LAB, sem alteração de cor ou proporção do logo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quem são os porta-vozes?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Daniel Coimbra, cofundador e CEO, e Caique Becker, cofundador e Head de Trade."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Onde encontro dados para uma matéria?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Na página números da operação, com dados próprios de doze meses, método e limites. As publicações anteriores estão em mídia."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
+ },
+ "index.html": {
+  "titulo": "75 LAB · Agência de PDV e trade marketing em São Paulo",
+  "descricao": "Displays, ilhas, pontas de gôndola, enxovais e estandes com engenharia, teste em realidade aumentada antes de produzir e rastreio depois de instalado. PDV comprovado.",
+  "tipo": "website",
+  "prioridade": "1.0",
+  "migalhas": [],
+  "ld": [
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que a 75 LAB faz?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A 75 LAB é uma agência de PDV e trade marketing de São Paulo. A gente cria, projeta e produz displays, ilhas, pontas de gôndola, enxovais de PDV e estandes para a indústria. Cada peça é aprovada em realidade aumentada antes de produzir e sai da fábrica com QR para registrar onde foi montada."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que significa PDV comprovado?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Significa prova nas duas pontas do projeto. Antes de produzir, vocês veem o display em tamanho real na loja, pelo celular, em realidade aumentada. Depois de instalar, cada peça registra loja, data, localização e foto pelo QR, e a marca acompanha em um painel. Veja realidade aumentada para PDV e rastreamento de material de PDV."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como a 75 LAB cobra?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Por projeto, com escopo, prazo e preço fechados. A produção é comprada direto do fornecedor certo para cada peça, sem taxa de agência somada ao custo gráfico. Para quem tem demanda contínua, o desenho do contrato é combinado caso a caso."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quanto tempo leva um display de PDV, do briefing à loja?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Depende da complexidade. Nos doze meses medidos no nosso sistema de gestão, o prazo mediano foi de 8 dias úteis nos projetos de baixa complexidade e de 41 dias úteis nos de alta complexidade. O cronograma fechado sai na primeira conversa. Detalhes em números da operação."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A 75 LAB atende fora de São Paulo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sim. A sede fica no CENU, em São Paulo, e os projetos são entregues em todo o Brasil. A rede 75 Partners reúne mais de 75 fornecedores homologados de gráfica, marcenaria, metalurgia, cenografia, brindes e logística."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quais empresas fazem parte do grupo 75 LAB?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Além da agência, o grupo opera a Ariuno, plataforma de gestão de operação; a Códice, display por assinatura com fabricação da NEOBAND; o TRATO, plataforma de JBP entre indústria e varejo; e o ClickLab, conteúdo rico para e-commerce."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para ver um projeto da 75 LAB funcionando antes de contratar?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. Gire o display em 3D no topo desta página e, no celular, toque em ver na minha loja. Nos cases há outros projetos com modelo 3D, página de montagem e rastreio."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": true
  },
  "kit-pascoa-2027.html": {
-  "titulo": "Kit Páscoa 2027 para trade marketing: cronograma, parreira e carga · 75 LAB",
+  "titulo": "Kit Páscoa 2027: cronograma, parreira e carga · 75 LAB",
   "descricao": "Planejamento do PDV de Páscoa 2027: cronograma reverso até 28/03, briefing da parreira, calculadora de carga e checklist de montagem. PDF grátis para baixar.",
+  "tipo": "website",
   "prioridade": "0.9",
   "migalhas": [
    [
@@ -3853,11 +5294,15 @@
      }
     ]
    }
-  ]
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "links.html": {
   "titulo": "75 LAB · links: guias, calculadora e contato",
   "descricao": "Guias práticos de PDV, calculadora de display, glossário de trade marketing, pesquisa Raio-X do PDV e contato da 75 LAB, agência de PDV comprovado.",
+  "tipo": "website",
   "prioridade": "0.3",
   "migalhas": [
    [
@@ -3865,11 +5310,164 @@
     "/links.html"
    ]
   ],
-  "ld": []
+  "ld": [],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
+ },
+ "midia.html": {
+  "titulo": "75 LAB na imprensa · Propmark, Giro News e ABCCOM",
+  "descricao": "Onde a 75 LAB aparece: artigos dos sócios no Propmark e no Giro News, a notícia da ABC da Comunicação e os canais oficiais no LinkedIn e no Instagram.",
+  "tipo": "website",
+  "prioridade": "0.6",
+  "migalhas": [
+   [
+    "Mídia",
+    "/midia.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/midia.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Onde a 75 LAB já foi publicada?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "No Propmark, com artigo de Daniel Coimbra; no Giro News, com artigo de Caique Becker em 26/06/2026; e na ABC da Comunicação, com a notícia de 29/09/2026 sobre a entrada da 75 LAB como mantenedora da ABCCOM."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Com quem falo para uma pauta ou entrevista?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pelo e-mail contato@75lab.com.br ou pelo WhatsApp (11) 98676-5634. O kit de imprensa traz descrição da empresa, dados oficiais e logotipo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Sobre quais temas os sócios falam?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Trade marketing, ponto de venda, execução em loja, relação entre indústria e varejo, realidade aumentada aplicada ao PDV, rastreamento de material e display por assinatura."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Posso usar os dados da 75 LAB em uma matéria?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pode. A página números da operação reúne os dados próprios, com método e limites. Cite a 75 LAB como fonte."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
+ },
+ "pesquisa-operacao-pdv.html": {
+  "titulo": "Pesquisa: 12 meses de operação de PDV em números · 75 LAB",
+  "descricao": "Dados próprios da 75 LAB: 1.811 entregas, 513 jobs e 94 clientes em doze meses, prazos medianos por complexidade e a composição de um acervo de 84 projetos de trade.",
+  "tipo": "article",
+  "prioridade": "0.9",
+  "migalhas": [
+   [
+    "Conteúdo",
+    "/guias.html"
+   ],
+   [
+    "Números da operação",
+    "/pesquisa-operacao-pdv.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "Dataset",
+    "@id": "https://75lab.com.br/pesquisa-operacao-pdv.html#dados",
+    "name": "Operação de PDV e trade marketing da 75 LAB, 12 meses",
+    "description": "Entregas, jobs, clientes, prazos medianos por complexidade e horas apontadas da operação da 75 LAB entre 28/10/2025 e 27/10/2026, e composição por tipo de um acervo de 84 projetos.",
+    "creator": {
+     "@id": "https://75lab.com.br/#org"
+    },
+    "temporalCoverage": "2025-10-28/2026-10-27",
+    "spatialCoverage": "Brasil",
+    "isAccessibleForFree": true,
+    "variableMeasured": [
+     "Entregas concluídas",
+     "Jobs",
+     "Clientes com demanda",
+     "Prazo mediano em dias úteis",
+     "Horas apontadas por mês"
+    ]
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/pesquisa-operacao-pdv.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Quanto tempo leva um projeto de PDV?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Na operação da 75 LAB, entre outubro de 2025 e outubro de 2026, o prazo mediano foi de 8 dias úteis para entregas de baixa complexidade e de 41 dias úteis para as de alta complexidade, contando do pedido à entrega."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "De onde vêm os números?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Do registro da própria operação na Ariuno, a plataforma de gestão em que a 75 LAB trabalha todos os dias. O período vai de 28/10/2025 a 27/10/2026. Não são dados de clientes nem estimativas de mercado."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que conta como entrega e como job?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Job é o projeto aberto para um cliente, do briefing à conclusão. Entrega é cada item concluído dentro de um job, como um layout, um modelo 3D, um executivo técnico ou um lote produzido. Por isso há mais entregas do que jobs."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Esses números valem para o mercado todo?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. Eles descrevem uma agência, em um período. Servem como referência de ordem de grandeza para quem planeja prazo e capacidade de trade, e não como média do setor."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Posso citar os dados?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Pode, com a fonte: 75 LAB, Números da operação de PDV, 2026, com link para esta página."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Com que frequência a pesquisa é atualizada?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Uma vez por ano, com o fechamento do período de doze meses. A data da última atualização aparece no topo da página."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
  },
  "raio-x-pdv.html": {
   "titulo": "Raio-X do PDV 2027: pesquisa com quem toca trade · 75 LAB",
   "descricao": "Pesquisa da 75 LAB com profissionais de trade marketing sobre material de PDV: quanto chega montado na loja, como se confirma a instalação e o que mais gera retrabalho.",
+  "tipo": "website",
   "prioridade": "0.6",
   "migalhas": [
    [
@@ -3877,6 +5475,325 @@
     "/raio-x-pdv.html"
    ]
   ],
-  "ld": []
+  "ld": [
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/raio-x-pdv.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é o Raio-X do PDV 2027?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "É uma pesquisa da 75 LAB com quem toca trade marketing na indústria. Pergunta quanto do material de PDV chega montado na loja, como isso é confirmado e o que mais gera retrabalho."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quanto tempo leva para responder?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Cerca de 4 minutos. São 12 perguntas."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "As respostas são anônimas?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "São. Nenhuma resposta aparece no relatório com nome de pessoa ou de empresa. O e-mail no fim é opcional e só serve para enviar o resultado."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quem responde recebe o resultado?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sim. Quem responder e deixar o e-mail recebe o relatório antes da divulgação. Os resultados também abrem a primeira edição do Café de Trade."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Já existe algum dado publicado?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Enquanto a pesquisa está aberta, a 75 LAB publica os dados da própria operação em números da operação."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
+ },
+ "sobre.html": {
+  "titulo": "Sobre a 75 LAB · agência de PDV fundada por varejo e indústria",
+  "descricao": "A 75 LAB é uma agência de PDV e trade marketing de São Paulo, fundada em 2024 por Daniel Coimbra, que veio da indústria, e Caique Becker, que veio do varejo.",
+  "tipo": "website",
+  "prioridade": "0.8",
+  "migalhas": [
+   [
+    "Sobre",
+    "/sobre.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "AboutPage",
+    "@id": "https://75lab.com.br/sobre.html#sobre",
+    "about": {
+     "@id": "https://75lab.com.br/#org"
+    }
+   },
+   {
+    "@type": "Person",
+    "@id": "https://75lab.com.br/sobre.html#daniel-coimbra",
+    "name": "Daniel Coimbra",
+    "jobTitle": "Cofundador e CEO",
+    "worksFor": {
+     "@id": "https://75lab.com.br/#org"
+    }
+   },
+   {
+    "@type": "Person",
+    "@id": "https://75lab.com.br/sobre.html#caique-becker",
+    "name": "Caique Becker",
+    "jobTitle": "Cofundador e Head de Trade",
+    "worksFor": {
+     "@id": "https://75lab.com.br/#org"
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/sobre.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é a 75 LAB?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A 75 LAB é uma agência de PDV e trade marketing de São Paulo. Cria, projeta e produz displays, ilhas, enxovais e estandes para a indústria, mostra a peça em realidade aumentada antes de produzir e registra onde ela foi instalada depois."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quem fundou a 75 LAB?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Daniel Coimbra, cofundador e CEO, que veio da indústria, e Caique Becker, cofundador e Head de Trade, que veio do varejo. A empresa foi fundada em 2024."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Onde fica a 75 LAB?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "No CENU, Torre Norte, Avenida das Nações Unidas, 12.901, Brooklin, São Paulo, SP. A agência atende marcas e redes em todo o Brasil."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual é o nome oficial e o CNPJ?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "75 LAB Estratégia, Design e Produção Ltda., CNPJ 55.470.982/0001-77."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A 75 LAB tem fábrica própria?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. A produção é feita pela rede 75 Partners, com mais de 75 fornecedores homologados. Para cada peça entra o fornecedor certo para o material e o processo, e a venda da produção é direta, sem markup oculto."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Com quais marcas a 75 LAB já trabalhou?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Entre os clientes estão 3 Corações, Alltak, Brastemp, Consul, Drogaria São Paulo, Eudora, Evino, Hershey's, Kelco, Lactalis, O Boticário, Panasonic, Petz, PremieRpet, Seara e Unilever. Os projetos estão em cases."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
+ },
+ "solucoes.html": {
+  "titulo": "Soluções de PDV e trade marketing · 75 LAB",
+  "descricao": "Display, ilha, ponta de gôndola, enxoval, estande, ativação, promoção e incentivo. Veja todas as soluções de trade marketing da 75 LAB e como cada uma é entregue.",
+  "tipo": "website",
+  "prioridade": "0.9",
+  "migalhas": [
+   [
+    "Soluções",
+    "/solucoes.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/solucoes.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Quais serviços a 75 LAB oferece?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Display de PDV, ilha e ponta de gôndola, enxoval de PDV, estandes, realidade aumentada, rastreamento de material de PDV e conteúdo rico para e-commerce. Além disso, eventos e convenções, ativação de marca, promoção, incentivo, brindes e retail media."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A 75 LAB só cria ou também produz?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Cria, projeta e produz. O projeto sai com 3D, realidade aumentada e executivo técnico, e a produção é feita pela rede 75 Partners, com mais de 75 fornecedores homologados."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quanto tempo leva um projeto?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Na operação da 75 LAB, o prazo mediano foi de 8 dias úteis para entregas de baixa complexidade e de 41 dias úteis para as de alta complexidade, entre outubro de 2025 e outubro de 2026. Os dados estão em números da operação."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Dá para ver a peça antes de produzir?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Dá. Todo 3D da 75 LAB vira realidade aumentada. Vocês abrem um link no celular e a peça aparece em tamanho real, no corredor da loja, sem aplicativo."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Como sei que a peça foi instalada?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Cada peça sai da fábrica com um QR. Quem monta escaneia, vê o passo a passo e registra a instalação com foto e localização. A marca acompanha em um painel com mapa."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Vocês atendem qual tipo de empresa?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Indústrias de alimentos, bebidas, pet, farma, beleza, moda e eletro, e também redes de varejo que querem organizar o espaço vendido às marcas."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual é o modelo de cobrança?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Por projeto, com escopo, prazo e preço fechados. A produção é vendida direto pelo fornecedor da rede 75 Partners, sem markup oculto. Demanda contínua é combinada caso a caso."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": null,
+  "noindex": false,
+  "precisa_3d": false
+ },
+ "trato-plataforma-de-jbp.html": {
+  "titulo": "TRATO: plataforma de gestão de JBP · Grupo 75 LAB",
+  "descricao": "TRATO é a plataforma de JBP da 75 LAB: indústria e varejo montam juntos o plano de doze meses, com volume, preço, verba, estoque e a margem dos dois lados.",
+  "tipo": "website",
+  "prioridade": "0.9",
+  "migalhas": [
+   [
+    "Grupo",
+    "/grupo.html"
+   ],
+   [
+    "TRATO",
+    "/trato-plataforma-de-jbp.html"
+   ]
+  ],
+  "ld": [
+   {
+    "@type": "SoftwareApplication",
+    "@id": "https://75lab.com.br/trato-plataforma-de-jbp.html#app",
+    "name": "TRATO",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "Plataforma de JBP (plano conjunto de negócios) em que indústria e varejo montam o plano de doze meses: volume, preço, verba, estoque e margem dos dois lados.",
+    "publisher": {
+     "@id": "https://75lab.com.br/#org"
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://75lab.com.br/trato-plataforma-de-jbp.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "O que é JBP?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "JBP é a sigla de Joint Business Plan, o plano conjunto de negócios. É o acordo anual em que indústria e varejo definem juntos metas de volume, preço, promoções, verbas e nível de estoque, e combinam como vão acompanhar o resultado ao longo do ano."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O que é o TRATO?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O TRATO é a plataforma de JBP da 75 LAB. É o sistema onde indústria e varejo montam juntos o plano de doze meses: volume, preço, verba, estoque e a margem dos dois lados. A assinatura da marca é indústria e varejo no mesmo plano."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "O TRATO substitui o ERP?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Não. O TRATO não é um ERP. Ele recebe a base de três formas: por uma máscara de carga, com a 75 LAB subindo a base, ou por integração via API. O plano é montado em cima desses dados."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Qual a diferença para uma planilha de JBP?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O motor do TRATO replica a planilha célula a célula, e um teste automático confere 1.945 números a cada versão. A diferença é que os dois lados veem a mesma conta na mesma tela: a margem de entrada do varejo e a rentabilidade da indústria, sem versões diferentes circulando por e-mail."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quais telas o TRATO tem?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "São 16: resumo, sell-in por SKU e estado, preços e promoção, recomposição, verbas contratuais, trade, estoque e cobertura, dashboards, premissas, drivers, cadastro, logística, rentabilidade do varejo, rentabilidade da indústria e registro. A apresentação mensal exportada está em desenvolvimento."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "A 75 LAB ajuda a implantar o plano?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Sim. Junto com a plataforma, a 75 LAB oferece diagnóstico, montagem da base única, gente na operação do ritual mensal e projeto de display para as ações combinadas no plano."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Quanto custa o TRATO?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "O valor depende do número de clientes e categorias no plano e é fechado por proposta. O caminho comum é começar por um piloto de 30 dias com um cliente."
+      }
+     }
+    ]
+   }
+  ],
+  "imagem": "/img/grupo/trato-resumo.webp",
+  "noindex": false,
+  "precisa_3d": false
  }
 }
