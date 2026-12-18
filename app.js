@@ -174,6 +174,41 @@
     }
   }
 
+  // celular: barra de avanço nas fileiras de cartões que deslizam
+  if (window.matchMedia && window.matchMedia('(max-width: 700px)').matches) {
+    d.querySelectorAll('.dores,.etqs,.grupo,.recortes').forEach(function (r) {
+      if (r.children.length < 2) { return; }
+      var barra = d.createElement('div'), fio = d.createElement('i');
+      barra.className = 'rolo-prog'; barra.setAttribute('aria-hidden', 'true'); barra.appendChild(fio);
+      r.parentNode.insertBefore(barra, r.nextSibling);
+      var mede = function () { var max = r.scrollWidth - r.clientWidth; fio.style.width = Math.max(100 / r.children.length, (max > 0 ? r.scrollLeft / max : 1) * 100) + '%'; };
+      r.addEventListener('scroll', mede, { passive: true }); mede();
+    });
+  }
+
+  // Instagram: o perfil ao vivo entra no lugar da lista do site; se o Instagram não responder, a lista volta
+  var secIg = d.querySelector('.insta[data-ig]');
+  if (secIg && 'IntersectionObserver' in window && !(navigator.connection && navigator.connection.saveData)) {
+    var caixaIg = secIg.querySelector('.ig-vivo'), quadroIg = secIg.querySelector('.ig-vivo-q');
+    var semIg = function () { caixaIg.hidden = true; quadroIg.textContent = ''; secIg.classList.remove('insta--vivo'); };
+    caixaIg.hidden = false; secIg.classList.add('insta--vivo');
+    var ioIg = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting) { return; }
+      ioIg.disconnect();
+      var b = d.createElement('blockquote');
+      b.className = 'instagram-media';
+      b.setAttribute('data-instgrm-permalink', secIg.getAttribute('data-ig'));
+      b.setAttribute('data-instgrm-version', '14');
+      b.style.cssText = 'margin:0;width:100%';
+      quadroIg.appendChild(b);
+      var s = d.createElement('script'); s.async = true; s.src = 'https://www.instagram.com/embed.js';
+      s.onerror = semIg;
+      s.onload = function () { setTimeout(function () { if (!quadroIg.querySelector('iframe')) { semIg(); } }, 8000); };
+      d.body.appendChild(s);
+    }, { rootMargin: '900px 0px' });
+    ioIg.observe(secIg);
+  }
+
   // versões do modelo 3D no case
   d.addEventListener('click', function (ev) {
     var b = ev.target.closest ? ev.target.closest('.k3d-v') : null;

@@ -5,7 +5,7 @@ import datetime, html, json, os, urllib.parse
 SITE = 'https://75lab.com.br'
 FONE = '5511986765634'
 ANO = datetime.date.today().year
-VERSAO = datetime.date.today().strftime('%Y%m%d') + 'r'
+VERSAO = datetime.date.today().strftime('%Y%m%d') + 's'
 
 
 def whats(texto='Olá, vim pelo site da 75 LAB e quero falar sobre um projeto.'):
@@ -287,15 +287,16 @@ def instagram(n='15', fundo='lime'):
         f'<span class="ig-f"><img src="{p["img"]}" alt="" width="600" height="750" loading="lazy" decoding="async"><i>{ico("play") if p["tipo"] == "Reel" else ico("camadas")}{p["tipo"]}</i></span>'
         f'<b>{html.escape(p["titulo"])}</b></a>' for p in d['posts'])
     itens += (f'<a class="ig ig--fim" href="{perfil}" target="_blank" rel="noopener">{ico("insta")}<b>Ver o perfil inteiro</b><span>@{d["perfil"]} <span class="arr">→</span></span></a>')
-    return f"""<section class="sec sec--{fundo} insta" aria-labelledby="h-insta">
-  <div class="wrap">
+    return f"""<section class="sec sec--{fundo} insta" aria-labelledby="h-insta" data-ig="{perfil}">
+  <div class="wrap insta-g">
     <div class="sec-cab">
       <div>{claq(n, 'No Instagram')}<h2 id="h-insta">O trade explicado <em>em um minuto.</em></h2></div>
-      <p>Dica de execução, dado de varejo e bastidor de projeto. Estes são os posts mais recentes do perfil <strong>@{d['perfil']}</strong>. Toque para abrir no Instagram.</p>
+      <p>Dica de execução, dado de varejo e bastidor de projeto no perfil <strong>@{d['perfil']}</strong>. Os posts vêm direto do Instagram, sempre os mais recentes.</p>
+      <a class="btn btn--ink insta-seguir" href="{perfil}" target="_blank" rel="noopener">{ico('insta')} Seguir a 75 LAB <span class="arr">→</span></a>
     </div>
+    <div class="ig-vivo" hidden><span class="ig-vivo-t"><i></i>Direto do perfil</span><div class="ig-vivo-q"></div></div>
   </div>
   <div class="igs" tabindex="0" role="group" aria-label="Posts recentes do Instagram da 75 LAB">{itens}</div>
-  <div class="wrap"><div class="cta-linha"><a class="btn btn--ink" href="{perfil}" target="_blank" rel="noopener">{ico('insta')} Seguir a 75 LAB no Instagram <span class="arr">→</span></a></div></div>
 </section>"""
 
 

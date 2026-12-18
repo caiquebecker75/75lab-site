@@ -433,7 +433,7 @@ def main():
     for arq in sorted(glob.glob(os.path.join(B, 'conteudo', 'livres', '*.html'))):
         t = open(arq, encoding='utf-8').read()
         meta = json.loads(t[t.index('<!--') + 4:t.index('-->')])
-        corpo = absolutiza(fichas(t[t.index('-->') + 3:], meta).replace('<!--CASES_ROLO-->', rolo(pub)))
+        corpo = absolutiza(fichas(t[t.index('-->') + 3:], meta).replace('<!--CASES_ROLO-->', rolo(pub)).replace('<!--N_TRAB-->', str(len(pub) + 2 + len(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'conteudo', 'portfolio.json'), encoding='utf-8'))))))
         open(os.path.join(RAIZ, meta['slug'] + '.html'), 'w', encoding='utf-8').write(M.topo('pt', meta.get('cor')) + '\n' + corpo + '\n' + rodape)
         ld = list(meta.get('ld', []))
         url = f'{SITE}/' + ('' if meta['slug'] == 'index' else meta['slug'] + '.html')
