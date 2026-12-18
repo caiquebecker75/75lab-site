@@ -26,6 +26,7 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--paper)}
+html{overflow-x:clip}
 body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}   /* clip, e não hidden: a página precisa ser a única área de rolagem para as animações */
 img,video,svg{display:block;max-width:100%}
 img{height:auto}
