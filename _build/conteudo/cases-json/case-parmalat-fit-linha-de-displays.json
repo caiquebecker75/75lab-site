@@ -1,0 +1,143 @@
+{
+  "slug": "case-parmalat-fit-linha-de-displays",
+  "cliente": "Parmalat Fit (Lactalis)",
+  "projeto": "Linha de displays e pontos de experiência para o PDV",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#143B66",
+  "titulo": "Parmalat Fit: do display de 2 minutos à ponta de gôndola refrigerada",
+  "titulo_seo": "Parmalat Fit: linha de displays para o PDV · 75 LAB",
+  "descricao": "Proposta da 75 LAB para Parmalat Fit no PDV: displays de montagem rápida, expositores com mini refrigerador, pontas de gôndola e comunicação de prateleira.",
+  "resumo": "Em 2025 a 75 LAB apresentou para Parmalat Fit uma linha completa de materiais de ponto de venda. São seis soluções, do display de papelão que monta em 2 minutos à ponta de gôndola com geladeira. A proposta parte da jornada do shopper de proteicos e organiza as peças por função na loja.",
+  "ficha": [
+    [
+      "Cliente",
+      "Parmalat Fit (Lactalis)"
+    ],
+    [
+      "Categoria",
+      "Lácteos e produtos proteicos"
+    ],
+    [
+      "Displays de montagem rápida",
+      "Fash e Flex"
+    ],
+    [
+      "Pontos de experiência",
+      "Display Rex, pontas de gôndola LabX e Slim"
+    ],
+    [
+      "Gôndola",
+      "Lâminas laterais e comunicação de prateleira"
+    ],
+    [
+      "Entrega",
+      "Estratégia de PDV e conceitos em 3D"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "6",
+      "soluções de PDV na mesma proposta"
+    ],
+    [
+      "2 min",
+      "de montagem nos displays Fash e Flex"
+    ],
+    [
+      "150 kg",
+      "de resistência no display Flex"
+    ],
+    [
+      "4",
+      "variações de cor na ponta de gôndola LabX"
+    ]
+  ],
+  "desafio": [
+    "Parmalat Fit é a linha de proteicos da Parmalat: bebidas com whey, sem adição de açúcares e sem lactose. O público que a proposta descreve tem de 18 a 45 anos e compra numa categoria disputada por marcas de suplemento. A linha precisava aparecer na loja além da prateleira do leite.",
+    "A proposta divide a jornada do shopper em três momentos: atração inicial, exploração e consideração, e decisão final. Em cada um deles a marca precisa de um tipo de presença diferente. Uma peça só não resolve os três.",
+    "A proposta também mira escala. As soluções precisam custar pouco, chegar a muitas lojas e mexer no sell out em pouco tempo."
+  ],
+  "solucao": [
+    "A gente organizou a resposta em quatro frentes: cross selling, simplicidade, comunicação e pontos extras. A ideia é ter a comunicação certa no lugar certo. Cada frente virou uma família de peças.",
+    "Para os pontos extras, dois displays de montagem rápida. O Fash tem testeiras removíveis, material biodegradável, resistência de até 100 kg e grandes áreas de comunicação. O Flex é totalmente dobrável, usa material mais leve, tem facas especiais e aguenta até 150 kg.",
+    "Para os pontos de experiência, três peças de maior porte. O Display Rex existe com e sem mini refrigerador. A ponta de gôndola LabX junta geladeira e prateleiras secas no mesmo móvel, e a Slim é a versão mais estreita.",
+    "Na gôndola, lâminas laterais com a atleta da marca delimitam o bloco de Parmalat Fit. Elas repetem os três argumentos do produto: mais proteínas, zero adição de açúcares e zero lactose."
+  ],
+  "execucao": [
+    "Cada peça foi apresentada em 3D, com os produtos da linha nas prateleiras. Fash e Flex aparecem em três vistas cada, vazios e abastecidos. Os dois montam em cerca de 2 minutos e comportam a linha inteira.",
+    "A ponta de gôndola LabX foi desenhada em duas opções de estrutura e em quatro variações de cor, entre azuis e amarelo. A Slim é mais estreita, em tom escuro, com testeira iluminada. O Rex tem quatro versões lado a lado: duas com mini refrigerador e duas só com prateleiras.",
+    "O material é uma proposta de conceitos. As resistências, os tempos de montagem e os materiais são os declarados na apresentação e pedem validação em protótipo antes de produzir."
+  ],
+  "resultados_esperados": [
+    "Presença de Parmalat Fit fora da gôndola de origem, com pontos extras de baixo custo.",
+    "Montagem em cerca de 2 minutos nos displays Fash e Flex.",
+    "Produto gelado e seco no mesmo ponto, nas peças com refrigerador.",
+    "Bloco da marca delimitado na gôndola, com os três argumentos do produto à vista."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-parmalat-fit-linha-de-displays/01.webp",
+      "leg": "Na gôndola, a lâmina lateral abre o bloco de Parmalat Fit com os três argumentos do produto.",
+      "alt": "Render de prateleira de supermercado com caixas de Parmalat Fit Whey alinhadas e uma lâmina azul com a atleta da marca e os textos mais proteínas, zero adição de açúcares e zero lactose."
+    },
+    {
+      "arq": "img/cases/case-parmalat-fit-linha-de-displays/02.webp",
+      "leg": "Display Fash em três vistas: abastecido, vazio e de lado, com a testeira removível.",
+      "alt": "Três renders de um display de chão azul e branco de Parmalat Fit, com quatro prateleiras, testeira com o logo e lateral ilustrada com uma corredora."
+    },
+    {
+      "arq": "img/cases/case-parmalat-fit-linha-de-displays/03.webp",
+      "leg": "Display Flex, dobrável, com lateral em faca especial.",
+      "alt": "Três renders de um display de chão de Parmalat Fit com lateral em curva recortada, um deles abastecido com caixas e embalagens da linha."
+    },
+    {
+      "arq": "img/cases/case-parmalat-fit-linha-de-displays/04.webp",
+      "leg": "Display Rex: duas versões com mini refrigerador e duas só com prateleiras.",
+      "alt": "Quatro expositores azul-escuros de Parmalat Fit lado a lado, dois com um pequeno refrigerador de porta de vidro na parte de baixo e dois com prateleiras cheias de produtos."
+    },
+    {
+      "arq": "img/cases/case-parmalat-fit-linha-de-displays/05.webp",
+      "leg": "Ponta de gôndola LabX nas duas opções de estrutura, com geladeira e prateleiras secas.",
+      "alt": "Dois renders de um móvel de ponta de gôndola com testeira Fit, geladeira de porta de vidro à esquerda e prateleiras com embalagens à direita."
+    },
+    {
+      "arq": "img/cases/case-parmalat-fit-linha-de-displays/06.webp",
+      "leg": "A LabX em quatro variações de cor.",
+      "alt": "Quatro renders da mesma ponta de gôndola refrigerada de Parmalat Fit, com estrutura em azul-claro, amarelo, azul médio e azul com detalhe amarelo."
+    },
+    {
+      "arq": "img/cases/case-parmalat-fit-linha-de-displays/07.webp",
+      "leg": "Ponta de gôndola Slim, mais estreita, com testeira iluminada.",
+      "alt": "Dois renders de um expositor escuro de Parmalat Fit com contorno luminoso azul, prateleiras de produtos e testeira angular com a palavra Energy."
+    },
+    {
+      "arq": "img/cases/case-parmalat-fit-linha-de-displays/08.webp",
+      "leg": "Outra vista da gôndola, com as duas lâminas fechando o bloco da marca.",
+      "alt": "Render de prateleira com caixas de Parmalat Fit Whey entre duas lâminas azuis da marca, vista em ângulo a partir da esquerda."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Quais peças fazem parte da proposta para Parmalat Fit?",
+      "a": "Seis soluções: os displays de montagem rápida Fash e Flex, o Display Rex com ou sem mini refrigerador, as pontas de gôndola LabX e Slim e a comunicação de gôndola com lâminas laterais."
+    },
+    {
+      "q": "Qual a diferença entre o display Fash e o Flex?",
+      "a": "Os dois têm testeiras removíveis e montam em cerca de 2 minutos. O Fash usa material biodegradável e resiste a até 100 kg. O Flex é totalmente dobrável, mais leve, e resiste a até 150 kg."
+    },
+    {
+      "q": "Esse projeto é o mesmo da ilha Parmalat Fit Hub?",
+      "a": "Não. Esta é a proposta de 2025, com uma linha de displays e pontas de gôndola. A ilha promocional 360° Parmalat Fit Hub é um projeto de 2026 e tem um case próprio."
+    }
+  ]
+}

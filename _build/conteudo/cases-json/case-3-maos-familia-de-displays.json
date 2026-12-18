@@ -1,0 +1,137 @@
+{
+  "slug": "case-3-maos-familia-de-displays",
+  "cliente": "3 Mãos",
+  "projeto": "Família de displays em comodato para livros infantis",
+  "categoria": "Material de PDV",
+  "segmento": "Varejo",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#FD9C48",
+  "titulo": "3 Mãos: uma família de displays para cada tipo de ponto de venda",
+  "titulo_seo": "3 Mãos: família de displays para livros · 75 LAB",
+  "descricao": "Família de displays da 3 Mãos para livros infantis: balcão, três tamanhos de chão e clip strip em polionda, com a mesma arte e capacidade definida. 75 LAB.",
+  "resumo": "A 3 Mãos vende livros infantis em canais de proximidade e cede o display em comodato ao ponto de venda. A 75 LAB desenhou a família de expositores da marca: balcão, três tamanhos de chão e clip strip, todos com a mesma arte. Cada formato tem medida, capacidade e papel definidos na loja.",
+  "ficha": [
+    [
+      "Cliente",
+      "3 Mãos"
+    ],
+    [
+      "Categoria",
+      "Livros infantis"
+    ],
+    [
+      "Peças",
+      "Display Balcão, Solo P, Solo M, Solo G e Clip Strip"
+    ],
+    [
+      "Material",
+      "Polionda com duas faces impressas; clip strip em PVC"
+    ],
+    [
+      "Acessórios",
+      "Gancheiras plásticas com precificador"
+    ],
+    [
+      "Maior peça",
+      "Solo G, 140 × 90 cm de piso e 190 cm no topo da testeira"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "5",
+      "formatos de display com a mesma arte"
+    ],
+    [
+      "21 a 333",
+      "livros por display, na média de cada formato"
+    ],
+    [
+      "190 cm",
+      "no topo da testeira do Solo G"
+    ],
+    [
+      "2",
+      "faces impressas em cada display de polionda"
+    ]
+  ],
+  "desafio": [
+    "A 3 Mãos é uma marca de livros infantis que vende fora da livraria: mercado de bairro, posto e conveniência, papelaria, loja de utilidades, escola, condomínio e igreja. Cada ponto desses tem um espaço diferente para oferecer. Um balcão de caixa não comporta o mesmo móvel que uma entrada de loja.",
+    "No modelo comercial da marca, o display é cedido em comodato. O parceiro investe no estoque de livros, não na estrutura. Isso pede um expositor leve, que a marca consiga levar para muitos pontos.",
+    "Livro infantil também varia muito de espessura. A conta de capacidade precisava valer para lombadas de 1, 2 e 3 cm. E o display tinha de aceitar produto pendurado, além do que vai na prateleira."
+  ],
+  "solucao": [
+    "A gente desenhou uma família com cinco formatos e uma arte só. Display Balcão, Solo P, Solo M, Solo G e Clip Strip usam o mesmo fundo creme, as mãos coloridas do logo, as nuvens e a frase da marca, De mãos dadas com a imaginação. Quem vê um reconhece os outros.",
+    "Cada formato tem um papel na loja. O Balcão vai no checkout, onde o espaço é pouco. O Solo P entra em corredor e recepção, o Solo M dá mais frente em área de fluxo contínuo e o Solo G é a peça de alto impacto visual, com testeira em arco.",
+    "Os displays são de polionda com duas faces impressas: arte por fora e cor de fundo por dentro. Gancheiras plásticas com precificador recebem o produto pendurado. O Clip Strip, em PVC, leva de 6 a 10 unidades e serve de apoio perto do caixa."
+  ],
+  "execucao": [
+    "A apresentação dos displays traz cada formato em 3D, vazio e em simulação de exposição, com as medidas gerais e a capacidade por espessura de livro. O Balcão mede 60 × 30 × 30 cm e leva em média 21 livros. O Solo P tem 165 × 35 × 50 cm e média de 87, e o Solo M tem 180 × 60 × 50 cm e média de 136.",
+    "O Solo G ocupa 140 × 90 cm de piso, com o expositor a 145 cm e o topo da testeira a 190 cm. Leva em média 333 livros: 177 com lombada de 3 cm, 273 com 2 cm ou 549 com 1 cm. Os ganchos de exposição extra somam 6 no Balcão, 30 no Solo P, 45 no Solo M e 60 no Solo G.",
+    "Nas apresentações comerciais da marca, a família aparece com mais uma peça: uma caixa empilhável de 1,00 × 0,60 × 0,40 m, com divisórias, para formar ilhas. Cada caixa leva 48 livros de 3 cm e a ilha de 1,00 × 1,20 m chega a 288. As quantidades vêm de simulação e podem variar conforme os títulos expostos."
+  ],
+  "resultados_esperados": [
+    "Um formato de display para cada tipo de ponto, do balcão de caixa à ilha.",
+    "A mesma arte em todos os formatos, para a marca ser reconhecida em qualquer loja.",
+    "Capacidade prevista por espessura de livro, o que ajuda a definir o mix de cada ponto.",
+    "Produto pendurado nas gancheiras, com o precificador à vista, além do que vai nas prateleiras."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-3-maos-familia-de-displays/01.webp",
+      "leg": "Display Solo G em três vistas: prateleiras largas, ganchos na lateral e testeira em arco.",
+      "alt": "Três renders do display de chão grande da 3 Mãos, em creme com mãos coloridas, nuvens e arco-íris sobre a testeira com o logo da marca."
+    },
+    {
+      "arq": "img/cases/case-3-maos-familia-de-displays/02.webp",
+      "leg": "Display Solo P: a lateral ilustrada com ganchos, o perfil e a frente com quatro níveis.",
+      "alt": "Três renders de um display de chão estreito e alto da 3 Mãos, com ganchos laranja na lateral, mãos ilustradas e testeira arredondada com o logo."
+    },
+    {
+      "arq": "img/cases/case-3-maos-familia-de-displays/03.webp",
+      "leg": "Display Solo M, mais largo, com três prateleiras e ganchos nas duas laterais.",
+      "alt": "Quatro renders do display de chão médio da 3 Mãos em ângulos diferentes, com prateleiras creme, recorte de nuvem na lateral e base listrada em lilás e laranja."
+    },
+    {
+      "arq": "img/cases/case-3-maos-familia-de-displays/04.webp",
+      "leg": "Display Balcão vazio: fundo alto com dois ganchos e bandeja inclinada na frente.",
+      "alt": "Dois renders do display de balcão da 3 Mãos, com fundo creme emoldurado em lilás, ganchos laranja e a frase De mãos dadas com a imaginação na base."
+    },
+    {
+      "arq": "img/cases/case-3-maos-familia-de-displays/05.webp",
+      "leg": "Clip Strip: a régua ilustrada com o logo no topo e a tira plástica de pendurar.",
+      "alt": "Render de uma régua vertical comprida com o logo 3 Mãos, nuvens e mãos ilustradas, ao lado de uma tira transparente com encaixes."
+    },
+    {
+      "arq": "img/cases/case-3-maos-familia-de-displays/06.webp",
+      "leg": "Caixa empilhável vazia, com duas divisórias e cantoneiras para apoiar a caixa de cima.",
+      "alt": "Caixa baixa de papelão com frente laranja e logo 3 Mãos, interior azul-claro com duas divisórias e cantoneiras altas nos quatro cantos."
+    },
+    {
+      "arq": "img/cases/case-3-maos-familia-de-displays/07.webp",
+      "leg": "A mesma caixa em simulação de exposição, com três fileiras de livros.",
+      "alt": "Caixa empilhável da 3 Mãos cheia de livros de capa azul com mãos coloridas ilustradas, separados em três fileiras pelas divisórias."
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Quais são os displays da família 3 Mãos?",
+      "a": "São cinco formatos com a mesma arte: Display Balcão, Solo P, Solo M, Solo G e Clip Strip. Nas apresentações comerciais da marca aparece ainda uma caixa empilhável, usada para formar ilhas."
+    },
+    {
+      "q": "Quantos livros cabem em cada display?",
+      "a": "Depende da espessura do livro. Na média da simulação, o Balcão leva 21, o Solo P leva 87, o Solo M leva 136 e o Solo G leva 333. O Clip Strip leva de 6 a 10 unidades."
+    },
+    {
+      "q": "De que material são os displays?",
+      "a": "Polionda com duas faces impressas, com arte por fora e cor de fundo por dentro. As gancheiras são plásticas, com precificador. O Clip Strip é de PVC."
+    }
+  ]
+}

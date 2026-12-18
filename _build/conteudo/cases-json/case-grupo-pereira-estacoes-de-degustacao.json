@@ -1,0 +1,130 @@
+{
+  "slug": "case-grupo-pereira-estacoes-de-degustacao",
+  "cliente": "Grupo Pereira",
+  "projeto": "Estações de Degustação e Churrasco",
+  "categoria": "Material de PDV",
+  "segmento": "Varejo",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#A03A34",
+  "titulo": "Grupo Pereira: estações que tiram a degustação do improviso",
+  "titulo_seo": "Grupo Pereira: estações de degustação no PDV · 75 LAB",
+  "descricao": "Proposta da 75 LAB para o Grupo Pereira: estação de churrasco e carrinho multifunção para degustação no Fort Atacadista e no Comper, com padrão e segurança.",
+  "resumo": "O Grupo Pereira, dono das bandeiras Fort Atacadista e Comper, já fazia churrasco e degustação dentro das lojas, mas sem padrão. A 75 LAB propôs duas estações: uma de churrasco com churrasqueira embutida e um carrinho multifunção, a DegustaFlex. As duas trocam de comunicação, para a rede usar com a marca própria ou ofertar para a indústria.",
+  "ficha": [
+    [
+      "Cliente",
+      "Grupo Pereira"
+    ],
+    [
+      "Bandeiras",
+      "Fort Atacadista e Comper"
+    ],
+    [
+      "Peças",
+      "Estação de churrasco com churrasqueira embutida e carrinho multifunção DegustaFlex"
+    ],
+    [
+      "Materiais",
+      "Aço e madeira, com rodízios, proteção térmica e barreira higiênica"
+    ],
+    [
+      "Frentes da mesma proposta",
+      "Equipe de degustadoras e mídia kit modular"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "2",
+      "estações: churrasco e multifunção"
+    ],
+    [
+      "90 s",
+      "da curiosidade à compra na jornada desenhada"
+    ],
+    [
+      "2",
+      "bandeiras: Fort Atacadista e Comper"
+    ]
+  ],
+  "desafio": [
+    "O Grupo Pereira já tinha churrasqueiras em uso dentro das lojas. Faltava transformar o equipamento em operação profissional: com proteção térmica, padrão de higiene e uma cara que chamasse o shopper.",
+    "A degustação acontecia de forma ocasional e mudava de loja para loja. Sem padrão de processo, de energia e de segurança, fica difícil repetir o que deu certo e mais difícil ainda vender a ação para a indústria.",
+    "O pedido era sair da experiência ocasional e chegar a um formato contínuo, que gerasse venda na hora e pudesse ser ofertado para marcas parceiras no Fort Atacadista e no Comper."
+  ],
+  "solucao": [
+    "A gente desenhou duas estações. A primeira é a de churrasco, com churrasqueira embutida, tampo de preparo, guarda-corpo e proteção térmica. Ela foi pensada para fins de semana e datas como Dia dos Pais, Copa e verão, puxando carnes, temperos, carvão, utensílios e bebidas.",
+    "A segunda é a DegustaFlex, um carrinho modular multifunção. Aceita air fryer, chapa, cafeteira e panelas elétricas, tem prateleiras com altura regulável, espaço para expor produto e barreira higiênica na frente.",
+    "Nas duas, a comunicação troca. O mesmo móvel veste a linha de carne angus exclusiva do Comper num dia e a marca de uma indústria patrocinadora no outro. É isso que transforma a estação em espaço de ativação que a rede consegue ofertar."
+  ],
+  "execucao": [
+    "As estações foram modeladas em 3D e aplicadas no ambiente de loja, com versões vestidas para carnes, congelados, bebidas, queijos e café. A estrutura combina aço e madeira, tem rodízios para deslocar e foi pensada para guardar fácil.",
+    "O projeto toma como referência a RDC 216/2004 da ANVISA e a NR-12, para dar segurança ao operador e ao cliente no preparo e no uso dos equipamentos.",
+    "A jornada do shopper foi desenhada para caber em 90 segundos: ele percebe a estação, se aproxima, prova e leva o produto que está exposto ali mesmo.",
+    "A mesma proposta trouxe mais duas frentes: uma equipe de degustadoras treinadas, uniformizadas e com reposição garantida, em cenários para 21 e para 5 lojas, e um mídia kit modular para organizar a venda dos espaços das duas bandeiras."
+  ],
+  "resultados_esperados": [
+    "Degustação com o mesmo padrão de higiene, energia e segurança em todas as lojas.",
+    "Fluxo de loja virando venda com preparo ao vivo e prova guiada.",
+    "Um produto de ativação para ofertar às marcas parceiras, com locação da estação e relatório de desempenho.",
+    "Leitura de resultado por produto, cruzando dados do PDV com QR Code ou cupom."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-grupo-pereira-estacoes-de-degustacao/01.webp",
+      "leg": "A estação vestida para uma marca de aves e congelados, com air fryers no tampo, em frente às ilhas de congelados.",
+      "alt": "Render de estação de degustação em madeira com testeira vermelha, painel frontal quadriculado em vermelho e amarelo e duas air fryers no tampo, dentro de um supermercado"
+    },
+    {
+      "arq": "img/cases/case-grupo-pereira-estacoes-de-degustacao/02.webp",
+      "leg": "Versão para a Nobratta, linha de carne angus exclusiva do Comper, com geladeira vertical ao lado e o operador no preparo.",
+      "alt": "Render de estação de churrasco com testeira de madeira escrita Nobratta, painel frontal com ícones de churrasco, geladeira vertical preta e operador de uniforme atrás do balcão"
+    },
+    {
+      "arq": "img/cases/case-grupo-pereira-estacoes-de-degustacao/03.webp",
+      "leg": "A mesma estrutura com a comunicação de uma marca de cerveja e o produto empilhado no tampo.",
+      "alt": "Render da estação com testeira verde, latas de cerveja empilhadas no tampo e painel frontal em verde, vermelho e branco, com cliente e carrinho ao fundo"
+    },
+    {
+      "arq": "img/cases/case-grupo-pereira-estacoes-de-degustacao/04.webp",
+      "leg": "Geladeira vertical e bancada de corte para degustação de queijos.",
+      "alt": "Render de geladeira vertical preta com queijos e bancada baixa com rodízios onde uma degustadora de uniforme corta uma peça de queijo"
+    },
+    {
+      "arq": "img/cases/case-grupo-pereira-estacoes-de-degustacao/05.webp",
+      "leg": "As variações lado a lado: o móvel é o mesmo, muda a marca que veste.",
+      "alt": "Seis vistas de estações de degustação e geladeiras verticais com comunicações diferentes sobre fundo branco"
+    },
+    {
+      "arq": "img/cases/case-grupo-pereira-estacoes-de-degustacao/06.webp",
+      "leg": "A DegustaFlex no corredor: carrinho com rodas, cafeteira no tampo e produto exposto nas prateleiras.",
+      "alt": "Render de carrinho de degustação em madeira com rodas, pacotes de café nas prateleiras e promotora de avental vermelho ao lado, em corredor de supermercado"
+    },
+    {
+      "arq": "img/cases/case-grupo-pereira-estacoes-de-degustacao/07.webp",
+      "leg": "Duas vistas do carrinho com chapa e air fryer, operado por degustadora uniformizada.",
+      "alt": "Dois renders do carrinho multifunção com prateleiras, rodas grandes, sinalizador redondo no alto e degustadora de jaleco e touca operando os equipamentos"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Qual a diferença entre as duas estações de degustação?",
+      "a": "A estação de churrasco é dedicada: tem churrasqueira embutida, tampo de preparo, guarda-corpo e proteção térmica. A DegustaFlex é um carrinho multifunção que aceita air fryer, chapa, cafeteira e panelas elétricas, para degustar congelados, cafés, queijos e snacks."
+    },
+    {
+      "q": "A estação pode ser usada por marcas da indústria?",
+      "a": "Pode. A comunicação é trocável, então o mesmo móvel serve à marca própria da rede e às degustações patrocinadas. A proposta trata a estação como espaço de ativação que a rede oferta, com locação e relatório de desempenho."
+    },
+    {
+      "q": "Como o projeto trata segurança e higiene na degustação?",
+      "a": "Com proteção térmica, guarda-corpo e barreira higiênica frontal nas estações. O projeto toma como referência a RDC 216/2004 da ANVISA e a NR-12, e prevê equipe treinada, com uniforme e equipamento de proteção."
+    }
+  ]
+}

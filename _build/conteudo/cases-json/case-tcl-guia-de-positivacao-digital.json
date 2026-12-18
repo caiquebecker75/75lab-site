@@ -1,0 +1,159 @@
+{
+  "slug": "case-tcl-guia-de-positivacao-digital",
+  "cliente": "TCL",
+  "projeto": "Guia de Positivação de PDV em plataforma digital",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Eletro",
+  "ano": "2026",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#E2001A",
+  "titulo": "TCL: o guia de positivação de PDV vira plataforma que abre no celular",
+  "titulo_seo": "TCL: guia de positivação de PDV digital · 75 LAB",
+  "descricao": "A 75 LAB transformou o Guia de Positivação de PDV da TCL em uma plataforma digital: 19 páginas navegáveis, menu por categoria e vídeos de aplicação das peças.",
+  "resumo": "A TCL tem um guia que ensina o promotor a positivar o PDV de televisores em 2026: hierarquia de comunicação, peças do enxoval e padrão de loja. A 75 LAB transformou esse material em uma plataforma digital em formato flipbook, que abre no computador e no celular, com menu por categoria, botões de navegação e vídeos de aplicação dentro das páginas. O guia sai do arquivo anexado e passa a ser um endereço único, sempre na versão vigente.",
+  "ficha": [
+    [
+      "Cliente",
+      "TCL"
+    ],
+    [
+      "Canal",
+      "Varejo de eletro, time de promotores e de campo"
+    ],
+    [
+      "Entrega",
+      "Plataforma digital em formato flipbook, publicação e hospedagem"
+    ],
+    [
+      "Conteúdo",
+      "Guia de Positivação de PDV 2026, categoria Televisores, fornecido pela TCL"
+    ],
+    [
+      "Acesso",
+      "Computador e celular, sem instalar aplicativo"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "19",
+      "páginas navegáveis"
+    ],
+    [
+      "4",
+      "vídeos de aplicação das peças"
+    ],
+    [
+      "6",
+      "categorias no menu de entrada"
+    ],
+    [
+      "7",
+      "itens no checklist de PDV pronto"
+    ]
+  ],
+  "desafio": [
+    "A TCL definiu uma nova estratégia de PDV para 2026 e colocou tudo em um guia de positivação: a hierarquia da comunicação na loja, a categorização das tecnologias de TV, as peças do enxoval e o jeito certo de aplicar cada uma. O material existia como apresentação, um arquivo pesado para circular entre promotores e difícil de consultar na frente da gôndola.",
+    "Guia de execução só funciona se o promotor abre na hora da dúvida. Era preciso levar o conteúdo para a tela do celular, com navegação simples, sem pedir login nem instalação, e com os vídeos de aplicação junto da explicação de cada peça.",
+    "Também faltava um lugar único para a versão vigente. Com arquivo solto, cada atualização vira um novo envio e ninguém sabe qual é o guia que vale."
+  ],
+  "solucao": [
+    "A gente montou o guia como uma plataforma digital em formato flipbook. São 19 páginas em tela cheia, com avanço por toque, setas e uma barra de pontos que mostra onde o promotor está. A abertura fica com o Léo, o promotor mascote que conduz a leitura.",
+    "A página de menu é um ambiente com os produtos da marca, e cada produto é uma área clicável: televisores, ar-condicionado, áudio, refrigeração, lavanderia e monitores. Televisores já abre o conteúdo completo. As outras cinco categorias aparecem com o aviso de em breve, prontas para receber seus capítulos.",
+    "Dentro do capítulo de televisores, toda página tem os botões Menu e Voltar. As páginas de peça trazem o vídeo de aplicação no próprio lugar da imagem: o promotor lê a regra da testeira de tecnologia ou da orelha de polegadas e, na página seguinte, assiste à peça sendo aplicada na TV."
+  ],
+  "execucao": [
+    "A plataforma é um site estático, sem banco de dados e sem dependência externa. As imagens e os vídeos carregam só quando a página é aberta, o que mantém a navegação leve no celular mesmo com quatro vídeos no material. No telefone, o guia orienta o promotor a girar a tela para ler na horizontal.",
+    "O conteúdo publicado cobre a estratégia de 2026 para televisores: hierarquia em cinco passos, da marca ao nome do produto, categorização das três tecnologias de TV por cor, jornada de compra em seis passos, dez dicas de ouro e a página do que fazer e do que não fazer. Depois vêm as peças do enxoval, cada uma com regra de uso e aplicação correta: testeira de tecnologia, orelha de polegadas de 50 a 115 polegadas, orelha de features, adesivo de lançamento e orelha Global No. 1. O fechamento é o checklist PDV pronto, com sete itens.",
+    "A primeira versão foi publicada em 03/07/2026. Atualizar o guia é trocar a página ou o vídeo e publicar de novo: o endereço continua o mesmo e todo mundo passa a ver a versão nova. A proposta de continuidade prevê domínio próprio, sustentação e a entrada das demais categorias."
+  ],
+  "resultados_esperados": [
+    "Promotor consultando o guia no celular, na frente do produto, em vez de procurar arquivo em conversa antiga.",
+    "Um endereço único com a versão vigente do guia, sem cópias desatualizadas circulando no campo.",
+    "Peças do enxoval aplicadas do jeito certo, com o vídeo de aplicação ao lado da regra de uso.",
+    "Estrutura pronta para receber as outras cinco categorias da marca no mesmo menu."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-tcl-guia-de-positivacao-digital/01.webp",
+      "leg": "Menu de entrada da plataforma: cada produto do ambiente é uma área clicável que leva ao capítulo da categoria.",
+      "alt": "Tela do guia digital da TCL com sala integrada mostrando TV, ar-condicionado, soundbar, geladeira, lava e seca e monitor, com a pergunta qual será o destaque de hoje no PDV"
+    },
+    {
+      "arq": "img/cases/case-tcl-guia-de-positivacao-digital/02.webp",
+      "leg": "Página do enxoval da linha top premium, com as peças aplicadas na TV e os botões Menu e Voltar.",
+      "alt": "Página do guia com TV TCL de 85 polegadas em loja, com testeira de tecnologia, orelha de polegadas, orelha de features e adesivo de novo produto aplicados"
+    },
+    {
+      "arq": "img/cases/case-tcl-guia-de-positivacao-digital/03.webp",
+      "leg": "O Léo, promotor mascote, abre o guia e acompanha a leitura.",
+      "alt": "Página do guia com personagem promotor de camisa polo preta da TCL fazendo sinal de positivo ao lado do título sobre a nova estratégia de PDV de 2026"
+    },
+    {
+      "arq": "img/cases/case-tcl-guia-de-positivacao-digital/04.webp",
+      "leg": "Vídeo de aplicação dentro da página: a testeira de tecnologia na mão, antes de ir para a TV.",
+      "alt": "Quadro de vídeo do guia com mãos segurando a testeira TCL SQD-Mini LED em frente a uma televisão na loja"
+    },
+    {
+      "arq": "img/cases/case-tcl-guia-de-positivacao-digital/05.webp",
+      "leg": "Vídeo de aplicação da orelha de features, a peça que resume os diferenciais do modelo.",
+      "alt": "Quadro de vídeo do guia com mãos segurando a orelha de features de uma TV QLED da TCL, com moldura dourada e imagens dos recursos"
+    },
+    {
+      "arq": "img/cases/case-tcl-guia-de-positivacao-digital/06.webp",
+      "leg": "Página do que fazer e do que não fazer, com o exemplo certo e o errado lado a lado.",
+      "alt": "Página do guia com duas listas, o que fazer e o que não fazer, e o personagem promotor mostrando uma aplicação correta e uma torta das peças na TV"
+    },
+    {
+      "arq": "img/cases/case-tcl-guia-de-positivacao-digital/07.webp",
+      "leg": "Checklist PDV pronto, a última página antes de o promotor sair da loja.",
+      "alt": "Página final do guia com checklist de sete itens e o personagem promotor segurando uma prancheta"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O promotor precisa instalar algum aplicativo para abrir o guia?",
+      "a": "Não. O guia abre direto no navegador do celular ou do computador, pelo link. Não tem login nem instalação, e no telefone a leitura é na horizontal."
+    },
+    {
+      "q": "Como o guia é atualizado quando muda uma peça ou entra um lançamento?",
+      "a": "A página ou o vídeo é trocado e a plataforma é publicada de novo no mesmo endereço. Quem já tem o link passa a ver a versão nova, sem precisar receber outro arquivo."
+    },
+    {
+      "q": "Quem escreveu o conteúdo do guia?",
+      "a": "O conteúdo publicado é da TCL: estratégia, regras e peças vieram do material da marca. A 75 LAB estruturou a plataforma, a navegação, os vídeos dentro das páginas e a publicação."
+    }
+  ],
+  "videos": [
+    {
+      "src": "video/cases/tcl-guia-testeira.mp4",
+      "leg": "Vídeo de aplicação da testeira, aberto dentro da página do guia.",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "src": "video/cases/tcl-guia-orelha-polegadas.mp4",
+      "leg": "Aplicação da orelha de polegadas.",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "src": "video/cases/tcl-guia-orelha-features.mp4",
+      "leg": "Aplicação da orelha de features.",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "src": "video/cases/tcl-guia-adesivo-lancamento.mp4",
+      "leg": "Aplicação do adesivo de lançamento.",
+      "w": 1280,
+      "h": 720
+    }
+  ]
+}

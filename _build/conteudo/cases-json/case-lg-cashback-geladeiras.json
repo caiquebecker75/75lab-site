@@ -1,0 +1,141 @@
+{
+  "slug": "case-lg-cashback-geladeiras",
+  "cliente": "LG",
+  "projeto": "Campanha Cashback de geladeiras",
+  "categoria": "Promoção e campanha",
+  "segmento": "Eletro",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#F83828",
+  "titulo": "LG: cashback de geladeira com nota validada e dinheiro por Pix",
+  "titulo_seo": "LG: campanha de cashback de geladeiras · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a LG: campanha de cashback de geladeiras com cadastro por site ou WhatsApp, validação de nota fiscal, pagamento por Pix e peças de PDV.",
+  "resumo": "A LG pediu uma campanha de cashback de geladeiras para 2025. A 75 LAB respondeu com a operação inteira: mecânica em cinco passos, site de resgate, moderação das notas, atendimento, incentivo para promotores e vendedores e o KV \"Dinheiro de volta. Economia para sempre.\" desdobrado em peças de loja e digitais.",
+  "ficha": [
+    [
+      "Cliente",
+      "LG"
+    ],
+    [
+      "Mecânica",
+      "Compra em qualquer varejo, cadastro por site ou WhatsApp, validação da nota e pagamento por Pix"
+    ],
+    [
+      "Alcance",
+      "Todos os varejos, todos os canais e todas as regiões"
+    ],
+    [
+      "Peças",
+      "KV, cubos, totem, flyer, bexiga, selo adesivo, banner de site e landing page"
+    ],
+    [
+      "Prazo previsto",
+      "40 dias de produção e 30 dias de campanha, com extensão para 60"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "5",
+      "passos da compra ao Pix"
+    ],
+    [
+      "7",
+      "dias para moderar cada cadastro"
+    ],
+    [
+      "7",
+      "peças no desdobramento do KV"
+    ],
+    [
+      "30",
+      "dias de campanha, extensíveis para 60"
+    ]
+  ],
+  "desafio": [
+    "A LG queria vender mais geladeiras com uma campanha de cashback. Os objetivos do briefing iam além do volume: levar o shopper para modelos de maior valor, tirar venda da concorrência, dar argumento para o vendedor e ganhar espaço no piso de loja.",
+    "Cashback parece simples para quem compra, mas a operação por trás é pesada. Tem cadastro, conferência de nota fiscal, prevenção de fraude, pagamento, atendimento e base legal. Se uma dessas partes falha, a promoção vira reclamação.",
+    "E a campanha precisava valer em qualquer varejo, físico ou online, em todas as regiões, sem depender da adesão de cada rede."
+  ],
+  "solucao": [
+    "A gente desenhou a mecânica em cinco passos. O consumidor compra a geladeira em qualquer loja, faz o cadastro pelo site ou pelo WhatsApp, envia a nota fiscal, espera a moderação e recebe o dinheiro por Pix.",
+    "O site de resgate concentra tudo o que o participante precisa: como participar, produtos válidos, regulamento, política de privacidade, perguntas frequentes, contato e contador regressivo da campanha.",
+    "Para o time de loja, um incentivo próprio: os promotores e vendedores com mais resgates cadastrados entram num ranking dos dez melhores e são premiados.",
+    "O KV \"Dinheiro de volta. Economia para sempre.\" junta o benefício imediato do cashback com a economia de energia das geladeiras. Ele traz os produtos no centro, o passo a passo ao lado e uma cena de cozinha no padrão da marca."
+  ],
+  "execucao": [
+    "A moderação confere cada nota fiscal junto à base da SEFAZ, com regras de prevenção de fraude e limite de participação por CPF ou CNPJ. O prazo de moderação é de sete dias e o pagamento sai em nome do titular do cadastro.",
+    "O atendimento é multicanal: time treinado para a campanha, telefone gratuito durante todo o período, e-mail e WhatsApp. O painel de acompanhamento mostra número de participantes, valor total de cashback, produtos mais resgatados, adesão por canal de venda e índice de aprovação das notas.",
+    "O KV foi desdobrado em três versões de cor e em sete peças: cubos, totem, flyer, bexiga promocional, selo adesivo, banner de site e landing page em desktop e celular.",
+    "O cronograma proposto previa 40 dias de produção, 30 dias de campanha com possibilidade de estender para 60 e mais um mês para concluir os pagamentos."
+  ],
+  "resultados_esperados": [
+    "Mais venda de geladeiras no período, com o cashback como argumento de fechamento.",
+    "Shopper migrando para modelos de maior valor e trocando a marca concorrente pela LG.",
+    "Vendedor e promotor com discurso de venda mais forte e motivo para indicar a marca.",
+    "Mais espaço e visibilidade da LG no piso de loja com as peças da campanha.",
+    "Leitura da campanha por canal de venda e por produto, a partir dos cadastros."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-lg-cashback-geladeiras/01.webp",
+      "leg": "KV da campanha na versão vermelha: geladeiras no centro, passo a passo ao lado e a cena de cozinha.",
+      "alt": "Peça gráfica vermelha da LG com o título Dinheiro de volta, Economia para sempre, quatro geladeiras ao centro, moedas prateadas e casal cozinhando à direita"
+    },
+    {
+      "arq": "img/cases/case-lg-cashback-geladeiras/02.webp",
+      "leg": "Cubos empilháveis para o piso de loja e para o topo dos produtos.",
+      "alt": "Três cubos de papelão empilhados com a arte da campanha de cashback da LG em bege e vermelho"
+    },
+    {
+      "arq": "img/cases/case-lg-cashback-geladeiras/03.webp",
+      "leg": "Totem curvo em duas faces, com a chamada no alto e o passo a passo embaixo.",
+      "alt": "Dois totens curvos de papelão com o título Dinheiro de volta, fotos de geladeiras e lista de passos em fundo vermelho"
+    },
+    {
+      "arq": "img/cases/case-lg-cashback-geladeiras/04.webp",
+      "leg": "Flyer para o vendedor entregar na abordagem.",
+      "alt": "Dois flyers verticais sobrepostos com geladeiras, moedas e o passo a passo do cashback da LG"
+    },
+    {
+      "arq": "img/cases/case-lg-cashback-geladeiras/05.webp",
+      "leg": "Bexiga promocional com o selo da campanha.",
+      "alt": "Balão bege com selo circular vinho, seta em volta e o logo da LG"
+    },
+    {
+      "arq": "img/cases/case-lg-cashback-geladeiras/06.webp",
+      "leg": "Selo adesivo para aplicar nos produtos participantes.",
+      "alt": "Vários adesivos redondos em vinho e bege com seta circular e logo da LG, um deles com a ponta descolada"
+    },
+    {
+      "arq": "img/cases/case-lg-cashback-geladeiras/07.webp",
+      "leg": "Banner da campanha no site e a página de produtos participantes.",
+      "alt": "Dois notebooks mostrando o site da campanha de cashback da LG, com banner principal e seção de produtos participantes"
+    },
+    {
+      "arq": "img/cases/case-lg-cashback-geladeiras/08.webp",
+      "leg": "Landing page em celular e desktop: como participar, produtos e dúvidas.",
+      "alt": "Telas da landing page da campanha em versão vertical e horizontal, com blocos vermelhos e bege, lista de passos e área de dúvidas"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Como funciona a campanha de cashback de geladeiras?",
+      "a": "Em cinco passos. O consumidor compra a geladeira participante em qualquer loja, se cadastra pelo site ou pelo WhatsApp, envia a nota fiscal, aguarda a moderação e recebe o valor por Pix."
+    },
+    {
+      "q": "Como a campanha evita fraude nas notas fiscais?",
+      "a": "Cada nota é conferida junto à base da SEFAZ antes do pagamento. A moderação ainda aplica limite de participação por CPF ou CNPJ e só paga em nome do titular do cadastro."
+    },
+    {
+      "q": "O varejista precisa aderir à campanha para o cliente participar?",
+      "a": "Não. A mecânica foi desenhada para valer em todos os varejos, canais e regiões. O contrato do cashback é entre a indústria e o comprador, que resgata direto no site da campanha."
+    }
+  ]
+}

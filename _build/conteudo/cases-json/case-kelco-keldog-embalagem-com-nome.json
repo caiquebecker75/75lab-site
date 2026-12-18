@@ -1,0 +1,135 @@
+{
+  "slug": "case-kelco-keldog-embalagem-com-nome",
+  "cliente": "Kelco",
+  "projeto": "Keldog, embalagem com o nome do pet",
+  "categoria": "Promoção e campanha",
+  "segmento": "Pet",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#E8D818",
+  "titulo": "Kelco: o bifinho Keldog que sai da fábrica com o nome do seu cachorro",
+  "titulo_seo": "Kelco: embalagem Keldog com nome do pet · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Kelco: edição especial do bifinho Keldog com o nome do pet na embalagem, nova hierarquia visual e plano de ativação na gôndola.",
+  "resumo": "A Kelco queria uma edição especial do bifinho Keldog com o nome do pet impresso na frente. A 75 LAB analisou a embalagem em linha, redesenhou a frente em três zonas e abriu uma faixa para o nome, como em \"O preferido do Marley\". O projeto veio com plano de ativação: fileira de nomes na gôndola, totem de impressão na hora e hashtag para o tutor postar.",
+  "ficha": [
+    [
+      "Cliente",
+      "Kelco"
+    ],
+    [
+      "Marca",
+      "Keldog, bifinhos sabor churrasco, 60 g"
+    ],
+    [
+      "Entrega",
+      "Diagnóstico da embalagem em linha, nova embalagem de edição especial e plano de ativação"
+    ],
+    [
+      "Personalização",
+      "Faixa de 8 × 4 cm para nomes de até 10 caracteres"
+    ],
+    [
+      "Público",
+      "Tutores de 18 a 40 anos"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "3",
+      "zonas na frente da embalagem"
+    ],
+    [
+      "10",
+      "caracteres no nome, no máximo"
+    ],
+    [
+      "80",
+      "nomes no plano: 60 de cães e 20 de gatos"
+    ],
+    [
+      "3 s",
+      "para a embalagem ser lida na gôndola"
+    ]
+  ],
+  "desafio": [
+    "A Kelco queria lançar uma edição especial do Keldog com o nome do pet na embalagem. Antes de encaixar o nome, era preciso olhar para a frente do pacote que já estava na gôndola.",
+    "A embalagem em linha tinha ativos fortes: o amarelo vibrante e o logo com coração. Mas três mensagens brigavam entre si, a foto do bifinho sobre o amarelo tinha pouco contraste e o texto branco no amarelo sumia a mais de um metro de distância.",
+    "Colocar um nome ali, sem reorganizar o resto, só aumentaria o ruído. E o nome precisava funcionar em produção: tamanho fixo, leitura rápida e sortimento que não virasse estoque parado."
+  ],
+  "solucao": [
+    "A gente redesenhou a frente priorizando o que o shopper já reconhece e dividiu o pacote em três zonas. No topo, uma faixa vinho com letra amarela recebe a personalização: \"O preferido do Marley\". É o primeiro ponto que o olho encontra.",
+    "No centro, um bloco off-white com textura de papel artesanal destaca o logo e tira a disputa de cores. Embaixo, uma faixa vermelha em pincelada mantém o código de cor do sabor e dá contraste para a palavra churrasco.",
+    "O amarelo continua como moldura, porque é ele que marca a presença do Keldog na gôndola. O selo de 40 anos sai da frente e vai para o verso.",
+    "A área do nome tem 8 por 4 centímetros e aceita até 10 caracteres, o que cobre os nomes mais comuns sem mexer no resto da arte."
+  ],
+  "execucao": [
+    "O trabalho começou pelo diagnóstico da embalagem anterior e por uma lista de melhorias de hierarquia, cor e leitura. A nova frente foi apresentada em mockup, lado a lado com a antiga, e em closes de cada zona.",
+    "Para a gôndola, a proposta é blocar o produto numa fileira de nomes: o amarelo forma um bloco de marca e a faixa escura do topo guia o olho de um nome para o outro. Para o nome raro, um totem de impressão na hora, previsto para 50 lojas-âncora de uma rede pet, entrega a etiqueta em dois minutos.",
+    "No sortimento, o plano parte dos 60 nomes de cães e 20 de gatos mais comuns, com impressão digital em lotes por nome e previsão revisada todo mês para não sobrar estoque. Cada nome vira um código próprio no sistema, o que facilita a reposição dirigida.",
+    "Na comunicação, a hashtag #OPreferidoDoMeuDog vai impressa no verso com um convite para o tutor postar e marcar a marca. Os próximos passos previstos eram validar a arte com a Kelco, fechar a lista de nomes e seguir para produção."
+  ],
+  "resultados_esperados": [
+    "Embalagem lida em três segundos na gôndola, com o nome como primeiro ponto de atenção.",
+    "Bloco de marca mais forte, com a fileira de nomes formando um mosaico amarelo.",
+    "Tutor postando a embalagem com o nome do pet e marcando a marca.",
+    "Sortimento de nomes sem estoque parado, com reposição por nome."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-kelco-keldog-embalagem-com-nome/01.webp",
+      "leg": "A edição especial em série: a mesma arte, um nome em cada pacote.",
+      "alt": "Oito embalagens amarelas de bifinho Keldog sabor churrasco em duas fileiras, cada uma com faixa vinho no topo e um nome escrito em amarelo"
+    },
+    {
+      "arq": "img/cases/case-kelco-keldog-embalagem-com-nome/02.webp",
+      "leg": "À esquerda, a embalagem em linha. À direita, a nova, com as três zonas e a faixa do nome.",
+      "alt": "Duas embalagens de Keldog lado a lado: a antiga com várias mensagens sobre fundo amarelo e a nova com faixa vinho, bloco claro central e faixa vermelha do sabor"
+    },
+    {
+      "arq": "img/cases/case-kelco-keldog-embalagem-com-nome/03.webp",
+      "leg": "A nova embalagem de pé, com a frase \"O preferido do Marley\" no topo.",
+      "alt": "Embalagem stand-up amarela de Keldog bifinhos sabor churrasco de 60 gramas com o nome Marley em letra amarela sobre faixa vinho"
+    },
+    {
+      "arq": "img/cases/case-kelco-keldog-embalagem-com-nome/04.webp",
+      "leg": "Zona 1: a faixa vinho com o nome do pet em letra amarela.",
+      "alt": "Close do topo da embalagem com furo de gancheira, faixa vinho em pincelada e a frase O preferido do Marley"
+    },
+    {
+      "arq": "img/cases/case-kelco-keldog-embalagem-com-nome/05.webp",
+      "leg": "Zona 2: o bloco claro que dá palco para o logo e para o bifinho.",
+      "alt": "Close do centro da embalagem com o logo Keldog em vermelho e amarelo dentro de um coração, mascote de cachorro e pedaços de bifinho sobre fundo claro"
+    },
+    {
+      "arq": "img/cases/case-kelco-keldog-embalagem-com-nome/06.webp",
+      "leg": "Zona 3: a faixa vermelha do sabor, com o peso e a informação legal na base.",
+      "alt": "Close da base da embalagem com faixa vermelha em pincelada escrita Bifinhos sabor churrasco e indicação de peso líquido 60 g"
+    },
+    {
+      "arq": "img/cases/case-kelco-keldog-embalagem-com-nome/07.webp",
+      "leg": "O ponto de partida: a embalagem que estava em linha, analisada no diagnóstico.",
+      "alt": "Embalagem anterior de Keldog sabor churrasco, amarela, com logo grande, selo de 40 anos e três chamadas de texto na frente"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Como o nome do pet entra na embalagem sem bagunçar a arte?",
+      "a": "O nome tem lugar fixo. Ele entra numa faixa vinho no topo do pacote, numa área de 8 por 4 centímetros que aceita até 10 caracteres. O resto da frente não muda de um nome para o outro."
+    },
+    {
+      "q": "O que mudou em relação à embalagem anterior do Keldog?",
+      "a": "A frente passou a ter três zonas com uma função cada: nome, logo e sabor. Saíram as mensagens que brigavam entre si, o selo de 40 anos foi para o verso e o amarelo ficou como moldura para manter o reconhecimento na gôndola."
+    },
+    {
+      "q": "E se o nome do meu pet não estiver na gôndola?",
+      "a": "O plano prevê um totem de impressão na hora em lojas-âncora. O tutor digita o nome e a etiqueta sai em dois minutos. O sortimento de fábrica parte dos nomes mais comuns de cães e gatos."
+    }
+  ]
+}

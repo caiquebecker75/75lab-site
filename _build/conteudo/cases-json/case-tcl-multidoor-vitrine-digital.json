@@ -1,0 +1,130 @@
+{
+  "slug": "case-tcl-multidoor-vitrine-digital",
+  "cliente": "TCL",
+  "projeto": "Vitrine digital e carrossel do Multidoor (Click Lab)",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Eletro",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#E10916",
+  "titulo": "TCL Multidoor: a campanha da loja vira vitrine no e-commerce",
+  "titulo_seo": "TCL Multidoor: vitrine digital e carrossel · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a TCL: landing page e carrossel de 12 imagens do refrigerador Multidoor para a página de produto dos e-commerces, via Click Lab.",
+  "resumo": "A TCL vende o refrigerador Multidoor nos e-commerces de eletro. A 75 LAB levou a campanha \"O espetáculo da sua casa\" para a página de produto: uma landing page de conteúdo e um carrossel de 12 imagens, dentro da proposta Click Lab, que distribui a vitrine para os varejistas conectados. O objetivo é a página explicar o produto tão bem quanto o ponto de venda.",
+  "ficha": [
+    [
+      "Cliente",
+      "TCL"
+    ],
+    [
+      "Produto",
+      "Refrigerador Multidoor"
+    ],
+    [
+      "Canal",
+      "Página de produto nos e-commerces de eletro"
+    ],
+    [
+      "Entrega",
+      "Landing page em 8 blocos e carrossel de 12 imagens"
+    ],
+    [
+      "Plataforma",
+      "Click Lab, com Labcollection e QRLAB"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "12",
+      "imagens no carrossel de produto"
+    ],
+    [
+      "8",
+      "blocos na landing page"
+    ],
+    [
+      "5",
+      "diferenciais com ícone próprio"
+    ],
+    [
+      "+250",
+      "e-commerces conectados à plataforma"
+    ]
+  ],
+  "desafio": [
+    "Na página de produto do e-commerce, quem fala pela marca quase nunca é a marca. A proposta abre analisando o que o shopper encontra hoje: título, imagem principal e preço em cima, descrição corrida, especificações e informações extras embaixo. Texto por texto não gera engajamento nem conversão.",
+    "Para o Multidoor isso pesa mais. O produto tem diferenciais que pedem explicação, como Espaço Flex, Multi-Zone e Super Congelamento, e na página padrão eles viram linha de ficha técnica. No comparativo da proposta, o carrossel sem tratamento tem três fotos: produto fechado, aberto e de lado.",
+    "E a loja física estava ganhando um enxoval novo, com conceito e linguagem próprios. Faltava a mesma história aparecer na tela, onde o shopper não pode ver, tocar nem abrir a geladeira."
+  ],
+  "solucao": [
+    "A resposta é a vitrine Click Lab: o descritivo vira uma landing page exclusiva da marca dentro da página de produto. A da TCL abre com o KV \"TCL Multidoor: o espetáculo da sua casa\" e segue em blocos: Multi-Zone com as três zonas explicadas, garantia de 10 anos no compressor, os cinco diferenciais em ícone, Super Congelamento, baixo nível de ruído, prateleiras ajustáveis e deslizantes e, no fim, as informações técnicas.",
+    "O carrossel foi refeito pelo Labcollection, a frente da Click Lab que cuida de títulos e imagens. São 12 quadros: o produto em quatro enquadramentos, aberto abastecido e aberto vazio, medidas, três telas de diferencial (Espaço Flex, Multi-Zone e Super Congelamento), tensão com padrão de tomada e o selo Procel.",
+    "As telas de diferencial usam a mesma linguagem das peças de loja: faixa vermelha com o nome do benefício, uma frase curta e a foto do uso. No Espaço Flex, a frase é \"De alimentos frescos a uma cervejeira de até 79 litros. Você controla a temperatura\"."
+  ],
+  "execucao": [
+    "A landing page e o carrossel foram montados em março de 2026, junto com a proposta da Click Lab. O conteúdo aproveita o KV, os ícones e as fotos de uso do enxoval de PDV, o que mantém loja e e-commerce contando a mesma história.",
+    "Pela proposta, a 75 LAB cria o conteúdo enriquecido e programa a vitrine em HTML, e a plataforma distribui de forma automática, em tempo real, para mais de 250 e-commerces conectados. A vitrine é responsiva e sai com texto pensado para busca, mapa de calor e pixel para retargeting em Meta e Google Ads.",
+    "O escopo inclui manutenção das vitrines, monitoramento de qualidade 24 horas por dia, relatórios de performance e um conjunto Labcollection por SKU. Título e imagens de carrossel não sobem sozinhos: ficam num repositório para o varejista aplicar. E algumas redes pedem versão exclusiva da vitrine.",
+    "A ponte com a loja é o QRLAB, um QR code por SKU. Ele pode ir impresso em testeira, display ou embalagem, ou ser mostrado pela demonstradora, e leva o shopper direto para a vitrine do produto."
+  ],
+  "resultados_esperados": [
+    "A página de produto contando a mesma campanha do PDV, do KV aos ícones de diferencial.",
+    "Diferenciais explicados com imagem e frase curta, em vez de linha de ficha técnica.",
+    "Um conteúdo só, distribuído de forma automática para os e-commerces conectados à plataforma.",
+    "Leitura de comportamento na vitrine, com mapa de calor e relatórios de performance.",
+    "Audiência das vitrines reaproveitada em retargeting nas redes sociais e no Google."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-tcl-multidoor-vitrine-digital/01.webp",
+      "leg": "A landing page do Multidoor em três trechos: abertura com o KV e Multi-Zone, garantia e diferenciais, conforto de uso e informações técnicas.",
+      "alt": "Três colunas azul-escuras de uma página de produto TCL, com geladeira inox de quatro portas, selo de 10 anos de garantia, ícones vermelhos de diferenciais, fotos de uso e uma tabela técnica"
+    },
+    {
+      "arq": "img/cases/case-tcl-multidoor-vitrine-digital/02.webp",
+      "leg": "As 12 imagens do carrossel: produto, interior, medidas, diferenciais, tensão e selo Procel.",
+      "alt": "Grade de doze imagens quadradas com a geladeira fechada e aberta, o desenho com medidas, três telas de diferencial com faixa vermelha, um selo de tensão 127 V e o selo Procel"
+    },
+    {
+      "arq": "img/cases/case-tcl-multidoor-vitrine-digital/03.webp",
+      "leg": "Três quadros de diferencial do carrossel: Espaço Flex, Multi-Zone e Super Congelamento.",
+      "alt": "Três imagens lado a lado com faixa vermelha no topo e fotos de alimentos: sorvete e latas no Espaço Flex, carne, frutas e verduras no Multi-Zone e potes congelados no Super Congelamento"
+    },
+    {
+      "arq": "img/cases/case-tcl-multidoor-vitrine-digital/04.webp",
+      "leg": "Antes e depois do carrossel: três fotos de produto contra o conjunto de 12 imagens.",
+      "alt": "Comparativo com o título Sem Labcollection acima de três fotos simples da geladeira e o título Com Labcollection acima de doze imagens com fundo azul e telas de diferencial"
+    },
+    {
+      "arq": "img/cases/case-tcl-multidoor-vitrine-digital/05.webp",
+      "leg": "Abertura da landing page: KV da campanha e o bloco do Multi-Zone com as três zonas.",
+      "alt": "Topo de página azul-escuro com o logo TCL, a frase TCL Multidoor o espetáculo da sua casa, a geladeira fechada e, abaixo, a geladeira aberta ao lado do texto sobre Zona Zero, alta e baixa umidade"
+    },
+    {
+      "arq": "img/cases/case-tcl-multidoor-vitrine-digital/06.webp",
+      "leg": "Bloco de garantia, os cinco diferenciais em ícone e o Super Congelamento.",
+      "alt": "Trecho de página azul-escuro com o selo 10 anos Eco Inverter, cinco ícones vermelhos ao lado da geladeira inox e uma foto de potes congelados com o título Super Congelamento"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que muda na página do varejista com a vitrine?",
+      "a": "O bloco de descrição deixa de ser um texto corrido e vira uma landing page da marca, com KV, imagens de uso e os diferenciais explicados. A vitrine é responsiva e chega de forma automática aos e-commerces conectados à plataforma."
+    },
+    {
+      "q": "O carrossel de imagens também é atualizado automaticamente?",
+      "a": "Não. A vitrine é distribuída de forma automática, mas título e imagens de carrossel dependem do varejista. A proposta prevê um repositório com o conjunto pronto para cada rede aplicar."
+    },
+    {
+      "q": "Como o conteúdo digital ajuda a venda na loja física?",
+      "a": "Pelo QRLAB. O QR code de cada SKU pode ir em testeiras, displays e embalagens ou ser mostrado pela demonstradora, e abre a vitrine do produto no celular do shopper, com os diferenciais na mão."
+    }
+  ]
+}

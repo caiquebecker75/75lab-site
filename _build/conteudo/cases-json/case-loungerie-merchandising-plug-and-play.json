@@ -1,0 +1,135 @@
+{
+  "slug": "case-loungerie-merchandising-plug-and-play",
+  "cliente": "Loungerie",
+  "projeto": "Estratégia de displays e merchandising plug and play",
+  "categoria": "Estratégia de trade",
+  "segmento": "Beleza e moda",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#E80888",
+  "titulo": "Loungerie: tirar o sutiã da gaveta para a cliente poder tocar",
+  "titulo_seo": "Loungerie: estratégia de displays na loja · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Loungerie: diagnóstico de loja, plataforma \"Sua melhor versão, à vontade\" e sistema de displays para liberar o toque no produto.",
+  "resumo": "A Loungerie queria aumentar venda e melhorar a experiência na loja sem estourar o orçamento. A 75 LAB ouviu consumidoras, encontrou a trava (produto em gaveta e abordagem que afasta) e propôs três frentes: a plataforma \"Sua melhor versão, à vontade\", um protocolo de atendimento sem pressa e um sistema de displays plug and play que coloca o produto na mão da cliente.",
+  "ficha": [
+    [
+      "Cliente",
+      "Loungerie"
+    ],
+    [
+      "Canal",
+      "Lojas próprias e franquias, cerca de 116 lojas"
+    ],
+    [
+      "Pesquisa",
+      "Grupo de conversa com cerca de 15 mulheres, compradoras e não compradoras da marca"
+    ],
+    [
+      "Peças",
+      "Bandeja magnética de tampo, cestos de primeira pega, trilho de comunicação, totem de medidas e ilha modular"
+    ],
+    [
+      "Entrega",
+      "Diagnóstico, plataforma de comunicação, KVs, protocolo de atendimento e displays em 3D"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "4",
+      "momentos do dia na plataforma"
+    ],
+    [
+      "5",
+      "peças no sistema de displays"
+    ],
+    [
+      "30 min",
+      "para duas pessoas montarem a ilha"
+    ],
+    [
+      "2",
+      "lojas piloto no plano de implantação"
+    ]
+  ],
+  "desafio": [
+    "A Loungerie é conhecida pelo sutiã perfeito e tinha cerca de 116 lojas, a maior parte franquias. O pedido era entender o cenário e achar os pontos que aumentam venda e melhoram a experiência sem comprometer o orçamento.",
+    "A gente foi ouvir quem compra e quem não compra. Três barreiras apareceram. O produto fica em gaveta e a cliente não sabe se pode abrir. A abordagem imediata da vendedora gera ansiedade e evita a primeira pega. E o tom da marca, muito sensual, fica distante da rotina real de quem usa.",
+    "A consumidora quer tocar, explorar e entender por que a peça vale o preço. Antes de vender, a loja precisava dar permissão."
+  ],
+  "solucao": [
+    "A plataforma criativa é \"Sua melhor versão, à vontade\", com o apoio \"uma peça íntima para cada momento do seu dia\". Ela organiza zonas de loja e vitrines por momento de uso: trabalho, movimento, descanso e noite. Cada momento tem um KV e uma frase de benefício.",
+    "Para o atendimento, o Protocolo Zero Pressa: acolher nos primeiros 10 a 15 segundos sem abordar, deixar o produto à vista e ao alcance, fazer um contato leve depois de 3 a 5 minutos, usar o provador para vender e fechar com dicas de cuidado da peça.",
+    "Para o produto, um sistema de merchandising plug and play que se encaixa no mobiliário que a loja já tem. A ideia é tirar o produto principal da gaveta e transformar cada módulo em prova de valor."
+  ],
+  "execucao": [
+    "O sistema tem cinco peças, modeladas em 3D. A bandeja magnética se prende ao tampo com ímãs e expõe de três a cinco sutiãs de amostra, com cartela de benefícios e QR Code para o guia de medidas. Os cestos de primeira pega ficam baixos e separam os básicos por cor e tamanho.",
+    "O trilho de comunicação vai no topo do módulo e recebe lâminas A4 ou A3, para trocar de campanha sem obra. O totem de medidas, de 30 por 30 centímetros, traz QR Code do guia, fita métrica retrátil e um botão para chamar ajuda.",
+    "A ilha modular leva a mesma exposição para fora da loja, em parceiros e lojas de departamento. Tem pórtico com testeira têxtil, duas araras dobráveis e uma base que vira caixa de transporte. Duas pessoas montam em menos de 30 minutos.",
+    "O plano de implantação previa aprovar conceito e linguagem, escolher duas lojas piloto, liberar protótipos e treinamento, testar com um parceiro de varejo e só então levar para toda a rede."
+  ],
+  "resultados_esperados": [
+    "Cliente tocando e experimentando o produto sem precisar pedir.",
+    "Mais peças por compra, com os básicos ao alcance da mão.",
+    "Valor da peça percebido na loja, com tecido, tecnologia e garantia explicados no ponto.",
+    "Campanha trocada em todas as lojas sem mexer no mobiliário.",
+    "Presença da marca fora da loja própria com a mesma apresentação."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-loungerie-merchandising-plug-and-play/01.webp",
+      "leg": "A ilha modular: pórtico com testeira, araras dobráveis, bandejas e cestos sobre a base.",
+      "alt": "Render de ilha de exposição com estrutura dourada, cabides, testeira preta com o logo Loungerie, bandejas claras e base preta com prateleiras iluminadas"
+    },
+    {
+      "arq": "img/cases/case-loungerie-merchandising-plug-and-play/02.webp",
+      "leg": "Bandeja magnética de tampo em dois tamanhos, com suporte para a cartela de benefícios.",
+      "alt": "Render de duas bandejas inclinadas em tom dourado com forro claro e pequena placa de comunicação com foto de modelo no canto"
+    },
+    {
+      "arq": "img/cases/case-loungerie-merchandising-plug-and-play/03.webp",
+      "leg": "Cestos de primeira pega, baixos e aramados, com etiqueta frontal.",
+      "alt": "Render de dois cestos aramados dourados, um pequeno e um grande, com recorte na frente e etiqueta lilás"
+    },
+    {
+      "arq": "img/cases/case-loungerie-merchandising-plug-and-play/04.webp",
+      "leg": "Trilho de comunicação: frente e verso das lâminas que trocam a cada campanha.",
+      "alt": "Render de quatro placas verticais douradas, duas mostrando o encaixe traseiro e duas com arte de campanha e texto"
+    },
+    {
+      "arq": "img/cases/case-loungerie-merchandising-plug-and-play/05.webp",
+      "leg": "Totem de medidas com guia de como medir, caixa e fita métrica.",
+      "alt": "Render de caixa rosa aberta com tampa, fita métrica enrolada e placa clara com o título Como medir seus seios e três passos"
+    },
+    {
+      "arq": "img/cases/case-loungerie-merchandising-plug-and-play/06.webp",
+      "leg": "Os KVs dos quatro momentos do dia, em três variações de fundo.",
+      "alt": "Grade com doze peças gráficas da campanha Sua melhor versão, à vontade, com modelos, fitas coloridas e blocos de cor em verde, azul, lilás e vinho"
+    },
+    {
+      "arq": "img/cases/case-loungerie-merchandising-plug-and-play/07.webp",
+      "leg": "KV do momento movimento: \"Suporte leve, respira com você\".",
+      "alt": "Peça gráfica de fundo preto com o título Sua melhor versão, à vontade, fita verde, foto de modelo com top bege e bloco verde com frase de benefício"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Por que tirar o produto da gaveta ajuda a vender lingerie?",
+      "a": "Porque a cliente quer tocar antes de comprar. Na pesquisa, as consumidoras disseram que não sabiam se podiam abrir as gavetas. Com amostras expostas em bandejas e cestos, a primeira pega acontece sem ela precisar pedir."
+    },
+    {
+      "q": "O que é o Protocolo Zero Pressa?",
+      "a": "É um roteiro de atendimento em cinco etapas. A vendedora observa antes de abordar, deixa o produto à vista, faz um contato leve depois de alguns minutos, usa o provador para ajudar na escolha e fecha com dicas de cuidado da peça."
+    },
+    {
+      "q": "O sistema de displays exige trocar o mobiliário da loja?",
+      "a": "Não. As peças foram pensadas para encaixar no que a loja já tem. A bandeja se prende ao tampo com ímãs, o trilho vai no topo do módulo e os cestos usam gancho universal."
+    }
+  ]
+}

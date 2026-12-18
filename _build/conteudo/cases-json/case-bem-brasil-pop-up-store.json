@@ -1,0 +1,141 @@
+{
+  "slug": "case-bem-brasil-pop-up-store",
+  "cliente": "Bem Brasil",
+  "projeto": "Pop Up Store",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#004C2C",
+  "titulo": "Bem Brasil: uma pop up store modular para o corredor de congelados",
+  "titulo_seo": "Bem Brasil: pop up store modular no PDV · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a Bem Brasil: pop up store modular em quatro tamanhos, com geladeira, TV, testeira e balcão de degustação, e artes 100% cambiáveis.",
+  "resumo": "A Bem Brasil é a primeira indústria brasileira a produzir batatas pré-fritas congeladas. A 75 LAB propôs uma pop up store para o ponto de venda em dois caminhos: um sistema modular que cresce do espaço PP ao G em volta da geladeira, e a ambientação de geladeira vertical e freezer com o tema \"O caminho da batata até você\". O objetivo é dar visibilidade aos produtos-chave e transformar a compra em experiência.",
+  "ficha": [
+    [
+      "Cliente",
+      "Bem Brasil"
+    ],
+    [
+      "Canal",
+      "Varejo alimentar, área de congelados"
+    ],
+    [
+      "Peças",
+      "Pop up store modular (PP, P, M e G), testeira com base em L, balcão de degustação retrátil, ambientação de geladeira vertical e de freezer horizontal"
+    ],
+    [
+      "Estrutura",
+      "Tubular, com encaixes de borboleta, sem ferramenta"
+    ],
+    [
+      "Etapa",
+      "Proposta criativa V1, na fase de aprovação da arte"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "4",
+      "tamanhos de espaço: PP, P, M e G"
+    ],
+    [
+      "2",
+      "projetos na mesma proposta"
+    ],
+    [
+      "5",
+      "objetivos definidos para a pop up store"
+    ],
+    [
+      "100%",
+      "das artes cambiáveis"
+    ]
+  ],
+  "desafio": [
+    "A Bem Brasil nasceu em 2006, tem duas fábricas no Triângulo Mineiro, em Araxá e Perdizes, e um portfólio com mais de 20 produtos. O diagnóstico que abriu a proposta apontou três barreiras de compra na categoria: preço elevado, a percepção de que congelado é menos saudável e a falta de visibilidade no PDV.",
+    "Batata congelada mora dentro da geladeira da loja, atrás de uma porta. Para o shopper ver a marca antes de abrir a porta, a comunicação tem que estar fora dela. E a solução precisava de escala: atender lojas de tamanhos diferentes sem um projeto novo para cada uma.",
+    "A pop up store tinha cinco objetivos: fortalecer o posicionamento da marca, demonstrar autoridade e inovação, gerar aumento de sell-out e relacionamento, proporcionar experiências diferenciadas e expor os produtos-chave."
+  ],
+  "solucao": [
+    "O conceito é \"Sabores que surpreendem, momentos que conectam\": um hub de experiência e conversão para os produtos especiais, não apenas um expositor. As diretrizes de design pedem visibilidade, elemento instagramável, TV com conteúdo dinâmico, iluminação interna em LED, comunicação visual integrada e QR codes para receitas e informações.",
+    "O primeiro projeto é modular. O espaço PP é um módulo só, um balcão baixo para degustação. O P junta dois módulos, uma geladeira vertical, uma TV e a testeira. O M tem três módulos, duas geladeiras verticais, uma TV e a testeira. O G tem três módulos, duas TVs, a testeira e o balcão de degustação.",
+    "A gente chamou a solução de Smart LAB: estrutura tubular com encaixes de borboleta, montada sem ferramenta, com 100% das artes cambiáveis para aproveitar lançamentos e datas sazonais. Os módulos unidos formam tamanhos diferentes, conforme o espaço disponível na loja.",
+    "O segundo projeto veste o equipamento de frio. A geladeira vertical e o freezer horizontal ganham o tema \"O caminho da batata até você\", com batatas-personagem contando cada etapa, logo iluminado, sinalização por tipo de corte nas prateleiras e adesivo de piso."
+  ],
+  "execucao": [
+    "A proposta começa pelo negócio: quem é a Bem Brasil, análise de mercado e concorrência, perfil do consumidor com hábitos, motivações e barreiras de compra, e análise SWOT. Só depois entram conceito, diretrizes e criação.",
+    "Os quatro tamanhos foram modelados em 3D com as artes da marca aplicadas, incluindo uma campanha de Black Friday rodando nas TVs para mostrar a troca de conteúdo. Um desenho técnico mostra a estrutura tubular e as combinações possíveis: formato totem, degustação com TV, geladeira vertical e geladeira vertical com TV.",
+    "Dois acessórios completam o sistema. A testeira com base em L serve para positivar geladeira vertical, geladeira horizontal, ilha promocional e ponto extra. O balcão de degustação é retrátil e pode ser adquirido separadamente.",
+    "O material registra as quatro etapas do trabalho: briefing, aprovação da arte, produção, e entrega e montagem. A apresentação V1 marca o projeto na segunda etapa."
+  ],
+  "resultados_esperados": [
+    "Marca visível fora da porta da geladeira, no corredor de congelados.",
+    "Um mesmo sistema atendendo lojas com espaços diferentes, do PP ao G.",
+    "Troca de arte a cada lançamento ou data sazonal, sem trocar a estrutura.",
+    "Degustação e conteúdo em TV e QR code para estimular a experimentação de produtos novos.",
+    "Aumento de sell-out e de relacionamento, como definido nos objetivos da pop up store."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-bem-brasil-pop-up-store/01.webp",
+      "leg": "Projeto II: freezer horizontal com o tema \"O caminho da batata até você\", logo iluminado e adesivo de piso.",
+      "alt": "Render de freezer horizontal branco e verde com painel traseiro ilustrado com batatas-personagem, logo Bem Brasil na frente, adesivo de piso orgânico e figura humana ao lado"
+    },
+    {
+      "arq": "img/cases/case-bem-brasil-pop-up-store/02.webp",
+      "leg": "Projeto II: geladeira vertical envelopada, com as prateleiras sinalizadas por tipo de corte.",
+      "alt": "Render de geladeira vertical com testeira Bem Brasil iluminada, lateral ilustrada com o caminho da batata, prateleiras com etiquetas coloridas e figura humana ao lado"
+    },
+    {
+      "arq": "img/cases/case-bem-brasil-pop-up-store/03.webp",
+      "leg": "Detalhe da testeira com logo iluminado e das etiquetas Cortes Palito e Cortes Especiais.",
+      "alt": "Detalhe do topo de uma geladeira de duas portas com o logo Bem Brasil, coluna central ilustrada e etiquetas laranja e verde nas prateleiras"
+    },
+    {
+      "arq": "img/cases/case-bem-brasil-pop-up-store/04.webp",
+      "leg": "Pop up store no espaço G: três módulos, duas TVs, testeira, freezer e balcão de degustação na lateral.",
+      "alt": "Render de estrutura verde com duas telas verticais, painel central com cone de batatas fritas, testeira recortada com o logo Bem Brasil, freezer horizontal e balcão lateral"
+    },
+    {
+      "arq": "img/cases/case-bem-brasil-pop-up-store/05.webp",
+      "leg": "Espaço M: três módulos com duas geladeiras verticais, uma TV e a testeira.",
+      "alt": "Render de duas geladeiras verticais pretas ladeando um módulo central com tela e arte de batatas fritas, sob testeira recortada Bem Brasil"
+    },
+    {
+      "arq": "img/cases/case-bem-brasil-pop-up-store/06.webp",
+      "leg": "Espaço P: dois módulos, uma geladeira vertical, uma TV e a testeira.",
+      "alt": "Render de módulo verde com tela e arte de batatas ao lado de uma geladeira vertical preta, com testeira recortada Bem Brasil no topo"
+    },
+    {
+      "arq": "img/cases/case-bem-brasil-pop-up-store/07.webp",
+      "leg": "Espaço PP: um módulo baixo, usado como balcão de degustação com fritadeira.",
+      "alt": "Render de balcão baixo verde com duas artes de batatas fritas e embalagens Bem Brasil, uma fritadeira elétrica e um prato de batatas em cima"
+    },
+    {
+      "arq": "img/cases/case-bem-brasil-pop-up-store/08.webp",
+      "leg": "O freezer do Projeto II visto pelo outro lado, com o painel curvo e a base protegida por barra.",
+      "alt": "Render de freezer horizontal com logo Bem Brasil iluminado, painel traseiro curvo com faixas verde, amarela e rosa e adesivo de piso"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "A pop up store da Bem Brasil cabe em loja pequena?",
+      "a": "Cabe. O sistema tem quatro tamanhos. O PP é um módulo só, o P usa dois módulos com uma geladeira vertical, e M e G usam três módulos. A loja recebe o formato que o espaço comporta."
+    },
+    {
+      "q": "O que muda na estrutura quando a campanha muda?",
+      "a": "Só a arte. A estrutura é tubular, com encaixes de borboleta e montagem sem ferramenta, e 100% das artes são cambiáveis. Nas TVs, o conteúdo é trocado a cada campanha."
+    },
+    {
+      "q": "Dá para usar só a testeira ou só o balcão de degustação?",
+      "a": "Dá. A testeira com base em L foi pensada para positivar geladeira vertical, geladeira horizontal, ilha promocional e ponto extra. O balcão de degustação é um acessório retrátil que pode ser adquirido separadamente."
+    }
+  ]
+}

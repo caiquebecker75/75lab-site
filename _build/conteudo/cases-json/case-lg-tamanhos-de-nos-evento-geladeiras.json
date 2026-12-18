@@ -1,0 +1,141 @@
+{
+  "slug": "case-lg-tamanhos-de-nos-evento-geladeiras",
+  "cliente": "LG",
+  "projeto": "Tamanhos de Nós, evento de lançamento de geladeiras",
+  "categoria": "Evento",
+  "segmento": "Eletro",
+  "ano": "2025",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#F83828",
+  "titulo": "LG: um palco só para mostrar quatro geladeiras e quatro fases",
+  "titulo_seo": "LG: evento de lançamento de geladeiras · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a LG: evento para imprensa, creators e varejo com quatro geladeiras ligadas a quatro fases de vida, num palco modular com LED.",
+  "resumo": "A LG precisava apresentar a linha de geladeiras para imprensa, creators e varejo num evento de quatro horas no showroom da marca, em São Paulo. A 75 LAB criou o conceito Tamanhos de Nós, que liga cada modelo a uma fase de vida, e desenhou um palco único com quatro telas de LED. A organização da geladeira, com antes e depois ao vivo, virou a linguagem do evento.",
+  "ficha": [
+    [
+      "Cliente",
+      "LG"
+    ],
+    [
+      "Formato",
+      "Evento de lançamento de geladeiras, das 10h às 14h"
+    ],
+    [
+      "Local",
+      "Showroom da LG em São Paulo"
+    ],
+    [
+      "Público",
+      "80 convidados entre imprensa, creators e parceiros de varejo"
+    ],
+    [
+      "Entrega",
+      "Conceito e manifesto, KV, cenografia em 3D, roteiro de palco e materiais por público"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "80",
+      "convidados entre imprensa, creators e varejo"
+    ],
+    [
+      "4",
+      "geladeiras ligadas a 4 fases de vida"
+    ],
+    [
+      "12 × 6 m",
+      "de palco, com 4 telas de LED"
+    ],
+    [
+      "4 h",
+      "de evento, das 10h às 14h"
+    ]
+  ],
+  "desafio": [
+    "A LG precisava apresentar a linha de geladeiras para três públicos de uma vez: imprensa de consumo e tecnologia, creators de casa, culinária e organização, e compradores e treinadores do varejo. Tudo em quatro horas, no showroom da marca em São Paulo.",
+    "A linha tem muito recurso para explicar: InstaView, Door-in-Door, Craft Ice, LinearCooling, DoorCooling+, Smart Inverter, ThinQ e UVnano. Listar recurso em slide não segura 80 convidados nem rende pauta.",
+    "O pedido era demonstrar ao vivo, num evento sensorial, e deixar claro qual geladeira serve para quem: Top Freezer, Bottom Freezer, Side-by-Side e French Door."
+  ],
+  "solucao": [
+    "A gente criou o conceito Tamanhos de Nós, com a assinatura \"Sua geladeira, sua fase\". A ideia: a casa muda de tamanho quando a gente muda, e cada modelo acompanha um momento da vida.",
+    "São quatro fases, uma por geladeira. Começo, para o primeiro apartamento, com a Top Freezer. A Dois, para o casal urbano, com a Bottom Freezer. Família, para a rotina com crianças, com a Side-by-Side. Entreter e Conectar, para quem recebe muita gente, com a French Door.",
+    "A organização da geladeira virou a linguagem do evento. O antes e depois de cada modelo acontece ao vivo no palco, com potes, etiquetas e divisórias, e uma câmera de cima mostra o detalhe para a plateia.",
+    "O KV junta as cenas de cozinha das quatro fases com os quatro modelos, em versões clara, escura e vermelha."
+  ],
+  "execucao": [
+    "Tudo acontece num palco só, de 12 por 6 metros. O fundo tem quatro telas de LED de cerca de 2,62 por 1,50 metro, uma para cada fase, formando uma linha do tempo. Cada geladeira fica sobre um pedestal com rodízios, ao lado da sua tela.",
+    "A cenografia foi modelada em 3D dentro do showroom: molduras em volta das telas simulando ambientes de casa, som nas laterais do palco, iluminação de LED que muda de cor e cadeiras em arco para todo mundo ver o palco.",
+    "O roteiro vai das 10h às 14h: recepção com welcome coffee, abertura, apresentação dos produtos, receitas ao vivo com ingredientes tirados das geladeiras, momento de contato com o produto, brunch e encerramento com brindes.",
+    "Cada público sai com o seu material. A imprensa recebe fact sheet e release. Os creators recebem roteiro de três reels. O varejo recebe cartões de bolso por fase, com dor, benefício, recurso e prova de uso, e QR Code para comparador e treinamento depois do evento."
+  ],
+  "resultados_esperados": [
+    "Meta de NPS do evento igual ou acima de 85.",
+    "De 30 a 40 matérias publicadas em sete dias.",
+    "Leads qualificados pela landing page, com consentimento conforme a LGPD.",
+    "Material de trade e treinamento para o varejo usar depois do evento.",
+    "Conteúdo vertical para as redes, gravado no próprio palco."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-lg-tamanhos-de-nos-evento-geladeiras/01.webp",
+      "leg": "O palco visto de frente: quatro geladeiras, quatro telas de LED e o púlpito no centro.",
+      "alt": "Render de palco com fundo vermelho, quatro telas com o KV Tamanhos de Nós, quatro geladeiras sobre pedestais iluminados e púlpito preto com o logo da LG"
+    },
+    {
+      "arq": "img/cases/case-lg-tamanhos-de-nos-evento-geladeiras/02.webp",
+      "leg": "Vista do fundo da plateia, com as cadeiras em arco voltadas para o palco.",
+      "alt": "Render de salão de eventos com cadeiras pretas e vermelhas dispostas em arco, câmera em tripé no centro e palco iluminado ao fundo"
+    },
+    {
+      "arq": "img/cases/case-lg-tamanhos-de-nos-evento-geladeiras/03.webp",
+      "leg": "Cada geladeira sobre o seu pedestal, ao lado da tela com o KV da fase.",
+      "alt": "Render em close de geladeira branca sobre pedestal com luz na base, ao lado de tela com o KV vermelho e outras geladeiras em fila"
+    },
+    {
+      "arq": "img/cases/case-lg-tamanhos-de-nos-evento-geladeiras/04.webp",
+      "leg": "Os modelos maiores no lado direito do palco, com a luz lateral em tom quente.",
+      "alt": "Render de geladeiras inox de duas e quatro portas sobre pedestais no palco, com púlpito à esquerda e telas com fotos de família ao fundo"
+    },
+    {
+      "arq": "img/cases/case-lg-tamanhos-de-nos-evento-geladeiras/05.webp",
+      "leg": "O palco em diagonal, com a rampa de acesso e as caixas de retorno.",
+      "alt": "Render do palco visto de lado, com geladeiras alinhadas, telas ao fundo, rampa vermelha de acesso e cadeiras vermelhas na primeira fila"
+    },
+    {
+      "arq": "img/cases/case-lg-tamanhos-de-nos-evento-geladeiras/06.webp",
+      "leg": "Do palco para a plateia: o que o apresentador enxerga.",
+      "alt": "Render do salão visto de cima do palco, com púlpito em primeiro plano, fileiras de cadeiras e mesa técnica com monitores ao fundo"
+    },
+    {
+      "arq": "img/cases/case-lg-tamanhos-de-nos-evento-geladeiras/07.webp",
+      "leg": "KV Tamanhos de Nós na versão clara: as cenas de cozinha das quatro fases e os quatro modelos.",
+      "alt": "Peça gráfica com fundo claro, título Tamanhos de nós, fotos de pessoas cozinhando em recortes arredondados e quatro geladeiras em quadros vermelhos"
+    },
+    {
+      "arq": "img/cases/case-lg-tamanhos-de-nos-evento-geladeiras/08.webp",
+      "leg": "A versão vermelha do mesmo KV, com os ícones das fases na base.",
+      "alt": "Peça gráfica com fundo vermelho, título Tamanhos de nós em branco, fotos de pessoas na cozinha e geladeiras em quadros escuros"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "Como apresentar quatro geladeiras diferentes no mesmo evento?",
+      "a": "Ligando cada modelo a uma fase de vida. No conceito Tamanhos de Nós, a Top Freezer fala com quem está no primeiro apartamento, a Bottom Freezer com o casal, a Side-by-Side com a família e a French Door com quem recebe. Cada fase tem a sua tela e o seu momento no palco."
+    },
+    {
+      "q": "Para quem o evento foi pensado?",
+      "a": "Para 80 convidados de três públicos: imprensa de consumo e tecnologia, creators de casa, culinária e organização, e compradores e treinadores do varejo. Cada grupo recebe um material próprio, do release ao cartão de bolso para o vendedor."
+    },
+    {
+      "q": "Por que a organização da geladeira virou o tema do evento?",
+      "a": "Porque o antes e depois é uma linguagem que o público já consome e compartilha. Organizar cada geladeira ao vivo mostra o espaço interno e os recursos em uso, em vez de explicar tudo em slide."
+    }
+  ]
+}

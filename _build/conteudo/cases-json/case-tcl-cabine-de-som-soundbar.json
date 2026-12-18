@@ -1,0 +1,140 @@
+{
+  "slug": "case-tcl-cabine-de-som-soundbar",
+  "cliente": "TCL",
+  "projeto": "Cabine de som para demonstração de soundbar",
+  "categoria": "Material de PDV",
+  "segmento": "Eletro",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#E4002B",
+  "titulo": "TCL: uma cabine desmontável para ouvir a soundbar dentro da loja",
+  "titulo_seo": "TCL: cabine de som para soundbar no PDV · 75 LAB",
+  "descricao": "Proposta da 75 LAB para a TCL: cabine modular de alumínio e ACM, com LED embutido e revestimento acústico, para demonstrar soundbar no ponto de venda.",
+  "resumo": "A TCL queria demonstrar áudio em loja de um jeito que o shopper sentisse a diferença, e não só lesse sobre ela. A 75 LAB projetou em 3D uma cabine semiaberta, modular e desmontável, onde consumidor e vendedor entram juntos para uma demonstração guiada. A soundbar fica no centro e a arquitetura trabalha para o som.",
+  "ficha": [
+    [
+      "Cliente",
+      "TCL"
+    ],
+    [
+      "Produto",
+      "Linha de áudio, com foco em soundbar"
+    ],
+    [
+      "Peça",
+      "Cabine de demonstração com portal, laterais, painel de fundo, piso técnico e totem"
+    ],
+    [
+      "Materiais",
+      "Perfis de alumínio, placas de ACM, base em MDF, fitas de LED e revestimento acústico"
+    ],
+    [
+      "Entrega",
+      "Projeto 3D com vistas, vista superior e vistas explodidas dos módulos"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "2",
+      "pessoas por demonstração: shopper e vendedor"
+    ],
+    [
+      "4",
+      "placas de MDF formam a base"
+    ],
+    [
+      "3",
+      "níveis de versão pedidos no briefing: essencial, intermediária e premium"
+    ],
+    [
+      "10",
+      "unidades no rollout seletivo previsto no briefing"
+    ]
+  ],
+  "desafio": [
+    "Em áudio, experimentar decide a compra. Só que loja de eletro é barulhenta, e soundbar ligada no meio do corredor não mostra o que sabe fazer. A TCL precisava de um lugar onde o som fosse o protagonista.",
+    "O briefing pedia uma peça com duas caras. Desmontada, leve e compacta, fácil de transportar e de guardar. Montada, com percepção clara de cabine de imersão sonora, sem parecer pesada nem claustrofóbica.",
+    "A lista de exigências era longa: montagem em poucos passos, poucos componentes, cabos escondidos, ponto de energia, fixação segura do produto e acesso para manutenção. E a solução tinha de se repetir em lojas diferentes sem perder o padrão."
+  ],
+  "solucao": [
+    "Um nicho semiaberto. O portal de entrada, com testeira vermelha e a marca, cria um recorte no ambiente e chama de longe. As laterais fecham o suficiente para isolar a vista do entorno e deixam a frente aberta, para ninguém se sentir confinado.",
+    "Dentro, o painel de fundo organiza tudo num eixo só: TV no alto, soundbar centralizada logo abaixo, móvel compacto e subwoofer no piso. A mensagem é uma: \"TCL Soundbar: sinta essa experiência\". Nas laterais externas entram os argumentos de som.",
+    "O espaço foi dimensionado para um shopper e um vendedor em demonstração guiada. Um totem em chapa metálica, embutido na lateral e integrado à estrutura, traz a tela de apoio para o vendedor conduzir a comparação.",
+    "A luz faz parte da arquitetura. Fitas de LED correm embutidas nos perfis e no portal, com alimentação central pela base e conexões rápidas entre os módulos."
+  ],
+  "execucao": [
+    "A cabine foi modelada em peças independentes. A base é um sistema modular em MDF, com quatro placas, perfil de alumínio estrutural fixado e tampa técnica de acesso para cabos e energia.",
+    "As paredes usam perfis de alumínio modular com acabamento preto fosco e fechamento em ACM, com revestimento acústico na face interna. O portal é feito de placas de ACM recortado. Tudo encaixa com conexões rápidas, do tipo plug and play.",
+    "A apresentação mostra a cabine em simulação dentro de uma loja, em vistas frontal, três quartos, interna e superior, e depois abre o projeto em vistas explodidas: base, paredes, portal, módulo do produto e totem. Cada vista indica o material e a função da peça."
+  ],
+  "resultados_esperados": [
+    "Mais interesse e mais tempo de permanência do shopper na categoria de áudio.",
+    "Argumentação mais fácil para o vendedor, com roteiro simples: entrar, escutar, comparar e entender o diferencial.",
+    "Percepção de tecnologia e qualidade da TCL no ponto de venda.",
+    "Uma peça que se repete em lojas diferentes, com baixo volume logístico e montagem simples.",
+    "Um piloto que pode crescer para um rollout de 10 unidades e depois para mais lojas."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-tcl-cabine-de-som-soundbar/01.webp",
+      "leg": "Simulação da cabine em loja: portal com testeira vermelha, LED nos perfis e a soundbar no centro do painel.",
+      "alt": "Cabine preta com faixa vermelha TCL no topo dentro de uma loja de eletrônicos, com um casal e uma promotora na frente"
+    },
+    {
+      "arq": "img/cases/case-tcl-cabine-de-som-soundbar/02.webp",
+      "leg": "Vista frontal: TV, soundbar, móvel e subwoofer alinhados no mesmo eixo.",
+      "alt": "Render frontal da cabine TCL com tela, soundbar e a frase TCL Soundbar sinta essa experiência"
+    },
+    {
+      "arq": "img/cases/case-tcl-cabine-de-som-soundbar/03.webp",
+      "leg": "Interior da cabine, com o totem de apoio do vendedor à direita.",
+      "alt": "Interior escuro da cabine com linhas de LED azul, tela com cena de sala de estar, soundbar e subwoofer"
+    },
+    {
+      "arq": "img/cases/case-tcl-cabine-de-som-soundbar/04.webp",
+      "leg": "Laterais externas com os argumentos de som da linha.",
+      "alt": "Vista em três quartos da cabine mostrando painéis laterais pretos com textos sobre a soundbar TCL"
+    },
+    {
+      "arq": "img/cases/case-tcl-cabine-de-som-soundbar/05.webp",
+      "leg": "Vista superior: espaço interno para duas pessoas e o totem embutido na lateral.",
+      "alt": "Planta da cabine vista de cima com contorno vermelho, piso cinza e móvel do produto ao fundo"
+    },
+    {
+      "arq": "img/cases/case-tcl-cabine-de-som-soundbar/06.webp",
+      "leg": "Paredes em vista explodida: perfil de alumínio, ACM com revestimento acústico e LED embutido.",
+      "alt": "Painéis pretos da cabine separados, com detalhes circulares do perfil de alumínio e do revestimento acústico"
+    },
+    {
+      "arq": "img/cases/case-tcl-cabine-de-som-soundbar/07.webp",
+      "leg": "Portal e testeira desmontados em placas de ACM recortado.",
+      "alt": "Peças vermelhas da testeira com o logo TCL e peças pretas do portal flutuando separadas"
+    },
+    {
+      "arq": "img/cases/case-tcl-cabine-de-som-soundbar/08.webp",
+      "leg": "Módulo do produto: TV fixada no painel, soundbar logo abaixo, móvel em MDF e subwoofer.",
+      "alt": "Televisão com cena de som em uma sala, soundbar preta sobre móvel azul acinzentado e caixa subwoofer"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "A cabine isola o som da loja?",
+      "a": "Ela reduz a interferência, sem fechar por completo. O projeto é um nicho semiaberto: laterais envolventes, ACM com revestimento acústico por dentro e frente aberta, para dar concentração ao shopper sem sensação de confinamento."
+    },
+    {
+      "q": "Dá para levar a mesma cabine para várias lojas?",
+      "a": "Dá, e foi desenhada para isso. Base em quatro placas, paredes em perfis de alumínio com fechamento em ACM e conexões rápidas entre os módulos. Desmontada, ocupa pouco espaço no transporte e no estoque."
+    },
+    {
+      "q": "Serve só para um modelo de soundbar?",
+      "a": "Não. O briefing pede adaptação para diferentes modelos da linha de áudio, e o painel de fundo foi pensado como área técnica, com fixação segura do produto, passagem de cabos e acesso para manutenção."
+    }
+  ]
+}

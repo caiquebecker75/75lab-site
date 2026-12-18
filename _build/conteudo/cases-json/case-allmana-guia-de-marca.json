@@ -1,0 +1,141 @@
+{
+  "slug": "case-allmana-guia-de-marca",
+  "cliente": "Allmana",
+  "projeto": "Guia de marca",
+  "categoria": "Promoção e campanha",
+  "segmento": "Serviços",
+  "ano": "2025",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#FFB000",
+  "titulo": "Allmana: o guia que transforma o jeito de cuidar em marca",
+  "titulo_seo": "Allmana: guia de marca para agência de eventos · 75 LAB",
+  "descricao": "Guia de marca da Allmana feito pela 75 LAB: essência, tom de voz, arquétipo, manifesto, cinco cores por área, ícones, grafismos e aplicações em 16 capítulos.",
+  "resumo": "A Allmana é uma agência de eventos corporativos, viagens de incentivo e premiações. A 75 LAB escreveu e desenhou o guia de marca: da essência e do tom de voz até cores, ícones, grafismos e aplicações. O objetivo é que a marca funcione igual em qualquer área da empresa, sem depender de uma pessoa.",
+  "ficha": [
+    [
+      "Cliente",
+      "Allmana"
+    ],
+    [
+      "Entrega",
+      "Guia de marca em 16 capítulos"
+    ],
+    [
+      "Linguagem",
+      "Essência, crenças, propósito, tom de voz, arquétipo, manifesto, taglines e slogan"
+    ],
+    [
+      "Marca visual",
+      "Tipografia, ícones por área, variações de marca, grafismos, cores e regras de uso"
+    ],
+    [
+      "Aplicações",
+      "Papelaria, camiseta, canecas, crachá, banner, painel de LED e tela de celular"
+    ],
+    [
+      "Ano",
+      "2025"
+    ]
+  ],
+  "numeros": [
+    [
+      "16",
+      "capítulos no guia"
+    ],
+    [
+      "5",
+      "cores, uma para cada área"
+    ],
+    [
+      "12",
+      "palavras no vocabulário da marca"
+    ],
+    [
+      "5",
+      "etapas no método de curadoria"
+    ]
+  ],
+  "desafio": [
+    "A marca nasce de uma evolução do negócio. O guia abre com o objetivo: institucionalizar um jeito de fazer que já era reconhecido e torná-lo escalável, com a liberdade de sair de uma identidade personalista.",
+    "Uma agência de eventos vende o que não se vê: cuidado, presença, detalhe. O desafio era pôr isso em palavras e em regras que qualquer pessoa da equipe consiga aplicar num e-mail, numa proposta ou num palco.",
+    "E a empresa tem frentes diferentes: eventos, viagens de incentivo, premiações, produções e logística. Cada uma precisava de cara própria sem deixar de ser a mesma marca, para atuar em mercados e lugares diferentes com a mesma força."
+  ],
+  "solucao": [
+    "A parte escrita começa numa frase: cuidar de pessoas para transformar encontros em memórias. Dela saem as crenças, o propósito, os princípios e um arquétipo duplo, Cuidador e Criador. O centro da linguagem é \"Cuidamos de cada momento. Construímos experiências que permanecem.\", com o slogan \"Eventos com alma\".",
+    "O tom de voz é definido em três pares: acolhedor mas profissional, inspirador mas realista, claro mas criativo. O guia traz um vocabulário de 12 palavras, uma lista de fazer e não fazer e exemplos prontos para site, capa de proposta, assinatura de e-mail e abertura de palco.",
+    "A parte visual organiza as áreas por cor e por ícone. A marca principal é amarela. Viagens de incentivo é verde, premiações é rosa, produções é laranja e logística é roxa. Cada área tem o seu ícone dentro do mesmo \"A\" e a sua versão do logo com tagline.",
+    "Os grafismos são feitos com as formas dos ícones, em duas variações, coloridas ou em preto e branco. Eles não se repetem como estampa de tamanho fixo: expandem. O guia mostra a escala para peça pequena, média e grande e o que não fazer."
+  ],
+  "execucao": [
+    "O guia tem 16 capítulos, da apresentação da marca à contribuição que ela quer deixar. Cada bloco usa a cor de uma área, e o próprio documento serve de exemplo de aplicação.",
+    "A tipografia tem três papéis: Darky nos títulos, Inter no texto e uma fonte especial para vídeo e fotografia. As cores vêm em RGB, CMYK, hexadecimal e Pantone. Há regra de área de proteção medida pela letra \"a\" do logo, versão monocromática, usos incorretos e redução mínima de 1,8 cm.",
+    "A fotografia também tem direção: gente real em momento real, luz natural, foco em emoção e em detalhe. O guia mostra o que entra e o que fica de fora, e como aplicar foto e ícone em apresentação.",
+    "As aplicações fecham o material: cartões de visita, camiseta, canecas, crachá de equipe, adesivo, banner suspenso, painel de LED e tela de celular. O método de curadoria da agência também ficou escrito em cinco etapas: descoberta, concepção, curadoria, execução e avaliação."
+  ],
+  "resultados_esperados": [
+    "Uma marca que não depende de uma pessoa para soar igual em todo ponto de contato.",
+    "Cada área da empresa reconhecida pela cor e pelo ícone, sem virar outra marca.",
+    "Texto de proposta, e-mail e palco com o mesmo tom, a partir de exemplos prontos.",
+    "Apresentações e peças montadas pela equipe com os grafismos na escala certa.",
+    "Base para atuar em mercados e lugares diferentes sem perder a essência."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-allmana-guia-de-marca/01.webp",
+      "leg": "Cartões de visita: o amarelo da marca principal, o ícone e o grafismo.",
+      "alt": "Cartões de visita espalhados em amarelo, branco e preto com o logo Allmana, o ícone em forma de A e o grafismo de formas arredondadas"
+    },
+    {
+      "arq": "img/cases/case-allmana-guia-de-marca/02.webp",
+      "leg": "As variações de marca: uma cor e uma tagline para cada área.",
+      "alt": "Dez versões do logo Allmana em duas colunas, com e sem tagline, com o ícone em amarelo, rosa, roxo, laranja e verde"
+    },
+    {
+      "arq": "img/cases/case-allmana-guia-de-marca/03.webp",
+      "leg": "Os ícones: a marca principal e as áreas de produção, logística, viagens e premiações.",
+      "alt": "Cinco ícones em forma de A: um amarelo maior com a legenda marca principal e quatro menores em laranja, roxo, verde e rosa"
+    },
+    {
+      "arq": "img/cases/case-allmana-guia-de-marca/04.webp",
+      "leg": "Banner suspenso da área de premiações, com o grafismo em rosa.",
+      "alt": "Banner preto vertical pendurado numa treliça metálica com o logo Allmana em branco e uma faixa de grafismo rosa"
+    },
+    {
+      "arq": "img/cases/case-allmana-guia-de-marca/05.webp",
+      "leg": "Painel de LED com a versão de logística, em roxo.",
+      "alt": "Painel escuro numa parede de tijolos com o logo Allmana e faixas de grafismo roxo em cima e embaixo"
+    },
+    {
+      "arq": "img/cases/case-allmana-guia-de-marca/06.webp",
+      "leg": "Camiseta na cor de produções, com o grafismo na barra.",
+      "alt": "Camiseta laranja num cabide com o logo Allmana na vertical e uma barra de grafismo preto e laranja"
+    },
+    {
+      "arq": "img/cases/case-allmana-guia-de-marca/07.webp",
+      "leg": "Canecas: uma com o logo, outra coberta pelo grafismo.",
+      "alt": "Duas canecas empilhadas, a de baixo preta com o logo Allmana e a de cima com grafismo amarelo sobre preto"
+    },
+    {
+      "arq": "img/cases/case-allmana-guia-de-marca/08.webp",
+      "leg": "Tela de celular com a versão de viagens de incentivo, em verde.",
+      "alt": "Celular apoiado numa superfície de concreto com a tela coberta por grafismo verde e o logo Allmana no centro"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que entra num guia de marca para uma agência de eventos?",
+      "a": "A palavra e o desenho, juntos. Este tem essência, crenças, propósito, tom de voz, arquétipo, manifesto e slogan, e depois tipografia, cores, ícones, grafismos, fotografia e aplicações."
+    },
+    {
+      "q": "Como uma marca com várias áreas mantém a unidade?",
+      "a": "Usando a mesma forma com cores diferentes. Na Allmana, o ícone em \"A\" e o logo são os mesmos, e cada área tem a sua cor, o seu símbolo e a sua tagline."
+    },
+    {
+      "q": "Como o tom de voz sai do papel e chega no dia a dia?",
+      "a": "Com exemplo pronto. O guia traz frases para site, capa de proposta, assinatura de e-mail e abertura de palco, mais uma lista do que fazer e do que evitar."
+    }
+  ]
+}

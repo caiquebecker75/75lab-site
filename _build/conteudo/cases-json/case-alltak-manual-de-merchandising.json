@@ -1,0 +1,142 @@
+{
+  "slug": "case-alltak-manual-de-merchandising",
+  "cliente": "Alltak",
+  "projeto": "Manual de merchandising",
+  "categoria": "Estratégia de trade",
+  "segmento": "Casa e construção",
+  "ano": "2026",
+  "status": "em-producao",
+  "publicar": true,
+  "cor": "#0080FF",
+  "titulo": "Alltak: manual de merchandising com peças da fachada à gôndola",
+  "titulo_seo": "Alltak: manual de merchandising para revendas · 75 LAB",
+  "descricao": "A 75 LAB escreveu o manual de merchandising da Alltak e desenhou em 3D o cardápio de peças por distância de leitura, da fachada da revenda ao precificador.",
+  "resumo": "A Alltak fabrica filmes adesivos para envelopamento de veículos, decoração e comunicação visual, vendidos em revendas especializadas. A 75 LAB escreveu o manual de merchandising da marca e desenhou o cardápio de peças que acompanha o manual, da fachada ao precificador. A ideia é que qualquer revenda exponha Wraps, Decor e Signs com a mesma lógica e venda pelo valor do produto.",
+  "ficha": [
+    [
+      "Cliente",
+      "Alltak"
+    ],
+    [
+      "Canal",
+      "Revendas de comunicação visual, centros de pintura e acabamento, lojas de departamento, feiras e eventos"
+    ],
+    [
+      "Linhas",
+      "Wraps, Decor e Signs"
+    ],
+    [
+      "Entrega",
+      "Manual navegável, caderno de peças em 3D e loja modelo"
+    ],
+    [
+      "Peças",
+      "Longa, média e curta distância, displays e peças especiais"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "3",
+      "distâncias de leitura organizam as peças"
+    ],
+    [
+      "15",
+      "setores no mapa da Loja Perfeita"
+    ],
+    [
+      "3",
+      "portes de loja com mix de expositores"
+    ],
+    [
+      "120",
+      "páginas no caderno de peças"
+    ]
+  ],
+  "desafio": [
+    "A Alltak vende em bobina. Na revenda, o rolo fica no expositor e o cliente precisa imaginar o resultado no carro, no armário da cozinha ou na fachada. O manual parte dessa constatação: mostrar rolo é estoque, mostrar aplicação é desejo.",
+    "A marca está de cara nova, com uma identidade só e três submarcas: Wraps, Decor e Signs. O material de merchandising que existia era um catálogo de painéis, testeiras e adesivos com código de pedido. Faltava dizer onde cada peça entra, para quê e em que tipo de loja.",
+    "E o canal é desigual. Tem loja de departamento, centro de pintura e acabamento, loja de comunicação visual e feira. O manual precisava virar rotina simples, que o time de trade, a equipe de vendas, o promotor e o próprio revendedor conseguissem aplicar."
+  ],
+  "solucao": [
+    "Um manual com manifesto e método. O manifesto diz que merchandising não é decoração: é a engenharia do olhar e da decisão. Dele saem quatro regras de ouro: menos é mais, prova sempre, consistência visual e história da marca.",
+    "O capítulo de Power Words ensina a escrever a mensagem de cada área em até sete palavras, com um benefício principal e uma prova visual, como o antes e depois de uma aplicação. A Loja Perfeita mapeia 15 setores, do estacionamento à expedição, e nomeia as zonas da loja: desaceleração na entrada, parede de poder, pista de circulação e pontos de decisão.",
+    "A clusterização define o mix de expositores pela metragem: 14 na loja compacta, de 60 a 80 m², 20 na média, de 100 a 120 m², e 26 na grande, acima de 150 m², que ganha também sala de workshop. O planograma diz o que vai em cada altura. Em Wraps, os mais vendidos ficam no nível dos olhos e as cores de tendência em cima. Em Decor, madeiras e ripados ficam nos olhos, onde a textura pede o toque.",
+    "As peças seguem a distância de leitura. De longe, a marca chama: fachada, luminoso, outdoor de estacionamento, wind banner. A média distância sinaliza a categoria: testeira, móbile, pórtico, totem com tela. De perto, a peça segura a atenção no produto: stopper, régua de gôndola, infoshade e pegador com QR code."
+  ],
+  "execucao": [
+    "O manual foi montado em versão navegável, com um menu que leva a cada capítulo: fundamentos, Power Words, Loja Perfeita, consumidor, clusterização e planogramas, layout de expositores, racional de peças e os cardápios por distância. O próprio manual convida o revendedor a pedir as peças pelo celular.",
+    "Cada peça virou ficha com medidas, material e uso. O luminoso vertical tem 1.500 × 500 × 200 mm, estrutura em metalon 15 × 15, pintura eletrostática preta e comunicação em tecido backlight com LED. O display hero, de 2.450 × 1.300 × 630 mm, existe em preto para Wraps e em azul para Decor, este com amostras giratórias.",
+    "As peças foram modeladas em 3D em um caderno de 120 páginas, nas três submarcas: preto e azul em Wraps, azul-marinho e dourado em Decor, azul-marinho e laranja em Signs. Tem do pórtico modular em PS de 5 mm, que para de pé sozinho, à mesa de corte com grid de medidas e tampo de vidro.",
+    "Para fechar, a gente montou a loja modelo em 3D. A fachada tem espaço para o nome do parceiro ao lado do logo Alltak e outdoor no estacionamento. Dentro, expositores em escala cromática nas paredes, uma cozinha envelopada em verde e um display de chão com as bobinas em pé na entrada."
+  ],
+  "resultados_esperados": [
+    "Ticket médio maior, com kits prontos e venda cruzada de ferramentas e acessórios.",
+    "Valor percebido antes da etiqueta: benefício e prova aparecem primeiro.",
+    "Cliente fidelizado na revenda e na marca.",
+    "Menos tempo de bobina parada no estoque.",
+    "Lojas de portes diferentes com a mesma lógica de exposição.",
+    "Revenda pedindo peça pelo cardápio, com medida e material já definidos."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-alltak-manual-de-merchandising/01.webp",
+      "leg": "Fachada da loja modelo: o nome do parceiro divide a testeira com o logo Alltak, com outdoor no estacionamento.",
+      "alt": "Render de fachada de loja azul e preta com letreiro Nome Parceiro e logo Alltak, portas de vidro mostrando expositores coloridos e vagas de estacionamento na frente"
+    },
+    {
+      "arq": "img/cases/case-alltak-manual-de-merchandising/02.webp",
+      "leg": "Entrada da loja modelo, com o display de chão Rock all surfaces e a cozinha envelopada à esquerda.",
+      "alt": "Interior de loja em 3D com bobinas azuis e verdes em pé sobre base preta, expositores de rolos coloridos ao fundo e cozinha verde à esquerda"
+    },
+    {
+      "arq": "img/cases/case-alltak-manual-de-merchandising/03.webp",
+      "leg": "Parede de Wraps: bobinas em escala cromática, painel de amostras e os diferenciais do produto na lateral.",
+      "alt": "Parede de loja com expositores de rolos de vinil em degradê de cores, painel de amostras quadradas e testeira preta com o logo Alltak Wraps"
+    },
+    {
+      "arq": "img/cases/case-alltak-manual-de-merchandising/04.webp",
+      "leg": "Vista de cima da loja modelo, com expositores nas paredes, corredores no meio e ambientes aplicados.",
+      "alt": "Planta em 3D vista de cima de uma loja retangular com fachada azul, estacionamento, expositores coloridos nas laterais e dois ambientes montados"
+    },
+    {
+      "arq": "img/cases/case-alltak-manual-de-merchandising/05.webp",
+      "leg": "Display hero de Wraps, com 2.450 mm de altura, ao lado de uma figura em escala.",
+      "alt": "Display de chão preto e azul com logo Alltak, frase Wrapping for all styles, geladeira azul envelopada e três bobinas, ao lado de uma figura humana branca"
+    },
+    {
+      "arq": "img/cases/case-alltak-manual-de-merchandising/06.webp",
+      "leg": "Pórtico modular em PS para marcar a entrada de um corredor ou de uma seção.",
+      "alt": "Pórtico azul e preto com logo Alltak no topo e colunas formadas por placas em trapézio com caveiras, com uma figura humana cinza embaixo"
+    },
+    {
+      "arq": "img/cases/case-alltak-manual-de-merchandising/07.webp",
+      "leg": "Pocket Brand Space de Decor: mostruário de madeiras, pedras e lacas com braços para os rolos.",
+      "alt": "Expositor azul-marinho com logo Alltak Decor em dourado, grade de amostras de texturas e, ao lado, versão em perspectiva com rolos estampados"
+    },
+    {
+      "arq": "img/cases/case-alltak-manual-de-merchandising/08.webp",
+      "leg": "Stopper de Wraps na gôndola, peça de curta distância com os atributos do produto.",
+      "alt": "Placas verticais pretas e azuis com logo Alltak Wraps e a frase Wrapping for all presas na lateral de prateleiras de gôndola"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O manual serve para uma revenda pequena?",
+      "a": "Serve. O mix é definido pela metragem: a loja compacta, de 60 a 80 m², trabalha com 14 expositores e uma vitrine. As peças de curta distância, como stopper, régua de gôndola e precificador, cabem em qualquer expositor."
+    },
+    {
+      "q": "Como a revenda sabe qual peça usar em cada ponto da loja?",
+      "a": "Pela distância de leitura. O manual separa as peças em longa, média e curta distância e explica a função de cada grupo: chamar de longe, sinalizar a categoria e segurar a atenção no produto. Cada ficha traz medida, material e onde aplicar."
+    },
+    {
+      "q": "O que muda entre as peças de Wraps, Decor e Signs?",
+      "a": "Mudam a cor e a mensagem, a peça é a mesma. Wraps usa preto e azul, com a assinatura Wrapping for all styles. Decor usa azul-marinho e dourado, com Decorating for all styles. Signs usa laranja, com We cut it all."
+    }
+  ]
+}

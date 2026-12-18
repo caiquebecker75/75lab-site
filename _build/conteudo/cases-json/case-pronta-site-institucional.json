@@ -1,0 +1,124 @@
+{
+  "slug": "case-pronta-site-institucional",
+  "cliente": "PRONTA",
+  "projeto": "Site institucional prontabrasil.com.br",
+  "categoria": "Digital e tecnologia",
+  "segmento": "Beleza e moda",
+  "ano": "2026",
+  "status": "entregue",
+  "publicar": true,
+  "cor": "#7B3B77",
+  "titulo": "PRONTA: o site da marca refeito a partir do brandbook, com 15 produtos",
+  "titulo_seo": "PRONTA: site institucional da marca · 75 LAB",
+  "descricao": "A 75 LAB reconstruiu o site da PRONTA, marca de acessórios de cabelo, a partir do brandbook: 15 produtos do catálogo, três categorias, blog e onde comprar.",
+  "resumo": "A PRONTA é uma marca de acessórios de cabelo: prendedores, elásticos e kits. Depois de fechar o brandbook, a 75 LAB reconstruiu o site da marca do zero com a identidade nova, os 15 produtos do catálogo, blog, onde comprar e contato direto por WhatsApp. O site passa a ser a vitrine oficial da marca para o consumidor e para o lojista.",
+  "ficha": [
+    [
+      "Cliente",
+      "PRONTA, acessórios de cabelo"
+    ],
+    [
+      "Entrega",
+      "Site institucional com catálogo de produtos, blog e painel de conteúdo"
+    ],
+    [
+      "Páginas",
+      "Home, produtos, página de produto, nossa história, blog, onde comprar e contato"
+    ],
+    [
+      "Base",
+      "Brandbook oficial da marca e catálogo digital"
+    ],
+    [
+      "Endereço",
+      "prontabrasil.com.br"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "15",
+      "produtos do catálogo no site"
+    ],
+    [
+      "3",
+      "categorias: prendedores, elásticos e kits"
+    ],
+    [
+      "5",
+      "conteúdos no blog na estreia"
+    ]
+  ],
+  "desafio": [
+    "A PRONTA tinha acabado de ganhar um brandbook, com logotipo, paleta, tipografia, grafismos e fotos de um ensaio próprio. O site que estava no ar era anterior a isso e trazia produtos de exemplo, não a linha real da marca.",
+    "Marca de acessório de cabelo vende no varejo físico. O site não precisava ser loja virtual: precisava mostrar a coleção, contar a história da marca e levar a pessoa até um ponto de venda ou até o atendimento.",
+    "Também era preciso que o time da marca conseguisse trocar produto, texto e foto sem depender de programador a cada novidade."
+  ],
+  "solucao": [
+    "A gente reconstruiu o site do zero em cima do brandbook. O kit oficial entrou inteiro: os logotipos, a estrela, a moldura, o padrão gráfico, os ícones e as fotos do ensaio. A estética é clara e arejada, com o roxo da marca só em botões e rodapé, o dourado nas assinaturas manuscritas e fundos em tons de rosa, lilás e nude.",
+    "A home segue um caminho de vitrine: abertura com o logotipo grande e a assinatura estar Pronta para a vida real, categorias, a essência da marca, novidades, diferenciais, catálogo para baixar e blog. Os textos da história vieram do conteúdo oficial do brandbook.",
+    "Os produtos de exemplo deram lugar aos 15 produtos reais do catálogo, cada um com nome, categoria, descrição e foto. A página de coleção tem filtro por categoria e busca por nome. Não há preço: o botão de cada produto leva para onde comprar."
+  ],
+  "execucao": [
+    "As fotos e as descrições dos produtos foram extraídas do catálogo digital da marca e organizadas em três categorias: prendedores, elásticos e kits. O catálogo completo ficou disponível para download em versão leve, na home, no rodapé e na página de contato.",
+    "O atendimento é por WhatsApp, com botão fixo em todas as páginas e chamada de compra na página onde comprar. O site tem ainda as páginas de política de entrega, trocas e privacidade.",
+    "Produtos, textos, cores e fontes ficam guardados em um painel de conteúdo, o que permite atualizar o site sem refazer página. A publicação é automática a cada alteração aprovada. A versão com o brandbook entrou no ar em agosto de 2026, com uma cópia de segurança do site anterior guardada."
+  ],
+  "resultados_esperados": [
+    "Site e brandbook com a mesma cara, para a marca ser reconhecida do mesmo jeito na tela e na embalagem.",
+    "Consumidor encontrando a coleção real e chegando a um ponto de venda ou ao atendimento em poucos toques.",
+    "Lojista baixando o catálogo completo direto do site.",
+    "Time da marca atualizando produto e conteúdo sem refazer o site."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-pronta-site-institucional/01.webp",
+      "leg": "Abertura da home: logotipo grande, assinatura da marca e os dois caminhos principais, ver produtos e onde comprar.",
+      "alt": "Topo do site da PRONTA com fundo claro em tons de lilás, logotipo roxo centralizado, a frase estar Pronta para a vida real em dourado e dois botões"
+    },
+    {
+      "arq": "img/cases/case-pronta-site-institucional/02.webp",
+      "leg": "Categorias e essência da marca, com as fotos do ensaio do brandbook.",
+      "alt": "Trecho da home com três cartões de categoria, prendedores, kits e elásticos, e bloco com foto de cabelo preso com laço ao lado do texto estar Pronta para a vida real"
+    },
+    {
+      "arq": "img/cases/case-pronta-site-institucional/03.webp",
+      "leg": "Página da coleção com os 15 produtos do catálogo, filtro por categoria e busca.",
+      "alt": "Página de produtos do site com destaque para o Prendedor Coração e grade de fotos de prendedores e elásticos sobre fundo rosa"
+    },
+    {
+      "arq": "img/cases/case-pronta-site-institucional/04.webp",
+      "leg": "Página de produto: foto, descrição e o botão que leva para onde comprar.",
+      "alt": "Página do Prendedor Coração com foto de três prendedores em formato de coração, preto, bege e tartaruga, texto de descrição e botões roxos"
+    },
+    {
+      "arq": "img/cases/case-pronta-site-institucional/05.webp",
+      "leg": "Bloco de novidades da home, com os produtos em fundo lilás.",
+      "alt": "Seção Novidades do site com oito cartões de prendedores de cabelo fotografados sobre pedra e fundo rosa"
+    }
+  ],
+  "links": [
+    {
+      "t": "Visitar o site da PRONTA",
+      "u": "https://prontabrasil.com.br/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "O site vende os produtos?",
+      "a": "Não. Ele mostra a coleção sem preço e leva a pessoa para os pontos de venda ou para o atendimento por WhatsApp. A venda acontece no varejo e no contato direto."
+    },
+    {
+      "q": "De onde vieram as fotos e os textos dos produtos?",
+      "a": "Do catálogo digital da própria marca. Cada um dos 15 produtos entrou com o nome, a categoria, a descrição e a foto do catálogo."
+    },
+    {
+      "q": "Como o site se liga ao brandbook?",
+      "a": "Ele foi refeito em cima do brandbook. Logotipos, cores, fontes, grafismos e fotos do ensaio são os do kit oficial da marca, o mesmo que quem cria ou produz para a PRONTA consulta."
+    }
+  ]
+}

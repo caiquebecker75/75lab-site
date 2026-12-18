@@ -1,0 +1,142 @@
+{
+  "slug": "case-pringles-plataforma-modular-assai-marsil",
+  "cliente": "Pringles",
+  "projeto": "Plataforma modular de PDV para Assaí e Marsil",
+  "categoria": "Material de PDV",
+  "segmento": "Alimentos",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#D5191F",
+  "titulo": "Pringles: uma plataforma modular que vai da gôndola à ilha",
+  "titulo_seo": "Pringles: plataforma modular de PDV · 75 LAB",
+  "descricao": "Proposta da 75 LAB para Pringles: um sistema modular de PDV em cinco configurações, do ponto natural no Assaí à área de experiência com jogos na Marsil.",
+  "resumo": "Pringles é a batata em lata da Kellanova. A 75 LAB desenhou uma plataforma modular de ponto de venda para dois contextos: o ponto natural do Assaí, com piloto previsto em 10 lojas, e uma loja da Marsil em São Paulo, com foco em experiência. A mesma base cresce em cinco configurações, da moldura de gôndola à área com jogos, arco e lata gigante.",
+  "ficha": [
+    [
+      "Cliente",
+      "Kellanova (Pringles)"
+    ],
+    [
+      "Canais",
+      "Atacarejo (Assaí) e Marsil, em São Paulo"
+    ],
+    [
+      "Sistema",
+      "5 configurações: Natural, Edge, Island, Interactive e Full Experience"
+    ],
+    [
+      "Peças",
+      "Testeira, apliques laterais, moldura expansível, faixas de gôndola, gigantografia gravitacional, base com LED, roleta de sabores, jogo de memória, arco e adesivo de piso"
+    ],
+    [
+      "Entrega",
+      "Apresentação de conceito com renders 3D e simulações em loja"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "5",
+      "configurações com a mesma base"
+    ],
+    [
+      "10",
+      "lojas no piloto previsto para o Assaí"
+    ],
+    [
+      "360°",
+      "de visibilidade na configuração ilha"
+    ],
+    [
+      "2",
+      "jogos na área de experiência"
+    ]
+  ],
+  "desafio": [
+    "O briefing juntou dois projetos num só. Na Marsil, uma loja no Pari, em São Paulo, Pringles precisava de impacto, experiência e foto. No Assaí, um piloto em 10 lojas precisava defender mais volume e mais share de gôndola no ponto natural, com operação simples e fácil de replicar.",
+    "O pedido era claro: não fazer só um expositor bonito. A solução tinha que transformar Pringles num território reconhecível dentro da loja sem tirar da gôndola o papel dela: expor produto, organizar SKU, facilitar a compra e permitir reposição.",
+    "A lista de obrigatórios era longa. Base que evolui por acessórios, exposição gravitacional, máximo aproveitamento de gôndola, testeira que funciona sozinha em outra rede, categorização que muda quando falta ou sobra SKU, área para etiqueta de preço e expansão lateral até virar ilha."
+  ],
+  "solucao": [
+    "A gente respondeu com uma plataforma em camadas. O ponto de partida é a Natural Expansion: testeira principal, apliques laterais, moldura expansível e faixas de gôndola com gerenciamento de categorias. A quantidade de frentes se ajusta ao espaço de cada loja, e as faixas trocam de sabor e de lançamento sem mexer na operação.",
+    "A Edge Expansion leva o sistema para a ponta de gôndola, com laterais estruturais, prateleiras adicionais e base inferior. Nas laterais entram as gigantografias gravitacionais: latas gigantes de Pringles com tampa aberta e chips saindo. Por dentro, um aramado abastecido por cima faz o produto descer sozinho conforme a lata de baixo é retirada.",
+    "A Island Expansion une duas estruturas Edge costas com costas e forma uma ilha com visibilidade 360°. Uma base lateral com acabamento em LED, desenhada a partir das curvas do logo, amarra os módulos.",
+    "Para a Marsil o sistema ganha a camada de experiência. A Interactive Expansion monta os módulos em L e traz dois jogos: a roleta \"Na dúvida? Dá um giro no sabor!\" e o jogo de memória \"Vire e combine\". A Full Experience Expansion acrescenta o arco e um display central em forma de lata do sabor Original, com dois portais de circulação."
+  ],
+  "execucao": [
+    "O trabalho seguiu o cronograma do briefing: visita a campo, planejamento, criação e apresentação ao cliente, tudo em maio de 2026. Cada configuração foi modelada em 3D e mostrada de duas formas: isolada, com figura humana para dar escala, e simulada dentro da loja.",
+    "As faixas de gôndola organizam o portfólio com as chamadas que aparecem nos renders: \"Novos na área\" para lançamentos, \"O Original de respeito\" para o sabor de maior volume e \"Favoritos da galera\" para os demais. A testeira leva o personagem, os chips e a assinatura \"Seu universo de sabores\".",
+    "Os chips que saem da estrutura foram pensados em vinil transparente recortado, aplicado em camadas. O efeito é de batata flutuando, sem atrapalhar circulação, reposição ou a visão do produto. O mesmo recurso aparece nos apliques da testeira, para o sistema inteiro falar a mesma língua.",
+    "O adesivo de piso com o logo fecha o território em todas as versões. Do ponto natural à área completa, as peças são as mesmas: o cliente pode começar pela moldura de gôndola e subir de configuração por etapas."
+  ],
+  "resultados_esperados": [
+    "Defender mais volume e mais share de gôndola para Pringles no ponto natural do Assaí.",
+    "Um piloto replicável em 10 lojas, com instalação simples e baixa manutenção.",
+    "Na Marsil, uma área de marca que gera aproximação, interação e foto sem perder exposição de produto.",
+    "Reaproveitamento das peças entre ponto natural, ponta de gôndola e ilha.",
+    "Leitura rápida do portfólio: lançamentos em destaque, Original com protagonismo e sabores organizados por faixa.",
+    "Frente de produto sempre cheia nas gigantografias, pelo abastecimento por gravidade."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-pringles-plataforma-modular-assai-marsil/01.webp",
+      "leg": "Full Experience Expansion simulada em loja: arco, lata gigante do sabor Original no centro e os dois jogos nas pontas.",
+      "alt": "Área de Pringles em um atacarejo, com estrutura vermelha em L, arco de chips no alto, lata gigante central e roleta de sabores à direita"
+    },
+    {
+      "arq": "img/cases/case-pringles-plataforma-modular-assai-marsil/02.webp",
+      "leg": "Natural Expansion: testeira, moldura e faixas de categoria aplicadas no ponto natural, com adesivo de piso.",
+      "alt": "Render de gôndola cinza com um módulo vermelho de Pringles, cinco prateleiras de latas e uma figura humana branca ao lado para escala"
+    },
+    {
+      "arq": "img/cases/case-pringles-plataforma-modular-assai-marsil/03.webp",
+      "leg": "A testeira com o personagem, os chips e a assinatura \"Seu universo de sabores\". Ela também funciona sozinha sobre a prateleira.",
+      "alt": "Detalhe da testeira vermelha de Pringles com o rosto do personagem de bigode, chips em relevo e a faixa Novos na área"
+    },
+    {
+      "arq": "img/cases/case-pringles-plataforma-modular-assai-marsil/04.webp",
+      "leg": "Edge Expansion: a ponta de gôndola com latas gigantes nas laterais e base inferior para mais produto.",
+      "alt": "Ponta de gôndola vermelha de Pringles em um supermercado simulado, com shoppers e carrinhos ao redor"
+    },
+    {
+      "arq": "img/cases/case-pringles-plataforma-modular-assai-marsil/05.webp",
+      "leg": "Gigantografia gravitacional: a lata é abastecida por cima e o produto desce até a boca de retirada.",
+      "alt": "Detalhe de uma lata gigante de Pringles Original com duas latas saindo por uma abertura lateral, ao lado de prateleiras com a faixa O Original de respeito"
+    },
+    {
+      "arq": "img/cases/case-pringles-plataforma-modular-assai-marsil/06.webp",
+      "leg": "Island Expansion: duas estruturas costas com costas formam uma ilha com acesso pelos quatro lados.",
+      "alt": "Ilha vermelha de Pringles no corredor central de um supermercado simulado, com uma família e uma shopper pegando produto"
+    },
+    {
+      "arq": "img/cases/case-pringles-plataforma-modular-assai-marsil/07.webp",
+      "leg": "Interactive Expansion, pensada para o espaço da Marsil: módulos em L com o jogo de memória à esquerda e a roleta à direita.",
+      "alt": "Estrutura de Pringles em L num atacarejo, com painel Vire e combine, prateleiras de latas e uma criança girando a roleta de sabores"
+    },
+    {
+      "arq": "img/cases/case-pringles-plataforma-modular-assai-marsil/08.webp",
+      "leg": "O jogo \"Vire e combine\" ao lado das prateleiras organizadas por faixa de categoria.",
+      "alt": "Painel vermelho com peças quadradas coloridas do jogo de memória de Pringles, ao lado de cinco prateleiras de latas"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "A mesma estrutura serve para atacarejo e para uma loja de experiência?",
+      "a": "Serve, porque o sistema foi desenhado em camadas. No Assaí entram as configurações de ponto natural, ponta e ilha, que priorizam volume e operação. Na Marsil a mesma base recebe os jogos, o arco e a lata gigante central."
+    },
+    {
+      "q": "Como funciona a exposição gravitacional da lata gigante?",
+      "a": "A lata gigante tem um aramado por dentro e é abastecida pela parte de cima. Quando o shopper retira a lata de baixo, as outras descem por gravidade. Isso mantém a frente de produto cheia e facilita a leitura de estoque."
+    },
+    {
+      "q": "O que muda na gôndola quando falta um sabor ou entra um lançamento?",
+      "a": "Só a faixa de gôndola muda. O gerenciamento de categorias fica nas faixas, que podem ser trocadas por sabor, linha ou lançamento sem desmontar a estrutura."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "case-steck-sala-inteligente",
+  "cliente": "Steck",
+  "projeto": "Sala inteligente: ambiente de casa conectada na loja",
+  "categoria": "Material de PDV",
+  "segmento": "Casa e construção",
+  "ano": "2026",
+  "status": "proposta",
+  "publicar": true,
+  "cor": "#E8423F",
+  "titulo": "Steck: uma sala de estar dentro da loja para mostrar a casa conectada",
+  "titulo_seo": "Steck: sala inteligente no ponto de venda · 75 LAB",
+  "descricao": "A 75 LAB projetou para a Steck uma sala inteligente dentro da loja: ambiente de casa conectada com área interna, área externa e totem interativo.",
+  "resumo": "Automação residencial é difícil de vender na prateleira, porque o shopper precisa ver a coisa funcionando. A 75 LAB projetou para a Steck um espaço que reproduz uma sala de estar e uma varanda, com os produtos da marca instalados no lugar onde ficariam numa casa. Um totem na entrada deixa o visitante comandar tudo.",
+  "ficha": [
+    [
+      "Cliente",
+      "Steck"
+    ],
+    [
+      "Produto",
+      "Linha de casa conectada"
+    ],
+    [
+      "Peça",
+      "Ambiente cenográfico com área interna, área externa e totem interativo"
+    ],
+    [
+      "Entrega",
+      "Conceito do espaço, renders em três vistas e quantitativos para produção"
+    ],
+    [
+      "Assinatura",
+      "Steck e tudo se liga!"
+    ],
+    [
+      "Ano",
+      "2026"
+    ]
+  ],
+  "numeros": [
+    [
+      "7,36 m",
+      "de testeira na fachada do espaço"
+    ],
+    [
+      "1,50 m",
+      "de altura do totem interativo"
+    ],
+    [
+      "2",
+      "ambientes: sala e área externa"
+    ],
+    [
+      "3",
+      "vistas de render na apresentação"
+    ]
+  ],
+  "desafio": [
+    "Tomada, interruptor e fechadura inteligentes ficam pequenos na gôndola. Fora do contexto, o shopper não enxerga o que eles fazem, e a conversa cai para especificação técnica.",
+    "A Steck tinha uma área dentro da loja e um briefing de casa conectada. Faltava transformar esse canto em um lugar onde a tecnologia parecesse parte do dia a dia, e não vitrine de produto.",
+    "O espaço tinha planta irregular, com um lado em diagonal, e precisava funcionar de dois ângulos: para quem vem pelo corredor e para quem passa pela frente."
+  ],
+  "solucao": [
+    "Uma casa em miniatura. De um lado, a sala: sofá, painel ripado com TV, luminárias, janela com persiana e a frase \"Sua casa, mais inteligente\" em letreiro iluminado. Do outro, a área externa, com sofá de varanda e plantas. A experiência passa de um ambiente para o outro, como numa casa real.",
+    "Os produtos entram onde seriam instalados. Fechadura digital na porta, câmera no alto da parede, interruptores e tomadas na altura certa, iluminação e persiana comandadas pelo sistema. O shopper vê o uso antes de ver a embalagem.",
+    "Na entrada, um totem vermelho com tela convida: \"Experimente uma casa conectada\". É por ele que o visitante controla e experimenta os recursos do ambiente. A testeira curva, na cor da marca, fecha o conjunto com a assinatura \"Steck e tudo se liga!\"."
+  ],
+  "execucao": [
+    "O espaço foi modelado em 3D e apresentado em três cenas: a vista do corredor, a vista frontal e a vista da área externa. Houve duas rodadas de render, com ajustes entre a primeira e a segunda.",
+    "Junto com as imagens, a 75 LAB preparou os quantitativos para produção: planta geral cotada, testeira, letreiro lateral, paredes, forro com rasgos de LED, piso, rodapé, rack, sofá externo e totem, cada um com suas medidas.",
+    "O totem, por exemplo, tem 1,50 m de altura e base de 50 cm de largura. A testeira corre por 7,36 m, com 50 cm de altura."
+  ],
+  "resultados_esperados": [
+    "Shopper entendendo a casa conectada pelo uso, sem depender de explicação técnica.",
+    "Mais tempo de permanência na área da marca dentro da loja.",
+    "Apoio ao vendedor, que demonstra os recursos pelo totem em vez de só descrever.",
+    "Presença de marca visível de longe, com a testeira e o letreiro lateral."
+  ],
+  "resultados_medidos": [],
+  "imagens": [
+    {
+      "arq": "img/cases/case-steck-sala-inteligente/01.webp",
+      "leg": "Vista frontal: sala à esquerda, área externa à direita e o totem no meio.",
+      "alt": "Render de espaço com testeira vermelha Steck e tudo se liga, sala com sofá cinza, painel de madeira com TV e totem vermelho"
+    },
+    {
+      "arq": "img/cases/case-steck-sala-inteligente/02.webp",
+      "leg": "Vista do corredor, com a marca na lateral e a porta com fechadura digital.",
+      "alt": "Render em ângulo do espaço Steck com testeira vermelha curva, porta branca, sala com sofá e letreiro Sua casa, mais inteligente"
+    },
+    {
+      "arq": "img/cases/case-steck-sala-inteligente/03.webp",
+      "leg": "A área externa em primeiro plano, com a janela ligando os dois ambientes.",
+      "alt": "Render do espaço Steck visto pela direita, com totem vermelho, plantas, sofá de varanda e janela branca"
+    },
+    {
+      "arq": "img/cases/case-steck-sala-inteligente/04.webp",
+      "leg": "Totem interativo nos quantitativos de produção, com 1,50 m de altura.",
+      "alt": "Modelo 3D do totem com cotas de altura, largura e profundidade em metros"
+    }
+  ],
+  "links": [],
+  "faq": [
+    {
+      "q": "O que o shopper faz dentro do espaço?",
+      "a": "Entra, senta e experimenta. Pelo totem, controla os recursos da casa conectada e vê a resposta no próprio ambiente. A proposta é mostrar de forma simples como tudo se liga."
+    },
+    {
+      "q": "Por que montar uma sala em vez de um expositor de produtos?",
+      "a": "Porque automação se entende no contexto. Com os produtos instalados onde ficariam numa casa, o shopper visualiza a função em uma situação real de uso, e a conversa deixa de ser sobre especificação."
+    },
+    {
+      "q": "O projeto já vai pronto para o fornecedor?",
+      "a": "Vai com os quantitativos. Além dos renders, a entrega inclui planta cotada e as medidas de cada elemento: testeira, paredes, forro, piso, rack, sofá e totem."
+    }
+  ]
+}
