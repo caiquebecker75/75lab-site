@@ -10,7 +10,10 @@ Marcação aceita nos textos: [texto](url) vira link e **texto** vira negrito. N
 import glob, html, importlib.util, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import molde as M
-from cinema import case_cinema, portfolio, carregar_cases, rolo
+from cinema import case_cinema, portfolio, carregar_cases, rolo, limpa
+import relacoes as R
+
+PUB = []   # cases publicados; preenchido no main() antes das páginas de serviço
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 B = os.path.join(RAIZ, '_build')
@@ -134,10 +137,20 @@ def pagina(p, tipo, lang='pt'):
             f'<a href="{u}">{html.escape(t)}</a>' for t, u in p['relacionados']) + '</nav>'
     cta = p.get('cta') or u['cta']
     contato = WHATS if lang != 'pt' else '/contato.html'
-    autor = (f'<p class="autor"><span>Por <b>75 LAB</b>, time de engenharia e trade</span><span>Atualizado em {data_br(HOJE)}</span></p>'
+    MOD = '<time class="mod" datetime=""></time>'   # o seo.py preenche com o dia real da última mudança
+    autor = (f'<p class="autor"><span>Por <b>75 LAB</b>, time de engenharia e trade</span><span>Atualizado em {MOD}</span></p>'
              if tipo == 'guia' else '')
     if tipo == 'guia' and p['eyebrow'].startswith('Blog'):
-        autor = f'<p class="autor"><span>Por <b>75 LAB</b>, time de trade marketing</span><span>Publicado em {data_br(p.get("data", HOJE))}</span></p>'
+        autor = (f'<p class="autor"><span>Por <b>75 LAB</b>, time de trade marketing. Revisão de <a href="/sobre.html">Daniel Coimbra e Caique Becker</a>, sócios.</span>'
+                 f'<span>Publicado em {data_br(p.get("data", HOJE))} · Atualizado em {MOD}</span></p>')
+    provas = ''
+    if tipo == 'servico' and lang == 'pt':
+        sel = R.cases_da_pagina(p['slug'], PUB)
+        if sel:
+            itens = ''.join(f'<li><a href="/{c["slug"]}.html"><b>{html.escape(limpa(c["cliente"]))}</b> {html.escape(limpa(c["projeto"]))}</a></li>' for c in sel[:14])
+            provas = (f'<h2 id="cases">Cases de {html.escape(R.rotulo(p["slug"]))}</h2>'
+                      f'<p>{len(sel)} {"projeto publicado" if len(sel) == 1 else "projetos publicados"} nesta frente, cada um com desafio, solução, execução e resultado esperado.</p>'
+                      f'<ul class="lcases">{itens}</ul><p><a class="lk-seta" href="/cases.html">Ver todos os cases →</a></p>')
     meio = f'''
 <section class="phero">
   <div class="wrap inner">
@@ -154,6 +167,7 @@ def pagina(p, tipo, lang='pt'):
       <p class="resumo">{inline(p['resumo'])}</p>
       {autor}
       {''.join(secoes)}
+      {provas}
       {faq}
       {fontes_html(p.get('fontes'))}
     </article>
@@ -192,10 +206,12 @@ def pagina(p, tipo, lang='pt'):
     elif tipo == 'guia':
         ld.append({'@type': 'BlogPosting' if p['eyebrow'].startswith('Blog') else 'Article', '@id': url + '#artigo', 'headline': p['h1'], 'description': p['descricao'],
                    'author': {'@id': SITE + '/#org'}, 'publisher': {'@id': SITE + '/#org'},
-                   'datePublished': p.get('data', HOJE), 'dateModified': HOJE, 'inLanguage': u['html'],
+                   'datePublished': p.get('data', HOJE), 'dateModified': '{{mod}}', 'inLanguage': u['html'],
                    'mainEntityOfPage': url, 'image': SITE + p.get('imagem', '/img/og-75lab.jpg'),
                    'citation': [re.sub(r'\*\*|\[|\]\([^)]*\)', '', f) for f in p.get('fontes', [])],
                    'keywords': ', '.join(p.get('palavras_chave', []))})
+        if p['eyebrow'].startswith('Blog'):
+            ld[-1]['editor'] = [{'@id': SITE + '/sobre.html#daniel-coimbra'}, {'@id': SITE + '/sobre.html#caique-becker'}]
     if p.get('faq'):
         ld.append({'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
             {'@type': 'Question', 'name': re.sub(r'\*\*|\[|\]\([^)]*\)', '', f['q']),
@@ -384,6 +400,8 @@ def fichas(corpo, meta):
 
 def main():
     extra = {}
+    pub, ras, erros = carregar_cases()
+    PUB[:] = pub
     serv = carregar('servicos')
     for p in serv.PAGINAS:
         extra[p['slug'] + '.html'] = pagina(p, 'servico')
@@ -403,7 +421,6 @@ def main():
     topo, rodape = molde()
 
     # cases em cenas: _build/conteudo/cases-json/*.json
-    pub, ras, erros = carregar_cases()
     for i, c in enumerate(pub):
         miolo, reg = case_cinema(c, pub[i - 1] if i else None, pub[i + 1] if i + 1 < len(pub) else None)
         open(os.path.join(RAIZ, c['slug'] + '.html'), 'w', encoding='utf-8').write(M.topo('pt') + miolo + rodape)

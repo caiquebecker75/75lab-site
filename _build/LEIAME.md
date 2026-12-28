@@ -5,7 +5,7 @@ Todas as páginas do site são geradas. Não edite os `.html` da raiz à mão: a
 Depois de mexer em conteúdo, sempre nesta ordem:
 
     python3 _build/paginas.py   # gera todas as páginas a partir de _build/conteudo/
-    python3 _build/seo.py       # título, descrição, canonical, schema.org, sitemap.xml, robots.txt e llms.txt
+    python3 _build/seo.py       # título, descrição, canonical, schema.org, sitemap.xml, robots.txt, llms.txt e llms-full.txt
     python3 _build/og.py        # só se quiser refazer img/og-75lab.jpg
 
 Para ver antes de publicar: `python3 -m http.server 4776` na pasta do site e abrir `http://localhost:4776/`.
@@ -23,6 +23,14 @@ Para ver antes de publicar: `python3 -m http.server 4776` na pasta do site e abr
 - **Inglês e espanhol:** `conteudo/i18n/`.
 - **Fatos oficiais** (CNPJ, endereço, sócios, contato): `FATOS` em `seo.py`. Saem no schema.org e no `llms.txt`.
 - **Robôs de IA liberados:** lista `ROBOS_IA` em `seo.py`.
+
+## Datas, ligações e arquivos para IA
+
+- **Data real por página:** `datas.py` guarda em `datas.json` a impressão digital do miolo de cada página e o dia da última mudança. Sitemap, schema e a linha "Atualizado em" dos guias e artigos usam esse dia. Rodar o gerador sem mudar conteúdo não mexe em data nenhuma. Não apague o `datas.json`.
+- **Serviço e case ligados:** `relacoes.py` decide a página de serviço e de segmento de cada case (pela `categoria`, pelo `segmento` e por palavras do projeto). A página de serviço lista os cases; as etiquetas do case apontam de volta.
+- **`llms.txt`:** fatos, perguntas e respostas da home e o índice das páginas. **`llms-full.txt`:** o texto das páginas em um arquivo só. Os dois saem do `seo.py` e pulam qualquer linha que cite marca vetada.
+- **Imprensa:** matéria nova entra em `IMPRENSA`, no `seo.py`, e em `conteudo/livres/midia.html`.
+- **Marcas vetadas:** as páginas antigas listadas em `VETADAS_ARQ` saem com `noindex` e ficam fora do mapa do site.
 
 ## Travas do gerador
 

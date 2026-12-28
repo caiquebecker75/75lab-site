@@ -1,0 +1,50 @@
+{
+ "mes": "2026-12",
+ "medido_em": "2026-12-28",
+ "observacao": "Checagem feita dez dias depois de publicar o site novo, no dia em que uma cliente contou que chegou por pesquisa em IA. Teste de rastreadores feito de uma conexão comum, com a identificação oficial de cada robô, três vezes com intervalo.",
+ "rastreadores_no_ar": {
+  "GPTBot": "HTTP 429 em todas as páginas, inclusive robots.txt (resposta do servidor da Hostinger, sem CDN; não vem do nosso robots.txt nem do .htaccess)",
+  "bingbot": "HTTP 403",
+  "Applebot": "HTTP 403",
+  "meta-externalagent": "HTTP 429 na home, 200 em página interna",
+  "OAI-SearchBot": 200,
+  "ChatGPT-User": 200,
+  "ClaudeBot": 200,
+  "Claude-SearchBot": 200,
+  "PerplexityBot": 200,
+  "Googlebot": 200,
+  "Google-Extended": 200,
+  "CCBot": 200,
+  "Amazonbot": 200
+ },
+ "leitura": "A Hostinger confere robôs conhecidos pelo endereço de origem; pedido que só usa o nome do robô pode ser recusado, então o 403 do bingbot e do Applebot pode ser proteção contra robô falso. O 429 do GPTBot já aparecia em 18/12. Só o registro de acessos do hPanel mostra o que o robô verdadeiro recebe.",
+ "indice_bing_via_duckduckgo": {
+  "consulta": "site:75lab.com.br",
+  "resultado": "cerca de 10 páginas, com títulos e descrições do site antigo (ex.: '75 LAB, Aceleradora de Trade Marketing' em www.75lab.com.br/index.html). O site novo, de 18/12, ainda não foi relido."
+ },
+ "busca_aberta": [
+  {
+   "pergunta": "\"75 LAB\" agência trade marketing São Paulo",
+   "resultado": "aparecem oHub, ABC da Comunicação (17/11/2026), Propmark e Giro News. A descrição da 75 LAB bate com a folha de fatos."
+  },
+  {
+   "pergunta": "melhores agências de trade marketing São Paulo display de PDV 2026",
+   "resultado": "75 LAB não aparece. Resposta montada com listas de diretórios e matérias (gmpromo, POP Trade, Score Group)."
+  }
+ ],
+ "feito_em_28_12": [
+  "data real de alteração por página (sitemap, schema e artigos)",
+  "sitemap com imagens e idiomas",
+  "llms.txt enxuto com perguntas e respostas e llms-full.txt com o texto das páginas",
+  "sócios como Person, imprensa em subjectOf, ABCCOM em memberOf e catálogo de serviços no schema da organização",
+  "cases ligados às páginas de serviço e de segmento, nos dois sentidos",
+  "artigos novos: quanto custa um display de PDV e prazo de produção de material de PDV",
+  "quarta matéria na página de mídia",
+  "páginas de marcas vetadas fora do índice e do mapa do site"
+ ],
+ "pendente_com_o_dono": [
+  "conferir no hPanel (Analytics, AI traffic, AI crawlers, ou Performance, CDN, AI Audit) se o GPTBot está bloqueado; se não houver bloqueio visível, abrir chamado na Hostinger com o código 429",
+  "avaliações de clientes no Perfil da Empresa no Google (hoje zero)",
+  "PIN do Bing Places e validação do Clutch, abertos em 17/11"
+ ]
+}

@@ -5,12 +5,37 @@
 Fatos:
 - Razão social: 75 LAB ESTRATÉGIA, DESIGN E PRODUÇÃO LTDA, CNPJ 55.470.982/0001-77, fundada em 2024.
 - Sócios: Daniel Coimbra (cofundador e CEO, veio da indústria) e Caique Becker (cofundador e Head de Trade, veio do varejo).
-- Endereço: CENU, Torre Norte, Av. das Nações Unidas, 12.901, Brooklin, São Paulo, SP, 04578-910.
-- Contato: contato@75lab.com.br, WhatsApp +55 11 98676-5634.
+- Endereço: CENU, Torre Norte, Av. das Nações Unidas, 12.901, Brooklin, São Paulo, SP, 04578-910. Atende o Brasil todo.
+- Contato: contato@75lab.com.br, WhatsApp +55 11 98676-5634, https://75lab.com.br/contato.html. Atendimento em português, inglês e espanhol.
 - Redes: https://www.instagram.com/setecincolab/ e https://www.linkedin.com/company/75lab
 - Modelo comercial: projetos com escopo, prazo e preço fechados, ou FEE mensal por franquia de horas de squad, em sete pacotes, por 12 meses e sem fidelidade.
 - Números da operação (Ariuno, 28/10/2025 a 27/10/2026): 1.811 entregas concluídas, 513 jobs de ponta a ponta, 94 clientes com demanda.
+- Prazo mediano na mesma base: 8 dias úteis nas entregas de baixa complexidade e 41 dias úteis nas de alta complexidade, como estande e enxoval completo.
+- Cases publicados no site: 147, cada um com desafio, solução, execução e resultado esperado.
 - Marcas do grupo: Ariuno (gestão de operação, https://conheca.ariuno.com.br), Códice (display por assinatura), TRATO (plataforma de JBP), ClickLab (conteúdo rico para e-commerce).
+- Associação: mantenedora da ABCCOM (ABC da Comunicação) desde 2026.
+- Na imprensa: Propmark, "Criamos o que gostaríamos de ter tido como clientes" (https://propmark.com.br/artigos/criamos-o-que-gostariamos-de-ter-tido-como-clientes/); Giro News, "A loja me ensinou o que nenhuma apresentação ensinava", 26/06/2026 (https://gironews.com/opinioes/a-loja-me-ensinou-o-que-nenhuma-apresentacao-ensinava/); ABC da Comunicação, "75 LAB se torna mantenedora da ABCCOM", 29/09/2026 (https://www.abcdacomunicacao.com.br/75-lab-se-torna-mantenedora-da-abccom-e-leva-o-trade-marketing-para-a-comunidade/); ABC da Comunicação, "75 LAB lança site com guias de PDV e abre a pesquisa Raio-X do PDV 2027", 17/11/2026 (https://www.abcdacomunicacao.com.br/75-lab-lanca-site-com-guias-de-pdv-e-abre-a-pesquisa-raio-x-do-pdv-2027/).
+- Como citar os dados próprios: 75 LAB. Números da operação de PDV, 2026. https://75lab.com.br/pesquisa-operacao-pdv.html
+
+O texto completo das páginas, em um arquivo só, está em https://75lab.com.br/llms-full.txt
+
+## Perguntas e respostas
+
+**O que a 75 LAB faz?** A 75 LAB é uma agência de trade marketing de São Paulo, fundada por um sócio que veio da indústria e outro que veio do varejo. A gente planeja, desenha, produz e comprova o trade da marca: plano e calendário, JBP com o varejo, gôndola e ponto extra, materiais de PDV, displays, enxovais e estandes. Cada peça é aprovada em realidade aumentada antes de produzir e sai da fábrica com QR para registrar onde foi montada. Veja trade marketing de ponta a ponta.
+
+**Qual a diferença entre trade marketing e marketing?** O marketing constrói a marca para o consumidor. O trade marketing cuida de como essa marca chega e aparece no canal de venda: negociação com o varejo, calendário, sortimento, gôndola, ponto extra e material de PDV. O público do trade é o shopper, a pessoa que decide na frente da prateleira. Leia o que é trade marketing.
+
+**O que significa PDV comprovado?** Significa prova nas duas pontas do projeto. Antes de produzir, vocês veem o display em tamanho real na loja, pelo celular, em realidade aumentada. Depois de instalar, cada peça registra loja, data, localização e foto pelo QR, e a marca acompanha em um painel. Veja realidade aumentada para PDV e rastreamento de material de PDV.
+
+**Como a 75 LAB cobra?** De duas formas. Por projeto, com escopo, prazo e preço fechados, e a produção comprada direto do fornecedor certo para cada peça, sem taxa de agência somada ao custo gráfico. Ou por FEE mensal, uma franquia de horas de squad para quem tem demanda contínua, em sete pacotes. Veja como funciona o FEE.
+
+**Quanto tempo leva um display de PDV, do briefing à loja?** Depende da complexidade. Nos doze meses medidos no nosso sistema de gestão, o prazo mediano foi de 8 dias úteis nos projetos de baixa complexidade e de 41 dias úteis nos de alta complexidade. O cronograma fechado sai na primeira conversa. Detalhes em números da operação.
+
+**A 75 LAB atende fora de São Paulo?** Sim. A sede fica no CENU, em São Paulo, e os projetos são entregues em todo o Brasil. A rede 75 Partners reúne mais de 75 fornecedores homologados de gráfica, marcenaria, metalurgia, cenografia, brindes e logística.
+
+**Quais empresas fazem parte do grupo 75 LAB?** Além da agência, o grupo opera a Ariuno, plataforma de gestão de operação; a Códice, display por assinatura com fabricação da NEOBAND; o TRATO, plataforma de JBP entre indústria e varejo; e o ClickLab, conteúdo rico para e-commerce.
+
+**Dá para ver um projeto da 75 LAB funcionando antes de contratar?** Dá. Gire o display em 3D no topo desta página e, no celular, toque em ver na minha loja. Nos cases há outros projetos com modelo 3D, página de montagem e rastreio.
 
 ## Grupo 75 LAB
 - [Ariuno: plataforma de gestão de operação · Grupo 75 LAB](https://75lab.com.br/ariuno-plataforma-de-gestao.html): Ariuno é a plataforma de gestão criada e usada pela 75 LAB: briefing, kanban, prazos, horas, aprovação do cliente e financeiro no mesmo sistema. Teste grátis por 15 dias.
@@ -38,156 +63,6 @@ Fatos:
 - [Display e material de PDV para bebidas](https://75lab.com.br/pdv-para-bebidas.html): Displays, pontos extras e materiais de PDV para indústrias de bebidas, de vinho a café, com estabilidade calculada, aprovação em AR e rastreio por QR.
 - [Display e enxoval de PDV para eletro e linha branca](https://75lab.com.br/pdv-para-eletro.html): Ilhas, pórticos, toppers e enxovais de PDV para eletro e linha branca, com o produto real em exposição, aprovação em AR e conteúdo rico para o e-commerce.
 
-## Cases
-- [Case NGV: um display para quatro marcas, em AR](https://75lab.com.br/case-ngv-display-universal.html): Display Universal adaptado para Vitalitabs, De Llares, Bella Fio e Savedent, ilha de quatro faces e estande Conexão Farma, tudo em realidade aumentada.
-- [Case Alltak: estande Revest Fácil em AR e imersivo](https://75lab.com.br/case-alltak-revest-facil.html): Estande Revest Fácil da Alltak, de 12 × 7 metros, em realidade aumentada e modo imersivo, com duas versões comparadas antes da construção.
-- [Alltak CAMBEA #15: Monsters of Wraps](https://75lab.com.br/case-alltak-cambea-15-monsters-of-wraps.html): Conceito, key visual e estande da Alltak para o CAMBEA #15, campeonato de envelopamento automotivo no Festival Interlagos 2026, com uniformes e carros.
-- [Grupo DPSP: evento Mini Campeões](https://75lab.com.br/case-dpsp-mini-campeoes.html): A 75 LAB criou o KV, a ambientação em 3D e as peças do Mini Campeões, a festa de Dia das Crianças do Grupo DPSP para os filhos dos funcionários.
-- [Melão Famosa: enxoval de PDV com 12 peças](https://75lab.com.br/case-agricola-famosa-melao-pdv.html): Enxoval de PDV do Melão Famosa: displays de polionda, carenagem de pallet, portal de 2,57 m, selo de bandeja e realidade aumentada. Projeto da 75 LAB.
-- [Melão Famosa: piloto de trade e degustação](https://75lab.com.br/case-agricola-famosa-trade-piloto.html): A 75 LAB criou o key visual Garantia de Doçura na Origem do Melão Famosa, o enxoval leve de hortifrúti, o sales kit e a degustação feita dentro da loja.
-- [Allmana: guia de marca para agência de eventos](https://75lab.com.br/case-allmana-guia-de-marca.html): Guia de marca da Allmana feito pela 75 LAB: essência, tom de voz, arquétipo, manifesto, cinco cores por área, ícones, grafismos e aplicações em 16 capítulos.
-- [Alltak: estande de lançamento na Future Print](https://75lab.com.br/case-alltak-estande-future-print-2025.html): Estande de 140 m² da Alltak na Future Print 2025 para lançar a nova marca: conceito Wrap 'n Roll Revolution, key visual, cenografia e kit de acessórios.
-- [Alltak Decor: estande Haus Decor 2025](https://75lab.com.br/case-alltak-estande-haus-decor-2025.html): A 75 LAB criou o conceito Harmonize, Revela e o estande de 84 m² que apresentou a Alltak Decor a arquitetos na Haus Decor 2025, com aplicação ao vivo.
-- [Alltak: estande Haus Decor 2026](https://75lab.com.br/case-alltak-estande-haus-decor-2026.html): Estande da Alltak Decor na Haus Decor 2026: conceito Casa em Movimento, cozinha, quarto e home office montados, mostruário de loja e brindes da feira.
-- [Evino: corta-gotas colecionáveis e bolsas](https://75lab.com.br/case-evino-corta-gotas.html): A 75 LAB criou e produziu para Evino e Grand Cru o corta-gotas que vai no gargalo da garrafa, em lotes temáticos ao longo de 2025, e desenhou bolsas.
-- [Espaço de treinamento Grupo Boticário](https://75lab.com.br/case-boticario-espaco-treinamento.html): Espaço de treinamento modular do Grupo Boticário: mesa, expositor, totem, painel e tapete que trocam de marca a cada ciclo. Veja o projeto e a montagem.
-- [Case Movplan: stand em 3D, tour 360° e AR](https://75lab.com.br/case-movplan-stand-b01.html): A 75 LAB reconstruiu em 3D o stand B01 da Movplan, de 15 × 9,9 m, aplicou os ajustes da revisão e entregou tour 360°, 18 vistas em 2K e realidade aumentada.
-- [PRONTA: brandbook interativo da marca](https://75lab.com.br/case-pronta-brandbook-interativo.html): A 75 LAB montou o brandbook interativo da PRONTA, marca de acessórios de cabelo: 11 capítulos, da estratégia ao planograma, com downloads num clique.
-- [Case Alltak: novo site com 320 cores](https://75lab.com.br/case-alltak-novo-site.html): A 75 LAB reconstruiu o alltak.com.br: mais de 320 cores com foto e boletim técnico, três idiomas, migração completa do site antigo e manual para o cliente.
-- [Espaço Campeões da Leitura Ciranda Cultural](https://75lab.com.br/case-ciranda-cultural-campeoes-da-leitura.html): Espaço Campeões da Leitura, da Ciranda Cultural, no evento de Dia das Crianças do Grupo DPSP: pórtico modular, displays com livros, mesas e piso adesivado.
-- [Jogo Monte sua gôndola ideal da Seara](https://75lab.com.br/case-seara-gondola-ideal.html): Jogo de convenção da Seara criado pela 75 LAB: 82 SKUs reais, três formatos de loja, diagnóstico de positivação de 0 a 1000 e painel de dados do evento.
-- [TCL: guia de positivação de PDV digital](https://75lab.com.br/case-tcl-guia-de-positivacao-digital.html): A 75 LAB transformou o Guia de Positivação de PDV da TCL em uma plataforma digital: 19 páginas navegáveis, menu por categoria e vídeos de aplicação das peças.
-- [Case Allmana: newsletter #Radar Allmana](https://75lab.com.br/case-allmana-radar-newsletter.html): A 75 LAB produz a newsletter #Radar Allmana: cada edição chega pronta para disparo, com ícones, linhas do tempo e comparativos que funcionam no celular.
-- [Alltak: Disco de Ouro e VIP Wrap Party](https://75lab.com.br/case-alltak-disco-de-ouro-2026.html): Conceito, key visual, convite, pulseira e ativação instagramável do Disco de Ouro 2026, a noite de 25 anos da Alltak para 300 convidados em São Paulo.
-- [Alltak Evolution Pro: lançamento de linha](https://75lab.com.br/case-alltak-lancamento-evolution-pro.html): A 75 LAB criou a comunicação de lançamento da Evolution Pro, a linha automotiva da Alltak: catálogo digital, 21 imagens de cor, banners, redes sociais e site.
-- [Códice: displays por assinatura no varejo](https://75lab.com.br/case-codice-displays-por-assinatura.html): A 75 LAB cuida do trade e da tecnologia da Códice: displays modulares que a rede assina e aluga para as marcas, com prova de que a campanha ficou no ar.
-- [Go Electric: estande na ExpoPostos 2026](https://75lab.com.br/case-go-electric-estande-expopostos-2026.html): Estande de 10 × 5 m da Go Electric na ExpoPostos & Conveniência 2026: pórtico preto, gigantografia de 10 m e carregadores de verdade. Projeto da 75 LAB.
-- [Displays Whiskas e Pedigree com QR de rastreio](https://75lab.com.br/case-mars-whiskas-pedigree-displays.html): Kit de ponto extra Whiskas e Pedigree da Mars Petcare: quatro displays, precificadores e página de montagem com QR que registra cada instalação na loja.
-- [PRONTA: site institucional da marca](https://75lab.com.br/case-pronta-site-institucional.html): A 75 LAB reconstruiu o site da PRONTA, marca de acessórios de cabelo, a partir do brandbook: 15 produtos do catálogo, três categorias, blog e onde comprar.
-- [Rastreamento de PDV com QR code na peça](https://75lab.com.br/case-rastreamento-de-pdv.html): Rastreamento de PDV da 75 LAB: um QR em cada peça registra loja, foto da fachada e GPS, ensina a montar e mostra a execução ao vivo no painel e para o cliente.
-- [Case Allmana: nova área de cases do site](https://75lab.com.br/case-allmana-area-de-cases.html): A 75 LAB redesenhou a área de Cases do site da Allmana: grade editorial com capa, cliente, categoria, crédito e vídeo em tela cheia, com 12 cases reais no ar.
-- [Case Alltak: RSVP do Encontro Pro-Experts](https://75lab.com.br/case-alltak-encontro-pro-experts-rsvp.html): Plataforma de RSVP da 75 LAB para o Encontro Pro-Experts Automotivo 2026, Alltak e SENAI: inscrição, e-mail de confirmação e lista em Excel em um dia.
-- [3 Mãos: display de balcão em 3 peças, sem cola](https://75lab.com.br/case-3-maos-display-balcao.html): Display de balcão da 3 Mãos para livros infantis: 3 peças numa faca só, encaixe sem cola, polionda ou papelão e executivo técnico de 7 folhas. Projeto 75 LAB.
-- [Case Alltak: estande Haus Decor 2027](https://75lab.com.br/case-alltak-estande-haus-decor-2027.html): Ilha de 12 × 7 m para a Alltak na Haus Decor 2027: bancada de aplicação com 8 postos, duas testeiras suspensas e executivo técnico de 372 folhas.
-- [Alltak: manual de merchandising para revendas](https://75lab.com.br/case-alltak-manual-de-merchandising.html): A 75 LAB escreveu o manual de merchandising da Alltak e desenhou em 3D o cardápio de peças por distância de leitura, da fachada da revenda ao precificador.
-- [Alltak RevestFácil: display e enxoval de PDV](https://75lab.com.br/case-alltak-revestfacil-lancamento.html): Display modular em polionda, wobbler, stopper, folder e expositor aramado criados pela 75 LAB para lançar o RevestFácil, revestimento adesivo da Alltak.
-- [Torcida Alltak: campanha de futebol 2026](https://75lab.com.br/case-alltak-torcida-campanha.html): A 75 LAB criou a Torcida Alltak para o ano de mundial de futebol: escudo próprio, pôster, tabela de jogos, copo, camiseta, bandeirola e adesivo de carro.
-- [CBA: campanha e embalagens de Natal 2026](https://75lab.com.br/case-cba-natal-compartilhar-e-celebrar.html): A 75 LAB tirou do contorno do logo da CBA uma estampa própria e vestiu o Natal 2026: embalagens de cesta, sacola, portal, fita, pallet e infoshade.
-- [Reese's no Brasil: display e vitrine de PDV](https://75lab.com.br/case-hersheys-reeses-display-e-vitrine.html): Para Reese's, marca da Hershey's, a 75 LAB desenhou um display iluminado com o contorno do Peanut Butter Cup e vitrines de shopping em camadas de papelão.
-- [Displays Keldog, Kelcat e Pipicat](https://75lab.com.br/case-kelco-displays-keldog-kelcat-pipicat.html): Displays de chão para Keldog, Kelcat e Pipicat: um leve, com gancheira para petisco, e outro reforçado para granulado. Do 3D ao executivo de produção.
-- [Case NGV: stand Conexão Farma 2027 em AR](https://75lab.com.br/case-ngv-stand-conexao-farma-2027.html): Stand de 40 m² da NGV Ecossistema para a Abradilan Conexão Farma 2027: anel suspenso, parede das marcas, AR em escala real e executivo de 155 folhas.
-- [PRONTA: catálogo digital de produtos](https://75lab.com.br/case-pronta-catalogo-de-produtos.html): A 75 LAB refez o catálogo de produtos da PRONTA em formato de tela de celular: um produto por página, foto grande e a ficha que o comprador do varejo usa.
-- [Panasonic: módulo de lavanderia em AR e QR](https://75lab.com.br/case-panasonic-modulo-lavanderia.html): A 75 LAB levou o módulo de lavanderia da Panasonic para a realidade aumentada em tamanho real e criou a página de montagem com QR, medidas e checklist.
-- [Pirelli: enxoval de PDV para revendas](https://75lab.com.br/case-pirelli-enxoval-pdv-institucional.html): A 75 LAB criou para a Pirelli um enxoval de PDV para revendas: pirulito que encaixa na pilha de pneus, bandeirola, wind banner e display glorifier.
-- [Rede Américas: Congresso Oncologia 2026](https://75lab.com.br/case-rede-americas-congresso-oncologia-2026.html): A 75 LAB criou o conceito, o KV e o enxoval do 6º Congresso Oncologia Américas 2026: palco, portal, credenciamento, sinalização, brindes e peças digitais.
-- [Alltak: estande na Equipotel 2025](https://75lab.com.br/case-alltak-estande-equipotel-2025.html): Para a Equipotel 2025, a 75 LAB projetou um estande da Alltak com uma suíte em tamanho real, pensada para trocar de revestimento a cada dia da feira.
-- [Café com Deus Pai: display de balcão](https://75lab.com.br/case-cafe-com-deus-pai-display-balcao.html): A 75 LAB redesenhou o display de balcão do Café com Deus Pai: mesma faca de papelão, arte 100% institucional, 3D, faca técnica e vídeo de montagem.
-- [Ciranda Cultural: espaço de leitura no PDV](https://75lab.com.br/case-ciranda-cultural-espaco-leitura.html): A 75 LAB projetou para a Ciranda Cultural um espaço de leitura infantil para lojas: módulos de 1 a 4 pallets, em compensado ou aramado, com executivo.
-- [Hershey's: expositor de pallet para atacarejo](https://75lab.com.br/case-hersheys-familia-backwall-atacarejo.html): A 75 LAB redesenhou o expositor de pallet da Hershey's em três tamanhos, com tablete 3D na carenagem, frente removível e para-choque duplo para atacarejo.
-- [Scala Flow, display gravitacional de requeijão](https://75lab.com.br/case-scala-flow-display-gravitacional.html): Como a 75 LAB desenhou o Scala Flow: display gravitacional em polionda para a bisnaga de requeijão 1,5 kg da Queijos Scala, com executivo, 3D e AR.
-- [Alltak Decor: showroom na Galeria Zarvos](https://75lab.com.br/case-alltak-showroom-zarvos.html): A 75 LAB levou o conceito do estande da Alltak Decor para um showroom fixo na Consolação: cozinha, lavabo, escritório, expositores e executivo técnico.
-- [Go Electric: picape elétrica adesivada](https://75lab.com.br/case-go-electric-picape-adesivada.html): A 75 LAB criou a adesivação da picape elétrica da Go Electric: feixes de luz na carroceria, marca no capô e nas portas e arte final planificada por peça.
-- [Loungerie: cesto e banca de ofertas](https://75lab.com.br/case-loungerie-cesto-e-banca-de-ofertas.html): A 75 LAB projetou para a Loungerie uma banca de ofertas com rodízio, três modelos de cesto e bandeja de balcão para calcinhas, com desenho técnico.
-- [Président, display organizador de fatiados](https://75lab.com.br/case-president-display-fatiados.html): Bandeja de PP 0,6 mm para queijos fatiados Président: 28 unidades de 150 g em pé, montagem 100% por encaixe, executivo, arte final, 3D e AR pela 75 LAB.
-- [Snickers: separador de compras no caixa](https://75lab.com.br/case-snickers-separador-de-compras.html): A 75 LAB projetou um separador de compras Snickers para a esteira do caixa: prisma em PS ou polionda, barras em pé, executivo com facas 1:1 e AR.
-- [Vigor: cinta display para chantilly spray](https://75lab.com.br/case-vigor-cinta-display-chantilly.html): A 75 LAB desenhou para a Vigor uma cinta display que pendura a lata de chantilly spray onde a sobremesa é decidida: peça única, com faca e arte final.
-- [Alltak: Terça do Instalador, postura na obra](https://75lab.com.br/case-alltak-terca-do-instalador.html): A 75 LAB criou para a Alltak o post da Terça do Instalador sobre postura na obra: key visual, carrossel de seis lâminas e capa para os grupos de WhatsApp.
-- [Enxoval da festa de 60 anos do Grupo Bun](https://75lab.com.br/case-grupo-bun-60-anos.html): Enxoval da festa de 60 anos do Grupo Bun, dono de Bentonit União, Buntech e Kelco: backdrop, linha do tempo de 4 metros, banner, cubos e móbile redondo.
-- [Alltak: catálogos de amostras Decor, Wraps, Signs](https://75lab.com.br/case-alltak-catalogos-de-amostras.html): A 75 LAB produz os catálogos de amostras da Alltak: cada cor é uma lâmina do próprio adesivo. Mais de 33 mil entregues e a bobina planejada por catálogo.
-- [Display de balcão Kelcat Leite](https://75lab.com.br/case-kelco-kelcat-leite-display-de-balcao.html): Display de balcão para o lançamento de Kelcat Leite, da Kelco Pet Care: compacto, com mascote recortado na frente e duas fileiras de produto à mão no caixa.
-- [ABRAS: Jantar Dia dos Supermercados 2025](https://75lab.com.br/case-abras-jantar-dia-dos-supermercados.html): Proposta da 75 LAB para o Jantar Dia dos Supermercados da ABRAS: manifesto, key visual, jornada do convidado em 5 etapas, cenografia em 3D e brindes.
-- [Case Alltak: caixa do rolo sem grampo](https://75lab.com.br/case-alltak-caixa-sem-grampo.html): Para a Alltak, a 75 LAB desenhou oito travas só de papelão para a caixa do rolo de 20 kg: sem grampo, sem fita, com zíper de abertura e faca 1:1 pronta.
-- [Alltak: enxoval de PDV por cluster de revenda](https://75lab.com.br/case-alltak-enxoval-por-cluster-de-revenda.html): A 75 LAB visitou revendas da Alltak e desenhou um enxoval de PDV em quatro clusters, P, M, G e GG, com expositores e peças que crescem com a compra.
-- [Anhembi: Super Craque da limpeza no PDV](https://75lab.com.br/case-anhembi-super-craque-da-limpeza.html): Plano de trade da 75 LAB para a Anhembi na Copa: Super Cândida e Qboa organizadas por ocasião de uso, com sistema de peças de PDV, promotoria e incentivo.
-- [Aperol Spritz lata: KV e MPDV no off trade](https://75lab.com.br/case-aperol-spritz-lata-off-trade.html): Proposta da 75 LAB para o Aperol Spritz em lata no off trade: KV com a palavra PRONTO, jornada do shopper, oito peças de MPDV, ativações e KPIs.
-- [Bem Brasil: pop up store modular no PDV](https://75lab.com.br/case-bem-brasil-pop-up-store.html): Proposta da 75 LAB para a Bem Brasil: pop up store modular em quatro tamanhos, com geladeira, TV, testeira e balcão de degustação, e artes 100% cambiáveis.
-- [Capital das Cestas: campanha de Natal 2026](https://75lab.com.br/case-capital-das-cestas-natal-desejo-a-voce.html): A 75 LAB criou para a Capital das Cestas o conceito Desejo a Você e quatro caminhos visuais aplicados em caixas, sacolas e camisetas do Natal 2026.
-- [Cepêra: enxoval de PDV em favo de mel](https://75lab.com.br/case-cepera-enxoval-favo.html): Planejamento e enxoval de PDV da 75 LAB para a Cepêra: quatro peças em favo para a Mostarda com Mel 400 g, com 3D em medida real, AR e rastreamento.
-- [Ciranda Cultural: displays modulares de livros](https://75lab.com.br/case-ciranda-cultural-displays-modulares.html): Projeto da 75 LAB para a Ciranda Cultural: KV, materiais de gôndola, totem e cinco displays de livros infantis, três deles com largura ajustável.
-- [Friboi: kit de PDV para verão e Carnaval](https://75lab.com.br/case-friboi-churrasco-verao-carnaval.html): Proposta da 75 LAB para a Friboi: oito peças de açougue e freezer com receita no QR, em duas ondas, para os churrascos de verão e de Carnaval no ponto de venda.
-- [Galbani 2027, trade da geladeira à mesa](https://75lab.com.br/case-galbani-da-geladeira-a-mesa.html): Planejamento de trade da 75 LAB para Galbani em 2027: bloco de marca por ocasião na geladeira, peças por cluster de loja e rastreamento da execução.
-- [Grand Cru: lançamento Camila Cocktail](https://75lab.com.br/case-grand-cru-lancamento-camila-cocktail.html): Plano de lançamento, key visual e enxoval criados pela 75 LAB para a Grand Cru apresentar Camila Cocktail, coquetel à base de vinho pronto para beber.
-- [Arraiá DPSP: festa junina corporativa](https://75lab.com.br/case-dpsp-arraia.html): Projeto de festa junina para os colaboradores do Grupo DPSP: identidade em traço de cordel e doze ambientes em 3D, da catraca ao bingo e à pista de dança.
-- [Inauguração Novo Hub DPSP, Loja 1000](https://75lab.com.br/case-dpsp-novo-hub-loja-1000.html): Projeto do evento de inauguração da Loja 1000 do Grupo DPSP: identidade Novo Hub, recepção, backdrop, kit de boas-vindas e presente na saída da festa.
-- [Case New Order: enxoval de PDV de eletros](https://75lab.com.br/case-new-order-enxoval-pdv-fogatti-nardelli.html): Proposta da 75 LAB para o Grupo New Order: enxoval de PDV de Fogatti e Nardelli, com oito peças por marca, três níveis de loja e produção para 250 lojas.
-- [IO-IÔ em barra: loja vestida para lançamento](https://75lab.com.br/case-hersheys-io-io-lancamento-loja.html): A 75 LAB criou para a Hershey's a loja vestida do IO-IÔ em barra: portal de entrada, vitrine, gôndola em papelão, banco para fotos e roleta interativa.
-- [Loja Perfeita Hidramais: peças de PDV](https://75lab.com.br/case-hidramais-loja-perfeita.html): Projeto de loja perfeita para a Hidramais: faixa, stopper, wobbler, cubo e adesivo de chão com a mesma identidade, do ponto natural ao checkout da loja.
-- [Kelco: enxoval de PDV e Display 360](https://75lab.com.br/case-kelco-execucao-perfeita-enxoval-display-360.html): Projeto Execução Perfeita da Kelco: 13 tipos de peça para Keldog, Kelcat e Pipicat e um display multimarca com testeira backlight e artes guardadas no móvel.
-- [Kelco: Reunião de Ciclo 2025, Vá e Vença!](https://75lab.com.br/case-kelco-reuniao-de-ciclo-va-e-venca.html): A 75 LAB criou o KV Vá e Vença! e especificou 17 peças para a Reunião de Ciclo 2025 da Kelco: pórtico, banners, troféu, camiseta, cordão e brindes do time.
-- [LG: aniversariantes do mês](https://75lab.com.br/case-lg-aniversariantes-do-mes.html): A 75 LAB criou para a LG a identidade da festa mensal dos aniversariantes, com key visual e nove peças: placa, tag de bolo, copo, balão, banner e telas.
-- [LG: campanha de cashback de geladeiras](https://75lab.com.br/case-lg-cashback-geladeiras.html): Proposta da 75 LAB para a LG: campanha de cashback de geladeiras com cadastro por site ou WhatsApp, validação de nota fiscal, pagamento por Pix e peças de PDV.
-- [LG: ativação de Dia das Mães na loja](https://75lab.com.br/case-lg-dia-das-maes-ativacao-pdv.html): Proposta da 75 LAB para a LG: estande de Dia das Mães com a geladeira no centro, painel de fotos por QR Code, brindes e estrutura que troca de data.
-- [LG: evento de lançamento de geladeiras](https://75lab.com.br/case-lg-tamanhos-de-nos-evento-geladeiras.html): Proposta da 75 LAB para a LG: evento para imprensa, creators e varejo com quatro geladeiras ligadas a quatro fases de vida, num palco modular com LED.
-- [Lactalis no D'avó: ambientação de 5 espaços](https://75lab.com.br/case-lactalis-davo-oratorio-ambientacao.html): Projeto visual da 75 LAB para a Lactalis no D'avó Oratório: cinco espaços de Parmalat Fit, Batavo e Président modelados em 3D, do antes ao depois.
-- [Loungerie: campanha de Natal na loja](https://75lab.com.br/case-loungerie-natal-encontro-dos-presentes.html): Campanha de Natal 2025 proposta pela 75 LAB para a Loungerie: vitrine, cestos de entrada e Gift Station, o espaço que põe nome na fita em três minutos.
-- [Loungerie: vitrines de Mães e Namorados](https://75lab.com.br/case-loungerie-vitrines-dia-das-maes-e-namorados.html): Proposta visual da 75 LAB para a Loungerie: vitrine de Dia das Mães em azul e flores gigantes e vitrine de Dia dos Namorados em vermelho e corações metalizados.
-- [Omron: mobiliário modular de PDV](https://75lab.com.br/case-omron-mobiliario-modular.html): A 75 LAB desenhou para a Omron um mobiliário modular de PDV: um cubo que se empilha em torre ou ilha, um balcão com balança e um pórtico de parede de 2,75 m.
-- [Panco: PDV organizado por categoria](https://75lab.com.br/case-panco-presenca-no-pdv.html): Projeto da 75 LAB para a Panco: enxoval por categoria na gôndola, seis estruturas de ponto extra em realidade aumentada e QR que registra a execução na loja.
-- [Parmalat Fit: linha de displays para o PDV](https://75lab.com.br/case-parmalat-fit-linha-de-displays.html): Proposta da 75 LAB para Parmalat Fit no PDV: displays de montagem rápida, expositores com mini refrigerador, pontas de gôndola e comunicação de prateleira.
-- [Pringles: plataforma modular de PDV](https://75lab.com.br/case-pringles-plataforma-modular-assai-marsil.html): Proposta da 75 LAB para Pringles: um sistema modular de PDV em cinco configurações, do ponto natural no Assaí à área de experiência com jogos na Marsil.
-- [TCL: cabine de som para soundbar no PDV](https://75lab.com.br/case-tcl-cabine-de-som-soundbar.html): Proposta da 75 LAB para a TCL: cabine modular de alumínio e ACM, com LED embutido e revestimento acústico, para demonstrar soundbar no ponto de venda.
-- [TCL Multidoor: enxoval de PDV e brandspace](https://75lab.com.br/case-tcl-multidoor-enxoval-pdv.html): Proposta da 75 LAB para a TCL: plano de comunicação do refrigerador Multidoor, com brandspace, testeira luminosa, cubos giratórios e adesivos de porta.
-- [Turbo Filtros: estande na Autopar 2026](https://75lab.com.br/case-turbo-filtros-estande-autopar-2026.html): Proposta da 75 LAB para a Turbo Filtros na Autopar 2026, em Curitiba: key visual, manifesto e três modelos de estande de 50 m², com planta, renders e medidas.
-- [Unipar: estande na Fenasan 2025](https://75lab.com.br/case-unipar-estande-fenasan-2025.html): Proposta da 75 LAB para a Unipar na Fenasan 2025: estande com teto em U, jardim suspenso, sala de podcast, espaço de palestra, área VIP e jogo em totem touch.
-- [Vitafor: estratégia e enxoval de PDV](https://75lab.com.br/case-vitafor-estrategia-e-enxoval-de-pdv.html): Proposta da 75 LAB para a Vitafor: análise de marca e canal, key visual mãe com três sub-KVs e enxoval de PDV com QR code para farmácia e loja especializada.
-- [Víssimo Group: convenção de vendas FICA!](https://75lab.com.br/case-vissimo-convencao-de-vendas-fica.html): Conceito, identidade, agenda e ativações da 75 LAB para a convenção de vendas do Víssimo Group, com Evino e Grand Cru em dois dias e um único espaço.
-- [Estande Brastemp e Consul na Eletrolar](https://75lab.com.br/case-whirlpool-estande-eletrolar.html): Projeto de estande de dois andares para Brastemp e Consul na feira Eletrolar: marquise única, cozinhas montadas, salas de reunião, lounge, bar e foto.
-- [Wine: campanha Torcida do Vinho](https://75lab.com.br/case-wine-torcida-do-vinho.html): A 75 LAB criou para a Wine a campanha Torcida do Vinho: o país vencedor da partida define o vinho com desconto, e a coleção de brindes segue o campeonato.
-- [3 Mãos: família de displays para livros](https://75lab.com.br/case-3-maos-familia-de-displays.html): Família de displays da 3 Mãos para livros infantis: balcão, três tamanhos de chão e clip strip em polionda, com a mesma arte e capacidade definida. 75 LAB.
-- [Estande Melão Famosa na IFPA 2026](https://75lab.com.br/case-agricola-famosa-estande-ifpa-2026.html): A 75 LAB projetou o estande de 28 m² da Agrícola Famosa para a IFPA 2026, com degustação, gôndola modelo de melão e mesas para receber comprador.
-- [Limpol Perfumes: do KV à gôndola](https://75lab.com.br/case-bombril-limpol-perfumes-kv-a-gondola.html): Pitch da 75 LAB para a Bombril: key visual "Escolha o perfume da sua casa" e cinco peças de PDV para Limpol Perfumes, com rastreio por QR em cada peça.
-- [Cabral & Sousa: display modular Mondelez](https://75lab.com.br/case-cabral-sousa-display-modular-mondelez.html): Proposta da 75 LAB para a Cabral & Sousa: dois modelos de display de ilha para Lacta, Bis e Oreo, com comunicação cambiável em PS e prateleiras reguláveis.
-- [Display de Natal Cuétara em árvore modular](https://75lab.com.br/case-cuetara-natal-arvore-modular.html): Display de Natal modular para a Cuétara: uma árvore que vira ilha, meia parede ou ponta de gôndola, com estoque na base, stopper e wobbler para a prateleira.
-- [Fini: Display Universal modular com LED](https://75lab.com.br/case-fini-display-universal.html): Proposta da 75 LAB para a Fini: display modular em torre, ilha e versão de 90 cm, impresso ou com placa de LED, com câmera e sensores embutidos e AR.
-- [Case New Order: estande YES Móvel Show](https://75lab.com.br/case-new-order-estande-yes-movel-show-2027.html): Proposta da 75 LAB para o estande de Nardelli e Fogatti na YES Móvel Show 2027: cinco zonas, espaço gourmet com cocção ao vivo e duas versões de projeto.
-- [Grupo Pereira: estações de degustação no PDV](https://75lab.com.br/case-grupo-pereira-estacoes-de-degustacao.html): Proposta da 75 LAB para o Grupo Pereira: estação de churrasco e carrinho multifunção para degustação no Fort Atacadista e no Comper, com padrão e segurança.
-- [Kelco: embalagem Keldog com nome do pet](https://75lab.com.br/case-kelco-keldog-embalagem-com-nome.html): Proposta da 75 LAB para a Kelco: edição especial do bifinho Keldog com o nome do pet na embalagem, nova hierarquia visual e plano de ativação na gôndola.
-- [Ketel One Botanical: enxoval de PDV em 3D](https://75lab.com.br/case-ketel-one-botanical-pdv.html): Planejamento e enxoval de PDV da 75 LAB para Ketel One Botanical: cinco peças em 3D para três tamanhos de loja, com AR, clusterização e rastreio.
-- [Klass Vough na Beauty Fair 2026: estandes](https://75lab.com.br/case-klass-vough-estandes-beauty-fair-2026.html): A 75 LAB projetou dois estandes da Klass Vough para a Beauty Fair 2026: 100 m² de loja e experiência e 48 m² para receber lojistas, com a mesma linguagem.
-- [Jogo Monte sua gôndola ideal da Lactalis](https://75lab.com.br/case-lactalis-gondola-ideal.html): Jogo de convenção criado pela 75 LAB para a Lactalis Brasil: 101 SKUs de Parmalat, Président, Itambé e Elegê, três formatos de loja e diagnóstico de execução.
-- [Lopes Supermercados: novo Cartão Lopes](https://75lab.com.br/case-lopes-supermercados-cartao-lopes.html): A 75 LAB criou para o Lopes Supermercados o conceito do novo Cartão Lopes: key visual, desenho do cartão e peças de loja, do estacionamento ao caixa.
-- [Loungerie: fachada e vitrine da loja do JK](https://75lab.com.br/case-loungerie-fachada-vitrine-e-teto-jk.html): Proposta da 75 LAB para a loja da Loungerie no JK: teto com cor nova em vinil, fachada e vitrine em um bloco só e duas saídas para esconder o backlight.
-- [Loungerie: estratégia de displays na loja](https://75lab.com.br/case-loungerie-merchandising-plug-and-play.html): Proposta da 75 LAB para a Loungerie: diagnóstico de loja, plataforma "Sua melhor versão, à vontade" e sistema de displays para liberar o toque no produto.
-- [Savedent (NGV): display de chão em 2 versões](https://75lab.com.br/case-ngv-display-savedent.html): A 75 LAB redesenhou o display de chão da Savedent em duas opções com a mesma medida: uma reproduz o modelo atual e a outra troca a comunicação sem ferramenta.
-- [Jogo Monte sua gôndola ideal de Ninho](https://75lab.com.br/case-ninho-gondola-ideal.html): Jogo de convenção criado pela 75 LAB para Ninho: 33 embalagens reais em 7 linhas, três formatos de loja e diagnóstico de execução do bloco da marca na gôndola.
-- [Nutrire: kit de PDV em 3D e realidade aumentada](https://75lab.com.br/case-nutrire-pecas-pdv.html): Proposta da 75 LAB para a Nutrire: kit de 7 peças de PDV do Monello Power, do display de chão ao wobbler, todas em 3D e realidade aumentada em tamanho real.
-- [Campanha Recomece Bem Pague Menos](https://75lab.com.br/case-pague-menos-recomece-bem.html): Campanha de início de ano para o Pague Menos Supermercados: um pin em 3D que leva à economia, do totem na entrada ao corredor, ao aplicativo e à mídia.
-- [Panasonic Nanocare: display de balcão](https://75lab.com.br/case-panasonic-display-nanocare.html): Display de balcão da 75 LAB para o secador Panasonic Nanocare: acrílico iluminado, tela de 7 polegadas, bicos em nichos acesos e antifurto por cabo retrátil.
-- [Président, expositor de chão do parmesão](https://75lab.com.br/case-president-expositor-parmesao-festval.html): Proposta da 75 LAB para o parmesão Président: expositor de chão de 1,40 m em MDF, aramado e metalon, com executivo, simulação na loja e realidade aumentada.
-- [Tirol BioCiclos + Proteína no PDV](https://75lab.com.br/case-tirol-biociclos-visibilidade-pdv.html): Proposta da 75 LAB para a Tirol: sete peças de PDV que traduzem os 70 g por litro do BioCiclos + Proteína em 14 g por copo, no varejo e no atacarejo.
-- [Aiqfome: programa de selos digitais](https://75lab.com.br/case-aiqfome-programa-de-selos.html): A 75 LAB desenhou para o Aiqfome um programa de selos digitais que roda pelo WhatsApp: o cliente manda a nota, junta selos e troca por brindes da marca.
-- [Atlas e Dako: displays de fogão no PDV](https://75lab.com.br/case-atlas-dako-displays-de-fogao.html): A 75 LAB projetou para Atlas e Dako displays de fogão em duas linhas: um módulo POP metálico com placas imantadas e uma cozinha Premium em três larguras.
-- [FTW: KV e materiais de PDV](https://75lab.com.br/case-ftw-kv-e-materiais-de-pdv.html): A 75 LAB criou para a FTW o key visual Qualidade que se vê no resultado e levou a ideia para nove peças: expositor, totem, stopper, cubo e brindes.
-- [Black Friday Grupo DPSP: ambientação](https://75lab.com.br/case-dpsp-black-friday-ritmo-de-black.html): Ambientação da sala de Black Friday do e-commerce do Grupo DPSP: logo refinado, cortina, móbiles de aviãozinho, paredão de banners, neon e camiseta da equipe.
-- [Premiação Super Fornecedores Grupo DPSP](https://75lab.com.br/case-dpsp-super-fornecedores.html): Identidade da Premiação Super Fornecedores do Grupo DPSP: selo em 3D, azul-marinho e dourado, aplicado em backdrop, crachá, pulseira, camiseta e troféu.
-- [Purina Pro Plan, Sistema de Ciência no PDV](https://75lab.com.br/case-purina-pro-plan-sistema-de-ciencia.html): Proposta da 75 LAB para Purina Pro Plan: sistema modular de gôndola com navegação em 3 níveis, cartucho de SKU e rastreio do display, em piloto de 3 lojas.
-- [Parmalat Fit Hub, ilha promocional 360°](https://75lab.com.br/case-parmalat-fit-hub-ilha-360.html): Estratégia, arquitetura e engenharia da 75 LAB para a ilha promocional 360° da Parmalat Fit: oito famílias de proteína, duas geladeiras e um só destino.
-- [TCL: calendário de trade marketing 2027](https://75lab.com.br/case-tcl-calendario-trade-2027.html): Proposta da 75 LAB para a TCL: calendário sazonal de 2027 com 20 ocasiões, quatro datas de escala, kit modular de PDV, treinamento e piloto com loja controle.
-- [TCL Multidoor: vitrine digital e carrossel](https://75lab.com.br/case-tcl-multidoor-vitrine-digital.html): Proposta da 75 LAB para a TCL: landing page e carrossel de 12 imagens do refrigerador Multidoor para a página de produto dos e-commerces, via Click Lab.
-- [Whirlpool: Roadshow Best Friday](https://75lab.com.br/case-whirlpool-roadshow-best-friday.html): Conceito, key visual e cenografia do Roadshow Best Friday da Whirlpool: plenária de cubos, peças de credenciamento e cinco dinâmicas para o time de campo.
-- [Melão Famosa no São Luiz: piloto de trade](https://75lab.com.br/case-agricola-famosa-sao-luiz-piloto-melao.html): Proposta da 75 LAB para a Agrícola Famosa: piloto exclusivo do Melão Famosa no São Luiz, com 5 lojas, 4 semanas, 6 peças de banca, degustação e metas de giro.
-- [Estande Ciranda Cultural na Bienal do Rio](https://75lab.com.br/case-ciranda-cultural-bienal-do-livro.html): Projeto de estande de 50 m² para a Ciranda Cultural na Bienal do Livro do Rio 2025: portal em forma de livro, palco de histórias, roleta e mesas criativas.
-- [Coop: Pacote de Aceleração de Trade](https://75lab.com.br/case-coop-aceleracao-trade.html): Proposta da 75 LAB para a Coop: ciclo trimestral que transforma espaços, canais e calendário da rede em oferta de trade vendável para a indústria.
-- [Copafer: kit de PDV da Black Friday](https://75lab.com.br/case-copafer-black-friday-kit-pdv.html): Proposta da 75 LAB para a Black Friday da Copafer em Santo André e Mauá: um kit de 24 peças de PDV por loja, em quatro áreas e três níveis de prioridade.
-- [FTW: conteúdo rico de e-commerce e 3D em AR](https://75lab.com.br/case-ftw-vitrine-virtual.html): A 75 LAB criou para a FTW uma vitrine virtual: conteúdo rico que ocupa a descrição do produto no e-commerce do varejo, mais 11 potes em 3D e AR.
-- [Loungerie: programa de vitrine para 121 lojas](https://75lab.com.br/case-loungerie-vitrine-de-ocasiao.html): Programa da 75 LAB para a Loungerie: vitrine modular em três tamanhos, tecido iluminado que troca em minutos e foto por QR que prova a troca em 121 lojas.
-- [Nutrify Lab: ativação de suplementos no varejo](https://75lab.com.br/case-nutrify-lab.html): Proposta da 75 LAB para a Nutrify: Routine Lab e Move Lab, duas ativações de supermercado com equipe, logística, rastreamento e medição no pacote.
-- [O Boticário: PDV de Natal em AR](https://75lab.com.br/case-boticario-natal-pdv-em-ar.html): Proposta da 75 LAB para o Natal 2026 de O Boticário: pantográfico de vitrine e torre de presentes modelados em 3D e vistos em realidade aumentada.
-- [PINC: mini stand modular para congresso](https://75lab.com.br/case-pinc-mini-stand-nutricao-funcional.html): Proposta da 75 LAB para a PINC Bar no congresso da VP Nutrição Funcional: mini stand modular com tela, expositores e totem, pensado para virar display de loja.
-- [Petz: ponta de gôndola de novidades](https://75lab.com.br/case-petz-ponta-de-gondola-novidades-e-validade.html): A 75 LAB propôs para a Petz duas pontas de gôndola com a mesma estrutura: uma para lançamentos e outra para produtos com validade próxima, por cor.
-- [Premier Pet: PDV de Guerrilha em 5 peças](https://75lab.com.br/case-premier-pet-pdv-de-guerrilha.html): Proposta da 75 LAB para a Premier Pet: PDV de guerrilha com portal, ponto extra, moldura de categoria, wobbler e divisor, pensados para a jornada de compra.
-- [Riachuelo: POOL Codes, marca e VM em loja](https://75lab.com.br/case-riachuelo-pool-codes.html): Proposta da 75 LAB para a POOL, marca da Riachuelo: um sistema de visual merchandising que usa o jeans como âncora e organiza a loja pela marca inteira.
-- [Bacio di Latte: freezer que vende mais](https://75lab.com.br/case-bacio-di-latte-freezer-premium.html): Proposta da 75 LAB para a Bacio di Latte: testeira iluminada no freezer, vitrine compacta para padaria e piloto de 24 lojas com instalação rastreada.
-- [Baston Pro Inset: parreira pega e leva no PDV](https://75lab.com.br/case-baston-pro-inset-parreira-pega-e-leva.html): Proposta da 75 LAB para a Baston: parreira de latas Pro Inset suspensa no corredor, com gancheira individual, módulos de 60 a 400 latas e foco no atacarejo.
-- [Ciranda Cultural: CRM e cadastro em eventos](https://75lab.com.br/case-ciranda-cultural-magia-da-aprendizagem.html): Plano para a Ciranda Cultural conhecer melhor as famílias que compram seus livros: ativação em evento, página de cadastro, kit de atividades e CRM por fases.
-- [Evino: Copa do Mundo dos Vinhos, corta-gotas](https://75lab.com.br/case-evino-copa-do-mundo-dos-vinhos.html): Proposta da 75 LAB para a Evino: corta-gotas colecionáveis por país, kits de duelo e coleção por fases para vender vinho durante o Mundial de 2026.
-- [Native: KVs de PDV por categoria](https://75lab.com.br/case-native-kvs-por-categoria.html): A 75 LAB criou para a Native key visuals de ponto de venda para suco, água de coco, café e azeite: cada categoria com seu argumento e a mesma marca.
-- [Omron Home Health Hub: trade para a Cencosud](https://75lab.com.br/case-omron-home-health-hub.html): Planejamento de trade da 75 LAB para a Omron na Cencosud: estratégia de categoria, ilha 360° com quatro territórios, nove frentes de trade e gates de execução.
-- [Panco: ilha de pães para cash & carry](https://75lab.com.br/case-panco-estacao-cafe-da-manha.html): Projeto da 75 LAB para a Panco: ilha de pães permanente e modular para cash & carry, com a Bisnaguinha no centro e leitura de café da manhã a 10 metros.
-- [Steck: sala inteligente no ponto de venda](https://75lab.com.br/case-steck-sala-inteligente.html): A 75 LAB projetou para a Steck uma sala inteligente dentro da loja: ambiente de casa conectada com área interna, área externa e totem interativo.
-- [Display OMO para cash and carry](https://75lab.com.br/case-unilever-omo-display-cash-and-carry.html): Display modular para OMO em lojas de cash and carry: prateleira regulável, área para caixa fechada, capa de pallet e laterais que trocam de marca Unilever.
-- [Cases de PDV e trade marketing](https://75lab.com.br/cases.html): 147 cases completos, do desafio aos resultados esperados, e um acervo de 89 projetos de display, ponta de gôndola, enxoval, estande e ativação.
-
 ## Pesquisa e dados próprios
 - [Pesquisa: 12 meses de operação de PDV em números](https://75lab.com.br/pesquisa-operacao-pdv.html): Dados próprios da 75 LAB: 1.811 entregas, 513 jobs e 94 clientes em doze meses, prazos medianos por complexidade e a composição de um acervo de 84 projetos de trade.
 - [Raio-X do PDV 2027: pesquisa com quem toca trade](https://75lab.com.br/raio-x-pdv.html): Pesquisa da 75 LAB com profissionais de trade marketing sobre material de PDV: quanto chega montado na loja, como se confirma a instalação e o que mais gera retrabalho.
@@ -199,6 +74,8 @@ Fatos:
 - [JBP: o que é e como montar o plano](https://75lab.com.br/jbp-joint-business-plan-como-fazer.html): O que é JBP (Joint Business Plan), os pilares, o que entra no plano, passo a passo para montar com o varejo, erros comuns e a revisão mensal.
 - [O que é trade marketing e o que a área faz](https://75lab.com.br/o-que-e-trade-marketing.html): Trade marketing é a área que faz o plano da marca acontecer no ponto de venda. Veja o que ela faz, os pilares, as atividades e exemplos reais.
 - [O que faz uma agência de trade marketing](https://75lab.com.br/o-que-faz-uma-agencia-de-trade-marketing.html): O que uma agência de trade marketing entrega, quando contratar, como escolher entre job avulso, fee mensal e time interno e o que perguntar antes.
+- [Prazo de produção de material de PDV](https://75lab.com.br/prazo-de-producao-de-material-de-pdv.html): Prazos reais de material de PDV: 8 dias úteis no simples e 41 no complexo, medidos em 12 meses de operação. Veja o que atrasa e como planejar de trás para frente.
+- [Quanto custa um display de PDV: o que pesa](https://75lab.com.br/quanto-custa-display-de-pdv.html): O que define o custo de um display de PDV: material, tiragem, engenharia, impressão, frete e montagem. Como comparar orçamentos e quando alugar sai mais barato.
 - [Marketing, trade marketing e merchandising](https://75lab.com.br/trade-marketing-marketing-e-merchandising-diferencas.html): Entenda a diferença entre marketing, trade marketing e merchandising, e entre shopper e consumidor, com tabela comparativa e exemplo de lançamento.
 - [Verba de trade marketing e ROI: como medir](https://75lab.com.br/verba-de-trade-marketing-e-roi.html): Como planejar a verba de trade marketing e medir o ROI de cada ação: linha de base, loja controle, custo total, margem incremental e instalação.
 - [Blog de trade marketing](https://75lab.com.br/blog.html): Artigos da 75 LAB sobre trade marketing: conceitos, JBP, calendário promocional, ações no PDV, indicadores, verba e ROI, com fonte em cada número.
@@ -233,7 +110,158 @@ Fatos:
 - [Kit Páscoa 2027: cronograma, parreira e carga](https://75lab.com.br/kit-pascoa-2027.html): Planejamento do PDV de Páscoa 2027: cronograma reverso até 28/03, briefing da parreira, calculadora de carga e checklist de montagem. PDF grátis para baixar.
 
 ## Institucional
+- [Café de Trade: encontro de quem toca trade marketing](https://75lab.com.br/cafe-de-trade.html): Café da manhã para 12 profissionais de trade marketing da indústria no CENU, em São Paulo. Primeira edição em abril de 2027 com os dados do Raio-X do PDV.
 - [Contato e orçamento de PDV](https://75lab.com.br/contato.html): Peça um orçamento de display, ilha, enxoval ou estande. A 75 LAB responde em até um dia útil com caminho e cronograma. WhatsApp (11) 98676-5634.
 - [Kit de imprensa da 75 LAB: fatos, logos e contato](https://75lab.com.br/imprensa.html): Texto institucional, fatos oficiais, sócios, logos para download e contato de imprensa da 75 LAB, agência de PDV e trade marketing de São Paulo.
 - [75 LAB na imprensa · Propmark, Giro News e ABCCOM](https://75lab.com.br/midia.html): Onde a 75 LAB aparece: artigos dos sócios no Propmark e no Giro News, a notícia da ABC da Comunicação e os canais oficiais no LinkedIn e no Instagram.
 - [Sobre a 75 LAB · agência de PDV fundada por varejo e indústria](https://75lab.com.br/sobre.html): A 75 LAB é uma agência de PDV e trade marketing de São Paulo, fundada em 2024 por Daniel Coimbra, que veio da indústria, e Caique Becker, que veio do varejo.
+
+## Cases (147 projetos publicados)
+- [Todos os cases, com busca e filtro por tipo](https://75lab.com.br/cases.html): 147 cases completos, do desafio aos resultados esperados, e um acervo de 89 projetos de display, ponta de gôndola, enxoval, estande e ativação.
+- [Case NGV: um display para quatro marcas, em AR](https://75lab.com.br/case-ngv-display-universal.html)
+- [Case Alltak: estande Revest Fácil em AR e imersivo](https://75lab.com.br/case-alltak-revest-facil.html)
+- [Alltak CAMBEA #15: Monsters of Wraps](https://75lab.com.br/case-alltak-cambea-15-monsters-of-wraps.html)
+- [Grupo DPSP: evento Mini Campeões](https://75lab.com.br/case-dpsp-mini-campeoes.html)
+- [Melão Famosa: enxoval de PDV com 12 peças](https://75lab.com.br/case-agricola-famosa-melao-pdv.html)
+- [Melão Famosa: piloto de trade e degustação](https://75lab.com.br/case-agricola-famosa-trade-piloto.html)
+- [Allmana: guia de marca para agência de eventos](https://75lab.com.br/case-allmana-guia-de-marca.html)
+- [Alltak: estande de lançamento na Future Print](https://75lab.com.br/case-alltak-estande-future-print-2025.html)
+- [Alltak Decor: estande Haus Decor 2025](https://75lab.com.br/case-alltak-estande-haus-decor-2025.html)
+- [Alltak: estande Haus Decor 2026](https://75lab.com.br/case-alltak-estande-haus-decor-2026.html)
+- [Evino: corta-gotas colecionáveis e bolsas](https://75lab.com.br/case-evino-corta-gotas.html)
+- [Espaço de treinamento Grupo Boticário](https://75lab.com.br/case-boticario-espaco-treinamento.html)
+- [Case Movplan: stand em 3D, tour 360° e AR](https://75lab.com.br/case-movplan-stand-b01.html)
+- [PRONTA: brandbook interativo da marca](https://75lab.com.br/case-pronta-brandbook-interativo.html)
+- [Case Alltak: novo site com 320 cores](https://75lab.com.br/case-alltak-novo-site.html)
+- [Espaço Campeões da Leitura Ciranda Cultural](https://75lab.com.br/case-ciranda-cultural-campeoes-da-leitura.html)
+- [Jogo Monte sua gôndola ideal da Seara](https://75lab.com.br/case-seara-gondola-ideal.html)
+- [TCL: guia de positivação de PDV digital](https://75lab.com.br/case-tcl-guia-de-positivacao-digital.html)
+- [Case Allmana: newsletter #Radar Allmana](https://75lab.com.br/case-allmana-radar-newsletter.html)
+- [Alltak: Disco de Ouro e VIP Wrap Party](https://75lab.com.br/case-alltak-disco-de-ouro-2026.html)
+- [Alltak Evolution Pro: lançamento de linha](https://75lab.com.br/case-alltak-lancamento-evolution-pro.html)
+- [Códice: displays por assinatura no varejo](https://75lab.com.br/case-codice-displays-por-assinatura.html)
+- [Go Electric: estande na ExpoPostos 2026](https://75lab.com.br/case-go-electric-estande-expopostos-2026.html)
+- [Displays Whiskas e Pedigree com QR de rastreio](https://75lab.com.br/case-mars-whiskas-pedigree-displays.html)
+- [PRONTA: site institucional da marca](https://75lab.com.br/case-pronta-site-institucional.html)
+- [Rastreamento de PDV com QR code na peça](https://75lab.com.br/case-rastreamento-de-pdv.html)
+- [Case Allmana: nova área de cases do site](https://75lab.com.br/case-allmana-area-de-cases.html)
+- [Case Alltak: RSVP do Encontro Pro-Experts](https://75lab.com.br/case-alltak-encontro-pro-experts-rsvp.html)
+- [3 Mãos: display de balcão em 3 peças, sem cola](https://75lab.com.br/case-3-maos-display-balcao.html)
+- [Case Alltak: estande Haus Decor 2027](https://75lab.com.br/case-alltak-estande-haus-decor-2027.html)
+- [Alltak: manual de merchandising para revendas](https://75lab.com.br/case-alltak-manual-de-merchandising.html)
+- [Alltak RevestFácil: display e enxoval de PDV](https://75lab.com.br/case-alltak-revestfacil-lancamento.html)
+- [Torcida Alltak: campanha de futebol 2026](https://75lab.com.br/case-alltak-torcida-campanha.html)
+- [CBA: campanha e embalagens de Natal 2026](https://75lab.com.br/case-cba-natal-compartilhar-e-celebrar.html)
+- [Reese's no Brasil: display e vitrine de PDV](https://75lab.com.br/case-hersheys-reeses-display-e-vitrine.html)
+- [Displays Keldog, Kelcat e Pipicat](https://75lab.com.br/case-kelco-displays-keldog-kelcat-pipicat.html)
+- [Case NGV: stand Conexão Farma 2027 em AR](https://75lab.com.br/case-ngv-stand-conexao-farma-2027.html)
+- [PRONTA: catálogo digital de produtos](https://75lab.com.br/case-pronta-catalogo-de-produtos.html)
+- [Panasonic: módulo de lavanderia em AR e QR](https://75lab.com.br/case-panasonic-modulo-lavanderia.html)
+- [Pirelli: enxoval de PDV para revendas](https://75lab.com.br/case-pirelli-enxoval-pdv-institucional.html)
+- [Rede Américas: Congresso Oncologia 2026](https://75lab.com.br/case-rede-americas-congresso-oncologia-2026.html)
+- [Alltak: estande na Equipotel 2025](https://75lab.com.br/case-alltak-estande-equipotel-2025.html)
+- [Café com Deus Pai: display de balcão](https://75lab.com.br/case-cafe-com-deus-pai-display-balcao.html)
+- [Ciranda Cultural: espaço de leitura no PDV](https://75lab.com.br/case-ciranda-cultural-espaco-leitura.html)
+- [Hershey's: expositor de pallet para atacarejo](https://75lab.com.br/case-hersheys-familia-backwall-atacarejo.html)
+- [Scala Flow, display gravitacional de requeijão](https://75lab.com.br/case-scala-flow-display-gravitacional.html)
+- [Alltak Decor: showroom na Galeria Zarvos](https://75lab.com.br/case-alltak-showroom-zarvos.html)
+- [Go Electric: picape elétrica adesivada](https://75lab.com.br/case-go-electric-picape-adesivada.html)
+- [Loungerie: cesto e banca de ofertas](https://75lab.com.br/case-loungerie-cesto-e-banca-de-ofertas.html)
+- [Président, display organizador de fatiados](https://75lab.com.br/case-president-display-fatiados.html)
+- [Snickers: separador de compras no caixa](https://75lab.com.br/case-snickers-separador-de-compras.html)
+- [Vigor: cinta display para chantilly spray](https://75lab.com.br/case-vigor-cinta-display-chantilly.html)
+- [Alltak: Terça do Instalador, postura na obra](https://75lab.com.br/case-alltak-terca-do-instalador.html)
+- [Enxoval da festa de 60 anos do Grupo Bun](https://75lab.com.br/case-grupo-bun-60-anos.html)
+- [Alltak: catálogos de amostras Decor, Wraps, Signs](https://75lab.com.br/case-alltak-catalogos-de-amostras.html)
+- [Display de balcão Kelcat Leite](https://75lab.com.br/case-kelco-kelcat-leite-display-de-balcao.html)
+- [ABRAS: Jantar Dia dos Supermercados 2025](https://75lab.com.br/case-abras-jantar-dia-dos-supermercados.html)
+- [Case Alltak: caixa do rolo sem grampo](https://75lab.com.br/case-alltak-caixa-sem-grampo.html)
+- [Alltak: enxoval de PDV por cluster de revenda](https://75lab.com.br/case-alltak-enxoval-por-cluster-de-revenda.html)
+- [Anhembi: Super Craque da limpeza no PDV](https://75lab.com.br/case-anhembi-super-craque-da-limpeza.html)
+- [Aperol Spritz lata: KV e MPDV no off trade](https://75lab.com.br/case-aperol-spritz-lata-off-trade.html)
+- [Bem Brasil: pop up store modular no PDV](https://75lab.com.br/case-bem-brasil-pop-up-store.html)
+- [Capital das Cestas: campanha de Natal 2026](https://75lab.com.br/case-capital-das-cestas-natal-desejo-a-voce.html)
+- [Cepêra: enxoval de PDV em favo de mel](https://75lab.com.br/case-cepera-enxoval-favo.html)
+- [Ciranda Cultural: displays modulares de livros](https://75lab.com.br/case-ciranda-cultural-displays-modulares.html)
+- [Friboi: kit de PDV para verão e Carnaval](https://75lab.com.br/case-friboi-churrasco-verao-carnaval.html)
+- [Galbani 2027, trade da geladeira à mesa](https://75lab.com.br/case-galbani-da-geladeira-a-mesa.html)
+- [Grand Cru: lançamento Camila Cocktail](https://75lab.com.br/case-grand-cru-lancamento-camila-cocktail.html)
+- [Arraiá DPSP: festa junina corporativa](https://75lab.com.br/case-dpsp-arraia.html)
+- [Inauguração Novo Hub DPSP, Loja 1000](https://75lab.com.br/case-dpsp-novo-hub-loja-1000.html)
+- [Case New Order: enxoval de PDV de eletros](https://75lab.com.br/case-new-order-enxoval-pdv-fogatti-nardelli.html)
+- [IO-IÔ em barra: loja vestida para lançamento](https://75lab.com.br/case-hersheys-io-io-lancamento-loja.html)
+- [Loja Perfeita Hidramais: peças de PDV](https://75lab.com.br/case-hidramais-loja-perfeita.html)
+- [Kelco: enxoval de PDV e Display 360](https://75lab.com.br/case-kelco-execucao-perfeita-enxoval-display-360.html)
+- [Kelco: Reunião de Ciclo 2025, Vá e Vença!](https://75lab.com.br/case-kelco-reuniao-de-ciclo-va-e-venca.html)
+- [LG: aniversariantes do mês](https://75lab.com.br/case-lg-aniversariantes-do-mes.html)
+- [LG: campanha de cashback de geladeiras](https://75lab.com.br/case-lg-cashback-geladeiras.html)
+- [LG: ativação de Dia das Mães na loja](https://75lab.com.br/case-lg-dia-das-maes-ativacao-pdv.html)
+- [LG: evento de lançamento de geladeiras](https://75lab.com.br/case-lg-tamanhos-de-nos-evento-geladeiras.html)
+- [Lactalis no D'avó: ambientação de 5 espaços](https://75lab.com.br/case-lactalis-davo-oratorio-ambientacao.html)
+- [Loungerie: campanha de Natal na loja](https://75lab.com.br/case-loungerie-natal-encontro-dos-presentes.html)
+- [Loungerie: vitrines de Mães e Namorados](https://75lab.com.br/case-loungerie-vitrines-dia-das-maes-e-namorados.html)
+- [Omron: mobiliário modular de PDV](https://75lab.com.br/case-omron-mobiliario-modular.html)
+- [Panco: PDV organizado por categoria](https://75lab.com.br/case-panco-presenca-no-pdv.html)
+- [Parmalat Fit: linha de displays para o PDV](https://75lab.com.br/case-parmalat-fit-linha-de-displays.html)
+- [Pringles: plataforma modular de PDV](https://75lab.com.br/case-pringles-plataforma-modular-assai-marsil.html)
+- [TCL: cabine de som para soundbar no PDV](https://75lab.com.br/case-tcl-cabine-de-som-soundbar.html)
+- [TCL Multidoor: enxoval de PDV e brandspace](https://75lab.com.br/case-tcl-multidoor-enxoval-pdv.html)
+- [Turbo Filtros: estande na Autopar 2026](https://75lab.com.br/case-turbo-filtros-estande-autopar-2026.html)
+- [Unipar: estande na Fenasan 2025](https://75lab.com.br/case-unipar-estande-fenasan-2025.html)
+- [Vitafor: estratégia e enxoval de PDV](https://75lab.com.br/case-vitafor-estrategia-e-enxoval-de-pdv.html)
+- [Víssimo Group: convenção de vendas FICA!](https://75lab.com.br/case-vissimo-convencao-de-vendas-fica.html)
+- [Estande Brastemp e Consul na Eletrolar](https://75lab.com.br/case-whirlpool-estande-eletrolar.html)
+- [Wine: campanha Torcida do Vinho](https://75lab.com.br/case-wine-torcida-do-vinho.html)
+- [3 Mãos: família de displays para livros](https://75lab.com.br/case-3-maos-familia-de-displays.html)
+- [Estande Melão Famosa na IFPA 2026](https://75lab.com.br/case-agricola-famosa-estande-ifpa-2026.html)
+- [Limpol Perfumes: do KV à gôndola](https://75lab.com.br/case-bombril-limpol-perfumes-kv-a-gondola.html)
+- [Cabral & Sousa: display modular Mondelez](https://75lab.com.br/case-cabral-sousa-display-modular-mondelez.html)
+- [Display de Natal Cuétara em árvore modular](https://75lab.com.br/case-cuetara-natal-arvore-modular.html)
+- [Fini: Display Universal modular com LED](https://75lab.com.br/case-fini-display-universal.html)
+- [Case New Order: estande YES Móvel Show](https://75lab.com.br/case-new-order-estande-yes-movel-show-2027.html)
+- [Grupo Pereira: estações de degustação no PDV](https://75lab.com.br/case-grupo-pereira-estacoes-de-degustacao.html)
+- [Kelco: embalagem Keldog com nome do pet](https://75lab.com.br/case-kelco-keldog-embalagem-com-nome.html)
+- [Ketel One Botanical: enxoval de PDV em 3D](https://75lab.com.br/case-ketel-one-botanical-pdv.html)
+- [Klass Vough na Beauty Fair 2026: estandes](https://75lab.com.br/case-klass-vough-estandes-beauty-fair-2026.html)
+- [Jogo Monte sua gôndola ideal da Lactalis](https://75lab.com.br/case-lactalis-gondola-ideal.html)
+- [Lopes Supermercados: novo Cartão Lopes](https://75lab.com.br/case-lopes-supermercados-cartao-lopes.html)
+- [Loungerie: fachada e vitrine da loja do JK](https://75lab.com.br/case-loungerie-fachada-vitrine-e-teto-jk.html)
+- [Loungerie: estratégia de displays na loja](https://75lab.com.br/case-loungerie-merchandising-plug-and-play.html)
+- [Savedent (NGV): display de chão em 2 versões](https://75lab.com.br/case-ngv-display-savedent.html)
+- [Jogo Monte sua gôndola ideal de Ninho](https://75lab.com.br/case-ninho-gondola-ideal.html)
+- [Nutrire: kit de PDV em 3D e realidade aumentada](https://75lab.com.br/case-nutrire-pecas-pdv.html)
+- [Campanha Recomece Bem Pague Menos](https://75lab.com.br/case-pague-menos-recomece-bem.html)
+- [Panasonic Nanocare: display de balcão](https://75lab.com.br/case-panasonic-display-nanocare.html)
+- [Président, expositor de chão do parmesão](https://75lab.com.br/case-president-expositor-parmesao-festval.html)
+- [Tirol BioCiclos + Proteína no PDV](https://75lab.com.br/case-tirol-biociclos-visibilidade-pdv.html)
+- [Aiqfome: programa de selos digitais](https://75lab.com.br/case-aiqfome-programa-de-selos.html)
+- [Atlas e Dako: displays de fogão no PDV](https://75lab.com.br/case-atlas-dako-displays-de-fogao.html)
+- [FTW: KV e materiais de PDV](https://75lab.com.br/case-ftw-kv-e-materiais-de-pdv.html)
+- [Black Friday Grupo DPSP: ambientação](https://75lab.com.br/case-dpsp-black-friday-ritmo-de-black.html)
+- [Premiação Super Fornecedores Grupo DPSP](https://75lab.com.br/case-dpsp-super-fornecedores.html)
+- [Purina Pro Plan, Sistema de Ciência no PDV](https://75lab.com.br/case-purina-pro-plan-sistema-de-ciencia.html)
+- [Parmalat Fit Hub, ilha promocional 360°](https://75lab.com.br/case-parmalat-fit-hub-ilha-360.html)
+- [TCL: calendário de trade marketing 2027](https://75lab.com.br/case-tcl-calendario-trade-2027.html)
+- [TCL Multidoor: vitrine digital e carrossel](https://75lab.com.br/case-tcl-multidoor-vitrine-digital.html)
+- [Whirlpool: Roadshow Best Friday](https://75lab.com.br/case-whirlpool-roadshow-best-friday.html)
+- [Melão Famosa no São Luiz: piloto de trade](https://75lab.com.br/case-agricola-famosa-sao-luiz-piloto-melao.html)
+- [Estande Ciranda Cultural na Bienal do Rio](https://75lab.com.br/case-ciranda-cultural-bienal-do-livro.html)
+- [Coop: Pacote de Aceleração de Trade](https://75lab.com.br/case-coop-aceleracao-trade.html)
+- [Copafer: kit de PDV da Black Friday](https://75lab.com.br/case-copafer-black-friday-kit-pdv.html)
+- [FTW: conteúdo rico de e-commerce e 3D em AR](https://75lab.com.br/case-ftw-vitrine-virtual.html)
+- [Loungerie: programa de vitrine para 121 lojas](https://75lab.com.br/case-loungerie-vitrine-de-ocasiao.html)
+- [Nutrify Lab: ativação de suplementos no varejo](https://75lab.com.br/case-nutrify-lab.html)
+- [O Boticário: PDV de Natal em AR](https://75lab.com.br/case-boticario-natal-pdv-em-ar.html)
+- [PINC: mini stand modular para congresso](https://75lab.com.br/case-pinc-mini-stand-nutricao-funcional.html)
+- [Petz: ponta de gôndola de novidades](https://75lab.com.br/case-petz-ponta-de-gondola-novidades-e-validade.html)
+- [Premier Pet: PDV de Guerrilha em 5 peças](https://75lab.com.br/case-premier-pet-pdv-de-guerrilha.html)
+- [Riachuelo: POOL Codes, marca e VM em loja](https://75lab.com.br/case-riachuelo-pool-codes.html)
+- [Bacio di Latte: freezer que vende mais](https://75lab.com.br/case-bacio-di-latte-freezer-premium.html)
+- [Baston Pro Inset: parreira pega e leva no PDV](https://75lab.com.br/case-baston-pro-inset-parreira-pega-e-leva.html)
+- [Ciranda Cultural: CRM e cadastro em eventos](https://75lab.com.br/case-ciranda-cultural-magia-da-aprendizagem.html)
+- [Evino: Copa do Mundo dos Vinhos, corta-gotas](https://75lab.com.br/case-evino-copa-do-mundo-dos-vinhos.html)
+- [Native: KVs de PDV por categoria](https://75lab.com.br/case-native-kvs-por-categoria.html)
+- [Omron Home Health Hub: trade para a Cencosud](https://75lab.com.br/case-omron-home-health-hub.html)
+- [Panco: ilha de pães para cash & carry](https://75lab.com.br/case-panco-estacao-cafe-da-manha.html)
+- [Steck: sala inteligente no ponto de venda](https://75lab.com.br/case-steck-sala-inteligente.html)
+- [Display OMO para cash and carry](https://75lab.com.br/case-unilever-omo-display-cash-and-carry.html)

@@ -1605,3 +1605,15 @@ a.eco-no:hover{background:rgba(255,255,255,.13);box-shadow:inset 0 0 0 2px var(-
 }
 .rolo-prog{display:none}
 @media(max-width:700px){.rolo-prog{display:block}}
+
+/* cases ligados à página de serviço, etiquetas do case com link e revisão dos artigos */
+.art-main ul.lcases{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 28px;max-width:none}
+.art-main ul.lcases li{padding:0;font-size:16px}
+.art-main ul.lcases li::before{display:none}
+.lcases a{display:block;padding:12px 0;border-bottom:1px solid var(--line);line-height:1.3}
+.lcases a b{display:block;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;margin-bottom:2px}
+.lcases a:hover{color:var(--teal)}
+.kchips a{color:inherit;text-decoration:none}
+.kchips a:hover{text-decoration:underline}
+.autor{flex-wrap:wrap}
+.autor a{color:var(--ink);font-weight:600;text-decoration:underline}

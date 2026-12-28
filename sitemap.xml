@@ -1,30 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://75lab.com.br/</loc><lastmod>2026-12-18</lastmod><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://75lab.com.br/</loc><lastmod>2026-12-18</lastmod><priority>1.0</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/"/></url>
   <url><loc>https://75lab.com.br/solucoes.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
   <url><loc>https://75lab.com.br/cases.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
-  <url><loc>https://75lab.com.br/grupo.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://75lab.com.br/grupo.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority><image:image><image:loc>https://75lab.com.br/img/grupo/codice-ilha-loja.webp</image:loc></image:image></url>
   <url><loc>https://75lab.com.br/sobre.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://75lab.com.br/contato.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
-  <url><loc>https://75lab.com.br/display-de-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/ilha-e-ponta-de-gondola.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/enxoval-de-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/estandes.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/realidade-aumentada-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/rastreamento-material-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/conteudo-rico-ecommerce.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/pdv-para-alimentos.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/pdv-para-pet.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/pdv-para-farma.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/pdv-para-beleza-e-moda.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/pdv-para-bebidas.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/pdv-para-eletro.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-savencia-frescatino.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ngv-display-universal.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-semp-split-hw.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-revest-facil.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/acoes-de-trade-marketing-no-pdv-exemplos.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/calendario-promocional-2027-varejo.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/display-de-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/display-de-pdv.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/pop-display.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/exhibidor-pdv.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/display-de-pdv.html"/></url>
+  <url><loc>https://75lab.com.br/ilha-e-ponta-de-gondola.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/enxoval-de-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/estandes.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/realidade-aumentada-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/realidade-aumentada-pdv.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/augmented-reality-pos.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/realidad-aumentada-pdv.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/realidade-aumentada-pdv.html"/></url>
+  <url><loc>https://75lab.com.br/rastreamento-material-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/rastreamento-material-pdv.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/pos-material-tracking.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/rastreo-material-pdv.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/rastreamento-material-pdv.html"/></url>
+  <url><loc>https://75lab.com.br/conteudo-rico-ecommerce.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/pdv-para-alimentos.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/pdv-para-pet.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/pdv-para-farma.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/pdv-para-beleza-e-moda.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/pdv-para-bebidas.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/pdv-para-eletro.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/case-ngv-display-universal.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/case-ngv-display-universal.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/case-ngv-universal-display.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/caso-ngv-exhibidor-universal.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/case-ngv-display-universal.html"/><image:image><image:loc>https://75lab.com.br/img/cases/og-ngv.jpg</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-revest-facil.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/og-alltak.jpg</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/acoes-de-trade-marketing-no-pdv-exemplos.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-parmalat-fit-hub-ilha-360/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/calendario-promocional-2027-varejo.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-friboi-churrasco-verao-carnaval/02.webp</image:loc></image:image></url>
   <url><loc>https://75lab.com.br/guia-briefing-display-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://75lab.com.br/guia-checklist-executivo-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://75lab.com.br/guia-clip-strip.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
@@ -35,175 +33,175 @@
   <url><loc>https://75lab.com.br/guia-parreira-de-pascoa.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://75lab.com.br/guia-ponta-de-gondola.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://75lab.com.br/guia-realidade-aumentada-no-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://75lab.com.br/indicadores-de-trade-marketing.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/jbp-joint-business-plan-como-fazer.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/o-que-e-trade-marketing.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/o-que-faz-uma-agencia-de-trade-marketing.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/trade-marketing-marketing-e-merchandising-diferencas.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/verba-de-trade-marketing-e-roi.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://75lab.com.br/indicadores-de-trade-marketing.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-rastreamento-de-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/jbp-joint-business-plan-como-fazer.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/grupo/trato-resumo.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/o-que-e-trade-marketing.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-mars-whiskas-pedigree-displays/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/o-que-faz-uma-agencia-de-trade-marketing.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-coop-aceleracao-trade/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/prazo-de-producao-de-material-de-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-parmalat-fit-hub-ilha-360/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/quanto-custa-display-de-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-scala-flow-display-gravitacional/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/trade-marketing-marketing-e-merchandising-diferencas.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-bombril-limpol-perfumes-kv-a-gondola/02.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/verba-de-trade-marketing-e-roi.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-rastreamento-de-pdv/03.webp</image:loc></image:image></url>
   <url><loc>https://75lab.com.br/guias.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/blog.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
-  <url><loc>https://75lab.com.br/en/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/en/pop-display.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/en/augmented-reality-pos.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/en/pos-material-tracking.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/en/case-ngv-universal-display.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/en/case-semp-split-hw.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/es/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/es/exhibidor-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/es/realidad-aumentada-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/es/rastreo-material-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/es/caso-ngv-exhibidor-universal.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/es/caso-semp-split-hw.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-cambea-15-monsters-of-wraps.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-dpsp-mini-campeoes.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-agricola-famosa-melao-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-agricola-famosa-trade-piloto.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-allmana-guia-de-marca.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-estande-future-print-2025.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-estande-haus-decor-2025.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-estande-haus-decor-2026.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-evino-corta-gotas.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-boticario-espaco-treinamento.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-movplan-stand-b01.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-pronta-brandbook-interativo.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-novo-site.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ciranda-cultural-campeoes-da-leitura.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-seara-gondola-ideal.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-tcl-guia-de-positivacao-digital.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-allmana-radar-newsletter.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-disco-de-ouro-2026.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-lancamento-evolution-pro.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-codice-displays-por-assinatura.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-go-electric-estande-expopostos-2026.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-mars-whiskas-pedigree-displays.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-pronta-site-institucional.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-rastreamento-de-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-allmana-area-de-cases.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-encontro-pro-experts-rsvp.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-3-maos-display-balcao.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-estande-haus-decor-2027.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-manual-de-merchandising.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-revestfacil-lancamento.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-torcida-campanha.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-cba-natal-compartilhar-e-celebrar.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-hersheys-reeses-display-e-vitrine.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-kelco-displays-keldog-kelcat-pipicat.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ngv-stand-conexao-farma-2027.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-pronta-catalogo-de-produtos.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-panasonic-modulo-lavanderia.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-pirelli-enxoval-pdv-institucional.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-rede-americas-congresso-oncologia-2026.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-estande-equipotel-2025.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-cafe-com-deus-pai-display-balcao.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ciranda-cultural-espaco-leitura.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-hersheys-familia-backwall-atacarejo.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-scala-flow-display-gravitacional.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-showroom-zarvos.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-go-electric-picape-adesivada.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-loungerie-cesto-e-banca-de-ofertas.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-president-display-fatiados.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-snickers-separador-de-compras.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-vigor-cinta-display-chantilly.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-terca-do-instalador.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-grupo-bun-60-anos.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-catalogos-de-amostras.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-kelco-kelcat-leite-display-de-balcao.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-abras-jantar-dia-dos-supermercados.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-caixa-sem-grampo.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-alltak-enxoval-por-cluster-de-revenda.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-anhembi-super-craque-da-limpeza.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-aperol-spritz-lata-off-trade.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-bem-brasil-pop-up-store.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-capital-das-cestas-natal-desejo-a-voce.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-cepera-enxoval-favo.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ciranda-cultural-displays-modulares.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-friboi-churrasco-verao-carnaval.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-galbani-da-geladeira-a-mesa.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-grand-cru-lancamento-camila-cocktail.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-dpsp-arraia.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-dpsp-novo-hub-loja-1000.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-new-order-enxoval-pdv-fogatti-nardelli.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-hersheys-io-io-lancamento-loja.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-hidramais-loja-perfeita.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-kelco-execucao-perfeita-enxoval-display-360.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-kelco-reuniao-de-ciclo-va-e-venca.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-lg-aniversariantes-do-mes.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-lg-cashback-geladeiras.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-lg-dia-das-maes-ativacao-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-lg-tamanhos-de-nos-evento-geladeiras.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-lactalis-davo-oratorio-ambientacao.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-loungerie-natal-encontro-dos-presentes.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-loungerie-vitrines-dia-das-maes-e-namorados.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-omron-mobiliario-modular.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-panco-presenca-no-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-parmalat-fit-linha-de-displays.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-pringles-plataforma-modular-assai-marsil.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-tcl-cabine-de-som-soundbar.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-tcl-multidoor-enxoval-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-turbo-filtros-estande-autopar-2026.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-unipar-estande-fenasan-2025.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-vitafor-estrategia-e-enxoval-de-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-vissimo-convencao-de-vendas-fica.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-whirlpool-estande-eletrolar.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-wine-torcida-do-vinho.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-3-maos-familia-de-displays.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-agricola-famosa-estande-ifpa-2026.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-bombril-limpol-perfumes-kv-a-gondola.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-cabral-sousa-display-modular-mondelez.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-cuetara-natal-arvore-modular.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-fini-display-universal.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-new-order-estande-yes-movel-show-2027.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-grupo-pereira-estacoes-de-degustacao.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-kelco-keldog-embalagem-com-nome.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ketel-one-botanical-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-klass-vough-estandes-beauty-fair-2026.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-lactalis-gondola-ideal.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-lopes-supermercados-cartao-lopes.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-loungerie-fachada-vitrine-e-teto-jk.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-loungerie-merchandising-plug-and-play.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ngv-display-savedent.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ninho-gondola-ideal.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-nutrire-pecas-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-pague-menos-recomece-bem.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-panasonic-display-nanocare.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-president-expositor-parmesao-festval.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-tirol-biociclos-visibilidade-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-aiqfome-programa-de-selos.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-atlas-dako-displays-de-fogao.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ftw-kv-e-materiais-de-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-dpsp-black-friday-ritmo-de-black.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-dpsp-super-fornecedores.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-purina-pro-plan-sistema-de-ciencia.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-parmalat-fit-hub-ilha-360.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-tcl-calendario-trade-2027.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-tcl-multidoor-vitrine-digital.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-whirlpool-roadshow-best-friday.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-agricola-famosa-sao-luiz-piloto-melao.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ciranda-cultural-bienal-do-livro.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-coop-aceleracao-trade.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-copafer-black-friday-kit-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ftw-vitrine-virtual.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-loungerie-vitrine-de-ocasiao.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-nutrify-lab.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-boticario-natal-pdv-em-ar.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-pinc-mini-stand-nutricao-funcional.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-petz-ponta-de-gondola-novidades-e-validade.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-premier-pet-pdv-de-guerrilha.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-riachuelo-pool-codes.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-bacio-di-latte-freezer-premium.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-baston-pro-inset-parreira-pega-e-leva.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-ciranda-cultural-magia-da-aprendizagem.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-evino-copa-do-mundo-dos-vinhos.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-native-kvs-por-categoria.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-omron-home-health-hub.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-panco-estacao-cafe-da-manha.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-steck-sala-inteligente.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/case-unilever-omo-display-cash-and-carry.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/ariuno-plataforma-de-gestao.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://75lab.com.br/blog.html</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority></url>
+  <url><loc>https://75lab.com.br/en/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/"/></url>
+  <url><loc>https://75lab.com.br/en/pop-display.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/display-de-pdv.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/pop-display.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/exhibidor-pdv.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/display-de-pdv.html"/></url>
+  <url><loc>https://75lab.com.br/en/augmented-reality-pos.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/realidade-aumentada-pdv.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/augmented-reality-pos.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/realidad-aumentada-pdv.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/realidade-aumentada-pdv.html"/></url>
+  <url><loc>https://75lab.com.br/en/pos-material-tracking.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/rastreamento-material-pdv.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/pos-material-tracking.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/rastreo-material-pdv.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/rastreamento-material-pdv.html"/></url>
+  <url><loc>https://75lab.com.br/en/case-ngv-universal-display.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/case-ngv-display-universal.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/case-ngv-universal-display.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/caso-ngv-exhibidor-universal.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/case-ngv-display-universal.html"/><image:image><image:loc>https://75lab.com.br/img/cases/og-ngv.jpg</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/es/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/"/></url>
+  <url><loc>https://75lab.com.br/es/exhibidor-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/display-de-pdv.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/pop-display.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/exhibidor-pdv.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/display-de-pdv.html"/></url>
+  <url><loc>https://75lab.com.br/es/realidad-aumentada-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/realidade-aumentada-pdv.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/augmented-reality-pos.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/realidad-aumentada-pdv.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/realidade-aumentada-pdv.html"/></url>
+  <url><loc>https://75lab.com.br/es/rastreo-material-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/rastreamento-material-pdv.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/pos-material-tracking.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/rastreo-material-pdv.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/rastreamento-material-pdv.html"/></url>
+  <url><loc>https://75lab.com.br/es/caso-ngv-exhibidor-universal.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="pt-BR" href="https://75lab.com.br/case-ngv-display-universal.html"/><xhtml:link rel="alternate" hreflang="en" href="https://75lab.com.br/en/case-ngv-universal-display.html"/><xhtml:link rel="alternate" hreflang="es" href="https://75lab.com.br/es/caso-ngv-exhibidor-universal.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://75lab.com.br/case-ngv-display-universal.html"/><image:image><image:loc>https://75lab.com.br/img/cases/og-ngv.jpg</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-cambea-15-monsters-of-wraps.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-cambea-15-monsters-of-wraps/09.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-dpsp-mini-campeoes.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-dpsp-mini-campeoes/13.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-agricola-famosa-melao-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-agricola-famosa-melao-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-agricola-famosa-trade-piloto.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-agricola-famosa-trade-piloto/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-allmana-guia-de-marca.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-allmana-guia-de-marca/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-estande-future-print-2025.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-estande-future-print-2025/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-estande-haus-decor-2025.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-estande-haus-decor-2025/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-estande-haus-decor-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-estande-haus-decor-2026/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-evino-corta-gotas.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-evino-corta-gotas/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-boticario-espaco-treinamento.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-boticario-espaco-treinamento/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-movplan-stand-b01.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-movplan-stand-b01/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-pronta-brandbook-interativo.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-pronta-brandbook-interativo/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-novo-site.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-novo-site/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-ciranda-cultural-campeoes-da-leitura.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-ciranda-cultural-campeoes-da-leitura/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-seara-gondola-ideal.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-seara-gondola-ideal/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-tcl-guia-de-positivacao-digital.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-tcl-guia-de-positivacao-digital/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-allmana-radar-newsletter.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-allmana-radar-newsletter/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-disco-de-ouro-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-disco-de-ouro-2026/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-lancamento-evolution-pro.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-lancamento-evolution-pro/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-codice-displays-por-assinatura.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-codice-displays-por-assinatura/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-go-electric-estande-expopostos-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-go-electric-estande-expopostos-2026/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-mars-whiskas-pedigree-displays.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-mars-whiskas-pedigree-displays/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-pronta-site-institucional.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-pronta-site-institucional/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-rastreamento-de-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-rastreamento-de-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-allmana-area-de-cases.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-allmana-area-de-cases/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-encontro-pro-experts-rsvp.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-encontro-pro-experts-rsvp/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-3-maos-display-balcao.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-3-maos-display-balcao/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-estande-haus-decor-2027.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-estande-haus-decor-2027/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-manual-de-merchandising.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-manual-de-merchandising/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-revestfacil-lancamento.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-revestfacil-lancamento/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-torcida-campanha.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-torcida-campanha/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-cba-natal-compartilhar-e-celebrar.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-cba-natal-compartilhar-e-celebrar/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-hersheys-reeses-display-e-vitrine.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-hersheys-reeses-display-e-vitrine/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-kelco-displays-keldog-kelcat-pipicat.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-kelco-displays-keldog-kelcat-pipicat/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-ngv-stand-conexao-farma-2027.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-ngv-stand-conexao-farma-2027/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-pronta-catalogo-de-produtos.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-pronta-catalogo-de-produtos/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-panasonic-modulo-lavanderia.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-panasonic-modulo-lavanderia/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-pirelli-enxoval-pdv-institucional.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-pirelli-enxoval-pdv-institucional/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-rede-americas-congresso-oncologia-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-rede-americas-congresso-oncologia-2026/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-estande-equipotel-2025.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-estande-equipotel-2025/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-cafe-com-deus-pai-display-balcao.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-cafe-com-deus-pai-display-balcao/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-ciranda-cultural-espaco-leitura.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-ciranda-cultural-espaco-leitura/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-hersheys-familia-backwall-atacarejo.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-hersheys-familia-backwall-atacarejo/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-scala-flow-display-gravitacional.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-scala-flow-display-gravitacional/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-showroom-zarvos.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-showroom-zarvos/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-go-electric-picape-adesivada.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-go-electric-picape-adesivada/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-loungerie-cesto-e-banca-de-ofertas.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-loungerie-cesto-e-banca-de-ofertas/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-president-display-fatiados.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-president-display-fatiados/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-snickers-separador-de-compras.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-snickers-separador-de-compras/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-vigor-cinta-display-chantilly.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-vigor-cinta-display-chantilly/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-terca-do-instalador.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-terca-do-instalador/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-grupo-bun-60-anos.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-grupo-bun-60-anos/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-catalogos-de-amostras.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-catalogos-de-amostras/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-kelco-kelcat-leite-display-de-balcao.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-kelco-kelcat-leite-display-de-balcao/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-abras-jantar-dia-dos-supermercados.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-abras-jantar-dia-dos-supermercados/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-caixa-sem-grampo.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-caixa-sem-grampo/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-alltak-enxoval-por-cluster-de-revenda.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-alltak-enxoval-por-cluster-de-revenda/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-anhembi-super-craque-da-limpeza.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-anhembi-super-craque-da-limpeza/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-aperol-spritz-lata-off-trade.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-aperol-spritz-lata-off-trade/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-bem-brasil-pop-up-store.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-bem-brasil-pop-up-store/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-capital-das-cestas-natal-desejo-a-voce.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-capital-das-cestas-natal-desejo-a-voce/natal-01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-cepera-enxoval-favo.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-cepera-enxoval-favo/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-ciranda-cultural-displays-modulares.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-ciranda-cultural-displays-modulares/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-friboi-churrasco-verao-carnaval.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-friboi-churrasco-verao-carnaval/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-galbani-da-geladeira-a-mesa.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-galbani-da-geladeira-a-mesa/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-grand-cru-lancamento-camila-cocktail.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-grand-cru-lancamento-camila-cocktail/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-dpsp-arraia.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-dpsp-arraia/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-dpsp-novo-hub-loja-1000.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-dpsp-novo-hub-loja-1000/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-new-order-enxoval-pdv-fogatti-nardelli.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-new-order-enxoval-pdv-fogatti-nardelli/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-hersheys-io-io-lancamento-loja.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-hersheys-io-io-lancamento-loja/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-hidramais-loja-perfeita.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-hidramais-loja-perfeita/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-kelco-execucao-perfeita-enxoval-display-360.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-kelco-execucao-perfeita-enxoval-display-360/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-kelco-reuniao-de-ciclo-va-e-venca.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-kelco-reuniao-de-ciclo-va-e-venca/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-lg-aniversariantes-do-mes.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-lg-aniversariantes-do-mes/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-lg-cashback-geladeiras.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-lg-cashback-geladeiras/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-lg-dia-das-maes-ativacao-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-lg-dia-das-maes-ativacao-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-lg-tamanhos-de-nos-evento-geladeiras.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-lg-tamanhos-de-nos-evento-geladeiras/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-lactalis-davo-oratorio-ambientacao.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-lactalis-davo-oratorio-ambientacao/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-loungerie-natal-encontro-dos-presentes.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-loungerie-natal-encontro-dos-presentes/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-loungerie-vitrines-dia-das-maes-e-namorados.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-loungerie-vitrines-dia-das-maes-e-namorados/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-omron-mobiliario-modular.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-omron-mobiliario-modular/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-panco-presenca-no-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-panco-presenca-no-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-parmalat-fit-linha-de-displays.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-parmalat-fit-linha-de-displays/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-pringles-plataforma-modular-assai-marsil.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-pringles-plataforma-modular-assai-marsil/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-tcl-cabine-de-som-soundbar.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-tcl-cabine-de-som-soundbar/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-tcl-multidoor-enxoval-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-tcl-multidoor-enxoval-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-turbo-filtros-estande-autopar-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-turbo-filtros-estande-autopar-2026/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-unipar-estande-fenasan-2025.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-unipar-estande-fenasan-2025/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-vitafor-estrategia-e-enxoval-de-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-vitafor-estrategia-e-enxoval-de-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-vissimo-convencao-de-vendas-fica.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-vissimo-convencao-de-vendas-fica/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-whirlpool-estande-eletrolar.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-whirlpool-estande-eletrolar/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-wine-torcida-do-vinho.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-wine-torcida-do-vinho/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-3-maos-familia-de-displays.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-3-maos-familia-de-displays/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-agricola-famosa-estande-ifpa-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-agricola-famosa-estande-ifpa-2026/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-bombril-limpol-perfumes-kv-a-gondola.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-bombril-limpol-perfumes-kv-a-gondola/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-cabral-sousa-display-modular-mondelez.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-cabral-sousa-display-modular-mondelez/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-cuetara-natal-arvore-modular.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-cuetara-natal-arvore-modular/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-fini-display-universal.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-fini-display-universal/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-new-order-estande-yes-movel-show-2027.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-new-order-estande-yes-movel-show-2027/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-grupo-pereira-estacoes-de-degustacao.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-grupo-pereira-estacoes-de-degustacao/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-kelco-keldog-embalagem-com-nome.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-kelco-keldog-embalagem-com-nome/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-ketel-one-botanical-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-ketel-one-botanical-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-klass-vough-estandes-beauty-fair-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-klass-vough-estandes-beauty-fair-2026/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-lactalis-gondola-ideal.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-lactalis-gondola-ideal/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-lopes-supermercados-cartao-lopes.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-lopes-supermercados-cartao-lopes/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-loungerie-fachada-vitrine-e-teto-jk.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-loungerie-fachada-vitrine-e-teto-jk/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-loungerie-merchandising-plug-and-play.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-loungerie-merchandising-plug-and-play/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-ngv-display-savedent.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-ngv-display-savedent/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-ninho-gondola-ideal.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-ninho-gondola-ideal/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-nutrire-pecas-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-nutrire-pecas-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-pague-menos-recomece-bem.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-pague-menos-recomece-bem/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-panasonic-display-nanocare.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-panasonic-display-nanocare/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-president-expositor-parmesao-festval.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-president-expositor-parmesao-festval/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-tirol-biociclos-visibilidade-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-tirol-biociclos-visibilidade-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-aiqfome-programa-de-selos.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-aiqfome-programa-de-selos/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-atlas-dako-displays-de-fogao.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-atlas-dako-displays-de-fogao/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-ftw-kv-e-materiais-de-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-ftw-kv-e-materiais-de-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-dpsp-black-friday-ritmo-de-black.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-dpsp-black-friday-ritmo-de-black/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-dpsp-super-fornecedores.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-dpsp-super-fornecedores/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-purina-pro-plan-sistema-de-ciencia.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-purina-pro-plan-sistema-de-ciencia/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-parmalat-fit-hub-ilha-360.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-parmalat-fit-hub-ilha-360/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-tcl-calendario-trade-2027.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-tcl-calendario-trade-2027/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-tcl-multidoor-vitrine-digital.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-tcl-multidoor-vitrine-digital/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-whirlpool-roadshow-best-friday.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-whirlpool-roadshow-best-friday/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-agricola-famosa-sao-luiz-piloto-melao.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-agricola-famosa-sao-luiz-piloto-melao/02.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-ciranda-cultural-bienal-do-livro.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-ciranda-cultural-bienal-do-livro/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-coop-aceleracao-trade.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-coop-aceleracao-trade/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-copafer-black-friday-kit-pdv.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-copafer-black-friday-kit-pdv/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-ftw-vitrine-virtual.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-ftw-vitrine-virtual/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-loungerie-vitrine-de-ocasiao.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-loungerie-vitrine-de-ocasiao/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-nutrify-lab.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-nutrify-lab/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-boticario-natal-pdv-em-ar.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-boticario-natal-pdv-em-ar/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-pinc-mini-stand-nutricao-funcional.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-pinc-mini-stand-nutricao-funcional/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-petz-ponta-de-gondola-novidades-e-validade.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-petz-ponta-de-gondola-novidades-e-validade/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-premier-pet-pdv-de-guerrilha.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-premier-pet-pdv-de-guerrilha/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-riachuelo-pool-codes.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-riachuelo-pool-codes/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-bacio-di-latte-freezer-premium.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-bacio-di-latte-freezer-premium/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-baston-pro-inset-parreira-pega-e-leva.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-baston-pro-inset-parreira-pega-e-leva/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-ciranda-cultural-magia-da-aprendizagem.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-ciranda-cultural-magia-da-aprendizagem/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-evino-copa-do-mundo-dos-vinhos.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-evino-copa-do-mundo-dos-vinhos/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-native-kvs-por-categoria.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-native-kvs-por-categoria/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-omron-home-health-hub.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-omron-home-health-hub/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-panco-estacao-cafe-da-manha.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-panco-estacao-cafe-da-manha/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-steck-sala-inteligente.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-steck-sala-inteligente/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/case-unilever-omo-display-cash-and-carry.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority><image:image><image:loc>https://75lab.com.br/img/cases/case-unilever-omo-display-cash-and-carry/01.webp</image:loc></image:image></url>
+  <url><loc>https://75lab.com.br/ariuno-plataforma-de-gestao.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority><image:image><image:loc>https://75lab.com.br/img/grupo/ariuno-kanban.webp</image:loc></image:image></url>
   <url><loc>https://75lab.com.br/cafe-de-trade.html</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://75lab.com.br/calculadora-display-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://75lab.com.br/codice-display-por-assinatura.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://75lab.com.br/codice-display-por-assinatura.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority><image:image><image:loc>https://75lab.com.br/img/grupo/codice-ilha-loja.webp</image:loc></image:image></url>
   <url><loc>https://75lab.com.br/display-para-biscoitos-e-snacks.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://75lab.com.br/display-para-cerveja.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://75lab.com.br/display-para-chocolate-e-confeitos.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
@@ -215,14 +213,14 @@
   <url><loc>https://75lab.com.br/display-para-refrigerante-e-agua.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://75lab.com.br/display-para-vinhos-e-destilados.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://75lab.com.br/displays-por-categoria.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://75lab.com.br/fee-de-trade-marketing.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://75lab.com.br/fee-de-trade-marketing.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority><image:image><image:loc>https://75lab.com.br/img/grupo/ariuno-horas.webp</image:loc></image:image></url>
   <url><loc>https://75lab.com.br/glossario-trade-marketing.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://75lab.com.br/imprensa.html</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://75lab.com.br/kit-pascoa-2027.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
   <url><loc>https://75lab.com.br/links.html</loc><lastmod>2026-12-18</lastmod><priority>0.3</priority></url>
-  <url><loc>https://75lab.com.br/midia.html</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://75lab.com.br/midia.html</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://75lab.com.br/pesquisa-operacao-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
   <url><loc>https://75lab.com.br/raio-x-pdv.html</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://75lab.com.br/trade-marketing.html</loc><lastmod>2026-12-18</lastmod><priority>0.95</priority></url>
-  <url><loc>https://75lab.com.br/trato-plataforma-de-jbp.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://75lab.com.br/trato-plataforma-de-jbp.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority><image:image><image:loc>https://75lab.com.br/img/grupo/trato-resumo.webp</image:loc></image:image></url>
 </urlset>

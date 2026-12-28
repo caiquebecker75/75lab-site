@@ -1,0 +1,199 @@
+{
+ "slug": "quanto-custa-display-de-pdv",
+ "tipo": "artigo",
+ "categoria": "Execução",
+ "titulo": "Quanto custa um display de PDV e o que faz o preço variar",
+ "titulo_seo": "Quanto custa um display de PDV: o que pesa · 75 LAB",
+ "descricao": "O que define o custo de um display de PDV: material, tiragem, engenharia, impressão, frete e montagem. Como comparar orçamentos e quando alugar sai mais barato.",
+ "resumo": "O custo de um display de PDV depende de seis coisas: material, tiragem, engenharia, impressão e acabamento, frete e montagem. Não existe preço de tabela, porque a mesma peça muda de valor conforme a quantidade e a loja. O jeito certo de comparar orçamentos é pelo custo instalado por loja durante a exposição, e não pelo preço unitário.",
+ "data": "2026-12-28",
+ "capa": "/img/cases/case-scala-flow-display-gravitacional/01.webp",
+ "palavras_chave": [
+  "quanto custa display de PDV",
+  "preço de display de PDV",
+  "orçamento de display",
+  "custo de material de PDV",
+  "comprar ou alugar display",
+  "display de papelão preço",
+  "custo por loja"
+ ],
+ "secoes": [
+  {
+   "h2": "Por que não existe preço de tabela",
+   "blocos": [
+    {
+     "p": "Display de PDV é feito sob medida. O produto, o peso, a loja e a quantidade mudam o material, o processo e o frete. Duas peças parecidas na foto podem ter custos muito diferentes."
+    },
+    {
+     "p": "Por isso, quem pede \"um preço de display\" sem briefing recebe um chute. O número só fica confiável depois de três respostas: o que a peça vai carregar, por quanto tempo fica na loja e em quantas lojas entra."
+    }
+   ]
+  },
+  {
+   "h2": "Os seis fatores que formam o preço",
+   "blocos": [
+    {
+     "tabela": {
+      "cab": [
+       "Fator",
+       "O que pesa no custo",
+       "Como reduzir sem perder a peça"
+      ],
+      "linhas": [
+       [
+        "Material",
+        "Papelão é o mais barato por unidade e é temporário. MDF, metal, acrílico e arame custam mais e duram mais.",
+        "Escolher pelo tempo de exposição e pela carga, não pelo costume."
+       ],
+       [
+        "Tiragem",
+        "Projeto, faca e acerto de máquina são custos fixos. Quanto maior a quantidade, menor o valor por peça.",
+        "Somar campanhas e redes na mesma produção."
+       ],
+       [
+        "Engenharia",
+        "Peça nova pede executivo técnico, conta de carga e protótipo. Adaptar um módulo que já existe custa menos.",
+        "Usar display modular e trocar só a comunicação."
+       ],
+       [
+        "Impressão e acabamento",
+        "Cobertura total, verniz, recorte especial e iluminação somam processo.",
+        "Concentrar o acabamento onde o shopper olha: testeira e frente."
+       ],
+       [
+        "Frete e embalagem",
+        "Peça montada ocupa volume. Peça plana ocupa menos caminhão.",
+        "Projetar para viajar desmontada e montar sem ferramenta."
+       ],
+       [
+        "Montagem e reposição",
+        "Promotor, tempo de montagem e peça danificada no caminho entram na conta.",
+        "Página de montagem com passo a passo e encaixe simples."
+       ]
+      ]
+     }
+    },
+    {
+     "p": "O material costuma ser a primeira decisão, porque puxa as outras. O guia [papelão, MDF, metal, acrílico ou arame](/guia-material-display-pdv.html) compara os cinco por uso, carga e durabilidade."
+    }
+   ]
+  },
+  {
+   "h2": "Compare o custo por loja, não o preço unitário",
+   "blocos": [
+    {
+     "p": "Comparar só o preço da peça engana. O que importa é o custo instalado por loja durante a exposição: material, processos, montagem, embalagem, frete e reposição."
+    },
+    {
+     "p": "Um exemplo comum: uma estrutura metálica reutilizável, com troca de comunicação, pode sair mais barata por ativação do que três displays de papelão seguidos. O primeiro orçamento é maior. A conta do ano é menor."
+    },
+    {
+     "p": "O inverso também vale. Para campanha curta em muitas lojas, papelão resolve bem. Para peça de meses ou produto pesado, ele costuma sair caro em reposição."
+    }
+   ]
+  },
+  {
+   "h2": "Temporário, permanente ou modular",
+   "blocos": [
+    {
+     "tabela": {
+      "cab": [
+       "Tipo",
+       "Quando vale",
+       "O que olhar no orçamento"
+      ],
+      "linhas": [
+       [
+        "Temporário",
+        "Ação curta, sazonal, grande número de lojas.",
+        "Preço por unidade, frete e perda no transporte."
+       ],
+       [
+        "Permanente",
+        "Exposição de meses, produto pesado, loja própria ou espaço negociado.",
+        "Vida útil, manutenção e garantia de estrutura."
+       ],
+       [
+        "Modular",
+        "Marca com várias campanhas por ano no mesmo espaço.",
+        "Custo da estrutura uma vez e custo de cada troca de comunicação."
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Na dúvida entre os três, a pergunta que decide é quantas vezes a peça vai ser usada. A [calculadora de display](/calculadora-display-pdv.html) ajuda a escolher o material e a conferir se a prateleira aguenta o produto."
+    }
+   ]
+  },
+  {
+   "h2": "Comprar ou alugar",
+   "blocos": [
+    {
+     "p": "Existe um terceiro caminho além de comprar: assinar. Na Códice, do grupo 75 LAB, o display fica na loja por mensalidade, com instalação, manutenção, troca de comunicação e plataforma incluídas."
+    },
+    {
+     "p": "Na estimativa da Códice, comprar um display custa R$ 3.620 no primeiro mês, somando peça, instalação e manutenção. Na assinatura, o plano de entrada custa R$ 499 por display ao mês. Os detalhes e as premissas estão na página de [display por assinatura](/codice-display-por-assinatura.html)."
+    },
+    {
+     "p": "Alugar faz sentido quando o espaço é fixo e a campanha muda sempre. Comprar faz sentido quando a peça é única, feita para um produto ou uma data."
+    }
+   ]
+  },
+  {
+   "h2": "O que pedir no orçamento para comparar de verdade",
+   "blocos": [
+    {
+     "passos": [
+      "Mande o mesmo briefing para todos. O modelo está no guia [como fazer o briefing de um display de PDV](/guia-briefing-display-pdv.html).",
+      "Peça o material e a espessura por escrito.",
+      "Peça o preço em duas ou três faixas de quantidade.",
+      "Confirme o que está incluso: projeto, protótipo, embalagem, frete e montagem.",
+      "Pergunte o prazo e o que acontece se a data de loja mudar.",
+      "Pergunte quem repõe a peça que chegar danificada."
+     ]
+    },
+    {
+     "p": "Com essas seis respostas, dois orçamentos passam a ser comparáveis. Sem elas, o mais barato costuma ser só o que deixou algo de fora."
+    }
+   ]
+  },
+  {
+   "h2": "Como a 75 LAB monta o preço",
+   "blocos": [
+    {
+     "p": "De duas formas. Por projeto, com escopo, prazo e preço fechados, e a produção comprada direto do fornecedor certo para cada peça, sem taxa de agência somada ao custo gráfico. Ou por [FEE mensal](/fee-de-trade-marketing.html), para quem tem demanda contínua."
+    },
+    {
+     "p": "Antes de produzir, a peça é aprovada em [realidade aumentada](/realidade-aumentada-pdv.html), em tamanho real, na loja. É o que evita o custo mais alto de todos: produzir uma peça que não cabe, não aguenta ou não agrada. Para um orçamento, é só mandar o produto, o canal e o prazo pelo [contato](/contato.html)."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quanto custa um display de PDV?",
+   "a": "Não existe preço de tabela. O custo depende do material, da tiragem, da engenharia, da impressão, do frete e da montagem. Para ter um número confiável, informe o que a peça vai carregar, por quanto tempo fica na loja e em quantas lojas entra."
+  },
+  {
+   "q": "Qual é o material mais barato para display?",
+   "a": "Papelão ondulado é o mais barato por unidade e serve bem a campanhas curtas em muitas lojas. Para exposição de meses ou produto pesado, ele costuma sair caro em reposição, e MDF, metal ou arame passam a compensar."
+  },
+  {
+   "q": "Vale mais comprar ou alugar um display?",
+   "a": "Alugar faz sentido quando o espaço é fixo e a campanha muda sempre. Comprar faz sentido quando a peça é única. Na estimativa da Códice, comprar custa R$ 3.620 no primeiro mês e assinar custa R$ 499 por display ao mês no plano de entrada."
+  },
+  {
+   "q": "Por que a quantidade muda tanto o preço por peça?",
+   "a": "Porque projeto, faca e acerto de máquina são custos fixos. Eles se dividem pelo número de peças. Por isso vale pedir o preço em duas ou três faixas de quantidade e somar campanhas na mesma produção."
+  },
+  {
+   "q": "Como comparar dois orçamentos de display?",
+   "a": "Pelo custo instalado por loja durante a exposição, e não pelo preço unitário. Confira se os dois incluem o mesmo material, a mesma espessura, projeto, embalagem, frete, montagem e reposição."
+  }
+ ],
+ "fontes": [
+  "75 LAB. Guia de materiais para display de PDV. [Papelão, MDF, metal, acrílico ou arame](/guia-material-display-pdv.html)",
+  "Códice, estimativa do plano de negócio. [Display por assinatura](/codice-display-por-assinatura.html)"
+ ]
+}

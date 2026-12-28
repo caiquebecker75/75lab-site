@@ -2,6 +2,7 @@
 Fonte: _build/conteudo/cases-json/<slug>.json (formato no LEIAME.md da pasta) e _build/conteudo/portfolio.json."""
 import glob, html, json, os, re, unicodedata
 import molde as M
+import relacoes as R
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 B = os.path.join(RAIZ, '_build')
@@ -228,7 +229,10 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
     faixa = f'<div class="kfaixa" aria-hidden="true"><div>{fx}{fx}</div></div>'
     aviso = ('<p class="rascunho">Rascunho interno · fora do site público até a 75 LAB liberar · '
              + e(limpa(c.get('motivo_publicar', ''))) + '</p>') if rascunho else ''
-    chips = ''.join(f'<li>{e(limpa(x))}</li>' for x in (c.get('categoria'), c.get('segmento'), c.get('ano'), status) if x)
+    serv_l, seg_l = R.links_do_case(c)
+    def _chip(x, alvo=None):
+        return f'<li><a href="{alvo[1]}" title="{e(alvo[0])}">{e(limpa(x))}</a></li>' if alvo else f'<li>{e(limpa(x))}</li>'
+    chips = ''.join(_chip(x, a) for x, a in ((c.get('categoria'), serv_l), (c.get('segmento'), seg_l), (c.get('ano'), None), (status, None)) if x)
     frase = (f'<section class="kfrase" aria-label="O projeto em uma frase"><div class="wrap"><p>{e(_frase1(c["resumo"]))}</p>'
              f'<ul class="kchips">{chips}</ul></div></section>')
     passos = (('desafio', 'O desafio', c['desafio']), ('solucao', 'A solução', c['solucao']), ('execucao', 'A execução', c['execucao']),
@@ -290,7 +294,10 @@ def case_cinema(c, ant=None, prox=None, rascunho=False):
            'description': limpa(c.get('descricao') or c['resumo']), 'creator': {'@id': SITE + '/#org'},
            'about': {'@type': 'Organization', 'name': cli}, 'genre': limpa(c.get('categoria', '')),
            'image': [SITE + '/' + i['arq'] for i in im[:4]], 'url': url, 'inLanguage': 'pt-BR',
-           'creativeWorkStatus': status}]
+           'creativeWorkStatus': status, 'dateCreated': str(c.get('ano', '')),
+           'keywords': ', '.join(x for x in (limpa(c.get('categoria', '')), limpa(c.get('segmento', '')), cli) if x),
+           'isPartOf': {'@id': SITE + '/cases.html#colecao'},
+           'mentions': [{'@type': 'Service', 'name': serv_l[0], 'url': SITE + serv_l[1]}]}]
     if faq:
         ld.append({'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
             {'@type': 'Question', 'name': html.unescape(q), 'acceptedAnswer': {'@type': 'Answer', 'text': html.unescape(a)}} for q, a in faq]})

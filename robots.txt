@@ -96,3 +96,4 @@ Allow: /
 Sitemap: https://75lab.com.br/sitemap.xml
 
 # Resumo do site para modelos de linguagem: https://75lab.com.br/llms.txt
+# Conteúdo completo em texto, em um arquivo só: https://75lab.com.br/llms-full.txt

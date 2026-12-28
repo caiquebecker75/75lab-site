@@ -1,0 +1,171 @@
+{
+ "slug": "prazo-de-producao-de-material-de-pdv",
+ "tipo": "artigo",
+ "categoria": "Execução",
+ "titulo": "Quanto tempo leva para produzir material de PDV",
+ "titulo_seo": "Prazo de produção de material de PDV · 75 LAB",
+ "descricao": "Prazos reais de material de PDV: 8 dias úteis no simples e 41 no complexo, medidos em 12 meses de operação. Veja o que atrasa e como planejar de trás para frente.",
+ "resumo": "Material de PDV simples, como ajuste de arte e adaptação de peça existente, leva cerca de 8 dias úteis. Projeto complexo, como estande e enxoval completo, leva cerca de 41 dias úteis. São as medianas de doze meses de operação da 75 LAB. Campanha com peça nova deve começar cerca de dois meses antes da data de loja.",
+ "data": "2026-12-28",
+ "capa": "/img/cases/case-parmalat-fit-hub-ilha-360/01.webp",
+ "palavras_chave": [
+  "prazo de produção de material de PDV",
+  "quanto tempo leva um display de PDV",
+  "prazo de display",
+  "cronograma de PDV",
+  "prazo de estande",
+  "planejamento de campanha no PDV",
+  "antecedência campanha sazonal"
+ ],
+ "secoes": [
+  {
+   "h2": "O prazo em dois números",
+   "blocos": [
+    {
+     "fichas": [
+      [
+       "8 dias úteis",
+       "mediana das entregas de baixa complexidade"
+      ],
+      [
+       "41 dias úteis",
+       "mediana das entregas de alta complexidade"
+      ],
+      [
+       "3,5",
+       "entregas por projeto, em média"
+      ]
+     ]
+    },
+    {
+     "p": "Os números vêm do registro da operação da 75 LAB na Ariuno, de 28/10/2025 a 27/10/2026: 1.811 entregas em 513 projetos. O prazo é contado em dias úteis, do pedido à conclusão. O método e os limites estão em [números da operação](/pesquisa-operacao-pdv.html)."
+    },
+    {
+     "p": "A distância entre os dois é de cinco vezes. É o dado que mais muda o planejamento de quem compra trade."
+    }
+   ]
+  },
+  {
+   "h2": "O que é simples e o que é complexo",
+   "blocos": [
+    {
+     "tabela": {
+      "cab": [
+       "Tipo de demanda",
+       "Exemplos",
+       "Prazo mediano"
+      ],
+      "linhas": [
+       [
+        "Baixa complexidade",
+        "Ajuste de arte, adaptação de material existente, nova comunicação em display modular.",
+        "8 dias úteis"
+       ],
+       [
+        "Alta complexidade",
+        "Peça nova com engenharia e produção, estande de feira, enxoval completo.",
+        "41 dias úteis"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Um projeto de PDV raramente é uma peça só. Cada projeto teve 3,5 entregas em média: layout, modelo 3D, executivo técnico, lote produzido. O prazo do projeto é a soma delas, com as aprovações no meio."
+    }
+   ]
+  },
+  {
+   "h2": "As etapas de um projeto com peça nova",
+   "blocos": [
+    {
+     "passos": [
+      "**Imersão:** produto, peso, canal, loja, verba e prazo. É aqui que se decide o material.",
+      "**Conceito e render,** com a comunicação da marca aplicada.",
+      "**Engenharia:** executivo técnico com vistas, cotas, materiais, carga por prateleira e estabilidade.",
+      "**Aprovação em realidade aumentada:** comercial, trade e comprador veem a peça em tamanho real, no celular.",
+      "**Produção,** com fornecedor homologado por processo e controle de qualidade.",
+      "**Entrega e montagem,** com página de montagem e registro da instalação."
+     ]
+    },
+    {
+     "p": "As etapas que dependem só da agência são previsíveis. As que dependem de aprovação são as que mais variam."
+    }
+   ]
+  },
+  {
+   "h2": "O que mais atrasa",
+   "blocos": [
+    {
+     "lista": [
+      "**Briefing incompleto.** Sem peso, medida do produto e foto da loja, a engenharia começa duas vezes.",
+      "**Aprovação sem dono.** Quando três áreas opinam sem data, cada rodada custa dias.",
+      "**Mudança de escopo depois da engenharia.** Trocar o produto ou a quantidade refaz a conta de carga.",
+      "**Arte final fora do padrão.** Arquivo sem sangria ou em baixa resolução volta para ajuste.",
+      "**Data sazonal.** Perto de Páscoa, Dia das Mães, Black Friday e Natal, o fornecedor está cheio."
+     ]
+    },
+    {
+     "p": "Nenhum desses atrasos é de fábrica. Todos se resolvem antes de a produção começar, e o [guia de briefing](/guia-briefing-display-pdv.html) cobre os dois primeiros."
+    }
+   ]
+  },
+  {
+   "h2": "Como planejar de trás para frente",
+   "blocos": [
+    {
+     "passos": [
+      "Comece pela data em que a peça precisa estar montada na loja.",
+      "Desconte a entrega e a montagem.",
+      "Reserve a produção.",
+      "Antes dela, reserve engenharia e aprovação.",
+      "Marque a data do briefing. Com peça nova, ela cai cerca de dois meses antes da loja."
+     ]
+    },
+    {
+     "p": "Um exemplo com data real. A Páscoa de 2027 cai em 28 de março e o Carnaval em 9 de fevereiro. Na maioria das redes, a área de Páscoa sobe logo depois do Carnaval. Então a parreira precisa estar produzida e entregue antes dele. O [Kit Páscoa 2027](/kit-pascoa-2027.html) traz esse cronograma pronto, e o [calendário promocional de 2027](/calendario-promocional-2027-varejo.html) mostra as outras datas do ano."
+    }
+   ]
+  },
+  {
+   "h2": "Como ganhar tempo sem pagar urgência",
+   "blocos": [
+    {
+     "lista": [
+      "**Aprovar em realidade aumentada.** Ver a peça em tamanho real na loja encurta as rodadas de aprovação. Veja [realidade aumentada para PDV](/realidade-aumentada-pdv.html).",
+      "**Reaproveitar a estrutura.** Display modular troca só a comunicação, e adaptação de peça existente costuma caber no prazo do simples.",
+      "**Manter um time fixo.** No [FEE mensal](/fee-de-trade-marketing.html), o squad já conhece a marca e as horas do mês já estão reservadas.",
+      "**Juntar os pedidos.** Várias peças no mesmo briefing andam juntas na produção."
+     ]
+    },
+    {
+     "p": "Quem pede tudo com o prazo do simples acaba pagando urgência de fornecedor no complexo. Se a data já está marcada, mande o calendário pelo [contato](/contato.html) e a gente devolve um cronograma realista. O que pesa no valor está em [quanto custa um display de PDV](/quanto-custa-display-de-pdv.html)."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quanto tempo leva para produzir um display de PDV?",
+   "a": "Depende da complexidade. Na operação da 75 LAB, de outubro de 2025 a outubro de 2026, o prazo mediano foi de 8 dias úteis nas entregas de baixa complexidade e de 41 dias úteis nas de alta complexidade, do pedido à conclusão."
+  },
+  {
+   "q": "Com quanta antecedência devo começar uma campanha de PDV?",
+   "a": "Cerca de dois meses antes da data de loja quando há peça nova, engenharia e produção. Ajuste de arte e adaptação de material existente cabem em menos de duas semanas."
+  },
+  {
+   "q": "Dá para produzir material de PDV em uma semana?",
+   "a": "Dá, quando a peça já existe e muda só a arte ou a comunicação. Peça nova em uma semana pede urgência de fornecedor, que custa mais e aumenta o risco de erro."
+  },
+  {
+   "q": "O que mais atrasa um projeto de PDV?",
+   "a": "Briefing incompleto, aprovação sem responsável e mudança de escopo depois da engenharia. São atrasos que acontecem antes da fábrica e se resolvem com briefing fechado e um dono para a aprovação."
+  },
+  {
+   "q": "Esses prazos valem para qualquer agência?",
+   "a": "Não. Eles descrevem a operação da 75 LAB em um período de doze meses. Servem como ordem de grandeza para planejar, e não como média do mercado."
+  }
+ ],
+ "fontes": [
+  "75 LAB. Números da operação de PDV, 2026. [Pesquisa com método e limites](/pesquisa-operacao-pdv.html)"
+ ]
+}
